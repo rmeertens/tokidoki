@@ -15,6 +15,13 @@
   `sitemap.xml` (the generated pages are added by their scripts).
 - The header's site name is a `<span>`; each page's one `<h1>` is the first
   heading in its `#seo-content` section.
+- Titles start with the words people search for ("Japanese verb conjugation
+  practice", "JLPT reading practice", "similar kanji", "wa vs ga"), stay
+  under about 60 characters, and the og / twitter titles and descriptions
+  and the JSON-LD `name` / `description` repeat them. On the hub and the
+  practice pages `#seo-content` is the quiet `page-about` note under the
+  app, not hidden (on the hub, the list of exercises is folded in a
+  `<details>`).
 
 ## Login, sync and statistics
 

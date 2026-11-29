@@ -87,6 +87,7 @@
 #seo-content.page-about a { color: var(--accent); text-decoration: none; }
 #seo-content.page-about a:hover { text-decoration: underline; }
 #seo-content.page-about ul, #seo-content.page-about ol { padding-left: 1.2em; margin-bottom: 8px; }
+#seo-content.page-about summary { cursor: pointer; color: var(--accent); }
 
 html {
   font-size: 16px;
