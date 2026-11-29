@@ -155,9 +155,11 @@ ${nav}
 
 ${scripts}
   <!-- Static content for search engines -->
-  <section id="seo-content" aria-hidden="true">
+  <section id="seo-content" class="page-about">
     <h1>${esc(topic)}: ${esc(titleJa)}</h1>
     <p>${esc(cat.blurb)}</p>
+    <details>
+    <summary>All phrases on this page</summary>
     <ul>
 ${cat.phrases.map(p => `      <li>${esc(plain(p.jp))} — ${esc(p.en)} ${esc(p.note)}</li>`).join('\n')}
     </ul>
@@ -165,7 +167,8 @@ ${story ? `    <h3>Story: ${esc(plain(story.title))} (${esc(story.titleEn)})</h3
     <p>
 ${story.lines.map(([who, jp, en]) => `      ${who ? `${esc(plain(who))}: ` : ''}${esc(plain(jp))} (${esc(en)})`).join('\n')}
     </p>
-` : ''}  </section>
+` : ''}    </details>
+  </section>
 </body>
 </html>
 `;

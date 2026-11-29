@@ -73,7 +73,19 @@ const jsonLd = (item, url) => JSON.stringify([{
 // 160, so the headline comes first and the longest tail that still fits
 // follows it (or the last, shortest one).
 const fit = (head, tails, max) => tails.map(t => head + t).find(s => s.length <= max) || head + tails[tails.length - 1];
-const newsTitle = h => fit(h, [' — Easy Japanese News | Tokidoki', ' | Easy Japanese News', ' | Tokidoki'], 65);
+const TITLE_TAILS = [' — Easy Japanese News | Tokidoki', ' | Easy Japanese News', ' | Tokidoki'];
+// A headline too long for a title is cut at its last comma or semicolon that
+// fits, or else at a word with an ellipsis, so "Easy Japanese News" stays.
+const shortHead = (h, max) => {
+  if (h.length <= max) return h;
+  const clause = Math.max(h.lastIndexOf(', ', max), h.lastIndexOf('; ', max));
+  if (clause >= 25) return h.slice(0, clause);
+  return h.slice(0, h.lastIndexOf(' ', max - 1)).replace(/[,;:–—-]$/, '') + '…';
+};
+const newsTitle = h => {
+  const full = TITLE_TAILS.map(t => h + t).find(s => s.length <= 65);
+  return full || shortHead(h, 65 - TITLE_TAILS[1].length) + TITLE_TAILS[1];
+};
 const newsDesc = h => fit(`${h}.`, [
   ' Read it in easy Japanese at JLPT N5, N4 or N3, with furigana, audio, and the words and grammar of every line.',
   ' In easy Japanese at JLPT N5, N4 or N3, with furigana, audio, words and grammar.',
@@ -216,8 +228,10 @@ ${LEVELS.map(l => `            <button type="button" data-level="${l}" aria-pres
 
 ${scriptsWith(storyData(item))}
   <!-- Static content for search engines -->
-  <section id="seo-content" aria-hidden="true">
+  <section id="seo-content" class="page-about">
     <h1>${esc(item.titleEn)}</h1>
+    <details>
+    <summary>The whole story at every level</summary>
 ${LEVELS.filter(l => item.levels[l]).map(l => {
     const v = item.levels[l];
     return `    <h2>${l}: ${esc(plain(v.title))}</h2>
@@ -229,6 +243,7 @@ ${v.lines.map(([jp, en]) => `      ${esc(plain(jp))} (${esc(en)})`).join('\n')}
     <ol>
 ${item.quiz.map(([q]) => `      <li>${esc(q)}</li>`).join('\n')}
     </ol>` : ''}
+    </details>
   </section>
 </body>
 </html>
@@ -349,14 +364,17 @@ ${LEVELS.map(l => `          <button type="button" data-level="${l}" aria-presse
 
 ${scriptsWith({ NEWS_ITEMS: items.map(headline) })}
   <!-- Static content for search engines -->
-  <section id="seo-content" aria-hidden="true">
+  <section id="seo-content" class="page-about">
     <h1>Easy Japanese news: ${esc(range)}</h1>
     <p>
       ${storyCount(items.length)} from Japan, each told in simple Japanese at JLPT N5, N4 and N3.
     </p>
+    <details>
+    <summary>All stories this week</summary>
     <ul>
 ${items.map(it => `      <li><a href="${pageFile(it.id)}">${esc(it.titleEn)}</a> (${esc(plain(it.levels.N5 ? it.levels.N5.title : ''))})</li>`).join('\n')}
     </ul>
+    </details>
   </section>
 </body>
 </html>
