@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, InnerClasses
+-keepclassmembers class com.tokidoki.app.data.** { *** Companion; }
+-keepclasseswithmembers class com.tokidoki.app.data.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep,includedescriptorclasses class com.tokidoki.app.data.**$$serializer { *; }

@@ -422,3 +422,10 @@ Japan, told at N5, N4 and N3. To add them:
    the new pages in a browser if you can (Playwright + Chromium is
    available: serve the repo with `python3 -m http.server` and open
    `news.html`), then commit and push to `main`.
+
+## Android app
+
+- `android/` is a native Android app (Kotlin + Compose, no WebView) with the
+  site's content. It reads JSON exported from the site's data files by
+  `node android/scripts/export_data.mjs`; re-run it after changing them.
+  Build with `cd android && ./gradlew assembleDebug` (see `android/README.md`).
