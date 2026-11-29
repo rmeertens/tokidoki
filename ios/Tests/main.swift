@@ -28,6 +28,9 @@ check(Furigana.units("食[た]べる。Nitori's 2") == [
     RubySegment(base: "Nitori's", reading: nil), RubySegment(base: " ", reading: nil),
     RubySegment(base: "2", reading: nil),
 ], "units: one per character, Latin words whole")
+check(Furigana.boxes("「行[い]こう。」と、花[はな]。").map { $0.map(\.base).joined() } == [
+    "「行", "こ", "う。」", "と、", "花。",
+], "boxes: no line starts with 。」、 or ends with 「")
 
 // SRS: the site's rules (gradeCard in app.js)
 let now = Date(timeIntervalSince1970: 1_800_000_000)

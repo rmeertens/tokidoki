@@ -26,7 +26,10 @@ struct WordsView: View {
                 .pickerStyle(.segmented)
                 .listRowBackground(Color.clear)
                 .listRowInsets(EdgeInsets())
+                .listRowSeparator(.hidden)
+            }
 
+            Section {
                 NavigationLink {
                     FlashcardsView(level: level)
                 } label: {
@@ -50,9 +53,10 @@ struct WordsView: View {
                 }
             }
         }
+        .listSectionSpacing(.compact)
         .scrollContentBackground(.hidden)
         .background(Theme.background)
-        .searchable(text: $search, prompt: "Japanese or English")
+        .searchable(text: $search, placement: .navigationBarDrawer(displayMode: .always), prompt: "Japanese or English")
         .navigationTitle("Words")
     }
 }

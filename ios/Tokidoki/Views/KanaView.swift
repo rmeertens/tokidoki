@@ -110,7 +110,8 @@ struct KanaQuizView: View {
                             .overlay(RoundedRectangle(cornerRadius: 14).stroke(Theme.border, lineWidth: 1))
                     }
                     .buttonStyle(.plain)
-                    .disabled(picked != nil)
+                    // Not .disabled: that would fade the green and red marks.
+                    .allowsHitTesting(picked == nil)
                 }
             }
         }

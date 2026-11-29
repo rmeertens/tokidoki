@@ -73,6 +73,30 @@ enum Furigana {
         return out
     }
 
+    /// The units grouped into the boxes a line may break between: closing
+    /// punctuation stays with what it follows, an opening bracket with what
+    /// it precedes, so no line starts with 。 or ends with 「.
+    static func boxes(_ text: String) -> [[RubySegment]] {
+        var out: [[RubySegment]] = []
+        var joinNext = false
+        for unit in units(text) {
+            let first = unit.reading == nil ? unit.base.first : nil
+            if !out.isEmpty, joinNext || first.map(closing.contains) == true {
+                out[out.count - 1].append(unit)
+            } else {
+                out.append([unit])
+            }
+            joinNext = first.map(opening.contains) == true
+        }
+        return out
+    }
+
+    private static let closing: Set<Character> = [
+        "。", "、", "，", "．", "？", "！", "?", "!", ",", ".", "」", "』", "）", ")", "】", "〉", "》",
+        "…", "‥", "ー", "〜", "～", "・", "：", "；", "”", "’", "♪",
+    ]
+    private static let opening: Set<Character> = ["「", "『", "（", "(", "【", "〈", "《", "“", "‘"]
+
     /// The text without its readings: 漢字
     static func plain(_ text: String) -> String {
         segments(text).map(\.base).joined()
