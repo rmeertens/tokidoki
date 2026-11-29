@@ -62,6 +62,16 @@
   agreed on (`tokidoki_sync_texts`) so deletes carry over.
   `test_text_analysis.js` covers it.
 
+## iOS app
+
+- `ios/` holds a native SwiftUI app (kana, word flashcards, phrases); see
+  `ios/README.md`. Its data, `ios/Tokidoki/Data/*.json`, is written from
+  `kana.js`, `vocabulary-data.js`, `phrases-data.js` and
+  `tourist-phrases-data.js` by `node scripts/build_ios_data.mjs`: re-run it
+  after changing any of them (`test_ios.js` fails while it's stale). The
+  app's logic is in `ios/Tokidoki/Core` (Foundation only), checked by
+  `ios/Tests/main.swift`, which runs without Xcode (command at its top).
+
 ## Generated pages
 
 - The landing pages (verb chart, は vs が, listening sampler and the big

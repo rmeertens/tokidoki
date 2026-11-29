@@ -1,0 +1,2684 @@
+{
+ "groups": [
+  {
+   "id": "travel",
+   "title": "Japanese for tourists"
+  },
+  {
+   "id": "life",
+   "title": "Real life"
+  },
+  {
+   "id": "pop",
+   "title": "Pop culture"
+  },
+  {
+   "id": "culture",
+   "title": "Language & tradition"
+  }
+ ],
+ "categories": [
+  {
+   "id": "travel-basics",
+   "group": "travel",
+   "emoji": "🧳",
+   "title": "The five words that do most of the work",
+   "titleEn": "The five words that do most of the work",
+   "blurb": "If you learn nothing else, learn these. With them, some pointing and a smile, you can get through most of a trip.",
+   "phrases": [
+    {
+     "jp": "すみません",
+     "en": "Excuse me / sorry / thanks for the trouble",
+     "ro": "Sumimasen",
+     "note": "The most useful word in Japan. Use it to call a waiter, to get past someone on the train, to stop a stranger and ask the way, and when someone holds a door for you."
+    },
+    {
+     "jp": "ありがとうございます",
+     "en": "Thank you",
+     "ro": "Arigatō gozaimasu",
+     "note": "Plain arigatō is for friends. With staff and strangers, add gozaimasu."
+    },
+    {
+     "jp": "お願[ねが]いします",
+     "en": "Please / yes, please",
+     "ro": "Onegai shimasu",
+     "note": "Put it after anything you want (Mizu, onegai shimasu: water, please), or say it on its own to accept what you’re offered."
+    },
+    {
+     "jp": "大丈夫[だいじょうぶ]です",
+     "en": "No, thank you (literally “I’m fine”)",
+     "ro": "Daijōbu desu",
+     "note": "The polite way to turn down a bag, a receipt or a point card. Add a small wave of the hand."
+    },
+    {
+     "jp": "これをください",
+     "en": "This one, please",
+     "ro": "Kore o kudasai",
+     "note": "Point at the menu picture, the snack in the display case or a photo on your phone. You’ve just ordered."
+    }
+   ]
+  },
+  {
+   "id": "travel-numbers",
+   "group": "travel",
+   "emoji": "🧳",
+   "title": "Counting to three",
+   "titleEn": "Counting to three",
+   "blurb": "For ordering and for saying how many you are, these six cover almost every case. Show the number with your fingers too.",
+   "phrases": [
+    {
+     "jp": "一[ひと]つ",
+     "en": "One (of something)",
+     "ro": "Hitotsu",
+     "note": "Kore o hitotsu kudasai: one of these, please."
+    },
+    {
+     "jp": "二[ふた]つ",
+     "en": "Two",
+     "ro": "Futatsu"
+    },
+    {
+     "jp": "三[みっ]つ",
+     "en": "Three",
+     "ro": "Mittsu"
+    },
+    {
+     "jp": "一人[ひとり]です",
+     "en": "Just one person",
+     "ro": "Hitori desu",
+     "note": "People are counted differently from things."
+    },
+    {
+     "jp": "二人[ふたり]です",
+     "en": "Two people",
+     "ro": "Futari desu"
+    },
+    {
+     "jp": "三人[さんにん]です",
+     "en": "Three people",
+     "ro": "San-nin desu"
+    }
+   ]
+  },
+  {
+   "id": "travel-shops",
+   "group": "travel",
+   "emoji": "🧳",
+   "title": "At the convenience store and in shops",
+   "titleEn": "At the convenience store and in shops",
+   "blurb": "The konbini is where you’ll hear the most Japanese, and it’s always the same few questions. You don’t need to catch every word: listen for the key word, then answer Onegai shimasu (yes, please) or Daijōbu desu (no, thanks).",
+   "phrases": [
+    {
+     "jp": "いらっしゃいませ！",
+     "en": "Welcome!",
+     "ro": "Irasshaimase!",
+     "note": "Called out when you walk in. Customers don’t answer it; a nod is plenty."
+    },
+    {
+     "jp": "袋[ふくろ]はご利用[りよう]ですか？",
+     "en": "Do you need a bag?",
+     "ro": "Fukuro wa go-riyō desu ka?",
+     "note": "Bags cost a few yen, so you’ll always be asked. Listen for fukuro."
+    },
+    {
+     "jp": "温[あたた]めますか？",
+     "en": "Shall I heat it up?",
+     "ro": "Atatamemasu ka?",
+     "note": "For bento, onigiri and the like."
+    },
+    {
+     "jp": "お箸[はし]はおつけしますか？",
+     "en": "Would you like chopsticks?",
+     "ro": "Ohashi wa otsuke shimasu ka?"
+    },
+    {
+     "jp": "ポイントカードはお持[も]ちですか？",
+     "en": "Do you have a point card?",
+     "ro": "Pointo kādo wa omochi desu ka?"
+    },
+    {
+     "jp": "ないです",
+     "en": "I don’t (have one)",
+     "ro": "Nai desu"
+    },
+    {
+     "jp": "これはありますか？",
+     "en": "Do you have this?",
+     "ro": "Kore wa arimasu ka?",
+     "note": "Say it while you show a photo on your phone."
+    },
+    {
+     "jp": "いくらですか？",
+     "en": "How much is it?",
+     "ro": "Ikura desu ka?"
+    },
+    {
+     "jp": "カードで払[はら]えますか？",
+     "en": "Can I pay by card?",
+     "ro": "Kādo de haraemasu ka?",
+     "note": "Cards and IC cards (Suica, PASMO, ICOCA) work in most places, but small restaurants and shrines are often cash only."
+    },
+    {
+     "jp": "試着[しちゃく]してもいいですか？",
+     "en": "May I try this on?",
+     "ro": "Shichaku shite mo ii desu ka?"
+    },
+    {
+     "jp": "免税[めんぜい]できますか？",
+     "en": "Can I buy this tax-free?",
+     "ro": "Menzei dekimasu ka?",
+     "note": "Look for the Tax-Free sign, and have your passport with you."
+    },
+    {
+     "jp": "少々[しょうしょう]お待[ま]ちください",
+     "en": "One moment, please",
+     "ro": "Shōshō omachi kudasai"
+    },
+    {
+     "jp": "ありがとうございました",
+     "en": "Thank you (for coming)",
+     "ro": "Arigatō gozaimashita",
+     "note": "As you leave. A nod, or your own arigatō gozaimasu, is a nice touch."
+    }
+   ]
+  },
+  {
+   "id": "travel-restaurant",
+   "group": "travel",
+   "emoji": "🧳",
+   "title": "In restaurants",
+   "titleEn": "In restaurants",
+   "blurb": "To call the staff, just say Sumimasen! out loud, even across the room; waiting to catch someone’s eye can take all evening. Many places also have a call button on the table.",
+   "phrases": [
+    {
+     "jp": "何名様[なんめいさま]ですか？",
+     "en": "How many people?",
+     "ro": "Nanmei-sama desu ka?",
+     "note": "Asked the moment you walk in."
+    },
+    {
+     "jp": "こちらへどうぞ",
+     "en": "This way, please",
+     "ro": "Kochira e dōzo"
+    },
+    {
+     "jp": "英語[えいご]のメニューはありますか？",
+     "en": "Do you have an English menu?",
+     "ro": "Eigo no menyū wa arimasu ka?"
+    },
+    {
+     "jp": "おすすめは何[なん]ですか？",
+     "en": "What do you recommend?",
+     "ro": "Osusume wa nan desu ka?",
+     "note": "Great at small places with no pictures on the menu."
+    },
+    {
+     "jp": "ご注文[ちゅうもん]はお決[き]まりですか？",
+     "en": "Are you ready to order?",
+     "ro": "Go-chūmon wa okimari desu ka?"
+    },
+    {
+     "jp": "もう少[すこ]し待[ま]ってください",
+     "en": "Could you give us a little longer?",
+     "ro": "Mō sukoshi matte kudasai"
+    },
+    {
+     "jp": "生[なま]ビール、二[ふた]つ",
+     "en": "Two draught beers",
+     "ro": "Nama bīru, futatsu",
+     "note": "Often shortened to just nama."
+    },
+    {
+     "jp": "お水[みず]ください",
+     "en": "Water, please",
+     "ro": "Omizu kudasai",
+     "note": "Water and tea are usually free."
+    },
+    {
+     "jp": "肉[にく]が食[た]べられません",
+     "en": "I can’t eat meat",
+     "ro": "Niku ga taberaremasen",
+     "note": "Swap niku for sakana (fish), tamago (egg) or ebi (shrimp). For a serious allergy, carry it written down in Japanese too: fish stock (dashi) is in almost everything."
+    },
+    {
+     "jp": "かしこまりました",
+     "en": "Certainly",
+     "ro": "Kashikomarimashita",
+     "note": "After you’ve ordered."
+    },
+    {
+     "jp": "以上[いじょう]でよろしいですか？",
+     "en": "Will that be all?",
+     "ro": "Ijō de yoroshii desu ka?"
+    },
+    {
+     "jp": "はい",
+     "en": "Yes",
+     "ro": "Hai"
+    },
+    {
+     "jp": "いただきます",
+     "en": "Said before you eat",
+     "ro": "Itadakimasu"
+    },
+    {
+     "jp": "ごちそうさまでした",
+     "en": "Thank you for the meal",
+     "ro": "Gochisōsama deshita",
+     "note": "Say it to the chef on your way out; it always gets a smile."
+    },
+    {
+     "jp": "お会計[かいけい]お願[ねが]いします",
+     "en": "The bill, please",
+     "ro": "Okaikei onegai shimasu",
+     "note": "Usually you take the bill to the register by the door instead of paying at the table. Don’t tip, anywhere: it isn’t expected."
+    },
+    {
+     "jp": "別々[べつべつ]でお願[ねが]いします",
+     "en": "Separate bills, please",
+     "ro": "Betsubetsu de onegai shimasu"
+    }
+   ]
+  },
+  {
+   "id": "travel-trains",
+   "group": "travel",
+   "emoji": "🧳",
+   "title": "Trains and finding your way",
+   "titleEn": "Trains and finding your way",
+   "blurb": "The one pattern to know is … wa doko desu ka?, “where is …?”. Show the place on your phone at the same time, and the answer will come with a lot of pointing.",
+   "phrases": [
+    {
+     "jp": "トイレはどこですか？",
+     "en": "Where is the toilet?",
+     "ro": "Toire wa doko desu ka?"
+    },
+    {
+     "jp": "駅[えき]はどこですか？",
+     "en": "Where is the station?",
+     "ro": "Eki wa doko desu ka?"
+    },
+    {
+     "jp": "渋谷[しぶや]に行[い]きたいです",
+     "en": "I want to go to Shibuya",
+     "ro": "Shibuya ni ikitai desu",
+     "note": "Swap in any place name."
+    },
+    {
+     "jp": "この電車[でんしゃ]は渋谷[しぶや]に止[と]まりますか？",
+     "en": "Does this train stop at Shibuya?",
+     "ro": "Kono densha wa Shibuya ni tomarimasu ka?",
+     "note": "Express and rapid trains skip stations, so it’s worth asking on the platform."
+    },
+    {
+     "jp": "歩[ある]いて行[い]けますか？",
+     "en": "Can I walk there?",
+     "ro": "Aruite ikemasu ka?"
+    },
+    {
+     "jp": "右[みぎ]",
+     "en": "Right",
+     "ro": "Migi"
+    },
+    {
+     "jp": "左[ひだり]",
+     "en": "Left",
+     "ro": "Hidari"
+    },
+    {
+     "jp": "まっすぐ",
+     "en": "Straight on",
+     "ro": "Massugu"
+    },
+    {
+     "jp": "次[つぎ]は、渋谷[しぶや]です",
+     "en": "The next stop is Shibuya",
+     "ro": "Tsugi wa, Shibuya desu",
+     "note": "The station names are usually shown and announced in English too."
+    },
+    {
+     "jp": "ドアが閉[し]まります",
+     "en": "The doors are closing",
+     "ro": "Doa ga shimarimasu"
+    }
+   ]
+  },
+  {
+   "id": "travel-hotel",
+   "group": "travel",
+   "emoji": "🧳",
+   "title": "At the hotel or ryokan",
+   "titleEn": "At the hotel or ryokan",
+   "blurb": "",
+   "phrases": [
+    {
+     "jp": "チェックインお願[ねが]いします",
+     "en": "Check-in, please",
+     "ro": "Chekku-in onegai shimasu"
+    },
+    {
+     "jp": "予約[よやく]しています",
+     "en": "I have a reservation",
+     "ro": "Yoyaku shite imasu"
+    },
+    {
+     "jp": "お名前[なまえ]をお願[ねが]いします",
+     "en": "Your name, please",
+     "ro": "Onamae o onegai shimasu"
+    },
+    {
+     "jp": "パスポートをお願[ねが]いします",
+     "en": "Your passport, please",
+     "ro": "Pasupōto o onegai shimasu",
+     "note": "Hotels must check foreign guests’ passports."
+    },
+    {
+     "jp": "荷物[にもつ]を預[あず]かってもらえますか？",
+     "en": "Could you keep my luggage?",
+     "ro": "Nimotsu o azukatte moraemasu ka?",
+     "note": "Before check-in or after check-out. Almost every hotel will."
+    },
+    {
+     "jp": "ワイファイのパスワードは何[なん]ですか？",
+     "en": "What’s the Wi-Fi password?",
+     "ro": "Waifai no pasuwādo wa nan desu ka?"
+    },
+    {
+     "jp": "朝[あさ]ごはんは何時[なんじ]からですか？",
+     "en": "What time is breakfast from?",
+     "ro": "Asagohan wa nanji kara desu ka?"
+    }
+   ]
+  },
+  {
+   "id": "travel-understand",
+   "group": "travel",
+   "emoji": "🧳",
+   "title": "When you don’t understand",
+   "titleEn": "When you don’t understand",
+   "blurb": "These keep a conversation going instead of ending it, and people are usually very happy to help someone who tries.",
+   "phrases": [
+    {
+     "jp": "もう一度[いちど]お願[ねが]いします",
+     "en": "Once more, please",
+     "ro": "Mō ichido onegai shimasu"
+    },
+    {
+     "jp": "ゆっくりお願[ねが]いします",
+     "en": "Slowly, please",
+     "ro": "Yukkuri onegai shimasu"
+    },
+    {
+     "jp": "日本語[にほんご]は少[すこ]しだけです",
+     "en": "I only speak a little Japanese",
+     "ro": "Nihongo wa sukoshi dake desu"
+    },
+    {
+     "jp": "英語[えいご]は大丈夫[だいじょうぶ]ですか？",
+     "en": "Is English OK?",
+     "ro": "Eigo wa daijōbu desu ka?",
+     "note": "Softer than “do you speak English?”, which can put people on the spot."
+    },
+    {
+     "jp": "書[か]いてもらえますか？",
+     "en": "Could you write it down?",
+     "ro": "Kaite moraemasu ka?",
+     "note": "Handy for prices and times."
+    },
+    {
+     "jp": "わかりません",
+     "en": "I don’t understand",
+     "ro": "Wakarimasen"
+    },
+    {
+     "jp": "わかりました",
+     "en": "Got it / I understand",
+     "ro": "Wakarimashita"
+    }
+   ]
+  },
+  {
+   "id": "travel-emergency",
+   "group": "travel",
+   "emoji": "🧳",
+   "title": "If something goes wrong",
+   "titleEn": "If something goes wrong",
+   "blurb": "Emergency numbers: 119 for an ambulance or fire, 110 for the police. The Japan National Tourism Organization runs a 24-hour Japan Visitor Hotline (050-3816-2787, or +81-50-3816-2787 from abroad) in English, Chinese and Korean.",
+   "phrases": [
+    {
+     "jp": "助[たす]けて！",
+     "en": "Help!",
+     "ro": "Tasukete!"
+    },
+    {
+     "jp": "救急車[きゅうきゅうしゃ]を呼[よ]んでください",
+     "en": "Please call an ambulance",
+     "ro": "Kyūkyūsha o yonde kudasai"
+    },
+    {
+     "jp": "病院[びょういん]はどこですか？",
+     "en": "Where is a hospital?",
+     "ro": "Byōin wa doko desu ka?"
+    },
+    {
+     "jp": "頭[あたま]が痛[いた]いです",
+     "en": "I have a headache",
+     "ro": "Atama ga itai desu",
+     "note": "Swap atama (head) for onaka (stomach) or point at what hurts."
+    },
+    {
+     "jp": "財布[さいふ]をなくしました",
+     "en": "I’ve lost my wallet",
+     "ro": "Saifu o nakushimashita",
+     "note": "Lost things are handed in remarkably often in Japan."
+    },
+    {
+     "jp": "交番[こうばん]はどこですか？",
+     "en": "Where is the police box?",
+     "ro": "Kōban wa doko desu ka?",
+     "note": "A kōban is a small neighbourhood police post, found near most stations."
+    }
+   ]
+  },
+  {
+   "id": "slogans",
+   "group": "pop",
+   "emoji": "📺",
+   "title": "有名[ゆうめい]なキャッチコピー",
+   "titleEn": "Famous ad slogans",
+   "blurb": "Jingles and taglines every Japanese person can finish for you.",
+   "phrases": [
+    {
+     "jp": "お、ねだん以上[いじょう]。ニトリ",
+     "en": "Oh — more than the price. Nitori.",
+     "note": "Furniture chain Nitori's jingle. The お、 at the start is both \"oh!\" and the polite prefix of お値段 (price) — a tiny pun."
+    },
+    {
+     "jp": "やめられない、とまらない、かっぱえびせん",
+     "en": "Can't quit, can't stop — Kappa Ebisen.",
+     "note": "Calbee's shrimp crackers, since the 1960s. People quote it about anything addictive."
+    },
+    {
+     "jp": "そうだ 京都[きょうと]、行[い]こう。",
+     "en": "I know — let's go to Kyoto.",
+     "note": "JR Central's travel campaign since 1993. Swap in any place: そうだ 温泉、行こう。"
+    },
+    {
+     "jp": "インテル、入[はい]ってる",
+     "en": "Intel — it's inside.",
+     "note": "Japan's version of \"Intel Inside\": インテル and 入ってる (hai-tteru) rhyme."
+    },
+    {
+     "jp": "100人[にん]乗[の]っても大丈夫[だいじょうぶ]！",
+     "en": "Even with 100 people on it, it's fine!",
+     "note": "Inaba garden sheds: the ad shows a crowd of 100 people standing on the roof."
+    },
+    {
+     "jp": "セブン-イレブン、いい気分[きぶん]",
+     "en": "Seven-Eleven — feeling good.",
+     "note": "The convenience store's classic jingle: イレブン and 気分 (kibun) rhyme."
+    },
+    {
+     "jp": "あなたと、コンビに、ファミリーマート",
+     "en": "You and me — at the convenience store — FamilyMart.",
+     "note": "A pun: コンビに means both \"as a pair (コンビ)\" and \"at the コンビニ\"."
+    },
+    {
+     "jp": "ファイト！一発[いっぱつ]！",
+     "en": "Fight! One shot!",
+     "note": "Lipovitan D energy drink: two men clinging to a cliff shout it as one pulls the other up."
+    },
+    {
+     "jp": "24時間[じかん]戦[たたか]えますか",
+     "en": "Can you fight for 24 hours?",
+     "note": "Regain energy drink, 1989 — the bubble-era salaryman anthem. Quoted today with a sigh."
+    },
+    {
+     "jp": "元気[げんき]ハツラツ！オロナミンC",
+     "en": "Full of beans! Oronamin C.",
+     "note": "The little brown bottle of fizzy vitamin drink. ハツラツ = lively, bursting with energy."
+    },
+    {
+     "jp": "お口[くち]の恋人[こいびと]、ロッテ",
+     "en": "Your mouth's sweetheart — Lotte.",
+     "note": "The gum and chocolate maker's slogan for decades."
+    },
+    {
+     "jp": "カラダにピース。カルピス",
+     "en": "Peace for your body. Calpis.",
+     "note": "ピース (peace) rhymes with ピス in カルピス."
+    },
+    {
+     "jp": "目[め]のつけどころが、シャープでしょ。",
+     "en": "Our eye for detail is sharp, right?",
+     "note": "Electronics maker Sharp: 目のつけどころがシャープ \"a sharp way of looking at things\"."
+    },
+    {
+     "jp": "おしりだって、洗[あら]ってほしい。",
+     "en": "Bottoms want washing too.",
+     "note": "TOTO's 1982 ad that made the Washlet bidet toilet famous."
+    },
+    {
+     "jp": "うまい、やすい、はやい",
+     "en": "Tasty, cheap, fast.",
+     "note": "Yoshinoya's promise for its beef bowls (the order of the three has changed over the years). Now used for anything good and quick."
+    },
+    {
+     "jp": "リンゴとハチミツ、とろ〜り溶[と]けてる",
+     "en": "Apples and honey, melting in nice and gooey.",
+     "note": "House Vermont Curry — the mild curry Japanese kids grow up on."
+    },
+    {
+     "jp": "ピッカピカの一年生[いちねんせい]",
+     "en": "Shiny new first-graders.",
+     "note": "Shogakukan's magazine ads showing kids about to start school. ピカピカ = sparkling new."
+    },
+    {
+     "jp": "亭主[ていしゅ]元気[げんき]で留守[るす]がいい",
+     "en": "Best when the husband's healthy — and out.",
+     "note": "A 1986 ad for wardrobe insect repellent that became a buzzword for bored housewives."
+    },
+    {
+     "jp": "スカッとさわやか、コカ・コーラ",
+     "en": "Crisp and refreshing — Coca-Cola.",
+     "note": "Coke's Japanese slogan from the 1960s–80s. スカッと = the feeling of a fizzy, clean hit."
+    },
+    {
+     "jp": "わんぱくでもいい、たくましく育[そだ]ってほしい",
+     "en": "Naughty's fine — just grow up strong.",
+     "note": "Marudai ham, 1970s: a boy bites into a huge ham on the bone."
+    }
+   ]
+  },
+  {
+   "id": "occasions",
+   "group": "life",
+   "emoji": "🎉",
+   "title": "特別[とくべつ]な日[ひ]のことば",
+   "titleEn": "Special occasions",
+   "blurb": "What to write on the card or say at the party.",
+   "phrases": [
+    {
+     "jp": "あけましておめでとうございます！",
+     "en": "Happy New Year!",
+     "note": "Only from 1 January on. Before midnight you say よいお年を instead. Casual: あけおめ！"
+    },
+    {
+     "jp": "今年[ことし]もよろしくお願[ねが]いします。",
+     "en": "Please be good to me again this year.",
+     "note": "Always follows the New Year greeting. Casual: ことよろ！"
+    },
+    {
+     "jp": "よいお年[とし]を！",
+     "en": "Have a good year (ahead)!",
+     "note": "The last time you see someone before New Year."
+    },
+    {
+     "jp": "お誕生日[たんじょうび]おめでとう！",
+     "en": "Happy birthday!",
+     "note": "Add ございます to be polite. Kids also sing ハッピーバースデー in English."
+    },
+    {
+     "jp": "ご結婚[けっこん]おめでとうございます。",
+     "en": "Congratulations on your marriage.",
+     "note": "At weddings avoid \"cutting\" words like 切れる or 別れる, and repeated words like 重ね重ね."
+    },
+    {
+     "jp": "末永[すえなが]くお幸[しあわ]せに。",
+     "en": "May you be happy for ever and ever.",
+     "note": "The classic line to end a wedding message."
+    },
+    {
+     "jp": "ご卒業[そつぎょう]おめでとうございます。",
+     "en": "Congratulations on graduating.",
+     "note": "School years end in March, so this is a spring phrase — with cherry blossoms."
+    },
+    {
+     "jp": "合格[ごうかく]おめでとう！",
+     "en": "Congrats on passing!",
+     "note": "For entrance exams — and the JLPT. Students buy キットカット as a lucky charm: きっと勝つ \"you'll surely win\"."
+    },
+    {
+     "jp": "成人[せいじん]おめでとう！",
+     "en": "Congrats on coming of age!",
+     "note": "Coming-of-Age Day (成人の日), the second Monday of January: young people in kimono and suits."
+    },
+    {
+     "jp": "メリークリスマス！",
+     "en": "Merry Christmas!",
+     "note": "Christmas Eve is a date night in Japan, and the traditional meal is KFC and strawberry shortcake."
+    },
+    {
+     "jp": "ハッピーハロウィン！トリック・オア・トリート！",
+     "en": "Happy Halloween! Trick or treat!",
+     "note": "Mostly a costume party for grown-ups — Shibuya fills with zombies and Marios."
+    },
+    {
+     "jp": "これ、義理[ぎり]チョコです。",
+     "en": "This is obligation chocolate.",
+     "note": "On Valentine's Day women give chocolate: 本命チョコ for the one you love, 義理チョコ for coworkers. Men pay back on White Day, 14 March."
+    },
+    {
+     "jp": "お母[かあ]さん、いつもありがとう。",
+     "en": "Mum, thanks for everything.",
+     "note": "The standard Mother's Day card, with a red carnation."
+    },
+    {
+     "jp": "いつまでも長生[ながい]きしてね。",
+     "en": "Please live a long, long life.",
+     "note": "For grandparents on Respect for the Aged Day (敬老の日) in September."
+    },
+    {
+     "jp": "お大事[だいじ]に。",
+     "en": "Take care (of yourself).",
+     "note": "To someone who's ill — doctors and pharmacists say it as you leave."
+    },
+    {
+     "jp": "暑中[しょちゅう]お見舞[みま]い申[もう]し上[あ]げます。",
+     "en": "Wishing you well in the summer heat.",
+     "note": "The opening of a summer greeting card, sent in July up to early August. After that (from 立秋, around 7 August) it becomes 残暑お見舞い申し上げます."
+    },
+    {
+     "jp": "お年玉[としだま]ちょうだい！",
+     "en": "Give me my New Year money!",
+     "note": "Kids get お年玉 — cash in little envelopes — from relatives at New Year."
+    },
+    {
+     "jp": "背[せ]が高[たか]くなりますように。",
+     "en": "I hope I get taller.",
+     "note": "A Tanabata wish (7 July), written on a paper strip and tied to bamboo. 〜ますように = \"may…\"."
+    }
+   ]
+  },
+  {
+   "id": "everyday",
+   "group": "life",
+   "emoji": "🙇",
+   "title": "毎日[まいにち]の決[き]まり文句[もんく]",
+   "titleEn": "Everyday set phrases",
+   "blurb": "Little phrases with no real English translation — Japan runs on them.",
+   "phrases": [
+    {
+     "jp": "いただきます！",
+     "en": "(I humbly receive.)",
+     "note": "Before eating, hands together. Thanks to everyone — and everything — that made the meal."
+    },
+    {
+     "jp": "ごちそうさまでした。",
+     "en": "That was a feast.",
+     "note": "After eating. Say it to the cook, or to the staff as you leave a small restaurant."
+    },
+    {
+     "jp": "いってきます！",
+     "en": "I'm off (and I'll be back)!",
+     "note": "Leaving home. The family answers いってらっしゃい！"
+    },
+    {
+     "jp": "ただいま！",
+     "en": "I'm home!",
+     "note": "Coming home. The answer: おかえり（なさい）！"
+    },
+    {
+     "jp": "お疲[つか]れさまです。",
+     "en": "You must be tired (thanks for your work).",
+     "note": "The all-purpose work greeting: hello, goodbye and thank you in one."
+    },
+    {
+     "jp": "よろしくお願[ねが]いします。",
+     "en": "Please treat me well.",
+     "note": "After introducing yourself, asking a favour, starting anything together."
+    },
+    {
+     "jp": "お先[さき]に失礼[しつれい]します。",
+     "en": "Excuse me for leaving before you.",
+     "note": "Leaving the office while others are still working."
+    },
+    {
+     "jp": "お邪魔[じゃま]します。",
+     "en": "I'm going to disturb you.",
+     "note": "Stepping into someone's home. When you leave: お邪魔しました。"
+    },
+    {
+     "jp": "いえいえ、とんでもないです。",
+     "en": "No, no, not at all.",
+     "note": "The polite way to brush off a compliment. Accepting it straight sounds boastful."
+    },
+    {
+     "jp": "つまらないものですが…",
+     "en": "It's just a boring little thing, but…",
+     "note": "Said while handing over a gift. Nowadays many people say ほんの気持ちですが \"just a token\" instead."
+    },
+    {
+     "jp": "しょうがない。",
+     "en": "It can't be helped.",
+     "note": "Rain on the picnic, a missed train, life. Also しかたない."
+    },
+    {
+     "jp": "気[き]をつけて！",
+     "en": "Take care! / Watch out!",
+     "note": "When someone leaves, or is about to trip over something."
+    }
+   ]
+  },
+  {
+   "id": "meeting",
+   "group": "life",
+   "emoji": "🤝",
+   "title": "初[はじ]めて会[あ]う人[ひと]と",
+   "titleEn": "Meeting someone new",
+   "blurb": "Self-introductions and the questions everyone asks you.",
+   "phrases": [
+    {
+     "jp": "はじめまして。",
+     "en": "Nice to meet you.",
+     "note": "Literally \"for the first time\". Always the very first thing you say."
+    },
+    {
+     "jp": "メアリーと申[もう]します。",
+     "en": "My name is Mary.",
+     "note": "〜と申します is the humble, polite form of 〜といいます. Among friends: メアリーです。"
+    },
+    {
+     "jp": "お会[あ]いできてうれしいです。",
+     "en": "I'm glad to meet you.",
+     "note": "A warm extra after はじめまして."
+    },
+    {
+     "jp": "どちらから来[き]ましたか？",
+     "en": "Where are you from?",
+     "note": "The first question every foreigner in Japan gets. どちら is the polite どこ."
+    },
+    {
+     "jp": "オランダから来[き]ました。",
+     "en": "I'm from the Netherlands.",
+     "note": "Swap in your country: アメリカ, イギリス, ドイツ…"
+    },
+    {
+     "jp": "日本[にほん]に来[き]て、どのくらいですか？",
+     "en": "How long have you been in Japan?",
+     "note": "Answer: 三か月です (three months), 二年です (two years)."
+    },
+    {
+     "jp": "お仕事[しごと]は何[なに]をされているんですか？",
+     "en": "What do you do for work?",
+     "note": "Polite and indirect. Casual: 仕事は何してるの？"
+    },
+    {
+     "jp": "趣味[しゅみ]は何[なん]ですか？",
+     "en": "What are your hobbies?",
+     "note": "A standard self-introduction topic. 趣味は料理です \"my hobby is cooking\"."
+    },
+    {
+     "jp": "お名前[なまえ]は、何[なん]とお読[よ]みするんですか？",
+     "en": "How do you read your name?",
+     "note": "Kanji names can be read many ways — even Japanese people have to ask."
+    },
+    {
+     "jp": "頂戴[ちょうだい]いたします。",
+     "en": "I humbly receive it.",
+     "note": "Taking someone's business card — with both hands, and read it before putting it away."
+    },
+    {
+     "jp": "連絡先[れんらくさき]、交換[こうかん]しませんか？",
+     "en": "Shall we swap contacts?",
+     "note": "In Japan that almost always means LINE: LINE、やってますか？"
+    },
+    {
+     "jp": "これからよろしくお願[ねが]いします。",
+     "en": "I look forward to getting to know you.",
+     "note": "The usual way to close a first meeting."
+    }
+   ]
+  },
+  {
+   "id": "firstdate",
+   "group": "life",
+   "emoji": "🌹",
+   "title": "初[はつ]デート",
+   "titleEn": "A first date",
+   "blurb": "From asking someone out to \"text me when you get home\".",
+   "phrases": [
+    {
+     "jp": "今度[こんど]、ご飯[はん]でも行[い]きませんか？",
+     "en": "Want to get dinner sometime?",
+     "note": "でも softens it: \"dinner or something\". The classic low-pressure invite."
+    },
+    {
+     "jp": "どこで待[ま]ち合[あ]わせする？",
+     "en": "Where shall we meet up?",
+     "note": "Popular Tokyo spot: the Hachiko statue at Shibuya — so popular you can't find anyone there."
+    },
+    {
+     "jp": "改札[かいさつ]の前[まえ]で待[ま]ってるね。",
+     "en": "I'll wait in front of the ticket gates.",
+     "note": "Make sure it's the right exit — big stations have dozens."
+    },
+    {
+     "jp": "ごめん、ちょっと遅[おく]れる！",
+     "en": "Sorry, I'll be a bit late!",
+     "note": "Send it before the meeting time, not after. Punctuality matters."
+    },
+    {
+     "jp": "緊張[きんちょう]してる。",
+     "en": "I'm nervous.",
+     "note": "Admitting it is cute, not weak."
+    },
+    {
+     "jp": "その服[ふく]、似合[にあ]ってるね。",
+     "en": "That outfit suits you.",
+     "note": "似合う = to suit. A safe compliment."
+    },
+    {
+     "jp": "何[なに]か苦手[にがて]な食[た]べ物[もの]ある？",
+     "en": "Any food you don't like?",
+     "note": "苦手 = not good with — a softer word than 嫌い (hate)."
+    },
+    {
+     "jp": "割[わ]り勘[かん]にしようか。",
+     "en": "Shall we split the bill?",
+     "note": "Common among young couples. The other option…"
+    },
+    {
+     "jp": "ここは私[わたし]が払[はら]うよ。",
+     "en": "Let me get this.",
+     "note": "…and the polite fight over the bill that follows."
+    },
+    {
+     "jp": "今日[きょう]はすごく楽[たの]しかった！",
+     "en": "I had a great time today!",
+     "note": "Past tense of 楽しい — say it at the station when you part."
+    },
+    {
+     "jp": "また会[あ]えるかな？",
+     "en": "Can we meet again?",
+     "note": "かな makes it a soft, hopeful wonder."
+    },
+    {
+     "jp": "家[いえ]に着[つ]いたら連絡[れんらく]してね。",
+     "en": "Message me when you get home.",
+     "note": "The caring goodbye. Then wait for the LINE."
+    }
+   ]
+  },
+  {
+   "id": "firstday",
+   "group": "life",
+   "emoji": "🏢",
+   "title": "仕事[しごと]の初日[しょにち]",
+   "titleEn": "First day at work",
+   "blurb": "Introduce yourself, ask for help, and leave at the end of the day — politely.",
+   "phrases": [
+    {
+     "jp": "本日[ほんじつ]からお世話[せわ]になります。",
+     "en": "I'll be in your care from today.",
+     "note": "The opening line of your first-day speech, then your name."
+    },
+    {
+     "jp": "至[いた]らない点[てん]もあるかと思[おも]いますが、よろしくお願[ねが]いいたします。",
+     "en": "I may fall short at times, but I ask for your kind support.",
+     "note": "The humble standard ending of a new-employee introduction. Bow afterwards."
+    },
+    {
+     "jp": "おはようございます！",
+     "en": "Good morning!",
+     "note": "In many workplaces — TV, restaurants — it's the greeting at any hour of the day."
+    },
+    {
+     "jp": "私[わたし]の席[せき]はどちらですか？",
+     "en": "Where is my desk?",
+     "note": "Many offices are open-plan, with the boss's desk facing everyone."
+    },
+    {
+     "jp": "メモを取[と]ってもいいですか？",
+     "en": "May I take notes?",
+     "note": "Taking notes shows you're serious. Bring a notebook."
+    },
+    {
+     "jp": "もう一度[いちど]教[おし]えていただけますか？",
+     "en": "Could you show me once more?",
+     "note": "〜ていただけますか is a very polite request."
+    },
+    {
+     "jp": "わからないことがあったら、聞[き]いてもいいですか？",
+     "en": "May I ask if there's something I don't understand?",
+     "note": "People like being asked — it's better than guessing."
+    },
+    {
+     "jp": "何[なに]かお手伝[てつだ]いできることはありますか？",
+     "en": "Is there anything I can help with?",
+     "note": "When you have nothing to do — never just sit there."
+    },
+    {
+     "jp": "お昼[ひる]、ご一緒[いっしょ]してもいいですか？",
+     "en": "May I join you for lunch?",
+     "note": "The easiest way to make work friends."
+    },
+    {
+     "jp": "申[もう]し訳[わけ]ありません、確認[かくにん]します。",
+     "en": "I'm sorry — let me check.",
+     "note": "When you don't know the answer. Better than a guess."
+    },
+    {
+     "jp": "歓迎会[かんげいかい]、ありがとうございます！",
+     "en": "Thank you for the welcome party!",
+     "note": "Most teams throw a 歓迎会 (welcome drinks) in your first weeks."
+    },
+    {
+     "jp": "今日[きょう]はありがとうございました。お先[さき]に失礼[しつれい]します。",
+     "en": "Thank you for today. Excuse me for leaving first.",
+     "note": "Leaving on day one. Everyone answers お疲れさまでした！"
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "group": "life",
+   "emoji": "🙌",
+   "title": "友達[ともだち]を作[つく]ろう",
+   "titleEn": "Making friends",
+   "blurb": "Casual Japanese for hanging out.",
+   "phrases": [
+    {
+     "jp": "タメ口[ぐち]でいいよ。",
+     "en": "You can talk casually with me.",
+     "note": "An invitation to drop です/ます — a real step towards friendship."
+    },
+    {
+     "jp": "なんて呼[よ]べばいい？",
+     "en": "What should I call you?",
+     "note": "First name, nickname, or name + ちゃん / くん?"
+    },
+    {
+     "jp": "週末[しゅうまつ]、ひま？",
+     "en": "Free this weekend?",
+     "note": "ひま = free time. Very casual."
+    },
+    {
+     "jp": "今度[こんど]、遊[あそ]ぼうよ！",
+     "en": "Let's hang out sometime!",
+     "note": "遊ぶ isn't only for kids — adults \"play\" together too."
+    },
+    {
+     "jp": "カラオケ行[い]かない？",
+     "en": "Want to go to karaoke?",
+     "note": "A negative question is the friendly way to invite."
+    },
+    {
+     "jp": "いいね！行[い]こう行[い]こう！",
+     "en": "Nice! Let's go, let's go!",
+     "note": "Repeating it sounds keen."
+    },
+    {
+     "jp": "それな！",
+     "en": "Right?! / Exactly!",
+     "note": "Young people's \"I totally agree\"."
+    },
+    {
+     "jp": "マジで？",
+     "en": "Seriously?",
+     "note": "マジ = serious. マジでうまい = \"seriously tasty\"."
+    },
+    {
+     "jp": "一緒[いっしょ]に写真[しゃしん]撮[と]ろう！",
+     "en": "Let's take a photo together!",
+     "note": "Peace sign optional — but expected."
+    },
+    {
+     "jp": "私[わたし]たち、気[き]が合[あ]うね！",
+     "en": "We really get along!",
+     "note": "気が合う = your spirits match."
+    }
+   ]
+  },
+  {
+   "id": "texting",
+   "group": "life",
+   "emoji": "📱",
+   "title": "LINEのメッセージ",
+   "titleEn": "Texting on LINE",
+   "blurb": "Japan chats on LINE — here's how messages sound.",
+   "phrases": [
+    {
+     "jp": "今[いま]どこ？",
+     "en": "Where are you now?",
+     "note": "The most-sent message before any meetup."
+    },
+    {
+     "jp": "着[つ]いたよ〜",
+     "en": "I'm here~",
+     "note": "The 〜 at the end makes it soft and friendly."
+    },
+    {
+     "jp": "りょ！",
+     "en": "K!",
+     "note": "From 了解 (understood) → りょうかい → りょ. Even shorter: り."
+    },
+    {
+     "jp": "既読[きどく]スルーされた…",
+     "en": "I got left on read…",
+     "note": "既読 \"read\" shows under your message. Read but no reply = 既読スルー. Painful."
+    },
+    {
+     "jp": "ごめん、寝落[ねお]ちしてた！",
+     "en": "Sorry, I fell asleep!",
+     "note": "寝落ち = dozing off mid-chat or mid-game."
+    },
+    {
+     "jp": "マジ受[う]ける（笑[わら]）",
+     "en": "That's so funny (lol)",
+     "note": "（笑）is Japanese \"lol\". Also written w or 草."
+    },
+    {
+     "jp": "スタンプ送[おく]るね！",
+     "en": "I'll send a sticker!",
+     "note": "LINE stickers (スタンプ) are a language of their own."
+    },
+    {
+     "jp": "おやすみ〜、また明日[あした]ね！",
+     "en": "Night~, see you tomorrow!",
+     "note": "The end of every evening chat."
+    }
+   ]
+  },
+  {
+   "id": "homevisit",
+   "group": "life",
+   "emoji": "🏠",
+   "title": "お宅[たく]におじゃまする",
+   "titleEn": "Visiting someone's home",
+   "blurb": "Shoes off, gift ready — what host and guest say.",
+   "phrases": [
+    {
+     "jp": "どうぞ、上[あ]がってください。",
+     "en": "Please, come on in.",
+     "note": "Literally \"come up\" — you step up from the entrance (玄関) after taking off your shoes."
+    },
+    {
+     "jp": "スリッパをどうぞ。",
+     "en": "Here, have some slippers.",
+     "note": "But take them off again on tatami mats — and there are separate toilet slippers."
+    },
+    {
+     "jp": "素敵[すてき]なお家[うち]ですね。",
+     "en": "What a lovely home.",
+     "note": "The host will say いえいえ、狭いところですが \"oh no, it's a cramped little place\"."
+    },
+    {
+     "jp": "どうぞお構[かま]いなく。",
+     "en": "Please don't go to any trouble.",
+     "note": "When the host starts making tea."
+    },
+    {
+     "jp": "お口[くち]に合[あ]うかどうか…",
+     "en": "I'm not sure it'll suit your taste…",
+     "note": "The host's modest line when serving food."
+    },
+    {
+     "jp": "遠慮[えんりょ]しないで、たくさん食[た]べてね。",
+     "en": "Don't hold back — eat lots!",
+     "note": "遠慮 = polite restraint. Hosts keep offering; it's fine to accept."
+    },
+    {
+     "jp": "そろそろ失礼[しつれい]します。",
+     "en": "I should be going.",
+     "note": "The polite signal that you're leaving."
+    },
+    {
+     "jp": "今日[きょう]はお招[まね]きいただき、ありがとうございました。",
+     "en": "Thank you for having me today.",
+     "note": "At the door. A thank-you message the next day is a nice touch."
+    }
+   ]
+  },
+  {
+   "id": "sayingno",
+   "group": "life",
+   "emoji": "🙅",
+   "title": "断[ことわ]る・謝[あやま]る",
+   "titleEn": "Saying no & saying sorry",
+   "blurb": "Japanese rarely says a flat いいえ — and has many levels of sorry.",
+   "phrases": [
+    {
+     "jp": "その日[ひ]はちょっと…",
+     "en": "That day is a bit…",
+     "note": "The sentence never finishes — it doesn't need to. That's a no."
+    },
+    {
+     "jp": "ちょっと考[かんが]えさせてください。",
+     "en": "Let me think about it.",
+     "note": "Often a gentle no."
+    },
+    {
+     "jp": "前向[まえむ]きに検討[けんとう]します。",
+     "en": "We'll consider it positively.",
+     "note": "Business-speak that famously tends to mean \"no\"."
+    },
+    {
+     "jp": "今回[こんかい]は遠慮[えんりょ]しておきます。",
+     "en": "I'll pass this time.",
+     "note": "Polite and leaves the door open for next time."
+    },
+    {
+     "jp": "お気持[きも]ちだけいただきます。",
+     "en": "I'll accept just the thought.",
+     "note": "Turning down a gift or offer kindly."
+    },
+    {
+     "jp": "ごめんね、悪[わる]かった。",
+     "en": "Sorry, my bad.",
+     "note": "Casual, between friends."
+    },
+    {
+     "jp": "遅[おく]れてすみません。",
+     "en": "Sorry I'm late.",
+     "note": "すみません is also \"excuse me\" and even \"thank you\"."
+    },
+    {
+     "jp": "ご迷惑[めいわく]をおかけしました。",
+     "en": "I'm sorry for the trouble I caused.",
+     "note": "迷惑 (bother to others) is something Japanese culture tries hard to avoid."
+    },
+    {
+     "jp": "大変[たいへん]申[もう]し訳[わけ]ございませんでした。",
+     "en": "I am deeply sorry.",
+     "note": "The most formal apology — with a deep bow. Heard at company press conferences."
+    },
+    {
+     "jp": "気[き]にしないで。",
+     "en": "Don't worry about it.",
+     "note": "The answer to an apology."
+    }
+   ]
+  },
+  {
+   "id": "directions",
+   "group": "life",
+   "emoji": "🧭",
+   "title": "道[みち]をたずねる",
+   "titleEn": "Asking the way",
+   "blurb": "Getting around by foot, train and taxi.",
+   "phrases": [
+    {
+     "jp": "すみません、駅[えき]はどこですか？",
+     "en": "Excuse me, where is the station?",
+     "note": "Start with すみません to get someone's attention."
+    },
+    {
+     "jp": "ここから歩[ある]いて行[い]けますか？",
+     "en": "Can I walk there from here?",
+     "note": "Japanese people may say \"ten minutes\" and mean twenty."
+    },
+    {
+     "jp": "まっすぐ行[い]って、二[ふた]つ目[め]の角[かど]を右[みぎ]です。",
+     "en": "Go straight, then right at the second corner.",
+     "note": "Streets often have no names in Japan, so directions use landmarks and corners."
+    },
+    {
+     "jp": "この電車[でんしゃ]は新宿[しんじゅく]に行[い]きますか？",
+     "en": "Does this train go to Shinjuku?",
+     "note": "Check whether it's a local (各駅停車) or express (急行) — expresses skip stations."
+    },
+    {
+     "jp": "道[みち]に迷[まよ]ってしまいました。",
+     "en": "I'm lost.",
+     "note": "Police boxes (交番) are great for directions."
+    },
+    {
+     "jp": "トイレはどこですか？",
+     "en": "Where is the toilet?",
+     "note": "Konbini almost always have one you can use."
+    },
+    {
+     "jp": "この住所[じゅうしょ]までお願[ねが]いします。",
+     "en": "To this address, please.",
+     "note": "To a taxi driver, showing your phone. The back door opens by itself!"
+    },
+    {
+     "jp": "地図[ちず]で教[おし]えてもらえますか？",
+     "en": "Could you show me on the map?",
+     "note": "Point at your phone's map."
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "group": "life",
+   "emoji": "♨️",
+   "title": "旅館[りょかん]と温泉[おんせん]",
+   "titleEn": "Ryokan & hot springs",
+   "blurb": "Checking in, bathing etiquette and the sigh of a hot bath.",
+   "phrases": [
+    {
+     "jp": "予約[よやく]しているスミスです。",
+     "en": "I have a reservation — Smith.",
+     "note": "Name last, like a label: \"the Smith who has reserved\"."
+    },
+    {
+     "jp": "温泉[おんせん]は何時[なんじ]までですか？",
+     "en": "Until what time is the hot spring open?",
+     "note": "Many are open late — and again early in the morning."
+    },
+    {
+     "jp": "タトゥーがあっても入[はい]れますか？",
+     "en": "Can I go in with a tattoo?",
+     "note": "Many baths still refuse tattoos; some allow them covered with a patch."
+    },
+    {
+     "jp": "浴衣[ゆかた]の着方[きかた]を教[おし]えてください。",
+     "en": "Please show me how to wear the yukata.",
+     "note": "Left side over right — right over left is for the dead."
+    },
+    {
+     "jp": "湯船[ゆぶね]にタオルを入[い]れないでください。",
+     "en": "Please don't put towels in the bath.",
+     "note": "Wash first, then soak. People put the small towel on their head."
+    },
+    {
+     "jp": "ああ、極楽[ごくらく]、極楽[ごくらく]…",
+     "en": "Ahh, paradise, paradise…",
+     "note": "What older Japanese people sigh as they sink into a hot bath."
+    },
+    {
+     "jp": "朝食[ちょうしょく]は何時[なんじ]からですか？",
+     "en": "What time does breakfast start?",
+     "note": "Ryokan breakfast: rice, grilled fish, miso soup and many little dishes."
+    },
+    {
+     "jp": "いいお湯[ゆ]でした。",
+     "en": "That was a lovely bath.",
+     "note": "Said after bathing — to the host, or just to the world."
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "group": "life",
+   "emoji": "🚑",
+   "title": "病院[びょういん]と緊急[きんきゅう]",
+   "titleEn": "Doctor & emergencies",
+   "blurb": "Hopefully you won't need these. Ambulance and fire: 119. Police: 110.",
+   "phrases": [
+    {
+     "jp": "熱[ねつ]があります。",
+     "en": "I have a fever.",
+     "note": "Japanese thermometers are in °C: 37.5 is a fever."
+    },
+    {
+     "jp": "頭[あたま]が痛[いた]いです。",
+     "en": "I have a headache.",
+     "note": "Swap the body part: おなか (stomach), のど (throat), 歯 (tooth)."
+    },
+    {
+     "jp": "ここが痛[いた]いです。",
+     "en": "It hurts here.",
+     "note": "Pointing works in every language."
+    },
+    {
+     "jp": "保険証[ほけんしょう]はお持[も]ちですか？",
+     "en": "Do you have your health insurance card?",
+     "note": "The first question at reception."
+    },
+    {
+     "jp": "アレルギーはありますか？",
+     "en": "Do you have any allergies?",
+     "note": "Answer: 卵アレルギーです (egg), ナッツアレルギーです (nuts)."
+    },
+    {
+     "jp": "助[たす]けて！",
+     "en": "Help!",
+     "note": "Shout it loud."
+    },
+    {
+     "jp": "救急車[きゅうきゅうしゃ]を呼[よ]んでください！",
+     "en": "Please call an ambulance!",
+     "note": "Dial 119 — the ambulance is free."
+    },
+    {
+     "jp": "財布[さいふ]をなくしました。",
+     "en": "I lost my wallet.",
+     "note": "Go to a 交番 (police box) — it's often handed in, cash and all."
+    },
+    {
+     "jp": "地震[じしん]だ！",
+     "en": "Earthquake!",
+     "note": "Get under a table. Most are small — locals often don't even look up."
+    }
+   ]
+  },
+  {
+   "id": "nomikai",
+   "group": "life",
+   "emoji": "🍻",
+   "title": "飲[の]み会[かい]",
+   "titleEn": "Drinking parties",
+   "blurb": "The rules and rituals of the after-work drink.",
+   "phrases": [
+    {
+     "jp": "今日[きょう]の幹事[かんじ]です。",
+     "en": "I'm today's organiser.",
+     "note": "The 幹事 books the place, collects the money and makes the toast — often the newest employee."
+    },
+    {
+     "jp": "グラスが空[から]ですよ。",
+     "en": "Your glass is empty.",
+     "note": "You don't pour your own drink — you watch others' glasses and fill them."
+    },
+    {
+     "jp": "お注[つ]ぎします。",
+     "en": "Let me pour for you.",
+     "note": "Hold the bottle with both hands. Hold your glass up when someone pours for you."
+    },
+    {
+     "jp": "今日[きょう]は無礼講[ぶれいこう]で！",
+     "en": "No rank tonight!",
+     "note": "The boss says everyone can relax — but be careful how much."
+    },
+    {
+     "jp": "ソフトドリンクでお願[ねが]いします。",
+     "en": "A soft drink, please.",
+     "note": "Totally fine to say. ウーロン茶 is the classic."
+    },
+    {
+     "jp": "二次会[にじかい]行[い]く人[ひと]ー！",
+     "en": "Who's coming to the second round?",
+     "note": "二次会 is usually karaoke. Then 三次会 — ramen."
+    },
+    {
+     "jp": "やばい、終電[しゅうでん]なくなる！",
+     "en": "Oh no, I'll miss the last train!",
+     "note": "Tokyo trains stop around midnight. Miss it and it's a taxi, karaoke or manga café till morning."
+    },
+    {
+     "jp": "飲[の]みすぎた…",
+     "en": "I drank too much…",
+     "note": "Next morning, at work, you're expected to act like nothing happened."
+    }
+   ]
+  },
+  {
+   "id": "anime",
+   "group": "pop",
+   "emoji": "⚡",
+   "title": "アニメ・漫画[まんが]の名[めい]セリフ",
+   "titleEn": "Anime & manga lines",
+   "blurb": "Catchphrases fans shout at each other.",
+   "phrases": [
+    {
+     "jp": "海賊王[かいぞくおう]に、おれはなる！",
+     "en": "I'm gonna be King of the Pirates!",
+     "note": "Luffy, One Piece — the series' first big promise."
+    },
+    {
+     "jp": "真実[しんじつ]はいつもひとつ！",
+     "en": "There is only ever one truth!",
+     "note": "Detective Conan, pointing at the culprit."
+    },
+    {
+     "jp": "あれれ〜？おかしいぞ〜？",
+     "en": "Huh~? That's weird~?",
+     "note": "Conan playing the innocent kid while dropping a clue for the adults."
+    },
+    {
+     "jp": "じっちゃんの名[な]にかけて！",
+     "en": "On my grandpa's name!",
+     "note": "Kindaichi Case Files: his grandfather was the famous detective Kosuke Kindaichi."
+    },
+    {
+     "jp": "月[つき]に代[か]わって、おしおきよ！",
+     "en": "In the name of the moon, I'll punish you!",
+     "note": "Sailor Moon. Literally \"standing in for the moon\"."
+    },
+    {
+     "jp": "かめはめ波[は]ー！",
+     "en": "Kamehameha wave!",
+     "note": "Goku's signature attack, Dragon Ball — named after the Hawaiian king."
+    },
+    {
+     "jp": "クリリンのことかーっ！",
+     "en": "You mean Krillin?!",
+     "note": "Goku turning Super Saiyan for the first time. Used when something makes you snap."
+    },
+    {
+     "jp": "お前[まえ]のものはおれのもの、おれのものもおれのもの。",
+     "en": "What's yours is mine, and what's mine is mine too.",
+     "note": "Gian, the bully in Doraemon. Japan's name for this attitude: ジャイアニズム."
+    },
+    {
+     "jp": "のび太[た]のくせに、生意気[なまいき]だぞ！",
+     "en": "You're just Nobita — don't get cocky!",
+     "note": "Gian again. 〜のくせに = \"for someone who's only…\"."
+    },
+    {
+     "jp": "親父[おやじ]にもぶたれたことないのに！",
+     "en": "Not even my father ever hit me!",
+     "note": "Amuro, Mobile Suit Gundam (1979), after being slapped."
+    },
+    {
+     "jp": "立[た]て、立[た]つんだジョー！",
+     "en": "Get up — get up, Joe!",
+     "note": "The coach in the boxing manga Ashita no Joe. Quoted to anyone on the floor."
+    },
+    {
+     "jp": "心[こころ]を燃[も]やせ。",
+     "en": "Set your heart ablaze.",
+     "note": "Rengoku, Demon Slayer (鬼滅の刃)."
+    },
+    {
+     "jp": "全集中[ぜんしゅうちゅう]！",
+     "en": "Total concentration!",
+     "note": "The breathing technique in Demon Slayer. Kids say it before a test."
+    },
+    {
+     "jp": "領域[りょういき]展開[てんかい]。",
+     "en": "Domain expansion.",
+     "note": "Jujutsu Kaisen's ultimate technique — and a meme for taking over a room."
+    },
+    {
+     "jp": "私[わたし]が来[き]た！",
+     "en": "I am here!",
+     "note": "All Might, My Hero Academia, arriving to save the day."
+    },
+    {
+     "jp": "わくわく！",
+     "en": "So exciting!",
+     "note": "Anya in Spy×Family, eyes sparkling."
+    },
+    {
+     "jp": "心臓[しんぞう]を捧[ささ]げよ！",
+     "en": "Dedicate your hearts!",
+     "note": "The Survey Corps salute in Attack on Titan, fist on chest."
+    },
+    {
+     "jp": "ピカチュウ、きみにきめた！",
+     "en": "Pikachu, I choose you!",
+     "note": "Satoshi (Ash), Pokémon. In Japanese, literally \"I've decided on you\"."
+    }
+   ]
+  },
+  {
+   "id": "ghibli",
+   "group": "pop",
+   "emoji": "🌳",
+   "title": "ジブリの名[めい]セリフ",
+   "titleEn": "Studio Ghibli lines",
+   "blurb": "From the films every family in Japan has watched a dozen times.",
+   "phrases": [
+    {
+     "jp": "見[み]ろ、人[ひと]がゴミのようだ！",
+     "en": "Look — the people are like garbage!",
+     "note": "Muska, Castle in the Sky. Said jokingly from any high viewpoint."
+    },
+    {
+     "jp": "40秒[びょう]で支度[したく]しな！",
+     "en": "Get ready in 40 seconds!",
+     "note": "Dola the sky-pirate mum, Castle in the Sky. Every parent on a school morning."
+    },
+    {
+     "jp": "飛[と]ばねえ豚[ぶた]は、ただの豚[ぶた]だ。",
+     "en": "A pig that doesn't fly is just a pig.",
+     "note": "Porco Rosso — about giving up on your dreams."
+    },
+    {
+     "jp": "黙[だま]れ小僧[こぞう]！",
+     "en": "Silence, boy!",
+     "note": "Moro the wolf goddess, Princess Mononoke."
+    },
+    {
+     "jp": "生[い]きろ。",
+     "en": "Live.",
+     "note": "The one-word poster tagline of Princess Mononoke (1997)."
+    },
+    {
+     "jp": "トトロ、いたもん！",
+     "en": "Totoro was there, I tell you!",
+     "note": "Mei in My Neighbor Totoro, when no one believes her. 〜もん = a child's \"because!\"."
+    },
+    {
+     "jp": "まっくろくろすけ、出[で]ておいで！",
+     "en": "Soot sprites, come out!",
+     "note": "My Neighbor Totoro. Children say it into dark corners."
+    },
+    {
+     "jp": "贅沢[ぜいたく]な名前[なまえ]だね。",
+     "en": "What an extravagant name.",
+     "note": "Yubaba in Spirited Away, just before she takes Chihiro's name away."
+    },
+    {
+     "jp": "おちこんだりもしたけれど、私[わたし]はげんきです。",
+     "en": "I've had my down days, but I'm doing fine.",
+     "note": "The poster line of Kiki's Delivery Service."
+    },
+    {
+     "jp": "バ〜ルス！",
+     "en": "Balse! (the spell of destruction)",
+     "note": "Castle in the Sky. Every TV rerun, all of Japan tweets it at the same second."
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "group": "pop",
+   "emoji": "🎮",
+   "title": "ゲームの名[めい]セリフ",
+   "titleEn": "Video game messages",
+   "blurb": "Text boxes from Dragon Quest, Pokémon and friends that became everyday jokes.",
+   "phrases": [
+    {
+     "jp": "へんじがない。ただの しかばね のようだ。",
+     "en": "No reply. It seems to be just a corpse.",
+     "note": "Dragon Quest, talking to a skeleton. Said about a friend who won't answer messages."
+    },
+    {
+     "jp": "ゆうべは おたのしみでしたね。",
+     "en": "You had fun last night, didn't you?",
+     "note": "The innkeeper in Dragon Quest I, after you stay the night with the princess."
+    },
+    {
+     "jp": "ぼうけんのしょは きえてしまいました。",
+     "en": "Your adventure log has been erased.",
+     "note": "Dragon Quest's dreaded lost-save message — with a creepy jingle. A generation's trauma."
+    },
+    {
+     "jp": "しかし まわりこまれてしまった！",
+     "en": "But you were cut off!",
+     "note": "Dragon Quest: you tried to run, and the monster blocked you. For any escape that fails."
+    },
+    {
+     "jp": "いのちだいじに",
+     "en": "Value your life.",
+     "note": "Dragon Quest's party tactic for \"play it safe\". The opposite: ガンガンいこうぜ \"go all out!\"."
+    },
+    {
+     "jp": "あ！ やせいの ピカチュウが とびだしてきた！",
+     "en": "Oh! A wild Pikachu jumped out!",
+     "note": "Pokémon's battle message. Swap in anything that suddenly appears: やせいの 部長が…"
+    },
+    {
+     "jp": "レベルが あがった！",
+     "en": "You levelled up!",
+     "note": "After any small win in real life."
+    },
+    {
+     "jp": "波動拳[はどうけん]！",
+     "en": "Hadouken! (Surge fist)",
+     "note": "Ryu, Street Fighter. Yes, it's Japanese."
+    },
+    {
+     "jp": "たたかう　にげる",
+     "en": "Fight / Run",
+     "note": "The classic RPG battle menu. Meme: a picture of a hard choice with these two options."
+    },
+    {
+     "jp": "コンティニュー？",
+     "en": "Continue?",
+     "note": "The arcade countdown — 10, 9, 8… Put in another coin!"
+    }
+   ]
+  },
+  {
+   "id": "movies",
+   "group": "pop",
+   "emoji": "🎬",
+   "title": "映画[えいが]の日本語[にほんご]セリフ",
+   "titleEn": "Movie lines, the Japanese way",
+   "blurb": "Hollywood classics as Japan knows them from subtitles and dubs.",
+   "phrases": [
+    {
+     "jp": "君[きみ]の瞳[ひとみ]に乾杯[かんぱい]。",
+     "en": "A toast to your eyes.",
+     "note": "Casablanca's \"Here's looking at you, kid\" — the subtitle is more famous in Japan than the original."
+    },
+    {
+     "jp": "フォースと共[とも]にあらんことを。",
+     "en": "May the Force be with you.",
+     "note": "Star Wars, in old-fashioned grand Japanese."
+    },
+    {
+     "jp": "アイル・ビー・バック",
+     "en": "I'll be back.",
+     "note": "The Terminator — Japanese fans just say it in English, katakana-style."
+    },
+    {
+     "jp": "ありのままの姿[すがた]見[み]せるのよ",
+     "en": "Show yourself just as you are.",
+     "note": "Frozen's \"Let It Go\", known in Japan as 「ありのままで」— a 2014 buzzword."
+    },
+    {
+     "jp": "明日[あした]は明日[あした]の風[かぜ]が吹[ふ]く。",
+     "en": "Tomorrow tomorrow's wind will blow.",
+     "note": "The Japanese rendering of \"Tomorrow is another day\" (Gone with the Wind). Now a proverb: don't worry."
+    },
+    {
+     "jp": "男[おとこ]はつらいよ",
+     "en": "It's tough being a man.",
+     "note": "Tora-san, Japan's 48-film comedy series (1969–1995) about a lovable wanderer."
+    },
+    {
+     "jp": "ゴジラだ！",
+     "en": "It's Godzilla!",
+     "note": "ゴジラ = ゴリラ (gorilla) + クジラ (whale). Toho, 1954."
+    }
+   ]
+  },
+  {
+   "id": "buzzwords",
+   "group": "pop",
+   "emoji": "🏆",
+   "title": "流行語[りゅうこうご]大賞[たいしょう]",
+   "titleEn": "Buzzwords of the year",
+   "blurb": "Winners of the yearly 新語・流行語大賞 — a snapshot of Japan, year by year.",
+   "phrases": [
+    {
+     "jp": "いつやるか？今[いま]でしょ！",
+     "en": "When will you do it? Now, obviously!",
+     "note": "2013: cram-school teacher Osamu Hayashi's TV ad line."
+    },
+    {
+     "jp": "お・も・て・な・し",
+     "en": "O-mo-te-na-shi (hospitality)",
+     "note": "2013: Christel Takigawa's Tokyo 2020 Olympic bid speech, spelled out with a gesture."
+    },
+    {
+     "jp": "じぇじぇじぇ！",
+     "en": "Jeh-jeh-jeh! (Whaaat?!)",
+     "note": "2013: the surprised cry from Iwate dialect in the morning drama あまちゃん."
+    },
+    {
+     "jp": "倍返[ばいがえ]しだ！",
+     "en": "I'll pay you back double!",
+     "note": "2013: banker Hanzawa Naoki's revenge line in the hit drama 半沢直樹."
+    },
+    {
+     "jp": "神[かみ]ってる",
+     "en": "Godlike (on a roll)",
+     "note": "2016: the Hiroshima Carp manager about a player hitting walk-off homers."
+    },
+    {
+     "jp": "インスタ映[ば]え",
+     "en": "Looking good on Instagram",
+     "note": "2017: food, cafés and places made for the photo."
+    },
+    {
+     "jp": "そだねー",
+     "en": "Yeah, that's right~",
+     "note": "2018: the women's curling team's Hokkaido-accent chatter during their bronze-medal Olympics."
+    },
+    {
+     "jp": "ONE TEAM",
+     "en": "One team",
+     "note": "2019: the motto of Japan's Rugby World Cup team, which reached the quarter-finals at home."
+    },
+    {
+     "jp": "3密[みつ]",
+     "en": "The Three Cs",
+     "note": "2020: avoid closed spaces, crowds and close contact (密閉・密集・密接)."
+    },
+    {
+     "jp": "リアル二刀流[にとうりゅう]",
+     "en": "Real two-sword style",
+     "note": "2021: Shohei Ohtani pitching and hitting in the majors — like a samurai with two swords."
+    },
+    {
+     "jp": "村神様[むらかみさま]",
+     "en": "Lord Murakami",
+     "note": "2022: Yakult Swallows slugger Munetaka Murakami, who hit 56 home runs."
+    },
+    {
+     "jp": "アレ",
+     "en": "\"That\" (A.R.E.)",
+     "note": "2023: Hanshin Tigers manager Okada never said 優勝 (championship) — just \"that\". They won it."
+    },
+    {
+     "jp": "ふてほど",
+     "en": "Inappropriate (Futeho-do)",
+     "note": "2024: short for the time-travel drama 不適切にもほどがある！\"Way too inappropriate!\"."
+    },
+    {
+     "jp": "ワイルドだろぉ？",
+     "en": "Pretty wild, huh?",
+     "note": "2012: comedian Sugi-chan's catchphrase."
+    },
+    {
+     "jp": "なでしこジャパン",
+     "en": "Nadeshiko Japan",
+     "note": "2011: the women's football team won the World Cup. なでしこ (a pink flower) = the ideal Japanese woman."
+    }
+   ]
+  },
+  {
+   "id": "shops",
+   "group": "life",
+   "emoji": "🏪",
+   "title": "お店[みせ]で聞[き]くことば",
+   "titleEn": "What you hear in shops",
+   "blurb": "The lines every konbini clerk and waiter says a hundred times a day.",
+   "phrases": [
+    {
+     "jp": "いらっしゃいませ！",
+     "en": "Welcome!",
+     "note": "Shouted as you walk in. You don't answer — a small nod is fine."
+    },
+    {
+     "jp": "何名様[なんめいさま]ですか？",
+     "en": "How many people?",
+     "note": "At a restaurant door. Answer with fingers, or 二人です."
+    },
+    {
+     "jp": "少々[しょうしょう]お待[ま]ちください。",
+     "en": "Please wait a moment.",
+     "note": "The politest \"just a sec\"."
+    },
+    {
+     "jp": "お弁当[べんとう]、温[あたた]めますか？",
+     "en": "Shall I heat up your bento?",
+     "note": "Every convenience store, every time. はい、お願いします or 大丈夫です (no thanks)."
+    },
+    {
+     "jp": "ポイントカードはお持[も]ちですか？",
+     "en": "Do you have a points card?",
+     "note": "Asked at almost every checkout. 大丈夫です means \"no, thanks\"."
+    },
+    {
+     "jp": "袋[ふくろ]はご利用[りよう]ですか？",
+     "en": "Will you be using a bag?",
+     "note": "Plastic bags have cost a few yen since 2020."
+    },
+    {
+     "jp": "すみませーん！",
+     "en": "Excuse me~!",
+     "note": "Called out to get a waiter's attention — totally normal in Japan."
+    },
+    {
+     "jp": "お会計[かいけい]お願[ねが]いします。",
+     "en": "The bill, please.",
+     "note": "Or make a little X with your index fingers."
+    },
+    {
+     "jp": "店内[てんない]でお召[め]し上[あ]がりですか？",
+     "en": "Will you be eating in?",
+     "note": "At fast food places. The answer: 持ち帰りで (takeaway) or 店内で."
+    },
+    {
+     "jp": "ありがとうございました！またお越[こ]しくださいませ！",
+     "en": "Thank you! Please come again!",
+     "note": "Shouted as you leave — sometimes by the whole kitchen at once."
+    }
+   ]
+  },
+  {
+   "id": "trains",
+   "group": "life",
+   "emoji": "🚃",
+   "title": "駅[えき]と電車[でんしゃ]のアナウンス",
+   "titleEn": "Station & train announcements",
+   "blurb": "The soundtrack of every commute in Tokyo.",
+   "phrases": [
+    {
+     "jp": "まもなく、1番線[ばんせん]に電車[でんしゃ]がまいります。",
+     "en": "A train will shortly arrive at platform 1.",
+     "note": "まいります is humble-polite for 来ます."
+    },
+    {
+     "jp": "黄色[きいろ]い線[せん]の内側[うちがわ]までお下[さ]がりください。",
+     "en": "Please stand back behind the yellow line.",
+     "note": "Heard on every platform, many times an hour."
+    },
+    {
+     "jp": "駆[か]け込[こ]み乗車[じょうしゃ]は危険[きけん]ですので、おやめください。",
+     "en": "Rushing onto the train is dangerous, so please don't.",
+     "note": "Said the moment someone sprints for the closing doors."
+    },
+    {
+     "jp": "ドアが閉[し]まります。ご注意[ちゅうい]ください。",
+     "en": "The doors are closing. Please be careful.",
+     "note": "Each station plays its own little melody (発車メロディ) before this."
+    },
+    {
+     "jp": "次[つぎ]は、渋谷[しぶや]です。",
+     "en": "The next stop is Shibuya.",
+     "note": "The basic in-train announcement, then repeated in English."
+    },
+    {
+     "jp": "お忘[わす]れ物[もの]のないよう、ご注意[ちゅうい]ください。",
+     "en": "Please make sure you haven't left anything behind.",
+     "note": "At the last stop. Lost things in Japan usually get handed in."
+    },
+    {
+     "jp": "車内[しゃない]では、携帯電話[けいたいでんわ]での通話[つうわ]はご遠慮[えんりょ]ください。",
+     "en": "Please refrain from phone calls on the train.",
+     "note": "Trains are quiet — calls are a big no."
+    },
+    {
+     "jp": "ただいま、電車[でんしゃ]が遅[おく]れております。",
+     "en": "The train is currently delayed.",
+     "note": "Even a delay of a few minutes gets an apology — and you can ask for a 遅延証明書 (delay certificate) for work."
+    }
+   ]
+  },
+  {
+   "id": "chants",
+   "group": "culture",
+   "emoji": "🏮",
+   "title": "祭[まつ]りと掛[か]け声[ごえ]",
+   "titleEn": "Festival & party chants",
+   "blurb": "What people shout together — at festivals, fireworks, games and parties.",
+   "phrases": [
+    {
+     "jp": "わっしょい！わっしょい！",
+     "en": "Wasshoi! Wasshoi!",
+     "note": "Carrying a portable shrine (神輿) through the streets at a festival."
+    },
+    {
+     "jp": "たーまやー！",
+     "en": "Ta-ma-ya!",
+     "note": "Shouted at fireworks — Tamaya was a famous Edo-period fireworks maker."
+    },
+    {
+     "jp": "鬼[おに]は外[そと]！福[ふく]は内[うち]！",
+     "en": "Demons out! Luck in!",
+     "note": "Setsubun (3 February): throw roasted beans at someone in a demon mask."
+    },
+    {
+     "jp": "かんぱーい！",
+     "en": "Cheers!",
+     "note": "乾杯 — literally \"dry the cup\". Wait for everyone before the first sip."
+    },
+    {
+     "jp": "じゃんけんぽん！あいこでしょ！",
+     "en": "Rock, paper, scissors! A tie, so again!",
+     "note": "Japan's way to settle anything. あいこ = a draw."
+    },
+    {
+     "jp": "せーの！",
+     "en": "Ready… go!",
+     "note": "To lift, jump or say something all together."
+    },
+    {
+     "jp": "ばんざーい！",
+     "en": "Banzai! (Ten thousand years!)",
+     "note": "Hands up three times — for an election win, a wedding, a big success."
+    },
+    {
+     "jp": "よっ、日本一[にっぽんいち]！",
+     "en": "Hey — best in Japan!",
+     "note": "A kabuki-audience cheer, now used to hype a friend."
+    },
+    {
+     "jp": "はっけよい、のこった！",
+     "en": "Hakkeyoi — still in!",
+     "note": "The sumo referee: のこった means the wrestlers are still in the ring."
+    },
+    {
+     "jp": "ニッポン、チャチャチャ！",
+     "en": "Nippon, cha-cha-cha!",
+     "note": "The clap-along chant at Japan's national-team games."
+    },
+    {
+     "jp": "ドンマイ！",
+     "en": "Don't mind!",
+     "note": "Japanese-English for \"never mind, it's OK\" after a mistake in sports."
+    },
+    {
+     "jp": "ファイト、オー！",
+     "en": "Fight — oh!",
+     "note": "A team's hands-in cheer before a match or school event."
+    }
+   ]
+  },
+  {
+   "id": "onomatopoeia",
+   "group": "culture",
+   "emoji": "💥",
+   "title": "オノマトペ",
+   "titleEn": "Sound & feeling words",
+   "blurb": "Japanese has thousands of these — for sounds, and for feelings that make no sound at all.",
+   "phrases": [
+    {
+     "jp": "わくわくする！",
+     "en": "I'm so excited!",
+     "note": "The tingle of looking forward to something."
+    },
+    {
+     "jp": "ドキドキした。",
+     "en": "My heart was pounding.",
+     "note": "Nerves, or a crush."
+    },
+    {
+     "jp": "おなかがペコペコ。",
+     "en": "I'm starving.",
+     "note": "ペコペコ = an empty, caved-in tummy. Also bowing again and again."
+    },
+    {
+     "jp": "キラキラ光[ひか]る星[ほし]",
+     "en": "Twinkling, sparkling stars",
+     "note": "\"Twinkle Twinkle Little Star\" in Japanese is きらきら星."
+    },
+    {
+     "jp": "雨[あめ]がザーザー降[ふ]っている。",
+     "en": "It's pouring down.",
+     "note": "Heavy rain. Light rain is しとしと, sudden showers ポツポツ."
+    },
+    {
+     "jp": "ニコニコ笑[わら]う",
+     "en": "Smile happily",
+     "note": "Gentle smiling. Grinning is ニヤニヤ — a bit sly."
+    },
+    {
+     "jp": "イライラする！",
+     "en": "I'm so irritated!",
+     "note": "Like something prickly under your skin."
+    },
+    {
+     "jp": "この猫[ねこ]、もふもふ！",
+     "en": "This cat is so fluffy!",
+     "note": "The softness of fur you want to bury your face in. Internet favourite."
+    },
+    {
+     "jp": "シーン…",
+     "en": "(Dead silence)",
+     "note": "The \"sound\" of silence in manga, after a joke that didn't land."
+    },
+    {
+     "jp": "ガーン！",
+     "en": "(Shock!)",
+     "note": "The manga sound of terrible news hitting you."
+    },
+    {
+     "jp": "ゴロゴロしたい。",
+     "en": "I want to laze around.",
+     "note": "Rolling about on the floor. Also thunder rumbling and a cat purring."
+    },
+    {
+     "jp": "ぐっすり寝[ね]た。",
+     "en": "I slept like a log.",
+     "note": "Deep, sound sleep."
+    },
+    {
+     "jp": "もぐもぐ",
+     "en": "(Munch munch)",
+     "note": "Chewing with your mouth full — cute in manga and on cooking shows."
+    },
+    {
+     "jp": "ふわふわのパンケーキ",
+     "en": "Fluffy pancakes",
+     "note": "Soft and airy — Japanese soufflé pancakes are the ふわふわ champions."
+    }
+   ]
+  },
+  {
+   "id": "fandom",
+   "group": "pop",
+   "emoji": "💖",
+   "title": "オタク・推[お]し活[かつ]用語[ようご]",
+   "titleEn": "Fandom & otaku words",
+   "blurb": "How fans talk about the idols, characters and shows they love.",
+   "phrases": [
+    {
+     "jp": "推[お]しが尊[とうと]い。",
+     "en": "My fave is precious.",
+     "note": "推し = the member or character you support. 尊い = so wonderful it's almost holy."
+    },
+    {
+     "jp": "推[お]し活[かつ]してる。",
+     "en": "I'm doing fan activities.",
+     "note": "Concerts, merch, birthday cakes for a character — anything for your 推し."
+    },
+    {
+     "jp": "沼[ぬま]にハマった。",
+     "en": "I fell into the swamp.",
+     "note": "Got hooked on a new series or hobby, with no way out."
+    },
+    {
+     "jp": "今日[きょう]は神回[かみかい]だった！",
+     "en": "Today was a god-tier episode!",
+     "note": "神 = amazing. 神回 = the best episode, 神対応 = amazing service."
+    },
+    {
+     "jp": "聖地[せいち]巡礼[じゅんれい]に行[い]きたい。",
+     "en": "I want to make a pilgrimage to the holy land.",
+     "note": "Visiting the real places an anime is set in."
+    },
+    {
+     "jp": "箱推[はこお]しです。",
+     "en": "I support the whole box.",
+     "note": "A fan of the whole group, not just one member."
+    },
+    {
+     "jp": "解釈[かいしゃく]違[ちが]い！",
+     "en": "That's not my interpretation!",
+     "note": "When fan art or a sequel gets your favourite character \"wrong\"."
+    },
+    {
+     "jp": "コスプレしてみた。",
+     "en": "I tried cosplay.",
+     "note": "コスプレ is Japanese-made: コスチューム + プレイ. 〜してみた is the classic video-title format."
+    },
+    {
+     "jp": "ネタバレ禁止[きんし]！",
+     "en": "No spoilers!",
+     "note": "ネタ (the material) + バレ (revealed)."
+    },
+    {
+     "jp": "萌[も]え〜",
+     "en": "So moe~",
+     "note": "The warm, protective feeling a cute character gives you. Literally \"budding\"."
+    }
+   ]
+  },
+  {
+   "id": "comedians",
+   "group": "pop",
+   "emoji": "🎤",
+   "title": "お笑[わら]い芸人[げいにん]のギャグ",
+   "titleEn": "Comedian catchphrases",
+   "blurb": "One-liners from TV comedians that all of Japan copied for a year.",
+   "phrases": [
+    {
+     "jp": "そんなの関係[かんけい]ねぇ！",
+     "en": "That's got nothing to do with it!",
+     "note": "Kojima Yoshio, 2007, stamping in his swimming trunks. Ends with オッパッピー."
+    },
+    {
+     "jp": "ゲッツ！",
+     "en": "Get's!",
+     "note": "Dandy Sakano's finger-guns, in a yellow suit."
+    },
+    {
+     "jp": "なんでだろう〜",
+     "en": "Why is that~",
+     "note": "Tetsu and Tomo, 2003, singing about everyday mysteries."
+    },
+    {
+     "jp": "間違[まちが]いない！",
+     "en": "No doubt about it!",
+     "note": "Nagai Masaru's deadpan \"fun facts\"."
+    },
+    {
+     "jp": "グ〜！",
+     "en": "Goo~!",
+     "note": "Edo Harumi's thumbs-up, the 2008 buzzword of the year."
+    },
+    {
+     "jp": "ダメよ〜、ダメダメ。",
+     "en": "No~, no, no.",
+     "note": "Nihon Elekitel Rengo, the 2014 buzzword of the year."
+    },
+    {
+     "jp": "欧米[おうべい]か！",
+     "en": "What, are you Western?!",
+     "note": "Taka and Toshi: the comeback when someone acts too \"foreign\"."
+    },
+    {
+     "jp": "ルネッサ〜ンス！",
+     "en": "Renaissance~!",
+     "note": "Hige Danshaku, the \"baron\", clinking wine glasses (full of juice)."
+    },
+    {
+     "jp": "ちょっと何[なに]言[い]ってるかわからない。",
+     "en": "I don't quite get what you're saying.",
+     "note": "Sandwichman's Tomizawa. Used when someone says something perfectly clear."
+    },
+    {
+     "jp": "35億[おく]。",
+     "en": "3.5 billion.",
+     "note": "Blouson Chiemi, 2017: \"how many men are on Earth? 3.5 billion\" — for anyone just dumped."
+    }
+   ]
+  },
+  {
+   "id": "songs",
+   "group": "pop",
+   "emoji": "🎵",
+   "title": "有名[ゆうめい]な歌[うた]のタイトル",
+   "titleEn": "Famous song titles",
+   "blurb": "Hits everyone knows — the karaoke canon from the 1960s to now.",
+   "phrases": [
+    {
+     "jp": "上[うえ]を向[む]いて歩[ある]こう",
+     "en": "I look up as I walk",
+     "note": "Sakamoto Kyu, 1961. As \"Sukiyaki\" it topped the US charts in 1963 — still the only Japanese-language No. 1."
+    },
+    {
+     "jp": "世界[せかい]に一[ひと]つだけの花[はな]",
+     "en": "The only flower in the world",
+     "note": "SMAP, 2003 — a song about everyone being special. Sung at school graduations."
+    },
+    {
+     "jp": "残酷[ざんこく]な天使[てんし]のテーゼ",
+     "en": "A cruel angel's thesis",
+     "note": "The Evangelion theme (1995) — one of the most-sung karaoke songs ever."
+    },
+    {
+     "jp": "恋[こい]するフォーチュンクッキー",
+     "en": "Fortune cookie in love",
+     "note": "AKB48, 2013 — companies made dance videos of it."
+    },
+    {
+     "jp": "紅蓮華[ぐれんげ]",
+     "en": "Crimson lotus",
+     "note": "LiSA, 2019 — the Demon Slayer opening."
+    },
+    {
+     "jp": "夜[よる]に駆[か]ける",
+     "en": "Racing into the night",
+     "note": "YOASOBI, 2019 — the song that made the duo famous."
+    },
+    {
+     "jp": "アイドル",
+     "en": "Idol",
+     "note": "YOASOBI, 2023 — the Oshi no Ko opening, a hit worldwide."
+    },
+    {
+     "jp": "春[はる]よ、来[こ]い",
+     "en": "Come, spring",
+     "note": "Matsutoya Yumi, 1994 — a spring classic."
+    },
+    {
+     "jp": "島唄[しまうた]",
+     "en": "Island song",
+     "note": "THE BOOM, 1992 — inspired by Okinawan folk music."
+    },
+    {
+     "jp": "ペンパイナッポーアッポーペン",
+     "en": "Pen-Pineapple-Apple-Pen",
+     "note": "Piko Taro, 2016 — the shortest song ever to enter the US Billboard Hot 100."
+    }
+   ]
+  },
+  {
+   "id": "kidstv",
+   "group": "pop",
+   "emoji": "🧸",
+   "title": "子[こ]どもの番組[ばんぐみ]と歌[うた]",
+   "titleEn": "Kids' TV & songs",
+   "blurb": "What every Japanese child grows up hearing.",
+   "phrases": [
+    {
+     "jp": "元気[げんき]100倍[ばい]、アンパンマン！",
+     "en": "A hundred times the energy — Anpanman!",
+     "note": "Anpanman, the bread-headed hero who lets hungry people eat his face."
+    },
+    {
+     "jp": "アンパンマン、新[あたら]しい顔[かお]よ！",
+     "en": "Anpanman, here's your new face!",
+     "note": "Batako-san throws him a fresh head when his is wet or eaten."
+    },
+    {
+     "jp": "ぼく、ドラえもんです。",
+     "en": "I'm Doraemon.",
+     "note": "The robot cat from the 22nd century, with a pocket full of gadgets."
+    },
+    {
+     "jp": "どこでもドア〜！",
+     "en": "Anywhere Door~!",
+     "note": "Doraemon's door to anywhere. Every gadget is announced in that sing-song voice."
+    },
+    {
+     "jp": "オラ、しんのすけ。5歳[さい]だゾ！",
+     "en": "I'm Shinnosuke. I'm five!",
+     "note": "Crayon Shin-chan, the cheeky kindergartner. オラ is a rustic boyish \"I\"."
+    },
+    {
+     "jp": "来週[らいしゅう]もまた見[み]てくださいね！じゃんけんぽん！",
+     "en": "Watch again next week! Rock, paper, scissors!",
+     "note": "Sazae-san has ended with a janken game against viewers since 1991."
+    },
+    {
+     "jp": "いないいない、ばあ！",
+     "en": "Peekaboo!",
+     "note": "Hide your face, then ばあ! Also an NHK show for babies."
+    },
+    {
+     "jp": "おしりかじり虫[むし]",
+     "en": "The bum-biting bug",
+     "note": "A silly 2007 NHK song that became a national earworm."
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "group": "life",
+   "emoji": "💼",
+   "title": "会社[かいしゃ]のことば",
+   "titleEn": "Office life",
+   "blurb": "From polite email openers to the joy of Friday night.",
+   "phrases": [
+    {
+     "jp": "いつもお世話[せわ]になっております。",
+     "en": "Thank you as always for your support.",
+     "note": "How almost every business email and phone call begins — even with strangers."
+    },
+    {
+     "jp": "承知[しょうち]しました。",
+     "en": "Understood.",
+     "note": "The polite \"got it\" to a boss or customer. りょうかいです is a bit casual for that."
+    },
+    {
+     "jp": "恐[おそ]れ入[い]りますが…",
+     "en": "I'm terribly sorry, but…",
+     "note": "The soft lead-in before asking someone for something."
+    },
+    {
+     "jp": "ほうれんそうを忘[わす]れずに！",
+     "en": "Don't forget your spinach!",
+     "note": "ほうれんそう (spinach) = 報告・連絡・相談: report, inform, consult. Taught to every new employee."
+    },
+    {
+     "jp": "今日[きょう]は花金[はなきん]だ！",
+     "en": "It's flower Friday!",
+     "note": "花の金曜日 — Friday night out after work."
+    },
+    {
+     "jp": "飲[の]みニケーションしよう。",
+     "en": "Let's drink-municate.",
+     "note": "飲み (drinking) + コミュニケーション: bonding with coworkers over drinks."
+    },
+    {
+     "jp": "定時[ていじ]で帰[かえ]ります！",
+     "en": "I'm leaving on the dot!",
+     "note": "Going home right at closing time — a small act of rebellion. A 2019 drama was called わたし、定時で帰ります。"
+    },
+    {
+     "jp": "根回[ねまわ]しが大事[だいじ]です。",
+     "en": "Groundwork is important.",
+     "note": "Quietly getting everyone to agree before the meeting. Literally \"digging around the roots\"."
+    },
+    {
+     "jp": "有給[ゆうきゅう]を取[と]ります。",
+     "en": "I'm taking paid leave.",
+     "note": "Many workers leave lots of 有給 unused, so there's now a legal minimum of five days a year."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "group": "life",
+   "emoji": "🍜",
+   "title": "食[た]べ物[もの]と飲[の]み会[かい]",
+   "titleEn": "Food & drinking",
+   "blurb": "For the izakaya, the ramen shop and the dessert counter.",
+   "phrases": [
+    {
+     "jp": "とりあえずビール！",
+     "en": "Beer, for starters!",
+     "note": "The first order at every izakaya, before anyone has read the menu."
+    },
+    {
+     "jp": "デザートは別腹[べつばら]。",
+     "en": "Dessert goes in a separate stomach.",
+     "note": "Full of dinner, but there's always room for cake."
+    },
+    {
+     "jp": "シメはラーメンで。",
+     "en": "Let's finish with ramen.",
+     "note": "シメ (〆) = the closing dish of the night: ramen after drinks, rice in the hotpot."
+    },
+    {
+     "jp": "おかわり！",
+     "en": "Seconds, please!",
+     "note": "Some ramen shops let you order a 替え玉 — an extra ball of noodles for your soup."
+    },
+    {
+     "jp": "私[わたし]、猫舌[ねこじた]なんです。",
+     "en": "I have a cat's tongue.",
+     "note": "You can't handle hot food or drinks, like a cat."
+    },
+    {
+     "jp": "食[た]べ放題[ほうだい]、飲[の]み放題[ほうだい]！",
+     "en": "All you can eat, all you can drink!",
+     "note": "〜放題 = as much as you like, usually for a set time."
+    },
+    {
+     "jp": "一口[ひとくち]ちょうだい！",
+     "en": "Give me a bite!",
+     "note": "Sharing food is common among friends."
+    },
+    {
+     "jp": "いい食[た]べっぷりだね！",
+     "en": "You really eat with gusto!",
+     "note": "A compliment — Japanese hosts love a big eater."
+    },
+    {
+     "jp": "花[はな]より団子[だんご]",
+     "en": "Dumplings over flowers.",
+     "note": "At cherry-blossom parties, the food is the real star. A proverb for practical people."
+    }
+   ]
+  },
+  {
+   "id": "kotowaza",
+   "group": "culture",
+   "emoji": "🦉",
+   "title": "ことわざ・四字熟語[よじじゅくご]",
+   "titleEn": "Proverbs & four-kanji idioms",
+   "blurb": "Old wisdom you will hear in dramas, speeches and school.",
+   "phrases": [
+    {
+     "jp": "猿[さる]も木[き]から落[お]ちる。",
+     "en": "Even monkeys fall from trees.",
+     "note": "Even experts make mistakes."
+    },
+    {
+     "jp": "七転[ななころ]び八起[やお]き",
+     "en": "Fall down seven times, get up eight.",
+     "note": "Never give up. The Daruma doll, which always rolls back upright, is its symbol."
+    },
+    {
+     "jp": "石[いし]の上[うえ]にも三年[さんねん]",
+     "en": "Three years even on a stone.",
+     "note": "Sit on a cold stone long enough and it warms up: patience pays."
+    },
+    {
+     "jp": "猫[ねこ]に小判[こばん]",
+     "en": "Gold coins to a cat.",
+     "note": "Wasted on someone who can't appreciate it. Like \"pearls before swine\"."
+    },
+    {
+     "jp": "急[いそ]がば回[まわ]れ。",
+     "en": "If you're in a hurry, go the long way round.",
+     "note": "More haste, less speed."
+    },
+    {
+     "jp": "笑[わら]う門[かど]には福[ふく]来[きた]る。",
+     "en": "Luck comes to the gate where people laugh.",
+     "note": "Keep smiling and good things follow. A New Year favourite."
+    },
+    {
+     "jp": "犬[いぬ]も歩[ある]けば棒[ぼう]に当[あ]たる。",
+     "en": "Even a dog that walks around bumps into a stick.",
+     "note": "Go out and something happens — good or bad."
+    },
+    {
+     "jp": "弘法[こうぼう]も筆[ふで]の誤[あやま]り",
+     "en": "Even Kobo Daishi slipped with his brush.",
+     "note": "Even the great calligrapher-monk made mistakes."
+    },
+    {
+     "jp": "一期一会[いちごいちえ]",
+     "en": "One time, one meeting",
+     "note": "From the tea ceremony: treasure this moment — it will never come again."
+    },
+    {
+     "jp": "十人十色[じゅうにんといろ]",
+     "en": "Ten people, ten colours",
+     "note": "Everyone is different."
+    },
+    {
+     "jp": "一石二鳥[いっせきにちょう]",
+     "en": "One stone, two birds",
+     "note": "The same idea as English, in four kanji."
+    },
+    {
+     "jp": "自業自得[じごうじとく]",
+     "en": "You reap what you sow.",
+     "note": "Your own actions brought it on — said with no sympathy at all."
+    }
+   ]
+  },
+  {
+   "id": "quotes",
+   "group": "culture",
+   "emoji": "📜",
+   "title": "歴史[れきし]の名言[めいげん]",
+   "titleEn": "Famous quotes from history",
+   "blurb": "Lines from warlords, thinkers and teachers that are still quoted today.",
+   "phrases": [
+    {
+     "jp": "鳴[な]かぬなら殺[ころ]してしまえホトトギス",
+     "en": "If the cuckoo won't sing, kill it.",
+     "note": "Oda Nobunaga's character in a famous trio of verses — ruthless."
+    },
+    {
+     "jp": "鳴[な]かぬなら鳴[な]かせてみようホトトギス",
+     "en": "If the cuckoo won't sing, make it sing.",
+     "note": "Toyotomi Hideyoshi — clever and resourceful."
+    },
+    {
+     "jp": "鳴[な]かぬなら鳴[な]くまで待[ま]とうホトトギス",
+     "en": "If the cuckoo won't sing, wait till it does.",
+     "note": "Tokugawa Ieyasu — patient. And it was Ieyasu who ended up ruling Japan."
+    },
+    {
+     "jp": "少年[しょうねん]よ、大志[たいし]を抱[いだ]け。",
+     "en": "Boys, be ambitious.",
+     "note": "William S. Clark, leaving his school in Sapporo in 1877. There's a statue of him pointing."
+    },
+    {
+     "jp": "天[てん]は人[ひと]の上[うえ]に人[ひと]を造[つく]らず、人[ひと]の下[した]に人[ひと]を造[つく]らず。",
+     "en": "Heaven creates no one above or below anyone else.",
+     "note": "Fukuzawa Yukichi, 1872 — the man on the old 10,000-yen note."
+    },
+    {
+     "jp": "和[わ]を以[もっ]て貴[とうと]しとなす。",
+     "en": "Harmony is to be valued.",
+     "note": "The first article of Prince Shotoku's Constitution, 604 — the root of Japan's love of 和."
+    },
+    {
+     "jp": "為[な]せば成[な]る、為[な]さねば成[な]らぬ何事[なにごと]も。",
+     "en": "Try and it can be done; don't, and nothing will be.",
+     "note": "Uesugi Yozan, 18th-century lord. A school-motto classic."
+    },
+    {
+     "jp": "芸術[げいじゅつ]は爆発[ばくはつ]だ！",
+     "en": "Art is an explosion!",
+     "note": "Artist Taro Okamoto in a 1981 TV ad. He made the Tower of the Sun in Osaka."
+    }
+   ]
+  },
+  {
+   "id": "literature",
+   "group": "culture",
+   "emoji": "📚",
+   "title": "文学[ぶんがく]の名文[めいぶん]と俳句[はいく]",
+   "titleEn": "Famous openings & haiku",
+   "blurb": "First lines and poems every student learns by heart.",
+   "phrases": [
+    {
+     "jp": "吾輩[わがはい]は猫[ねこ]である。名前[なまえ]はまだ無[な]い。",
+     "en": "I am a cat. As yet I have no name.",
+     "note": "Natsume Soseki, 1905 — told by a snooty cat. 吾輩 is a pompous \"I\"."
+    },
+    {
+     "jp": "国境[こっきょう]の長[なが]いトンネルを抜[ぬ]けると雪国[ゆきぐに]であった。",
+     "en": "The train came out of the long border tunnel into the snow country.",
+     "note": "Kawabata Yasunari's Snow Country. He won the Nobel Prize in 1968."
+    },
+    {
+     "jp": "メロスは激怒[げきど]した。",
+     "en": "Melos was enraged.",
+     "note": "Dazai Osamu's Run, Melos! — in every middle-school textbook."
+    },
+    {
+     "jp": "恥[はじ]の多[おお]い生涯[しょうがい]を送[おく]って来[き]ました。",
+     "en": "I have lived a life full of shame.",
+     "note": "Dazai's No Longer Human, one of Japan's best-selling novels."
+    },
+    {
+     "jp": "春[はる]はあけぼの。",
+     "en": "In spring, the dawn.",
+     "note": "Sei Shonagon's Pillow Book, around the year 1000: the best moment of each season."
+    },
+    {
+     "jp": "祇園精舎[ぎおんしょうじゃ]の鐘[かね]の声[こえ]、諸行無常[しょぎょうむじょう]の響[ひび]きあり。",
+     "en": "The bell of Gion Temple rings that nothing lasts.",
+     "note": "The Tale of the Heike — about the fall of a great samurai clan."
+    },
+    {
+     "jp": "古池[ふるいけ]や　蛙[かわず]飛[と]び込[こ]む　水[みず]の音[おと]",
+     "en": "An old pond — a frog jumps in — the sound of water.",
+     "note": "Basho, 1686: the most famous haiku of all. 5-7-5 sounds."
+    },
+    {
+     "jp": "柿[かき]食[く]えば　鐘[かね]が鳴[な]るなり　法隆寺[ほうりゅうじ]",
+     "en": "I eat a persimmon, and the bell rings — Horyuji.",
+     "note": "Masaoka Shiki, 1895. Persimmons + temple bells = autumn in Nara."
+    },
+    {
+     "jp": "雨[あめ]ニモマケズ　風[かぜ]ニモマケズ",
+     "en": "Not losing to the rain, not losing to the wind",
+     "note": "Miyazawa Kenji's poem about the kind of person he wanted to be — written in katakana."
+    }
+   ]
+  },
+  {
+   "id": "kansai",
+   "group": "culture",
+   "emoji": "🐙",
+   "title": "関西弁[かんさいべん]",
+   "titleEn": "Kansai dialect",
+   "blurb": "Osaka's loud, funny dialect — the voice of Japanese comedy.",
+   "phrases": [
+    {
+     "jp": "なんでやねん！",
+     "en": "Why on earth?! / As if!",
+     "note": "The comedy straight-man's slap-back (ツッコミ). Standard: なんでだよ！"
+    },
+    {
+     "jp": "おおきに！",
+     "en": "Thanks!",
+     "note": "Kansai's ありがとう — heard in Kyoto and Osaka shops."
+    },
+    {
+     "jp": "ほんまに？",
+     "en": "Really?",
+     "note": "ほんま = 本当."
+    },
+    {
+     "jp": "めっちゃおいしい！",
+     "en": "Super tasty!",
+     "note": "めっちゃ (very) started in Kansai and spread everywhere."
+    },
+    {
+     "jp": "あかん！",
+     "en": "No good! / Don't!",
+     "note": "= だめ."
+    },
+    {
+     "jp": "ちゃうちゃう。",
+     "en": "No, no — that's not it.",
+     "note": "ちゃう = 違う. Famous joke: ちゃうちゃう ちゃうんちゃう? \"Isn't that a chow chow? — No, it isn't.\""
+    },
+    {
+     "jp": "もうかりまっか？",
+     "en": "Making money?",
+     "note": "The old Osaka merchants' hello. The reply: ぼちぼちでんな \"so-so\"."
+    },
+    {
+     "jp": "せやな。",
+     "en": "Yeah, right.",
+     "note": "= そうだね."
+    },
+    {
+     "jp": "しんどいわ。",
+     "en": "I'm worn out.",
+     "note": "しんどい (tiring, tough) is now used all over Japan."
+    }
+   ]
+  },
+  {
+   "id": "love",
+   "group": "life",
+   "emoji": "💌",
+   "title": "恋[こい]とほめことば",
+   "titleEn": "Love & compliments",
+   "blurb": "Confessions, compliments and the trope-words of romance manga.",
+   "phrases": [
+    {
+     "jp": "月[つき]が綺麗[きれい]ですね。",
+     "en": "The moon is beautiful, isn't it?",
+     "note": "Legend says Natsume Soseki taught that a Japanese person would say \"I love you\" this way."
+    },
+    {
+     "jp": "好[す]きです。付[つ]き合[あ]ってください！",
+     "en": "I like you. Please go out with me!",
+     "note": "The 告白 (confession): couples officially start with this."
+    },
+    {
+     "jp": "一目惚[ひとめぼ]れしました。",
+     "en": "It was love at first sight.",
+     "note": "Literally \"fell for you in one look\"."
+    },
+    {
+     "jp": "胸[むね]キュン！",
+     "en": "Heart-squeeze!",
+     "note": "That tight little feeling in your chest in a romantic scene."
+    },
+    {
+     "jp": "壁[かべ]ドン",
+     "en": "Wall-slam",
+     "note": "The manga move: hand on the wall, trapping your crush. ドン is the slam."
+    },
+    {
+     "jp": "結婚[けっこん]してください。",
+     "en": "Please marry me.",
+     "note": "The proposal line — simple and direct."
+    },
+    {
+     "jp": "センスいいね！",
+     "en": "You've got good taste!",
+     "note": "センス = a sense of style."
+    },
+    {
+     "jp": "かっこいい！",
+     "en": "So cool!",
+     "note": "For a stylish person, a nice car, a great move."
+    },
+    {
+     "jp": "日本語[にほんご]、上手[じょうず]ですね！",
+     "en": "Your Japanese is so good!",
+     "note": "You'll hear it after saying ありがとう. Reply いえいえ、まだまだです (no, I've got a long way to go)."
+    }
+   ]
+  },
+  {
+   "id": "smalltalk",
+   "group": "life",
+   "emoji": "🌸",
+   "title": "季節[きせつ]のあいさつ",
+   "titleEn": "Seasonal small talk",
+   "blurb": "Japan talks about the weather — and the seasons — a lot.",
+   "phrases": [
+    {
+     "jp": "暑[あつ]いですねえ。",
+     "en": "Hot, isn't it?",
+     "note": "Summer's number-one conversation starter. Winter: 寒いですねえ。"
+    },
+    {
+     "jp": "お花見[はなみ]しよう！",
+     "en": "Let's go cherry-blossom viewing!",
+     "note": "Late March to early April: picnics under the trees, often all day."
+    },
+    {
+     "jp": "花粉症[かふんしょう]がつらい。",
+     "en": "My hay fever is awful.",
+     "note": "Cedar pollen allergy affects nearly 40% of people in Japan. Masks everywhere."
+    },
+    {
+     "jp": "梅雨[つゆ]入[い]りしましたね。",
+     "en": "The rainy season has started.",
+     "note": "June to mid-July. 梅雨 = \"plum rain\", the season the plums ripen."
+    },
+    {
+     "jp": "夏[なつ]バテしちゃった。",
+     "en": "The summer heat has worn me out.",
+     "note": "The cure: eel (うなぎ) on the Day of the Ox in late July."
+    },
+    {
+     "jp": "紅葉[こうよう]がきれいですね。",
+     "en": "The autumn leaves are beautiful.",
+     "note": "Going out to see them is 紅葉狩り — \"autumn-leaf hunting\"."
+    },
+    {
+     "jp": "こたつから出[で]られない…",
+     "en": "I can't get out of the kotatsu…",
+     "note": "The heated table with a blanket — the most dangerous furniture in winter."
+    },
+    {
+     "jp": "年越[としこ]しそば、食[た]べた？",
+     "en": "Did you have your year-crossing soba?",
+     "note": "Long noodles on New Year's Eve for a long life."
+    }
+   ]
+  }
+ ]
+}
