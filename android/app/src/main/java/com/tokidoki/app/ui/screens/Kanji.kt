@@ -47,6 +47,10 @@ import com.tokidoki.app.ui.theme.InkDim
 
 val KANJI_LEVELS = listOf("N5", "N4", "N3", "N2", "N1")
 
+/** The website's card id, so progress is shared with it. */
+fun kanjiId(level: String, dir: String, kanji: String) =
+    "kanjiquiz_${level.lowercase()}_${if (dir == "m2k") "meaning-to-kanji" else "kanji-to-meaning"}_$kanji"
+
 @Composable
 fun KanjiScreen(onBack: () -> Unit, openQuiz: (level: String, dir: String) -> Unit) {
     val deps = LocalDeps.current
@@ -65,7 +69,7 @@ fun KanjiScreen(onBack: () -> Unit, openQuiz: (level: String, dir: String) -> Un
                 Column {
                     ChipRow(KANJI_LEVELS, level, { level = it })
                     Spacer(Modifier.height(12.dp))
-                    val (done, total) = deps.srs.progress(list.map { "kj_${level}_${it.kanji}" })
+                    val (done, total) = deps.srs.progress(list.map { kanjiId(level, "k2m", it.kanji) })
                     ProgressLine(done, total)
                     Spacer(Modifier.height(12.dp))
                     Button(onClick = { openQuiz(level, "k2m") }, modifier = Modifier.fillMaxWidth().height(48.dp)) { Text("Kanji → meaning") }
@@ -76,7 +80,7 @@ fun KanjiScreen(onBack: () -> Unit, openQuiz: (level: String, dir: String) -> Un
                 }
             }
             items(list, key = { it.kanji }) { k ->
-                val learned = deps.srs.isLearned("kj_${level}_${k.kanji}")
+                val learned = deps.srs.isLearned(kanjiId(level, "k2m", k.kanji))
                 Column(
                     Modifier
                         .aspectRatio(1f)
@@ -115,7 +119,7 @@ fun KanjiQuizScreen(level: String, dir: String, onBack: () -> Unit) {
     FlashcardRound(
         title = "Kanji $level",
         pool = list,
-        id = { "kj_${level}_${it.kanji}" },
+        id = { kanjiId(level, dir, it.kanji) },
         onBack = onBack,
         front = { k ->
             if (dir == "m2k") Text(k.meaning, fontSize = 28.sp, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center)

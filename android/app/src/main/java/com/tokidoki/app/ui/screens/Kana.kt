@@ -89,7 +89,7 @@ fun KanaQuizScreen(script: String, onBack: () -> Unit) {
     val deps = LocalDeps.current
     val all = if (script == "katakana") deps.repo.kana.katakana else deps.repo.kana.hiragana
     var round by remember { mutableIntStateOf(0) }
-    val cards = remember(round) { deps.srs.order(all, { "kana_${it.kana}" }, 20) }
+    val cards = remember(round) { deps.srs.order(all, { "kana_${script}_${it.kana}" }, 20) }
     var index by remember(round) { mutableIntStateOf(0) }
     var score by remember(round) { mutableIntStateOf(0) }
     var picked by remember(round, index) { mutableStateOf<String?>(null) }
@@ -119,7 +119,7 @@ fun KanaQuizScreen(script: String, onBack: () -> Unit) {
                     picked = c.romaji
                     val good = c.romaji == card.romaji
                     if (good) score++
-                    deps.srs.grade("kana_${card.kana}", good)
+                    deps.srs.grade("kana_${script}_${card.kana}", good)
                     deps.speaker.speak(card.kana)
                 }
             }

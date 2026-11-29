@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in to the Tokidoki Android App</title>
+  <meta name="description" content="Finish logging in to the Tokidoki Android app: this page hands the login link from your email to the app.">
+  <meta property="og:title" content="Log in to the Tokidoki Android App">
+  <meta property="og:description" content="Finish logging in to the Tokidoki Android app: this page hands the login link from your email to the app.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tokidoki.meertens.dev/app-login.html">
+  <meta property="og:site_name" content="Tokidoki">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://tokidoki.meertens.dev/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tokidoki — free Japanese practice, one plate at a time">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Log in to the Tokidoki Android App">
+  <meta name="twitter:description" content="Finish logging in to the Tokidoki Android app: this page hands the login link from your email to the app.">
+  <meta name="twitter:image" content="https://tokidoki.meertens.dev/og-image.png">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://tokidoki.meertens.dev/app-login.html">
+  <link rel="stylesheet" href="style.css?v=123">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#f6f0e4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16141b" media="(prefers-color-scheme: dark)">
+    <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXWYNZC7YH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXWYNZC7YH');
+  </script>
+</head>
+<body>
+  <main id="seo-content" style="max-width: 32rem; margin: 0 auto; padding: 3rem 1.25rem; text-align: center;">
+    <h1>Log in to the Tokidoki app</h1>
+    <p id="app-login-text">Tap the button to finish logging in to the Tokidoki Android app.</p>
+    <p><a id="app-login-open" class="btn btn-primary" href="tokidoki://login" style="display: inline-block; margin: 1rem 0;">Open the Tokidoki app</a></p>
+    <p id="app-login-help">Nothing happens? Open this email link on the phone with the app, or copy the link from the email and paste it in the app under Account.</p>
+    <p><a href="./">Tokidoki — Japanese practice</a></p>
+  </main>
+  <script>
+    // The emailed login link for the Android app ends here (android/README.md):
+    // pass its one-time code on to the app, which finishes the login.
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var open = document.getElementById('app-login-open');
+      if (p.get('mode') !== 'signIn' || !p.get('oobCode')) {
+        document.getElementById('app-login-text').textContent = 'This page finishes a login to the Tokidoki Android app. Open it from the login link in your email.';
+        open.hidden = true;
+        document.getElementById('app-login-help').hidden = true;
+        return;
+      }
+      var link = 'tokidoki://login?mode=signIn&oobCode=' + encodeURIComponent(p.get('oobCode'));
+      open.href = link;
+      // Take the code off the address bar, so it isn't bookmarked or shared.
+      history.replaceState(null, '', location.pathname);
+      location.href = link;
+    })();
+  </script>
+</body>
+</html>

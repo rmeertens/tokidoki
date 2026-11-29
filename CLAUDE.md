@@ -429,3 +429,11 @@ Japan, told at N5, N4 and N3. To add them:
   site's content. It reads JSON exported from the site's data files by
   `node android/scripts/export_data.mjs`; re-run it after changing them.
   Build with `cd android && ./gradlew assembleDebug` (see `android/README.md`).
+- It logs in to the same accounts and syncs the same Firestore document as
+  the website: `android/…/sync/SyncMerge.kt` is a Kotlin port of
+  `sync-merge.js` — change the two together and re-run
+  `node android/scripts/sync_fixtures.mjs` and
+  `cd android && ./gradlew testDebugUnitTest`. Its SRS card ids are the
+  website's, so don't rename ids on one side only. The emailed login link
+  for the app lands on `app-login.html` (noindex, not in the sitemap), which
+  passes the code to the app; that page must not load `sync.js`.

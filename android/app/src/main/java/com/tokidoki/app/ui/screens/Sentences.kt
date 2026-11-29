@@ -38,7 +38,7 @@ fun SentenceChunksScreen(onBack: () -> Unit, openChunk: (id: String, dir: String
             for ((level, list) in deps.repo.sentences.groupBy { it.level }) {
                 item { SectionTitle(level) }
                 items(list, key = { it.id }) { ch ->
-                    val (done, total) = deps.srs.progress(ch.sentences.map { "${it.id}_$dir" })
+                    val (done, total) = deps.srs.progress(ch.sentences.map { sentenceId(it.id, dir) })
                     ListRow(ch.title, ch.sub, level = ch.level, trailing = "$done/$total") { openChunk(ch.id, dir) }
                 }
             }
@@ -53,7 +53,7 @@ fun SentenceDeckScreen(chunkId: String, dir: String, onBack: () -> Unit) {
     FlashcardRound(
         title = chunk.title,
         pool = chunk.sentences,
-        id = { "${it.id}_$dir" },
+        id = { sentenceId(it.id, dir) },
         onBack = onBack,
         front = { s ->
             if (dir == "en-ja") Text(s.en, fontSize = 24.sp, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center)
@@ -67,3 +67,6 @@ fun SentenceDeckScreen(chunkId: String, dir: String, onBack: () -> Unit) {
         },
     )
 }
+
+/** The website's card id, so progress is shared with it. */
+fun sentenceId(id: String, dir: String) = "${id}_${if (dir == "en-ja") "en-to-ja" else "ja-to-en"}"

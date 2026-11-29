@@ -18,6 +18,7 @@ import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.AccountCircle
 import androidx.compose.material.icons.outlined.BarChart
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -73,6 +74,7 @@ fun HomeScreen(open: (String) -> Unit) {
         onBack = null,
         actions = {
             IconButton(onClick = { open("progress") }) { Icon(Icons.Outlined.BarChart, contentDescription = "Progress") }
+            IconButton(onClick = { open("account") }) { Icon(Icons.Outlined.AccountCircle, contentDescription = "Account") }
         },
     ) { pad ->
         LazyVerticalGrid(
@@ -82,7 +84,7 @@ fun HomeScreen(open: (String) -> Unit) {
             horizontalArrangement = Arrangement.spacedBy(12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            item(span = { GridItemSpan(maxLineSpan) }) { Hero(srs.reviewsToday) }
+            item(span = { GridItemSpan(maxLineSpan) }) { LocalDeps.current.sync.changes; Hero(srs.reviewsToday) }
             for ((section, tiles) in HOME_SECTIONS) {
                 item(span = { GridItemSpan(maxLineSpan) }) { SectionTitle(section, Modifier.padding(start = 4.dp)) }
                 items(tiles, key = { it.route }) { t ->

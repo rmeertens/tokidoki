@@ -41,7 +41,7 @@ fun ParticlesScreen(onBack: () -> Unit) {
     var level by rememberSaveable { mutableStateOf("N5") }
     var round by remember { mutableIntStateOf(0) }
     val pool = remember(level) { if (level == "All") data.items else data.items.filter { it.level == level } }
-    val cards = remember(level, round) { deps.srs.order(pool, { "pt_${it.id}" }, 15) }
+    val cards = remember(level, round) { deps.srs.order(pool, { "particle_${it.id}" }, 15) }
     var index by remember(level, round) { mutableIntStateOf(0) }
     var score by remember(level, round) { mutableIntStateOf(0) }
     var picked by remember(level, round, index) { mutableStateOf<String?>(null) }
@@ -81,7 +81,7 @@ fun ParticlesScreen(onBack: () -> Unit) {
                     picked = c
                     val ok = c == q.particle
                     if (ok) score++
-                    deps.srs.grade("pt_${q.id}", ok)
+                    deps.srs.grade("particle_${q.id}", ok)
                 }
             }
             if (picked != null) {

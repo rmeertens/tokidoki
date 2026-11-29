@@ -63,7 +63,7 @@ const write = (name, data) => {
     id: ch.id, level: ch.level, title: ch.title, sub: ch.sub, more: !!ch.more, newForms: ch.newForms,
     words: c.getVerbsForChunk(ch).map(v => v.kanji),
     cards: c.getChunkCards(ch).map(([v, f]) => ({
-      id: `${v.chapter}_${v.reading}_${f}`, word: v.kanji, reading: v.reading, meaning: v.meaning, type: v.type, form: f,
+      id: `${v.chapter}_${v.disambig ? v.reading + '_' + v.disambig : v.reading}_${f}`, word: v.kanji, reading: v.reading, meaning: v.meaning, type: v.type, form: f,
       answers: uniq([C.conjugateKanji(v, f), C.conjugate(v, f)]),
     })),
   }));
@@ -71,7 +71,7 @@ const write = (name, data) => {
     id: ch.id, level: ch.level, title: ch.title, sub: ch.sub, more: false, newForms: ch.newForms,
     words: c.getAdjectivesForChunk(ch).map(a => a.kanji),
     cards: c.getAdjChunkCards(ch).map(([a, f]) => ({
-      id: `adj_${a.reading}_${f}`, word: a.kanji, reading: a.reading, meaning: a.meaning, type: a.type, form: f,
+      id: `adj:${a.reading}:${f}`, word: a.kanji, reading: a.reading, meaning: a.meaning, type: a.type, form: f,
       answers: uniq(C.adjAnswers(a, f)),
     })),
   }));

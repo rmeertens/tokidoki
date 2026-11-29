@@ -39,6 +39,7 @@ fun ProgressScreen(onBack: () -> Unit) {
     var confirm by remember { mutableStateOf(false) }
     Screen("Your progress", onBack) { pad ->
         @Suppress("UNUSED_EXPRESSION") version
+        LocalDeps.current.sync.changes  // read again after a sync
         Column(Modifier.fillMaxSize().padding(pad).padding(16.dp).verticalScroll(rememberScrollState())) {
             TCard(Modifier.fillMaxWidth()) {
                 Text("Today", color = InkDim)
@@ -47,12 +48,12 @@ fun ProgressScreen(onBack: () -> Unit) {
             }
             SectionTitle("Learned")
             val rows = listOf(
-                "Hiragana" to repo.kana.hiragana.map { "kana_${it.kana}" },
-                "Katakana" to repo.kana.katakana.map { "kana_${it.kana}" },
+                "Hiragana" to repo.kana.hiragana.map { "kana_hiragana_${it.kana}" },
+                "Katakana" to repo.kana.katakana.map { "kana_katakana_${it.kana}" },
                 "Verbs" to repo.conjugation.verbChunks.flatMap { c -> c.cards.map { it.id } },
                 "Adjectives" to repo.conjugation.adjChunks.flatMap { c -> c.cards.map { it.id } },
-                "Particles" to repo.particles.items.map { "pt_${it.id}" },
-            ) + KANJI_LEVELS.map { l -> "Kanji $l" to repo.kanji[l].orEmpty().map { "kj_${l}_${it.kanji}" } } +
+                "Particles" to repo.particles.items.map { "particle_${it.id}" },
+            ) + KANJI_LEVELS.map { l -> "Kanji $l" to repo.kanji[l].orEmpty().map { kanjiId(l, "k2m", it.kanji) } } +
                 listOf("N5", "N4", "N3").map { l -> "Vocabulary $l" to repo.vocab[l].orEmpty().map { "vocab_${l}_${it.word}_${it.kana}" } }
             for ((name, ids) in rows) {
                 TCard(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {

@@ -58,7 +58,7 @@ import com.tokidoki.app.ui.theme.InkMuted
 import com.tokidoki.app.ui.theme.Red
 import com.tokidoki.app.ui.theme.levelColor
 
-class AppDeps(val repo: Repository, val srs: Srs, val speaker: Speaker)
+class AppDeps(val repo: Repository, val srs: Srs, val speaker: Speaker, val sync: com.tokidoki.app.sync.SyncRunner)
 
 val LocalDeps = staticCompositionLocalOf<AppDeps> { error("no deps") }
 

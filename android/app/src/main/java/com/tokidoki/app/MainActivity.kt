@@ -1,5 +1,6 @@
 package com.tokidoki.app
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -25,12 +26,38 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         speaker = Speaker(this)
-        val deps = AppDeps(Repository(applicationContext), Srs(applicationContext), speaker)
+        val app = application as TokidokiApp
+        val deps = AppDeps(Repository(applicationContext), app.srs, speaker, app.sync)
+        handleLink(intent)
         setContent {
             TokidokiTheme {
                 CompositionLocalProvider(LocalDeps provides deps) { App() }
             }
         }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        handleLink(intent)
+    }
+
+    /** tokidoki://login?oobCode=… — where the emailed login link ends up (app-login.html). */
+    private fun handleLink(intent: Intent?) {
+        val data = intent?.data ?: return
+        if (data.scheme == "tokidoki" && data.host == "login") {
+            (application as TokidokiApp).sync.finishLogin(data.toString())
+            intent.data = null
+        }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        (application as TokidokiApp).sync.syncIfDue()
+    }
+
+    override fun onStop() {
+        (application as TokidokiApp).sync.syncNow(onlyIfPending = true)
+        super.onStop()
     }
 
     override fun onDestroy() {
@@ -46,9 +73,15 @@ private fun App() {
     val nav = rememberNavController()
     val back: () -> Unit = { nav.popBackStack() }
     val open: (String) -> Unit = { nav.navigate(it) }
+    val sync = LocalDeps.current.sync
+    // An emailed login link opened the app: show how the login went.
+    androidx.compose.runtime.LaunchedEffect(sync.linkOpened) {
+        if (sync.linkOpened > 0 && nav.currentDestination?.route != "account") nav.navigate("account")
+    }
     NavHost(nav, startDestination = "home") {
         composable("home") { HomeScreen(open) }
         composable("progress") { ProgressScreen(back) }
+        composable("account") { AccountScreen(back) }
         composable("kana") { KanaScreen(back) { open("kana/quiz/$it") } }
         composable("kana/quiz/{script}") { KanaQuizScreen(it.arg("script"), back) }
         composable("kanji") { KanjiScreen(back) { level, dir -> open("kanji/$level/$dir") } }
