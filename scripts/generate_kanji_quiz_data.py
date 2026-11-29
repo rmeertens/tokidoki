@@ -44,10 +44,32 @@ def to_katakana(s):
     return "".join(chr(ord(c) + 0x60) if "\u3041" <= c <= "\u3096" else c for c in s)
 
 
+# The source's readings put right: ateji for units and currencies
+# (米 メートル, 志 シリング) are not readings, and a few are misspelt or
+# belong to another kanji.
+DROP_READINGS = {
+    "米": ["めえとる"], "立": ["りっとる"], "打": ["だあす"], "法": ["ふらん"],
+    "留": ["るうぶる"], "粉": ["デシメートル"], "志": ["シリング"],
+    "若": ["も.しくわ"], "竣": ["どう", "わらわ", "わらべ"],
+}
+FIX_READINGS = {
+    "透": {"とう.る": "とお.る", "とう.す": "とお.す"},
+    "暉": {"かが.やく": "かがや.く"},
+    "凡": {"おうよ.そ": "おおよ.そ"},
+    "旋": {"め.ぐる": "めぐ.る"},
+}
+
+
+def fixed(kanji, rs):
+    drop = [to_katakana(x) for x in DROP_READINGS.get(kanji, [])]
+    fix = FIX_READINGS.get(kanji, {})
+    return [fix.get(x, x) for x in rs if to_katakana(x) not in drop]
+
+
 def entry(it, readings):
     r = readings.get(it["kanji"]) or {}
-    on = "・".join(to_katakana(x) for x in (r.get("readings_on") or []))
-    kun = "・".join(r.get("readings_kun") or [])
+    on = "・".join(to_katakana(x) for x in fixed(it["kanji"], r.get("readings_on") or []))
+    kun = "・".join(fixed(it["kanji"], r.get("readings_kun") or []))
     return (f'{{ kanji: {js_string(it["kanji"])}, meaning: {js_string(it["meaning"])}, '
             f'on: {js_string(on)}, kun: {js_string(kun)} }}')
 

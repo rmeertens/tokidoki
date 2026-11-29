@@ -783,7 +783,7 @@
           lines: [{ who: 'M', ja: 'ここから 駅[えき]まで どのぐらい かかりますか。', en: 'How long does it take from here to the station?' }],
           replyBy: 'F',
           choices: [
-            { ja: '二百円[にひゃくえん]です。', en: 'It’s 200 yen.' },
+            { ja: '二時[にじ]です。', en: 'It’s two o’clock.' },
             { ja: '歩[ある]いて 十分[じゅっぷん]ぐらいです。', en: 'About ten minutes on foot.' },
             { ja: '駅[えき]の 前[まえ]です。', en: 'In front of the station.' },
           ],

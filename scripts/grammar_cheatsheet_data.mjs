@@ -194,7 +194,7 @@ export const SECTIONS = [
       },
       {
         p: 'でも', lv: 'N4', m: '… or something; any-', r: 'N + でも · question word + でも',
-        more: 'After a noun it softens a suggestion (“tea or something”). After a question word it means “any-”: 何[なに]でも (anything), いつでも (any time), どこでも (anywhere).',
+        more: 'After a noun it softens a suggestion (“tea or something”). After a question word it means “any-”: 何[なん]でも (anything), いつでも (any time), どこでも (anywhere).',
         ex: [
           ['お茶[ちゃ]{でも}飲[の]みませんか。', 'Shall we have some tea or something? (N + でも)'],
           ['映画[えいが]{でも}見[み]に行[い]こうか。', 'Shall we go and see a movie or something? (N + でも)'],
@@ -2062,8 +2062,8 @@ export const SECTIONS = [
         more: 'After a long, troublesome process, a (usually bad) result.',
         ex: [
           ['さんざん迷[まよ]った{あげく}、何[なに]も買[か]わなかった。', 'After agonising for ages, I didn’t buy anything. (V-ta)'],
-          ['長[なが]い間[ま]話[はな]し合[あ]った{あげく}、計画[けいかく]は中止[ちゅうし]になった。', 'After long talks, the plan was dropped. (V-ta)'],
-          ['けんかの{あげく}、二[に]人[にん]は別[わか]れた。', 'After all their fighting, the two split up. (N の)'],
+          ['長[なが]い間[あいだ]話[はな]し合[あ]った{あげく}、計画[けいかく]は中止[ちゅうし]になった。', 'After long talks, the plan was dropped. (V-ta)'],
+          ['けんかの{あげく}、二人[ふたり]は別[わか]れた。', 'After all their fighting, the two split up. (N の)'],
           ['悩[なや]んだ{あげく}、会社[かいしゃ]を辞[や]めることにした。', 'After a lot of worrying, I decided to quit. (V-ta)'],
         ],
         warn: ['〜末[すえ](に) is similar but neutral or good: 考[かんが]えた末[すえ]に、留学[りゅうがく]を決[き]めた.'],
@@ -2176,7 +2176,7 @@ export const SECTIONS = [
         p: '〜をよそに', lv: 'N1', m: 'ignoring, in spite of', r: 'N + をよそに',
         more: 'Going ahead without caring about others’ worries or a situation.',
         ex: [
-          ['親[おや]の心配[しんぱい]{をよそに}、彼[かれ]は一[いち]人[にん]で旅[たび]に出[で]た。', 'Ignoring his parents’ worries, he set off alone. (N)'],
+          ['親[おや]の心配[しんぱい]{をよそに}、彼[かれ]は一人[ひとり]で旅[たび]に出[で]た。', 'Ignoring his parents’ worries, he set off alone. (N)'],
           ['反対[はんたい]の声[こえ]{をよそに}、工事[こうじ]が始[はじ]まった。', 'Construction began in spite of the opposition. (N)'],
         ],
         warn: ['Often with 心配[しんぱい], 反対[はんたい], 期待[きたい].'],

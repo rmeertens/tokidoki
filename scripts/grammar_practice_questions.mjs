@@ -48,7 +48,7 @@ const EXTRA = {
     ["この仕事[しごと]は来週[らいしゅう]の金曜日[きんようび]", "終[お]わらせなければならない。", ["までに", "まで", "より", "ほど"], "までに: “by” a deadline — finish at some point before Friday. まで would be “keep doing until Friday”."],
     ["今年[ことし]の夏[なつ]は去年[きょねん]", "暑[あつ]くない。", ["ほど", "まで", "しか", "ばかり"], "ほど + negative: “not as hot as last year”."],
     ["先生[せんせい]", "相談[そうだん]したら、いいアドバイスをもらった。", ["に", "を", "で", "や"], "相談[そうだん]する takes に for the person you ask for advice."],
-    ["駅[えき]", "歩[ある]いて十分[じゅっぷん]ぐらいです。", ["まで", "までに", "より", "ほど"], "まで: “as far as” the station. までに is a deadline in time, not a distance."],
+    ["駅[えき]", "歩[ある]いて十分[じゅっぷん]ぐらいです。", ["まで", "までに", "しか", "ほど"], "まで: “as far as” the station. までに is a deadline in time, not a distance."],
     ["パーティーには、知[し]らない人[ひと]", "来[き]ていた。", ["まで", "しか", "ほど", "より"], "まで: “even” — even people I didn’t know came."],
   ],
 };

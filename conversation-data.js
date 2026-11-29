@@ -864,7 +864,7 @@
           '〜ようにしている|make a point of …|野菜[やさい]を食[た]べるようにしています。|I make a point of eating vegetables.',
         ],
         start: 'うちの会社[かいしゃ]には〜があるので、|My company has …, so …',
-        answer: ['うちの会社[かいしゃ]には社員食堂[しゃいんしょくどう]があるので、昼[ひる]ご飯[はん]はほとんどそこで食[た]べています。日替[ひが]わり定食[ていしょく]がワンコインで食[た]べられて、安[やす]いわりに量[りょう]が多[おお]く、栄養[えいよう]バランスもいいです。忙[いそが]しいと、デスクでパンを手軽[てがる]に済[す]ませがちですが、それだと食事[しょくじ]が偏[かたよ]るので、できるだけ食堂[しょくどう]で野菜[やさい]を食[た]べるようにしています。また、水曜日[すいようび]は会社[かいしゃ]の前[まえ]にキッチンカーが来[く]るので、同僚[どうりょう]と外[そと]で食[た]べるのがちょっとした気分転換[きぶんてんかん]になっています。',
+        answer: ['うちの会社[かいしゃ]には社員食堂[しゃいんしょくどう]があるので、昼[ひる]ご飯[はん]はほとんどそこで食[た]べています。日替[ひが]わり定食[ていしょく]がワンコインで食[た]べられて、安[やす]いわりに量[りょう]が多[おお]く、栄養[えいよう]バランスもいいです。忙[いそが]しいと、デスクでパンで手軽[てがる]に済[す]ませがちですが、それだと食事[しょくじ]が偏[かたよ]るので、できるだけ食堂[しょくどう]で野菜[やさい]を食[た]べるようにしています。また、水曜日[すいようび]は会社[かいしゃ]の前[まえ]にキッチンカーが来[く]るので、同僚[どうりょう]と外[そと]で食[た]べるのがちょっとした気分転換[きぶんてんかん]になっています。',
           'My company has a staff canteen, so I eat lunch there nearly every day. You can get the daily set meal for a 500-yen coin, and for the price the portions are big and well balanced. When I\'m busy I tend to just grab some bread at my desk, but then I don\'t eat a balanced diet, so I try to eat vegetables in the canteen as much as I can. Also, on Wednesdays food trucks come to the front of the office, so eating outside with colleagues is a nice little change of pace.'],
       },
     },
@@ -1292,7 +1292,7 @@
           '〜し、〜し|…, and …, (reasons)|楽[たの]しいし、勉強[べんきょう]にもなるし。|It\'s fun, and it\'s good practice too.',
         ],
         start: 'いろいろ聞[き]きますが、特[とく]に|I listen to all sorts, but especially …',
-        answer: ['いろいろ聞[き]きますが、特[とく]に日本[にほん]のロックが好[す]きです。好[す]きなバンドの曲[きょく]を聞[き]くと、いつも元気[げんき]が出[で]ます。歌詞[かし]を覚[おぼ]えるために、歌詞[かし]を見[み]ながら何回[なんかい]も聞[き]いています。楽[たの]しいし、日本語[にほんご]の勉強[べんきょう]にもなるし、一石二鳥[いっせきにちょう]です。去年[きょねん]は初[はじ]めて東京[とうきょう]でライブに行[い]って、会場[かいじょう]がすごく盛[も]り上[あ]がりました。',
+        answer: ['いろいろ聞[き]きますが、特[とく]に日本[にほん]のロックが好[す]きです。好[す]きなバンドの曲[きょく]を聞[き]くと、いつも元気[げんき]が出[で]ます。歌詞[かし]を覚[おぼ]えるために、歌詞[かし]を見[み]ながら何回[なんかい]も聞[き]いています。楽[たの]しいし、日本語[にほんご]の勉強[べんきょう]にもなるし、一石二鳥[いっせきにちょう]です。去年[きょねん]は初[はじ]めて東京[とうきょう]のライブに行[い]って、会場[かいじょう]がすごく盛[も]り上[あ]がりました。',
           'I listen to all sorts, but I especially like Japanese rock. Whenever I hear songs by my favourite band, they cheer me up. To learn the lyrics, I listen again and again while reading them. It\'s fun and it\'s Japanese practice too — two birds with one stone. Last year I went to a live show in Tokyo for the first time, and the crowd went wild.'],
       },
       N3: {
@@ -1360,7 +1360,7 @@
           '〜ころから|since (an age) …|子供[こども]のころから見[み]ています。|I\'ve watched it since I was a child.',
         ],
         start: 'はい、大好[だいす]きです。|Yes, I love it.',
-        answer: ['はい、大好[だいす]きです。子供[こども]のころからアニメをよく見[み]ます。一番[いちばん]好[す]きなアニメは「ドラえもん」です。話[はなし]がとても面白[おもしろ]いです。今[いま]は日本語[にほんご]で漫画[まんが]も読[よ]みます。少[すこ]し難[むずか]しいですが、楽[たの]しいです。',
+        answer: ['はい、大好[だいす]きです。子供[こども]のころからアニメをよく見[み]ています。一番[いちばん]好[す]きなアニメは「ドラえもん」です。話[はなし]がとても面白[おもしろ]いです。今[いま]は日本語[にほんご]で漫画[まんが]も読[よ]みます。少[すこ]し難[むずか]しいですが、楽[たの]しいです。',
           'Yes, I love it. I\'ve watched a lot of anime since I was a child. My favourite anime is "Doraemon". The stories are really fun. Now I read manga in Japanese too. It\'s a bit difficult, but fun.'],
       },
       N4: {
@@ -1480,7 +1480,7 @@
           '〜くて〜|… and …|安[やす]くて楽[らく]な服[ふく]です。|They\'re cheap and comfortable clothes.',
         ],
         start: '私[わたし]は〜服[ふく]が好[す]きです。|I like … clothes.',
-        answer: ['私[わたし]は楽[らく]な服[ふく]が好[す]きです。いつもTシャツとジーンズを着[き]ます。好[す]きな色[いろ]は黒[くろ]と白[しろ]です。靴[くつ]はいつもスニーカーをはきます。服[ふく]はたいていネットで買[か]います。',
+        answer: ['私[わたし]は楽[らく]な服[ふく]が好[す]きです。いつもTシャツを着[き]て、ジーンズをはきます。好[す]きな色[いろ]は黒[くろ]と白[しろ]です。靴[くつ]はいつもスニーカーをはきます。服[ふく]はたいていネットで買[か]います。',
           'I like comfortable clothes. I always wear a T-shirt and jeans. My favourite colours are black and white. I always wear trainers. I usually buy clothes online.'],
       },
       N4: {
@@ -1705,7 +1705,7 @@
         ],
         start: '今[いま]でも心[こころ]に残[のこ]っているのは、|What still stays with me is …',
         answer: ['今[いま]でも心[こころ]に残[のこ]っているのは、友人[ゆうじん]三人[さんにん]で行[い]ったアイスランドの旅[たび]です。到着[とうちゃく]した日[ひ]から吹雪[ふぶき]に見舞[みま]われ、予定[よてい]していたツアーが中止[ちゅうし]になって、小[ちい]さな村[むら]に二泊[にはく]することになりました。ところが、天気[てんき]が回復[かいふく]した最後[さいご]の夜[よる]、空一面[そらいちめん]にオーロラが現[あらわ]れ、その美[うつく]しさに圧倒[あっとう]されました。今[いま]思[おも]えば、予想外[よそうがい]のハプニングがあったからこそ、忘[わす]れられない旅[たび]になったのだと思[おも]います。',
-          'What still stays with me is a trip to Iceland with three friends. From the day we arrived we were hit by snowstorms; the tour we\'d planned was cancelled, and we ended up spending two nights in a small village. But on the last night the weather cleared, and the aurora filled the whole sky — I was overwhelmed by how beautiful it was. Looking back, I think it was precisely the unexpected mishaps that made it a trip I\'ll never forget.'],
+          'What still stays with me is a trip to Iceland that three of us friends took. From the day we arrived we were hit by snowstorms; the tour we\'d planned was cancelled, and we ended up spending two nights in a small village. But on the last night the weather cleared, and the aurora filled the whole sky — I was overwhelmed by how beautiful it was. Looking back, I think it was precisely the unexpected mishaps that made it a trip I\'ll never forget.'],
       },
     },
     {
@@ -2124,7 +2124,7 @@
           'Yes, I\'ve lost my wallet before. Last year I left it on a train. I was in real trouble. I told the station staff and we looked for it together. The next day the wallet turned up. All the money was there too. I was so relieved.'],
       },
       N4: {
-        words: ['落[お]とし物[もの]|lost property', '忘[わ]れ物[もの]|something left behind', '届[とど]け|report (to the police)', '中身[なかみ]|contents', 'ポケット|pocket'],
+        words: ['落[お]とし物[もの]|lost property', '忘[わす]れ物[もの]|something left behind', '届[とど]け|report (to the police)', '中身[なかみ]|contents', 'ポケット|pocket'],
         verbs: ['落[お]とす|drop, lose', '届[とど]ける|hand in', '見[み]つかる|be found', '連絡[れんらく]が来[く]る|be contacted'],
         grammar: [
           '〜てしまいました|(unfortunately) …|スマホを落[お]としてしまいました。|I lost my phone.',
@@ -2136,7 +2136,7 @@
           'When I had just come to Japan, I lost my phone. It seems it fell out of my pocket while I was shopping. I thought it might never be found, but I filed a report at a police box. Then the next day the police contacted me. Apparently a stranger had handed it in at a police box. Everything was still there, and I thought Japan was amazing.'],
       },
       N3: {
-        words: ['遺失物[いしつぶつ]|lost article', '再発行[さいはっこう]|reissue', '手続[てつづ]き|procedure', 'うっかり|carelessly', '不幸中[ふこうちゅう]の幸[さいわ]い|a blessing in disguise'],
+        words: ['遺失物[いしつぶつ]|lost article', '再発行[さいはっこう]|reissue', '手続[てつづ]き|procedure', 'うっかり|carelessly', '不幸中[ふこうちゅう]の幸[さいわ]い|one consolation in a bad situation, a small mercy'],
         verbs: ['青[あお]ざめる|go pale', '問[と]い合[あ]わせる|make an enquiry', '悔[く]やむ|regret', '思[おも]い知[し]る|learn the hard way'],
         grammar: [
           '〜たとたん|the moment …|電車[でんしゃ]を降[お]りたとたん、気[き]づきました。|I noticed the moment I got off the train.',
@@ -2292,7 +2292,7 @@
           '〜ば、〜|if …|毎日[まいにち]聞[き]けば、だんだん慣[な]れます。|If you listen every day, you gradually get used to it.',
         ],
         start: '一番[いちばん]大切[たいせつ]なのは、|The most important thing is …',
-        answer: ['一番[いちばん]大切[たいせつ]なのは、楽[たの]しく続[つづ]けることだと思[おも]います。教科書[きょうかしょ]だけだとすぐ飽[あ]きてしまうので、私[わたし]は好[す]きなドラマを日本語[にほんご]の字幕[じまく]で見[み]ています。気[き]に入[い]ったセリフは、声[こえ]に出[だ]して真似[まね]します。毎日[まいにち]聞[き]けば、早[はや]い会話[かいわ]にもだんだん慣[な]れます。それから、間違[まちが]いを恥[は]ずかしがらないことも大切[たいせつ]です。間違[まちが]えても、どんどん話[はな]せば上手[じょうず]になります。',
+        answer: ['一番[いちばん]大切[たいせつ]なのは、楽[たの]しく続[つづ]けることだと思[おも]います。教科書[きょうかしょ]だけだとすぐ飽[あ]きてしまうので、私[わたし]は好[す]きなドラマを日本語[にほんご]の字幕[じまく]で見[み]ています。気[き]に入[い]ったセリフは、声[こえ]に出[だ]して真似[まね]します。毎日[まいにち]聞[き]けば、速[はや]い会話[かいわ]にもだんだん慣[な]れます。それから、間違[まちが]いを恥[は]ずかしがらないことも大切[たいせつ]です。間違[まちが]えても、どんどん話[はな]せば上手[じょうず]になります。',
           'I think the most important thing is to keep it fun so you keep going. With only a textbook I quickly get bored, so I watch dramas I like with Japanese subtitles. I copy lines I like out loud. If you listen every day, you gradually get used to fast conversation too. It\'s also important not to be embarrassed about mistakes. Even if you get things wrong, if you keep talking you\'ll get better.'],
       },
       N3: {
@@ -2397,7 +2397,7 @@
         grammar: [
           'たいてい〜|usually …|たいていカードで払[はら]います。|I usually pay by card.',
           '〜で払[はら]います|pay by …|スマホで払[はら]います。|I pay with my phone.',
-          '〜ときは〜|when …, …|小[ちい]さい店[みせ]のときは、現金[げんきん]を使[つか]います。|At small shops I use cash.',
+          '〜ときは〜|when …, …|小[ちい]さい店[みせ]で買[か]うときは、現金[げんきん]を使[つか]います。|At small shops I use cash.',
         ],
         start: '私[わたし]はたいてい〜で払[はら]います。|I usually pay by …',
         answer: ['私[わたし]はたいていスマホで払[はら]います。とても便利[べんり]です。でも、小[ちい]さい店[みせ]ではカードが使[つか]えませんから、財布[さいふ]にいつも少[すこ]し現金[げんきん]を持[も]っています。お祭[まつ]りのときも現金[げんきん]を使[つか]います。',
@@ -2556,11 +2556,11 @@
         verbs: ['起[お]きます|get up', '寝[ね]ます|go to bed', '勉強[べんきょう]します|study', '眠[ねむ]いです|am sleepy'],
         grammar: [
           '〜に起[お]きます|get up at …|六時[ろくじ]に起[お]きます。|I get up at six.',
-          '〜は〜がいいです|… is good for …|朝[あさ]は頭[あたま]がいいです。|My mind is sharp in the morning.',
+          '〜は〜がいいです|… is good for …|朝[あさ]は気分[きぶん]がいいです。|I feel good in the morning.',
           '〜のほうが〜|… is more …|夜[よる]のほうが好[す]きです。|I prefer the night.',
         ],
         start: '私[わたし]は〜型[がた]です。|I\'m a … person.',
-        answer: ['私[わたし]は朝型[あさがた]です。毎朝[まいあさ]五時半[ごじはん]に起[お]きます。朝[あさ]は静[しず]かで、頭[あたま]がいいですから、朝[あさ]日本語[にほんご]を勉強[べんきょう]します。でも、夜[よる]はすぐ眠[ねむ]いです。いつも十時[じゅうじ]に寝[ね]ます。',
+        answer: ['私[わたし]は朝型[あさがた]です。毎朝[まいあさ]五時半[ごじはん]に起[お]きます。朝[あさ]は静[しず]かで、頭[あたま]がよく働[はたら]きますから、朝[あさ]日本語[にほんご]を勉強[べんきょう]します。でも、夜[よる]はすぐ眠[ねむ]くなります。いつも十時[じゅうじ]に寝[ね]ます。',
           'I\'m a morning person. I get up at 5:30 every morning. Mornings are quiet and my mind is sharp, so I study Japanese in the morning. But at night I get sleepy quickly. I always go to bed at ten.'],
       },
       N4: {

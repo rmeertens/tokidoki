@@ -289,7 +289,7 @@
       choices: [items('broom'), items('washer'), items('cooking'), items('trash')],
       answer: 0, why: 'He cleans the room; she does the washing.' },
     { id: 'k5-people-count', level: 'N5',
-      intro: '男[おとこ]の人[ひと]と 店[みせ]の人[ひと]が 話[はな]しています。男[おとこ]の人[ひと]は 何人[なんにん]で 来[き]ましたか。',
+      intro: '男[おとこ]の人[ひと]と 店[みせ]の人[ひと]が 話[はな]しています。男[おとこ]の人[ひと]たちは 全部[ぜんぶ]で 何人[なんにん]ですか。',
       lines: [
         l(F, 'いらっしゃいませ。何名様[なんめいさま]ですか。', 'Welcome. How many are you?'),
         l(M, '四人[よにん]です。あ、後[あと]で もう 一人[ひとり] 来[き]ます。', 'Four. Oh, one more will come later.'),
@@ -412,7 +412,7 @@
       lines: [
         l(F, '予約[よやく]を したいんですが、水曜日[すいようび]は 空[あ]いて いますか。', 'I’d like to make an appointment. Is Wednesday free?'),
         l(M, 'すみません、水曜日[すいようび]は お休[やす]みなんです。木曜日[もくようび]か 金曜日[きんようび]なら 大丈夫[だいじょうぶ]ですが。', 'Sorry, we’re closed on Wednesdays. Thursday or Friday would be fine.'),
-        l(F, '木曜日[もくようび]は 仕事[しごと]が 遅[おそ]いので、金曜日[きんようび]で お願[ねが]いします。', 'I work late on Thursday, so Friday, please.'),
+        l(F, '木曜日[もくようび]は 仕事[しごと]が 遅[おそ]く なるので、金曜日[きんようび]で お願[ねが]いします。', 'I work late on Thursday, so Friday, please.'),
       ],
       choices: [{ type: 'week', days: [3] }, { type: 'week', days: [4] }, { type: 'week', days: [5] }, { type: 'week', days: [6] }],
       answer: 2, why: 'Closed Wednesday, she works late Thursday: Friday.' },

@@ -57,7 +57,7 @@
         l(M, 'はい。…三十七度[さんじゅうななど] 五分[ごぶ]でした。', 'OK… it’s 37.5.'),
         l(F, 'では、熱[ねつ]の ある 方[かた]は 二階[にかい]の 待合室[まちあいしつ]で お待[ま]ちください。一階[いっかい]は 熱[ねつ]の ない 方[かた]用[よう]です。', 'Then people with a fever, please wait in the waiting room on the second floor. The first floor is for people without a fever.'),
       ],
-      choices: [p('一階[いっかい]の 待合室[まちあいしつ]', 'The ground-floor waiting room'), p('二階[にかい]の 待合室[まちあいしつ]', 'The second-floor waiting room'), p('診察室[しんさつしつ]', 'The consulting room'), p('受付[うけつけ]', 'Reception')],
+      choices: [p('一階[いっかい]の 待合室[まちあいしつ]', 'The first-floor waiting room'), p('二階[にかい]の 待合室[まちあいしつ]', 'The second-floor waiting room'), p('診察室[しんさつしつ]', 'The consulting room'), p('受付[うけつけ]', 'Reception')],
       answer: 1, why: 'He has a fever (37.5), so he waits on the second floor.' },
     { id: 'n3-k-recycle-day', level: 'N3',
       intro: 'アパートで 男[おとこ]の人[ひと]と 大家[おおや]さんが 話[はな]しています。男[おとこ]の人[ひと]は 古[ふる]い 雑誌[ざっし]を いつ 出[だ]しますか。',

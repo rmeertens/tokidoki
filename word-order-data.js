@@ -738,7 +738,7 @@
       en: 'What is this called in Japanese?',
       note: '日本語で is “in Japanese”; 何と言いますか asks what something is called.' },
     { id: 'n5-last-train', level: 'N5',
-      pre: '終[お]わりの 電車[でんしゃ]は', pieces: ['十一時[じゅういちじ]', '半[はん]', 'に', '出[で]'], post: 'ます。', star: 2,
+      pre: '最後[さいご]の 電車[でんしゃ]は', pieces: ['十一時[じゅういちじ]', '半[はん]', 'に', '出[で]'], post: 'ます。', star: 2,
       en: 'The last train leaves at half past eleven.',
       note: '十一時半 is “11:30” + に; the stem 出 joins ます.' },
 
@@ -1105,7 +1105,7 @@
     { id: 'n4-ukagau', level: 'N4',
       pre: 'あした 三時[さんじ]ごろ、', pieces: ['先生[せんせい]', 'の', '研究室[けんきゅうしつ]', 'に'], post: 'うかがいます。', star: 2,
       en: 'I’ll come to your office tomorrow around three, professor.',
-      note: 'うかがう is the humble form of 行く/来る.' },
+      note: 'うかがう is the humble form of 行く/訪ねる (to go to / visit someone).' },
 
     { id: 'n4-ba-yokatta', level: 'N4',
       pre: 'もっと 早[はや]く', pieces: ['家[いえ]', 'を', '出[で]れ', 'ば'], post: 'よかった。', star: 2,
@@ -2014,8 +2014,8 @@
       en: 'Just when I thought the rain had stopped, it started again.',
       note: '〜かと思ったら: “just when I thought ~”.' },
     { id: 'n3-tsumori-de', level: 'N3',
-      pre: '冗談[じょうだん]の', pieces: ['つもり', 'で', '言[い]った', 'のに'], post: '、みんなに笑[わら]われてしまった。', star: 2,
-      en: 'I meant it as a joke, but everyone laughed at me.',
+      pre: '冗談[じょうだん]の', pieces: ['つもり', 'で', '言[い]った', 'のに'], post: '、みんなに怒[おこ]られてしまった。', star: 2,
+      en: 'I meant it as a joke, but everyone got angry with me.',
       note: 'Noun + のつもりで: “meaning it as”. のに: “even though”.' },
     { id: 'n3-ni-yoru', level: 'N3',
       pre: '火事[かじ]の', pieces: ['原因[げんいん]は', 'たばこの', '火[ひ]', 'による'], post: 'ものらしい。', star: 3,

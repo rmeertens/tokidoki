@@ -2594,7 +2594,7 @@
     ],
     "meanings": {
       "武": "Warrior, Military",
-      "弐": "Ii, Two"
+      "弐": "II, Two"
     },
     "levels": {
       "武": "N2",
@@ -2650,7 +2650,7 @@
     ],
     "meanings": {
       "卵": "Egg, Ovum",
-      "卯": "East"
+      "卯": "Sign Of The Rabbit, East"
     },
     "levels": {
       "卵": "N2",
@@ -3072,7 +3072,7 @@
     ],
     "meanings": {
       "奏": "Play Music, Speak To A…",
-      "秦": "Manchu Dynasty, Name…"
+      "秦": "Qin Dynasty, Name…"
     },
     "levels": {
       "奏": "N1",

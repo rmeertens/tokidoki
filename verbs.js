@@ -505,7 +505,7 @@ const ALL_ADJECTIVES = [
   { kanji: '古い', reading: 'ふるい', meaning: 'old (things)', type: 'i-adj', group: 'adj-n5-things' },
   { kanji: '長い', reading: 'ながい', meaning: 'long', type: 'i-adj', group: 'adj-n5-things' },
   { kanji: '短い', reading: 'みじかい', meaning: 'short (length)', type: 'i-adj', group: 'adj-n5-things' },
-  { kanji: '速い', reading: 'はやい', meaning: 'fast / early', type: 'i-adj', group: 'adj-n5-things' },
+  { kanji: '速い', reading: 'はやい', meaning: 'fast', type: 'i-adj', group: 'adj-n5-things' },
   { kanji: '近い', reading: 'ちかい', meaning: 'near / close', type: 'i-adj', group: 'adj-n5-things' },
   { kanji: '遠い', reading: 'とおい', meaning: 'far', type: 'i-adj', group: 'adj-n5-things' },
   { kanji: '多い', reading: 'おおい', meaning: 'many / a lot', type: 'i-adj', group: 'adj-n5-things' },

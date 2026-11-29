@@ -403,7 +403,7 @@
       paragraphs: [
         'わたしは去年[きょねん]まで、ほとんど運動[うんどう]をしませんでした。仕事[しごと]が忙[いそが]しくて、運動する時間[じかん]がなかったからです。',
         'でも、ある日[ひ]、会社[かいしゃ]の階段[かいだん]を上[のぼ]っただけで、とても疲[つか]れてしまいました。それで、毎日[まいにち]少[すこ]しでも運動{1}ことにしました。',
-        'まず、エレベーターを使[つか]わないで、階段を使う{2}しました。それから、一[ひと]つ前[まえ]の駅[えき]でバスを降[お]りて、歩[ある]いて帰[かえ]るようにしています。はじめは大変[たいへん]でしたが、今[いま]は階段を上っても、{3}疲れなくなりました。',
+        'まず、エレベーターを使[つか]わないで、階段を使う{2}しました。それから、一[ひと]つ前[まえ]のバス停[てい]でバスを降[お]りて、歩[ある]いて帰[かえ]るようにしています。はじめは大変[たいへん]でしたが、今[いま]は階段を上っても、{3}疲れなくなりました。',
         '医者[いしゃ]に「このまま続[つづ]け{4}、もっと元気[げんき]になりますよ」と言[い]われました。これからも続けたいと思[おも]います。',
       ],
       blanks: [
@@ -595,8 +595,8 @@
         { choices: ['いけません', 'いいです', 'かまいません', 'ください'], answer: 0,
           why: '〜てはいけません is “must not”: don’t use the lift (it may stop in a quake). いいです and かまいません would allow it, and ください can’t follow ては.' },
         { choices: ['ように', 'ために', 'ので', 'のに'], answer: 0,
-          why: 'Negative + ように気をつける is “be careful not to”: 押さないように “so you don’t push anyone”. ために goes with something you do on purpose, not a negative.' },
-        { choices: ['すぎた', 'そうな', 'やすい', 'らしい'], answer: 0,
+          why: 'Negative + ように気をつける is “be careful not to”: 押さないように “so you don’t push anyone”. ために states a purpose and doesn’t pair with 気をつける.' },
+        { choices: ['すぎた', 'にくい', 'やすい', 'らしい'], answer: 0,
           why: 'Stem + すぎる is “too ~”: there was too little water, so I went out to buy some. For い-adjectives, drop い: 少ない → 少なすぎる.' },
       ],
       en: [
@@ -744,8 +744,8 @@
           why: 'Noun + のため gives the reason, typical of notices: “due to construction work”. にとって is “for (someone)”, について “about”, として “as”.' },
         { choices: ['のほど', 'ばかり', 'だけ', 'まで'], answer: 0,
           why: 'ご理解のほどよろしくお願いいたします is a fixed polite phrase in notices (“we ask for your understanding”). のほど softens the request.' },
-        { choices: ['いただければ', 'いただいて', 'くださって', 'さしあげれば'], answer: 0,
-          why: '〜ていただければ結構です politely means “it’s fine if you…”. The conditional ば is needed before 結構です; さしあげる is for giving to others.' },
+        { choices: ['いただければ', 'いただいたのに', 'くださったのに', 'さしあげれば'], answer: 0,
+          why: '〜ていただければ結構です politely means “it’s fine if you…”. さしあげる is for giving to others.' },
         { choices: ['ので', 'のに', 'けれど', 'ても'], answer: 0,
           why: 'The branch library is open as usual, so please use it — a reason before a request, so ので. のに and けれど would set up a contrast.' },
       ],

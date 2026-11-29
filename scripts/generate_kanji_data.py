@@ -63,6 +63,16 @@ MAX_LEN = 26
 # these replace them. N5 to N3 only.
 MEANING_OVERRIDE = {
     "見": "See, Look",
+    "岸": "Shore, Bank",
+    "般": "General, Sort",
+    "召": "Summon, Call",
+    "歴": "History, Passage Of Time",
+    "換": "Interchange, Exchange",
+    "踊": "Dance",
+    "秦": "Qin Dynasty, Name…",
+    "弐": "II, Two",
+    "卯": "Sign Of The Rabbit, East",
+    "檀": "Cedar, Sandalwood",
     "校": "School",
     "西": "West",
     "本": "Book, Origin",

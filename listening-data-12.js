@@ -269,7 +269,7 @@
       choices: [p('論文[ろんぶん]を 書[か]き始[はじ]める', 'Start writing the thesis'), p('アンケートの 回答者[かいとうしゃ]を 増[ふ]やす', 'Get more survey respondents'), p('結果[けっか]を まとめ直[なお]す', 'Redo the analysis'), p('締[し]め切[き]りを 延[の]ばして もらう', 'Ask for an extension')],
       answer: 1, why: 'Thirty is too few; he gets more respondents before writing.' },
     { id: 'n2-k2-restaurant-open', level: 'N2',
-      intro: 'レストランで 店長[てんちょう]と アルバイトの 女[おんな]の人[ひと]が 話[はな]しています。女[おんな]の人[ひと]は 店[みせ]が 開[ひら]く 前[まえ]に 何[なに]を しますか。',
+      intro: 'レストランで 店長[てんちょう]と アルバイトの 女[おんな]の人[ひと]が 話[はな]しています。女[おんな]の人[ひと]は 店[みせ]が 開[あ]く 前[まえ]に 何[なに]を しますか。',
       lines: [
         l(M, '今日[きょう]は 団体[だんたい]の 予約[よやく]が 入[はい]って いるから、奥[おく]の テーブルを 二[ふた]つ くっつけて おいて くれる？', 'We have a group booking today, so could you push the two tables at the back together?'),
         l(F, 'はい。メニューも 用意[ようい]しますか。', 'Sure. Shall I set out menus too?'),

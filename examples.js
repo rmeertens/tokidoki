@@ -144,7 +144,7 @@
     'ダイエットする': { pre: '夏[なつ]の前[まえ]に', v: 'go on a diet', o: 'before summer' },
     '遅刻する': { kind: 'nv', pre: '学校[がっこう]に', v: 'be late', o: 'for school' },
     '留学する': { pre: 'アメリカに', v: 'study abroad', o: 'in America' },
-    '喉が渇く': { kind: 'nv', pre: '', v: 'get thirsty', o: '' },
+    '喉が渇く': { kind: 'nv', pre: '', v: 'get thirsty', o: '', skip: ['naide'] },
     'なくす': { kind: 'nv', pre: '鍵[かぎ]を', v: 'lose', o: 'my keys' },
     '別れる': {
       pre: '彼女[かのじょ]と', v: 'break up', o: 'with her',
@@ -300,7 +300,7 @@
     '運ぶ': { pre: '荷物[にもつ]を', v: 'carry', o: 'the luggage' },
     '走る': { pre: '公園[こうえん]で', v: 'run', o: 'in the park' },
     '拾う': { pre: 'ゴミを', v: 'pick up', o: 'trash' },
-    '間に合う': { kind: 'nv', pre: '電車[でんしゃ]に', v: 'catch', o: 'the train in time' },
+    '間に合う': { kind: 'nv', pre: '電車[でんしゃ]に', v: 'catch', o: 'the train in time', skip: ['te', 'naide', 'chau'] },
     '育てる': { pre: '野菜[やさい]を', v: 'grow', o: 'vegetables' },
     '助ける': { pre: '友達[ともだち]を', v: 'help', o: 'a friend' },
     '負ける': { kind: 'nv', pre: '試合[しあい]に', v: 'lose', o: 'the game' },
@@ -361,9 +361,9 @@
     '冷やす': { pre: 'ビールを', v: 'chill', o: 'the beer' },
     '温める': { pre: 'スープを', v: 'warm', o: 'up the soup' },
     '入院する': { kind: 'nv', pre: '一週間[いっしゅうかん]', v: 'be', o: 'in hospital for a week', skip: ['prohibitive'] },
-    '退院する': { pre: '明日[あした]', v: 'leave', o: 'hospital tomorrow', skip: ['volitional', 'mashou', 'passive', 'tari', 'prohibitive', 'zu'] },
+    '退院する': { pre: '早[はや]く', v: 'leave', o: 'hospital early', skip: ['volitional', 'mashou', 'passive', 'tari', 'prohibitive', 'zu'] },
     '倒れる': { kind: 'nv', pre: '暑[あつ]さで', v: 'collapse', o: 'from the heat' },
-    'うがいする': { pre: '毎朝[まいあさ]', v: 'gargle', o: 'every morning', skip: ['passive', 'zu'] },
+    'うがいする': { pre: '毎朝[まいあさ]', v: 'gargle', o: 'every morning', skip: ['passive', 'zu', 'tari', 'chau'] },
     '熱を測る': { pre: '', v: 'take', o: 'my temperature', skip: ['passive'] },
     '休憩する': { pre: '少[すこ]し', v: 'take', o: 'a short break', skip: ['passive'] },
 
@@ -512,7 +512,7 @@
     do: ['did'], draw: ['drew'], drink: ['drank'], drive: ['drove'], drop: ['dropped', 'dropping'], eat: ['ate'],
     fall: ['fell'], feel: ['felt'], find: ['found'], forget: ['forgot', 'forgetting'],
     get: ['got', 'getting'], give: ['gave'], go: ['went'], grow: ['grew'], hang: ['hung'], have: ['had'],
-    hear: ['heard'], hit: ['hit', 'hitting'], hold: ['held'], hurt: ['hurt'], keep: ['kept'], knit: ['knitted', 'knitting'], know: ['knew'], leave: ['left'], lend: ['lent'],
+    hear: ['heard'], hide: ['hid'], hit: ['hit', 'hitting'], hold: ['held'], hurt: ['hurt'], keep: ['kept'], knit: ['knitted', 'knitting'], know: ['knew'], leave: ['left'], lend: ['lent'],
     lose: ['lost'], make: ['made'], meet: ['met'], oversleep: ['overslept'], pay: ['paid'],
     put: ['put', 'putting'], quit: ['quit', 'quitting'], read: ['read'], ride: ['rode'],
     run: ['ran', 'running'], say: ['said'], see: ['saw'], sightsee: ['went sightseeing', 'sightseeing'], sell: ['sold'], send: ['sent'], sing: ['sang'],
@@ -721,7 +721,7 @@
       case 'masu-past-neg':
       case 'nakatta': return `${clause(s, v, 'pastNeg', pl)} ${o}.`;
       case 'te':
-        if (kind === 'act' || kind === 'hon') return `Please ${v} ${o}.`;
+        if (kind === 'act' || kind === 'hon') return `Please ${v} ${your(o)}.`;
         return `${s} ended up ${inflect(v, gerund)} ${o}.`;
       case 'dict':
         if (kind === 'act') return `I like to ${v} ${o}.`;
@@ -732,7 +732,7 @@
       case 'passive': return `It's a problem for me if ${clause('my little brother', v, 'pres', false)} ${o}.`;
       case 'causative': return `I let the child ${v} ${o}.`;
       case 'ba':
-        if (kind === 'act') return `You should just ${v} ${o}.`;
+        if (kind === 'act') return `You should just ${v} ${your(o)}.`;
         return `I hope ${clause(s, v, 'pres', pl)} ${o}.`;
       case 'causative-passive': return `I'm made to ${v} ${o} by my father.`;
       case 'imperative': return `${v} ${your(o)}!`;

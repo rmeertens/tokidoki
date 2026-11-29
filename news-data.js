@@ -68,7 +68,7 @@
           ],
         },
         N3: {
-          title: '関[せき]文科相[ぶんかしょう]の問責[もんせき]決議案[けつぎあん]、参院[さんいん]で4票[ひょう]差[さ]の否決[ひけつ]　野党[やとう]は追及[ついきゅう]続[つづ]ける構[かま]え',
+          title: '関[せき]文科相[もんかしょう]の問責[もんせき]決議案[けつぎあん]、参院[さんいん]で4票[ひょう]差[さ]の否決[ひけつ]　野党[やとう]は追及[ついきゅう]続[つづ]ける構[かま]え',
           lines: [
             ['参院[さんいん]は二十七日[にじゅうしちにち]の本会議[ほんかいぎ]で、野党[やとう]8党派[とうは]が提出[ていしゅつ]した関[せき]芳弘[よしひろ]文部[もんぶ]科学[かがく]相[しょう]への問責[もんせき]決議案[けつぎあん]を、与党[よとう]などの反対[はんたい]多数[たすう]で否決[ひけつ]した。', 'In a plenary session on the 27th, the Upper House voted down, by a majority made up of the ruling parties and others, a censure motion against Education Minister Yoshihiro Seki put forward by eight opposition parties and groups.', '参院 is short for 参議院, 文科相 for 文部科学大臣. 本会議 is a full sitting of the house. 党派 covers parties and smaller groups.'],
             ['投票[とうひょう]総数[そうすう]は244票[ひょう]で、賛成[さんせい]が120票[ぴょう]、反対[はんたい]が124票[ひょう]と、わずか4票[ひょう]の差[さ]だった。', 'Of the 244 votes cast, 120 were for and 124 against, a margin of only four votes.'],
@@ -540,7 +540,7 @@
           lines: [
             ['二十五日[にじゅうごにち]、アメリカの　政府[せいふ]は　新[あたら]しい　関税[かんぜい]の　案[あん]を　出[だ]しました。', 'On the 25th, the US government put out a plan for new tariffs.', '関税 (tariff) is a tax on goods that come in from other countries. 案 is a plan or proposal.'],
             ['日本[にほん]や　中国[ちゅうごく]、EUなど、14の　国[くに]と　地域[ちいき]が　対象[たいしょう]です。', 'Fourteen countries and regions, such as Japan, China and the EU, are its targets.', '地域 means a region: the EU and Taiwan are counted as regions. 対象 is the target of something.'],
-            ['アメリカは「この　国[くに]は　物[もの]を　作[つく]りすぎて　いる」と　言[い]って　います。', 'The US says these countries make too many goods.', '〜すぎる means "too much". The US calls this "excess capacity".'],
+            ['アメリカは「これらの　国[くに]は　物[もの]を　作[つく]りすぎて　いる」と　言[い]って　います。', 'The US says these countries make too many goods.', '〜すぎる means "too much". The US calls this "excess capacity".'],
             ['日本[にほん]の　物[もの]の　関税[かんぜい]は、いちばん　高[たか]くて　15パーセントです。', 'For Japanese goods, the tariff would be 15 percent at most.'],
             ['来年[らいねん]の　一月[いちがつ]に、アメリカで　この　案[あん]の　話[はな]し合[あ]いが　あります。', 'Next January, there will be a hearing on this plan in the US.', 'At the hearing, companies and others can give their views before the US decides.'],
             ['二十六日[にじゅうろくにち]、木原[きはら]官房[かんぼう]長官[ちょうかん]は、日本[にほん]は　物[もの]を　作[つく]りすぎて　いないと　言[い]いました。', 'On the 26th, Chief Cabinet Secretary Kihara said that Japan does not make too many goods.', '官房長官 (chief cabinet secretary) is the government\'s spokesperson.'],
@@ -664,7 +664,7 @@
             ['三成[みつなり]が主人公[しゅじんこう]になるのは、大河[たいが]ドラマで初[はじ]めてです。', 'It is the first time Mitsunari is the main character of a taiga drama.'],
             ['主演[しゅえん]は神木[かみき]隆之介[りゅうのすけ]さんで、大河[たいが]ドラマに出[で]るのは5回目[かいめ]ですが、主演[しゅえん]は初[はじ]めてです。', 'The lead is Ryunosuke Kamiki: it is his fifth taiga drama, but his first as the lead.', '主演 is the leading role.'],
             ['脚本[きゃくほん]を書[か]く黒岩[くろいわ]勉[つとむ]さんは、最初[さいしょ]から三成[みつなり]は神木[かみき]さんのイメージだったと話[はな]しました。', 'Tsutomu Kuroiwa, who is writing the script, said he pictured Mr. Kamiki as Mitsunari from the start.', '脚本 is a script.'],
-            ['三成[みつなり]は冷[つめ]たい人[ひと]というイメージが多[おお]いですが、ドラマでは明[あか]るくて好奇心[こうきしん]のある三成[みつなり]として描[えが]かれる予定[よてい]です。', 'Mitsunari is often pictured as a cold person, but the drama plans to show him as cheerful and curious.', '好奇心 is curiosity. 〜として means "as".'],
+            ['三成[みつなり]は冷[つめ]たい人[ひと]というイメージが強[つよ]いですが、ドラマでは明[あか]るくて好奇心[こうきしん]のある三成[みつなり]として描[えが]かれる予定[よてい]です。', 'Mitsunari is often pictured as a cold person, but the drama plans to show him as cheerful and curious.', '好奇心 is curiosity. 〜として means "as".'],
             ['神木[かみき]さんは「皆[みな]さんに愛[あい]してもらえるような三成[みつなり]を」と話[はな]しました。', 'Mr. Kamiki said, "(I want to make) a Mitsunari that everyone can love."'],
           ],
         },
@@ -980,7 +980,7 @@
             ['たまごっちは、バンダイの　小[ちい]さい　ゲームの　おもちゃです。', 'Tamagotchi is a small game toy from Bandai.', 'Bandai is a big Japanese toy company. A Tamagotchi is shaped like an egg (たまご).'],
             ['画面[がめん]の　中[なか]で、小[ちい]さい　キャラクターを　育[そだ]てます。', 'You raise a little character on the screen.', '育てる means to raise or bring up.'],
             ['ご飯[はん]を　あげたり、一緒[いっしょ]に　遊[あそ]んだり　します。', 'You give it food and play with it.', '〜たり〜たりする lists examples of things you do.'],
-            ['初[はじ]めての　たまごっちは、1996年[ねん]十一月[じゅういちがつ]二十三日[にじゅうさんにち]に　売[う]り出[だ]されました。', 'The first Tamagotchi went on sale on November 23, 1996.', '売り出す means to put on sale.'],
+            ['最初[さいしょ]の　たまごっちは、1996年[ねん]十一月[じゅういちがつ]二十三日[にじゅうさんにち]に　売[う]り出[だ]されました。', 'The first Tamagotchi went on sale on November 23, 1996.', '売り出す means to put on sale.'],
             ['今年[ことし]の　二十三日[にじゅうさんにち]で、ちょうど　30年[ねん]に　なりました。', 'On the 23rd this year, it was exactly 30 years.'],
             ['今[いま]まで　世界[せかい]で　1億[おく]個[こ]より　多[おお]く　売[う]れました。', 'More than 100 million have been sold around the world so far.', '億 is a hundred million, and 個 counts small things. The number is how many were sent to shops; it passed 100 million in 2025.'],
             ['半分[はんぶん]ぐらいは　外国[がいこく]で　売[う]れました。', 'About half were sold abroad.'],
@@ -1324,7 +1324,7 @@
           lines: [
             ['日本[にほん]たばこ産業[さんぎょう]（JT）は十九日[じゅうくにち]、今年[ことし]の決算[けっさん]が7240億円[おくえん]の赤字[あかじ]になるという見通[みとお]しを発表[はっぴょう]しました。', 'On the 19th, Japan Tobacco (JT) announced that it expects a 724 billion yen loss in this year\'s results.', '決算 is a company\'s yearly results; 赤字 ("red ink") is a loss. JT\'s business year is the calendar year.'],
             ['前[まえ]は大[おお]きな利益[りえき]が出[で]ると予想[よそう]していましたが、ロシアの事業[じぎょう]のために大[おお]きく変[か]わりました。', 'It had expected a big profit, but this changed a lot because of its Russian business.', '利益 is profit; 事業 is a business.'],
-            ['十一月[じゅういちがつ]初[はじ]めのロシアの大統領令[だいとうりょうれい]で、ロシアにあるJTの会社[かいしゃ]7社[しゃ]が、ロシアの会社[かいしゃ]の一時的[いちじてき]な管理[かんり]の下[した]に置[お]かれました。', 'Under a Russian presidential decree in early November, JT\'s seven companies in Russia were put under the temporary control of a Russian company.', '大統領令 is a presidential decree.'],
+            ['十一月[じゅういちがつ]初[はじ]めのロシアの大統領令[だいとうりょうれい]で、ロシアにあるJTの会社[かいしゃ]7社[しゃ]が、ロシアの会社[かいしゃ]の一時的[いちじてき]な管理[かんり]の下[もと]に置[お]かれました。', 'Under a Russian presidential decree in early November, JT\'s seven companies in Russia were put under the temporary control of a Russian company.', '大統領令 is a presidential decree.'],
             ['JTはこの7社[しゃ]をグループの決算[けっさん]から外[はず]し、約[やく]1兆[ちょう]3770億円[おくえん]の損失[そんしつ]を出[だ]しました。', 'JT took these seven companies out of the group\'s results and recorded a loss of about 1.377 trillion yen.', '兆 is a trillion.'],
             ['ロシアの事業[じぎょう]は、JTグループの売[う]り上[あ]げの約[やく]10％、利益[りえき]の約[やく]25％を占[し]めていました。', 'The Russian business made up about 10% of the JT group\'s sales and about 25% of its profit.'],
             ['配当[はいとう]も1株[かぶ]272円[えん]から204円[えん]に減[へ]らすことになり、二十日[はつか]のJTの株価[かぶか]は10％ぐらい下[さ]がりました。', 'JT will also cut its dividend from 272 yen to 204 yen a share, and its share price fell about 10% on the 20th.', '配当 is money a company pays to its shareholders. The Japanese government is JT\'s biggest shareholder.'],
@@ -1558,7 +1558,7 @@
             ['二十日[はつか]の東京[とうきょう]株式[かぶしき]市場[しじょう]で日経平均[にっけいへいきん]株価[かぶか]は三日[みっか]ぶりに大幅[おおはば]に反落[はんらく]し、終値[おわりね]は前日[ぜんじつ]比[ひ]3007円[えん]56銭[せん]安[やす]の5万[まん]6436円[えん]65銭[せん]だった。', 'On the Tokyo stock market on the 20th, the Nikkei average fell sharply for the first time in three days, closing at 56,436.65 yen, down 3,007.56 yen from the previous day.', '反落 is a fall after a rise; 銭 is a hundredth of a yen. The fall was 5.06%.'],
             ['下[さ]げ幅[はば]は歴代[れきだい]5番目[ばんめ]の大[おお]きさで、終値[おわりね]が5万[まん]7000円[えん]を割[わ]り込[こ]むのは約[やく]7か月[げつ]ぶりだ。', 'The size of the fall is the fifth-biggest ever, and it is the first close below 57,000 yen in about seven months.', '割り込む means to fall below a level.'],
             ['AI・半導体[はんどうたい]関連[かんれん]株[かぶ]を中心[ちゅうしん]にほぼ全面[ぜんめん]安[やす]となり、アドバンテスト1銘柄[めいがら]だけで指数[しすう]を約[やく]631円[えん]押[お]し下[さ]げた。', 'Almost all stocks fell, led by AI and semiconductor shares, and Advantest alone pushed the index down by about 631 yen.', '全面安 means almost every stock fell; 銘柄 is a single stock.'],
-            ['米国[べいこく]では十九日[じゅうくにち]、AI企業[きぎょう]アンソロピックがナスダックに上場[じょうじょう]し、調達[ちょうたつ]額[がく]は過去[かこ]最大[さいだい]の新規[しんき]株式[かぶしき]公開[こうかい]とされる。', 'In the US on the 19th, the AI company Anthropic listed on the Nasdaq, in what is said to be the largest initial public offering ever by money raised.', '新規株式公開 is an IPO; 調達額 is the amount of money raised.'],
+            ['米国[べいこく]では十九日[じゅうくにち]、AI企業[きぎょう]アンソロピックがナスダックに上場[じょうじょう]し、調達[ちょうたつ]額[がく]で過去[かこ]最大[さいだい]の新規[しんき]株式[かぶしき]公開[こうかい]とされる。', 'In the US on the 19th, the AI company Anthropic listed on the Nasdaq, in what is said to be the largest initial public offering ever by money raised.', '新規株式公開 is an IPO; 調達額 is the amount of money raised.'],
             ['初値[はつね]は公開[こうかい]価格[かかく]の83ドルを3割[わり]以上[いじょう]上回[うわまわ]ったものの、その後[ご]は伸[の]び悩[なや]み、米国[べいこく]株[かぶ]全体[ぜんたい]の下落[げらく]も止[と]まらなかった。', 'Its first price was more than 30 percent above the offer price of 83 dollars, but it then lost momentum, and the fall in US stocks as a whole did not stop.', '初値 is the first traded price of a new stock; 伸び悩む means to stop rising.'],
             ['市場[しじょう]関係者[かんけいしゃ]は、上場[じょうじょう]がAIの採算[さいさん]への不安[ふあん]を和[やわ]らげるには至[いた]らなかったと指摘[してき]している。', 'Market participants point out that the listing was not enough to ease worries about whether AI will pay off.', '採算 means profitability; 〜には至らない means "does not go as far as".'],
             ['東京[とうきょう]市場[しじょう]では前日[ぜんじつ]、上場[じょうじょう]への期待[きたい]から日経平均[にっけいへいきん]が419円[えん]上[あ]がっていたが、一転[いってん]して大幅[おおはば]安[やす]となった。', 'In Tokyo the day before, the Nikkei average had risen 419 yen on hopes for the listing, but it turned around and fell sharply.', '一転する means to change completely.'],
@@ -2363,7 +2363,7 @@
             ['アメリカは、2027年[ねん]から　5年[ねん]で　3兆[ちょう]円[えん]より　多[おお]く　払[はら]って　ほしいと　言[い]って　いる　そうです。', 'Reportedly, America says it wants Japan to pay more than 3 trillion yen over five years from 2027.', 'Japanese newspapers reported this, citing unnamed sources. Neither government has announced the figure.'],
             ['今[いま]の　3倍[ばい]ぐらいです。', 'That is about three times as much as now.'],
             ['日本[にほん]の　政府[せいふ]は、こんなに　たくさん　払[はら]うのは　難[むずか]しいと　考[かんが]えて　います。', 'The Japanese government thinks it is difficult to pay this much.'],
-            ['二[ふた]つの　国[くに]は、今年[ことし]の　終[お]わりまでに　決[き]めたいです。', 'The two countries want to decide by the end of this year.'],
+            ['二[ふた]つの　国[くに]は、今年[ことし]の　終[お]わりまでに　決[き]めたいと　考[かんが]えて　います。', 'The two countries want to decide by the end of this year.'],
           ],
         },
         N4: {
@@ -2525,7 +2525,7 @@
             ['十三日[じゅうさんにち]、国会[こっかい]で　新[あたら]しい　法律[ほうりつ]が　できました。', 'On the 13th, a new law was made in the Diet.', 'The Diet (国会) is Japan\'s parliament.'],
             ['高校[こうこう]を　出[で]て　入[はい]った　人[ひと]の　給料[きゅうりょう]は、1か月[げつ]　25万[まん]300円[えん]に　なります。', 'For people who joined after high school, the pay will be 250,300 yen a month.', 'This is the basic pay of the lowest rank, 二士 (にし), which new members from high school start at.'],
             ['前[まえ]より　1万[まん]800円[えん]　多[おお]いです。', 'That is 10,800 yen more than before.'],
-            ['30歳[さい]から　40歳[さい]ぐらいの　人[ひと]も、1年[ねん]で　20万[まん]円[えん]ぐらい　多[おお]く　もらいます。', 'People in their 30s and 40s will also get about 200,000 yen more a year.'],
+            ['30代[だい]から　40代[だい]の　人[ひと]も、1年[ねん]で　20万[まん]円[えん]ぐらい　多[おお]く　もらいます。', 'People in their 30s and 40s will also get about 200,000 yen more a year.'],
             ['仕事[しごと]で　引[ひ]っ越[こ]す　とき、新[あたら]しく　お金[かね]も　もらえます。', 'When they move house for work, they can also get new money.', 'This is a new relocation allowance (転居手当) for members who are transferred.'],
             ['小泉[こいずみ]　防衛[ぼうえい]大臣[だいじん]の　話[はなし]では、今[いま]までで　一番[いちばん]　高[たか]い　給料[きゅうりょう]です。', 'According to Defense Minister Koizumi, it is the highest pay ever.', 'Koizumi Shinjirō is the defense minister.'],
           ],
@@ -2819,7 +2819,7 @@
           title: 'アジアプロ野球[やきゅう]開幕[かいまく]　井口[いぐち]ジャパン、台湾[たいわん]に5－0で快勝[かいしょう]',
           lines: [
             ['24歳[さい]以下[いか]やプロ入[い]り3年[ねん]目[め]以内[いない]の若手[わかて]が中心[ちゅうしん]となる「アジアプロ野球[やきゅう]チャンピオンシップ」が十二日[じゅうににち]、東京[とうきょう]ドームで開幕[かいまく]した。', 'The "Asia Professional Baseball Championship", centred on young players aged 24 or under or in their first three years as professionals, opened at Tokyo Dome on the 12th.'],
-            ['日本[にほん]は初戦[しょせん]で台湾[たいわん]に5－0で快勝[かいしょう]し、井口[いぐち]監督[かんとく]の初[はつ]陣[じん]を白星[しろぼし]で飾[かざ]った。', 'Japan won its first game easily, 5–0 against Taiwan, marking manager Iguchi\'s debut with a win.', '初陣を白星で飾る: to mark one\'s first game (初陣, "first battle") with a win (白星, "white star").'],
+            ['日本[にほん]は初戦[しょせん]で台湾[たいわん]に5－0で快勝[かいしょう]し、井口[いぐち]監督[かんとく]の初陣[ういじん]を白星[しろぼし]で飾[かざ]った。', 'Japan won its first game easily, 5–0 against Taiwan, marking manager Iguchi\'s debut with a win.', '初陣を白星で飾る: to mark one\'s first game (初陣, "first battle") with a win (白星, "white star").'],
             ['一回[いっかい]に正木[まさき]智也[ともや]の先頭[せんとう]打者[だしゃ]本塁打[ほんるいだ]で先制[せんせい]すると、正木[まさき]は三回[さんかい]にもソロ本塁打[ほんるいだ]を放[はな]った。', 'Japan took the lead in the first inning with a leadoff home run by Masaki Tomoya, who hit another solo home run in the third.', '先頭打者本塁打 is a home run by the first batter of the game.'],
             ['正木[まさき]は七回[ななかい]にも適時[てきじ]打[だ]を打[う]ち、3安打[あんだ]3打点[だてん]の活躍[かつやく]だった。', 'Masaki also hit a run-scoring single in the seventh, for three hits and three runs batted in.'],
             ['先発[せんぱつ]の金丸[かねまる]夢斗[ゆめと]は7回[かい]を2安打[あんだ]無失点[むしってん]に抑[おさ]え、九回[きゅうかい]には宗山[むねやま]塁[るい]もソロ本塁打[ほんるいだ]を加[くわ]えた。', 'Starter Kanemaru Yumeto held Taiwan to two hits and no runs over seven innings, and Muneyama Rui added a solo home run in the ninth.'],
@@ -2902,7 +2902,7 @@
       ],
       levels: {
         N5: {
-          title: '家[いえ]の人[ひと]が使[つか]ったお金[かね]が、十[じゅっ]か月[げつ]少[すく]なくなっています',
+          title: '家[いえ]の人[ひと]が使[つか]ったお金[かね]が、十[じゅっ]か月[げつ]続[つづ]けて少[すく]なくなっています',
           lines: [
             ['十日[とおか]、国[くに]が　九月[くがつ]の、家[いえ]の　お金[かね]の　使[つか]い方[かた]を　発表[はっぴょう]しました。', 'On the 10th, the government announced how households used money in September.', 'The Ministry of Internal Affairs and Communications (総務省) makes this report every month.'],
             ['二人[ふたり]以上[いじょう]で　住[す]んで　いる　家[いえ]は、一[ひと]か月[げつ]で　約[やく]29万円[まんえん]　使[つか]いました。', 'Homes with two or more people used about 290,000 yen in the month.'],
@@ -2910,7 +2910,7 @@
             ['去年[きょねん]より　少[すく]ないのは、十[じゅっ]か月[げつ]　続[つづ]いて　います。', 'It has been less than the year before for ten months in a row.'],
             ['お米[こめ]に　使[つか]った　お金[かね]は、23.7パーセント　少[すく]なかったです。', 'The money spent on rice was 23.7 percent less.'],
             ['物[もの]の　値段[ねだん]が　高[たか]い　ことと、台風[たいふう]や　雨[あめ]が　多[おお]かった　ことが　理由[りゆう]だと　考[かんが]えられて　います。', 'High prices and the many typhoons and rainy days are thought to be the reasons.'],
-            ['こんなに　大[おお]きく　減[へ]ったのは、2020年[ねん]の　九月[くがつ]から　初[はじ]めてです。', 'It is the first time since September 2020 that it has fallen this much.'],
+            ['こんなに　大[おお]きく　減[へ]ったのは、2020年[ねん]の　九月[くがつ]の　あと、初[はじ]めてです。', 'It is the first time since September 2020 that it has fallen this much.'],
           ],
         },
         N4: {
@@ -3015,7 +3015,7 @@
             ['JSRは、パソコンや　スマホに　使[つか]う　半導体[はんどうたい]の　材料[ざいりょう]を　作[つく]って　います。', 'JSR makes materials for the semiconductors used in computers and smartphones.', '半導体 (semiconductor) is the chip inside electronic devices.'],
             ['この　材料[ざいりょう]は、小[ちい]さな　回路[かいろ]を　作[つく]る　ときに　必要[ひつよう]です。', 'This material is needed when making tiny circuits.'],
             ['お金[かね]は、全部[ぜんぶ]で　約[やく]1兆[ちょう]8400億円[おくえん]です。', 'The money is about 1.84 trillion yen in all.'],
-            ['日本政策投資銀行[にほんせいさくとうしぎんこう]も、200億円[おくえん]を　出[だ]します。', 'The Development Bank of Japan will also put in 20 billion yen.', 'The Development Bank of Japan is a government-owned bank.'],
+            ['日本政策投資銀行[にっぽんせいさくとうしぎんこう]も、200億円[おくえん]を　出[だ]します。', 'The Development Bank of Japan will also put in 20 billion yen.', 'The Development Bank of Japan is a government-owned bank.'],
             ['日本[にっぽん]の　化学[かがく]の　会社[かいしゃ]の　買[か]い物[もの]では、一番[いちばん]　大[おお]きいです。', 'It is the biggest purchase ever by a Japanese chemical company.'],
             ['国[くに]の　許可[きょか]が　必要[ひつよう]なので、まだ　先[さき]に　なります。', 'It needs permission from governments, so it will be some time yet.'],
           ],
@@ -3024,7 +3024,7 @@
           title: '三井化学[みついかがく]、半導体[はんどうたい]材料[ざいりょう]のJSRを買収[ばいしゅう]へ',
           lines: [
             ['三井化学[みついかがく]は九日[ここのか]、半導体[はんどうたい]の材料[ざいりょう]を作[つく]るJSRを買収[ばいしゅう]することで合意[ごうい]したと発表[はっぴょう]しました。', 'On the 9th, Mitsui Chemicals announced it had agreed to acquire JSR, a maker of semiconductor materials.'],
-            ['日本政策投資銀行[にほんせいさくとうしぎんこう]も一緒[いっしょ]にお金[かね]を出[だ]し、JSRを持[も]っている投資[とうし]ファンドから買[か]います。', 'The Development Bank of Japan will also put up money, and they will buy it from the investment fund that owns JSR.'],
+            ['日本政策投資銀行[にっぽんせいさくとうしぎんこう]も一緒[いっしょ]にお金[かね]を出[だ]し、JSRを持[も]っている投資[とうし]ファンドから買[か]います。', 'The Development Bank of Japan will also put up money, and they will buy it from the investment fund that owns JSR.'],
             ['全部[ぜんぶ]で約[やく]1兆[ちょう]8400億円[おくえん]になり、日本[にっぽん]の化学[かがく]業界[ぎょうかい]では最[もっと]も大[おお]きい買収[ばいしゅう]です。', 'The total is about 1.84 trillion yen, the largest acquisition in Japan\'s chemical industry.'],
             ['政策投資銀行[せいさくとうしぎんこう]は200億円[おくえん]を出[だ]しますが、議決権[ぎけつけん]は三井化学[みついかがく]だけが持[も]ちます。', 'The Development Bank of Japan will put in 20 billion yen, but only Mitsui Chemicals will hold the voting rights.', '議決権 means the right to vote at a shareholders\' meeting.'],
             ['JSRは、半導体[はんどうたい]の細[こま]かい回路[かいろ]を作[つく]るときに使[つか]う「フォトレジスト」で、世界[せかい]でも大[おお]きな力[ちから]を持[も]っています。', 'JSR is a major player worldwide in "photoresist," used when making the fine circuits of semiconductors.'],
@@ -3036,7 +3036,7 @@
           title: '三井化学[みついかがく]、JSR買収[ばいしゅう]で合意[ごうい]　約[やく]1兆[ちょう]8400億円[おくえん]、化学[かがく]業界[ぎょうかい]で最大[さいだい]',
           lines: [
             ['三井化学[みついかがく]は九日[ここのか]、半導体[はんどうたい]材料[ざいりょう]大手[おおて]のJSRを買収[ばいしゅう]することで合意[ごうい]したと発表[はっぴょう]した。', 'Mitsui Chemicals announced on the 9th that it had agreed to acquire JSR, a major semiconductor materials maker.'],
-            ['日本政策投資銀行[にほんせいさくとうしぎんこう]と共同[きょうどう]で、JSRの株[かぶ]を保有[ほゆう]する投資[とうし]ファンドから取得[しゅとく]する。', 'Together with the Development Bank of Japan, it will acquire the shares from the investment fund that holds JSR.'],
+            ['日本政策投資銀行[にっぽんせいさくとうしぎんこう]と共同[きょうどう]で、JSRの株[かぶ]を保有[ほゆう]する投資[とうし]ファンドから取得[しゅとく]する。', 'Together with the Development Bank of Japan, it will acquire the shares from the investment fund that holds JSR.'],
             ['買収[ばいしゅう]額[がく]は債務[さいむ]を含[ふく]めて約[やく]1兆[ちょう]8400億円[おくえん]で、化学[かがく]業界[ぎょうかい]では国内[こくない]最大[さいだい]の買収[ばいしゅう]になるとみられる。', 'The price is about 1.84 trillion yen including debt, and it is expected to be the largest acquisition in the domestic chemical industry.'],
             ['政策投資銀行[せいさくとうしぎんこう]は議決権[ぎけつけん]のない優先[ゆうせん]株[かぶ]で200億円[おくえん]を出資[しゅっし]し、議決権[ぎけつけん]はすべて三井化学[みついかがく]が持[も]つ。', 'The Development Bank of Japan will invest 20 billion yen in non-voting preferred shares, and Mitsui Chemicals will hold all the voting rights.'],
             ['JSRは、半導体[はんどうたい]の微細[びさい]な回路[かいろ]づくりに欠[か]かせない感光[かんこう]材料[ざいりょう]で、世界[せかい]有数[ゆうすう]のシェアを持[も]っている。', 'JSR holds one of the world\'s largest shares in the photosensitive material essential for making fine semiconductor circuits.', 'The material is called photoresist (フォトレジスト).'],
@@ -3118,7 +3118,7 @@
           title: 'ANAと　ベトナム航空[こうくう]、いっしょに　飛行機[ひこうき]を　飛[と]ばします',
           lines: [
             ['九日[ここのか]、ANAと　ベトナム航空[こうくう]は、東京[とうきょう]で　大切[たいせつ]な　約束[やくそく]を　しました。', 'On the 9th, ANA and Vietnam Airlines made an important agreement in Tokyo.'],
-            ['日本[にっぽん]と　ベトナムの　間[あいだ]の　飛行機[ひこうき]を、2つの　会社[かいしゃ]で　いっしょに　運[はこ]びます。', 'The two companies will run the flights between Japan and Vietnam together.', 'This kind of partnership is called a joint venture.'],
+            ['日本[にっぽん]と　ベトナムの　間[あいだ]の　飛行機[ひこうき]を、2つの　会社[かいしゃ]で　いっしょに　飛[と]ばします。', 'The two companies will run the flights between Japan and Vietnam together.', 'This kind of partnership is called a joint venture.'],
             ['2つの　会社[かいしゃ]は、飛行機[ひこうき]の　時間[じかん]や　ねだんを　いっしょに　決[き]めます。', 'The two companies will decide flight times and prices together.'],
             ['2つの　会社[かいしゃ]は、10年[ねん]前[まえ]から　仲[なか]よく　して　います。', 'The two companies have been on good terms for ten years.'],
             ['ベトナムの　トー・ラム書記長[しょきちょう]も、式[しき]に　来[き]ました。', 'Vietnam\'s leader, To Lam, also came to the ceremony.', 'To Lam is the General Secretary of the Communist Party of Vietnam and also the president.'],
@@ -3145,7 +3145,7 @@
             ['両社[りょうしゃ]は、収入[しゅうにゅう]を分[わ]け合[あ]うとともに、運賃[うんちん]やダイヤ、座席[ざせき]の管理[かんり]、販売[はんばい]などを一体[いったい]で進[すす]める方針[ほうしん]だ。', 'The two companies plan to share revenue and to handle fares, schedules, seat management and sales as one.'],
             ['2社[しゃ]は10年[ねん]前[まえ]に戦略[せんりゃく]的[てき]な提携[ていけい]を結[むす]んでおり、この日[ひ]は10周年[しゅうねん]を祝[いわ]う式典[しきてん]も開[ひら]かれた。', 'The two companies formed a strategic partnership ten years ago, and a ceremony marking the 10th anniversary was also held that day.'],
             ['式典[しきてん]には、ベトナムのトー・ラム共産党[きょうさんとう]書記長[しょきちょう]が出席[しゅっせき]した。', 'Vietnam\'s Communist Party General Secretary To Lam attended the ceremony.'],
-            ['ANAが別[べつ]の航空[こうくう]連合[れんごう]に属[ぞく]する会社[かいしゃ]と共同[きょうどう]事業[じぎょう]を結[むす]ぶのは初[はじ]めてとされる。', 'It is said to be the first time ANA has formed a joint venture with a company belonging to a different airline alliance.'],
+            ['ANAが別[べつ]の航空[こうくう]連合[れんごう]に属[ぞく]する会社[かいしゃ]と共同[きょうどう]事業[じぎょう]を行[おこな]うのは初[はじ]めてとされる。', 'It is said to be the first time ANA has formed a joint venture with a company belonging to a different airline alliance.'],
             ['開始[かいし]時期[じき]や対象[たいしょう]路線[ろせん]、便数[びんすう]は今後[こんご]決[き]める。', 'The start date, the routes covered and the number of flights will be decided later.'],
             ['実現[じつげん]には、日越[にちえつ]両国[りょうこく]の当局[とうきょく]の承認[しょうにん]に加[くわ]え、独占[どくせん]禁止[きんし]法[ほう]の適用[てきよう]除外[じょがい]を受[う]ける必要[ひつよう]がある。', 'To make it happen, besides approval from the authorities of both Japan and Vietnam, it must receive an exemption from the antitrust law.'],
           ],
@@ -3226,7 +3226,7 @@
             ['中国[ちゅうごく]で　つかまって　いる　日本人[にっぽんじん]の　男性[だんせい]が、十二月[じゅうにがつ]に　日本[にっぽん]へ　帰[かえ]る　ようです。', 'A Japanese man held in China seems to be coming back to Japan in December.'],
             ['男性[だんせい]は、アステラス製薬[せいやく]の　社員[しゃいん]です。', 'The man is an employee of Astellas Pharma.'],
             ['2023年[ねん]の　三月[さんがつ]に、北京[ぺきん]で　つかまりました。', 'He was arrested in Beijing in March 2023.'],
-            ['2025年[ねん]に、中国[ちゅうごく]の　裁判所[さいばんしょ]は、スパイの　つみで　3年半[ねんはん]の　刑[けい]を　言[い]いました。', 'In 2025, a Chinese court gave him a sentence of three and a half years for spying.', 'The court found him guilty of espionage. What he actually did is not clear.'],
+            ['2025年[ねん]に、中国[ちゅうごく]の　裁判所[さいばんしょ]は、スパイの　つみで　3年半[ねんはん]の　刑[けい]を　言[い]いわたしました。', 'In 2025, a Chinese court gave him a sentence of three and a half years for spying.', 'The court found him guilty of espionage. What he actually did is not clear.'],
             ['日本[にっぽん]の　ニュースによると、十二月[じゅうにがつ]十四日[じゅうよっか]に　出[で]る　よていです。', 'According to Japanese news, he is expected to get out on December 14.'],
             ['男性[だんせい]は、すぐに　日本[にっぽん]に　帰[かえ]ることに　なります。', 'The man will return to Japan soon after.'],
             ['この　事件[じけん]は、日本[にっぽん]と　中国[ちゅうごく]の　間[あいだ]の　問題[もんだい]の　一[ひと]つでした。', 'This case was one of the problems between Japan and China.'],
@@ -3326,7 +3326,7 @@
         N5: {
           title: '愛知県[あいちけん]で　大[おお]きな　地震[じしん]が　ありました',
           lines: [
-            ['八日[ようか]の　夜中[よなか]、午前[ごぜん]1時[じ]4分[ふん]ごろ、大[おお]きな　地震[じしん]が　ありました。', 'On the 8th, in the middle of the night at about 1:04 a.m., there was a big earthquake.'],
+            ['八日[ようか]の　夜中[よなか]、午前[ごぜん]1時[じ]4分[ぷん]ごろ、大[おお]きな　地震[じしん]が　ありました。', 'On the 8th, in the middle of the night at about 1:04 a.m., there was a big earthquake.'],
             ['地震[じしん]が　はじまった　ところは、静岡県[しずおかけん]の　西[にし]の　ほうでした。', 'The place where the earthquake started was in the western part of Shizuoka.'],
             ['愛知県[あいちけん]の　知多市[ちたし]で、とても　強[つよ]い　ゆれが　ありました。', 'In Chita City in Aichi, there was very strong shaking.'],
             ['けがを　した　人[ひと]は、21人[にん]です。', 'The number of people who were hurt is 21.'],
@@ -3338,7 +3338,7 @@
         N4: {
           title: '静岡県[しずおかけん]西部[せいぶ]でM5.7の地震[じしん]　愛知県[あいちけん]で震度[しんど]5強[きょう]、21人[にん]けが',
           lines: [
-            ['八日[ようか]の午前[ごぜん]1時[じ]4分[ふん]ごろ、静岡県[しずおかけん]西部[せいぶ]を震源[しんげん]とする地震[じしん]がありました。', 'At around 1:04 a.m. on the 8th, there was an earthquake centered in western Shizuoka.', '震源 (shingen) is the focus of an earthquake, the place where it starts.'],
+            ['八日[ようか]の午前[ごぜん]1時[じ]4分[ぷん]ごろ、静岡県[しずおかけん]西部[せいぶ]を震源[しんげん]とする地震[じしん]がありました。', 'At around 1:04 a.m. on the 8th, there was an earthquake centered in western Shizuoka.', '震源 (shingen) is the focus of an earthquake, the place where it starts.'],
             ['気象庁[きしょうちょう]によると、地震[じしん]の規模[きぼ]はマグニチュード5.7、震源[しんげん]の深[ふか]さは約[やく]41キロでした。', 'According to the Japan Meteorological Agency, the magnitude was 5.7 and the depth of the focus was about 41 km.'],
             ['愛知県[あいちけん]の知多市[ちたし]で、震度[しんど]5強[きょう]を観測[かんそく]しました。', 'An intensity of upper 5 was observed in Chita City, Aichi.', '震度5強 (shindo go-kyō) is "upper 5" on Japan\'s intensity scale, which goes up to 7.'],
             ['愛知県[あいちけん]の瀬戸市[せとし]や岐阜県[ぎふけん]の恵那市[えなし]、浜松市[はままつし]などでは、震度[しんど]5弱[じゃく]でした。', 'In places such as Seto City in Aichi, Ena City in Gifu and Hamamatsu City, it was lower 5.'],
@@ -3350,7 +3350,7 @@
         N3: {
           title: '静岡県[しずおかけん]西部[せいぶ]でM5.7の地震[じしん]、愛知県[あいちけん]で震度[しんど]5強[きょう]　21人[にん]けが',
           lines: [
-            ['八日[ようか]午前[ごぜん]1時[じ]4分[ふん]ごろ、静岡県[しずおかけん]西部[せいぶ]を震源[しんげん]とするマグニチュード5.7の地震[じしん]があり、愛知県[あいちけん]知多市[ちたし]で震度[しんど]5強[きょう]を観測[かんそく]した。', 'At around 1:04 a.m. on the 8th, there was a magnitude 5.7 earthquake centered in western Shizuoka Prefecture, and an intensity of upper 5 was observed in Chita, Aichi.'],
+            ['八日[ようか]午前[ごぜん]1時[じ]4分[ぷん]ごろ、静岡県[しずおかけん]西部[せいぶ]を震源[しんげん]とするマグニチュード5.7の地震[じしん]があり、愛知県[あいちけん]知多市[ちたし]で震度[しんど]5強[きょう]を観測[かんそく]した。', 'At around 1:04 a.m. on the 8th, there was a magnitude 5.7 earthquake centered in western Shizuoka Prefecture, and an intensity of upper 5 was observed in Chita, Aichi.'],
             ['気象庁[きしょうちょう]によると、震源[しんげん]の深[ふか]さは約[やく]41キロで、津波[つなみ]は発生[はっせい]しなかった。', 'According to the Japan Meteorological Agency, the focus was about 41 km deep, and no tsunami occurred.'],
             ['愛知県[あいちけん]の瀬戸市[せとし]、岐阜県[ぎふけん]の恵那市[えなし]、静岡県[しずおかけん]の浜松市[はままつし]などでも震度[しんど]5弱[じゃく]を観測[かんそく]した。', 'An intensity of lower 5 was also observed in places such as Seto in Aichi, Ena in Gifu and Hamamatsu in Shizuoka.'],
             ['時事[じじ]通信[つうしん]によると、愛知県[あいちけん]では18人[にん]、静岡県[しずおかけん]では3人[にん]が負傷[ふしょう]した。', 'According to Jiji Press, 18 people were injured in Aichi and 3 in Shizuoka.'],
@@ -3501,7 +3501,7 @@
             ['今年[ことし]は1月[がつ]から11月[がつ]まで、毎月[まいつき]台風[たいふう]が発生[はっせい]しています。', 'This year, typhoons have formed every month from January to November.'],
             ['台風[たいふう]は西北西[せいほくせい]に進[すす]み、九日[ここのか]ごろから動[うご]きがゆっくりになる予想[よそう]です。', 'The typhoon is expected to move west-northwest and slow down from around the 9th.'],
             ['十日[とおか]から十一日[じゅういちにち]ごろには、父島[ちちじま]や母島[ははじま]など小笠原諸島[おがさわらしょとう]に近[ちか]づくおそれがあります。', 'Around the 10th to the 11th, it may come close to the Ogasawara Islands, including Chichijima and Hahajima.'],
-            ['今[いま]のところ、本州[ほんしゅう]や沖縄[おきなわ]に近[ちか]づく予報[よほう]は出[で]ていません。', 'For now, there is no forecast of it approaching Honshu or Okinawa within five days.'],
+            ['今[いま]のところ、本州[ほんしゅう]や沖縄[おきなわ]に近[ちか]づく予報[よほう]は出[で]ていません。', 'For now, there is no forecast of it approaching Honshu or Okinawa.'],
             ['小笠原諸島[おがさわらしょとう]では、波[なみ]や風[かぜ]に気[き]をつけてください。', 'On the Ogasawara Islands, please be careful of waves and wind.'],
           ],
         },
@@ -3511,7 +3511,7 @@
             ['気象庁[きしょうちょう]によると、台風[たいふう]32号[ごう]（チャンパカ）が七日[なのか]、マリアナ諸島[しょとう]で発生[はっせい]した。', 'According to the Japan Meteorological Agency, Typhoon No. 32 (Champaka) formed in the Mariana Islands on the 7th.', '台風 are numbered in the order they form each year. Names such as Champaka come from a list of names offered by countries across Asia.'],
             ['年間[ねんかん]の台風[たいふう]の発生数[はっせいすう]が32個[こ]に達[たっ]したのは、1994年[ねん]以来[いらい]32年[ねん]ぶりとなる。', 'It is the first time in 32 years, since 1994, that the number of typhoons in a year has reached 32.'],
             ['今年[ことし]は1月[がつ]から11月[がつ]まで、毎月[まいつき]台風[たいふう]が発生[はっせい]している。', 'This year, typhoons have formed every month from January to November.'],
-            ['台風[たいふう]は西北西[せいほくせい]へ進[すす]んだあと、九日[ここのか]ごろから動[うご]きが遅[おそ]くなり、十一日[じゅういちにち]には強[つよ]い勢[いきお]いで東[ひがし]へ向[む]きを変[か]える見込[みこ]みだ。', 'After moving west-northwest, it is expected to slow down from around the 9th and, on the 11th, turn east as a strong typhoon.'],
+            ['台風[たいふう]は西北西[せいほくせい]へ進[すす]んだあと、九日[ここのか]ごろから動[うご]きが遅[おそ]くなり、十一日[じゅういちにち]には強[つよ]い勢力[せいりょく]で東[ひがし]へ向[む]きを変[か]える見込[みこ]みだ。', 'After moving west-northwest, it is expected to slow down from around the 9th and, on the 11th, turn east as a strong typhoon.'],
             ['進路[しんろ]によっては、十日[とおか]から十一日[じゅういちにち]ごろに父島[ちちじま]や母島[ははじま]など小笠原諸島[おがさわらしょとう]に近[ちか]づき、荒[あ]れた天気[てんき]となるおそれがある。', 'Depending on its course, it may come close to the Ogasawara Islands, including Chichijima and Hahajima, around the 10th to the 11th and bring rough weather.'],
             ['五日[いつか]先[さき]までの予報[よほう]では、本州[ほんしゅう]や沖縄[おきなわ]に近[ちか]づくとはされていない。', 'The forecast for the next five days does not say it will approach Honshu or Okinawa.'],
             ['気象庁[きしょうちょう]は、今後[こんご]の台風[たいふう]情報[じょうほう]に注意[ちゅうい]するよう呼[よ]びかけている。', 'The agency is calling on people to watch for further typhoon information.'],
@@ -3594,7 +3594,7 @@
           lines: [
             ['日本銀行[にっぽんぎんこう]の　植田和男[うえだかずお]総裁[そうさい]が、六日[むいか]、話[はなし]を　しました。', 'Kazuo Ueda, the governor of the Bank of Japan, spoke on the 6th.', 'The Bank of Japan (日銀) is Japan\'s central bank. It looks after the value of money.'],
             ['日本[にっぽん]は、物[もの]の　ねだんが　2%ぐらい　上[あ]がる　ことを　目[め]ざして　きました。', 'Japan has aimed for prices to rise by about 2%.'],
-            ['その　目標[もくひょう]に　着[つ]いたのは、大[おお]きな　ことだと　言[い]いました。', 'He said that reaching this goal is a big step.'],
+            ['その　目標[もくひょう]に　届[とど]いたのは、大[おお]きな　ことだと　言[い]いました。', 'He said that reaching this goal is a big step.'],
             ['でも、まだ　むずかしい　ことが　たくさん　あると　言[い]いました。', 'But he said there are still many difficult things.'],
             ['ねだんが　思[おも]ったより　上[あ]がる　かもしれません。', 'Prices may rise more than expected.'],
             ['2%の　ねだんの　上[あ]がりを　みんなが　あたりまえだと　思[おも]う　ところまでは、まだ　行[い]っていません。', 'We have not yet reached the point where everyone thinks a 2% rise in prices is normal.'],
@@ -3712,7 +3712,7 @@
           title: '日本[にっぽん]サッカー協会[きょうかい]の田嶋幸三[たじまこうぞう]名誉会長[めいよかいちょう]、FIFA会長選[かいちょうせん]に立候補[りっこうほ]へ',
           lines: [
             ['日本[にっぽん]サッカー協会[きょうかい]の田嶋幸三[たじまこうぞう]名誉会長[めいよかいちょう]は五日[いつか]、記者会見[きしゃかいけん]を開[ひら]き、来年[らいねん]のFIFA（国際[こくさい]サッカー連盟[れんめい]）の会長選[かいちょうせん]に立候補[りっこうほ]する考[かんが]えを明[あき]らかにしました。', 'On the 5th, Honorary President Kozo Tashima of the Japan Football Association held a press conference and said he intends to run in next year\'s FIFA (international football federation) presidential election.', '立候補 (rikkōho) means to stand as a candidate in an election.'],
-            ['田嶋[たじま]さんは2016年[ねん]から日本[にっぽん]サッカー協会[きょうかい]の会長[かいちょう]を務[つと]め、今[いま]は名誉会長[めいよかいちょう]です。', 'Mr. Tashima has been president of the Japan Football Association since 2016 and is now honorary president.'],
+            ['田嶋[たじま]さんは2016年[ねん]から日本[にっぽん]サッカー協会[きょうかい]の会長[かいちょう]を務[つと]め、今[いま]は名誉会長[めいよかいちょう]です。', 'Mr. Tashima served as president of the Japan Football Association from 2016 and is now honorary president.'],
             ['FIFAでは、今[いま]の会長[かいちょう]のインファンティーノさんが再選[さいせん]を目指[めざ]しています。', 'At FIFA, the current president, Mr. Infantino, is seeking re-election.'],
             ['田嶋[たじま]さんは、選挙[せんきょ]をしないで同[おな]じ人[ひと]がまた会長[かいちょう]になるのはよくないという考[かんが]えを話[はな]しました。', 'Mr. Tashima said he thinks it is not good for the same person to become president again without an election.'],
             ['立候補[りっこうほ]するには、十一月[じゅういちがつ]十八日[じゅうはちにち]までに届[とど]け出[で]て、5つ以上[いじょう]の協会[きょうかい]から推薦[すいせん]の手紙[てがみ]をもらう必要[ひつよう]があります。', 'To run, he has to register by November 18 and get letters of support from five or more associations.'],
@@ -3807,10 +3807,10 @@
           lines: [
             ['日本[にほん]の「書道[しょどう]」が　ユネスコの　無形文化遺産[むけいぶんかいさん]に　なる　かも　しれません。', 'Japanese calligraphy (shodo) may become a UNESCO Intangible Cultural Heritage.', '無形文化遺産 (mukei bunka isan) means Intangible Cultural Heritage: living traditions such as festivals, crafts and skills, not buildings or objects.'],
             ['五日[いつか]、文化庁[ぶんかちょう]が　しらせました。', 'On the 5th, the Agency for Cultural Affairs announced it.'],
-            ['ユネスコの　チームが「入[い]れて　いい」と　言[い]いました。', 'A UNESCO team said, "It can be added."', 'This is a recommendation (勧告) by UNESCO evaluation body, not the final decision.'],
+            ['ユネスコの　チームが「入[い]れて　いい」と　言[い]いました。', 'A UNESCO team said, "It can be added."', 'This is a recommendation (勧告) by UNESCO\'s evaluation body, not the final decision.'],
             ['書道[しょどう]は　筆[ふで]と　墨[すみ]で　字[じ]を　書[か]く　文化[ぶんか]です。', 'Shodo is the culture of writing characters with a brush and ink.'],
             ['はんこを　ほる　「篆刻[てんこく]」も　入[はい]ります。', 'Tenkoku, carving a stamp (hanko), is also included.'],
-            ['正[ただ]しく　決[き]まるのは、11月[がつ]30日[にち]から　12月[がつ]五日[いつか]に　中国[ちゅうごく]で　ある　会議[かいぎ]です。', 'The official decision will be at a meeting in China from November 30 to December 5.'],
+            ['正式[せいしき]に　決[き]まるのは、11月[がつ]30日[にち]から　12月[がつ]五日[いつか]に　中国[ちゅうごく]で　ある　会議[かいぎ]です。', 'The official decision will be at a meeting in China from November 30 to December 5.'],
             ['決[き]まれば、日本[にほん]で　24番目[ばんめ]に　なります。', 'If it is decided, it will be Japan\'s 24th.'],
           ],
         },
@@ -3965,7 +3965,7 @@
           lines: [
             ['台風[たいふう]31号[ごう]が　小笠原[おがさわら]の　ほうへ　来[き]て　います。', 'Typhoon No. 31 is coming toward the Ogasawara Islands.', '小笠原諸島 (Ogasawara Shotō) are islands in the Pacific, about 1,000 km south of Tokyo, and part of Tokyo.'],
             ['五日[いつか]ごろ、小笠原[おがさわら]に　いちばん　近[ちか]く　なります。', 'Around the 5th, it will be closest to Ogasawara.'],
-            ['台風[たいふう]は　本州[ほんしゅう]から　はなれて　すすみます。', 'The typhoon will move away from Honshu.'],
+            ['台風[たいふう]は　本州[ほんしゅう]から　はなれて　すすみます。', 'The typhoon will pass at a distance from Honshu.'],
             ['でも　関東[かんとう]と　伊豆諸島[いずしょとう]では、四日[よっか]の　夜[よる]から　五日[いつか]の　昼[ひる]ごろまで　強[つよ]い　雨[あめ]が　ふる　かも　しれません。', 'But in Kanto and the Izu Islands, strong rain may fall from the night of the 4th until around noon on the 5th.'],
             ['千葉県[ちばけん]などでは、大雨[おおあめ]に　なる　かも　しれません。', 'In places like Chiba, there may be heavy rain.'],
             ['山[やま]の　近[ちか]くや　低[ひく]い　ところに　気[き]を　つけて　ください。', 'Please be careful near mountains and in low places.'],
@@ -3986,7 +3986,7 @@
           title: '台風[たいふう]31号[ごう]、五日[いつか]に小笠原[おがさわら]へ最接近[さいせっきん]　関東[かんとう]は警報級[けいほうきゅう]の大雨[おおあめ]のおそれ',
           lines: [
             ['台風[たいふう]31号[ごう]（国際[こくさい]名[めい]インファ）は再発達[さいはったつ]して強[つよ]い勢力[せいりょく]となり、五日[いつか]にかけて小笠原諸島[おがさわらしょとう]の父島[ちちじま]に接近[せっきん]する見通[みとお]しだ。', 'Typhoon No. 31 (international name Infa) has redeveloped into a strong storm and is expected to approach Chichijima in the Ogasawara Islands through the 5th.', '再発達 (saihattatsu) means a storm that had weakened has grown stronger again.'],
-            ['本州[ほんしゅう]からは離[はな]れて進[すす]み、その後[ご]は進路[しんろ]を北東[ほくとう]に変[か]えて、日本[にほん]の東[ひがし]を進[すす]むとみられる。', 'It is expected to move away from Honshu and then turn northeast and travel east of Japan.'],
+            ['本州[ほんしゅう]からは離[はな]れて進[すす]み、その後[ご]は進路[しんろ]を北東[ほくとう]に変[か]えて、日本[にほん]の東[ひがし]を進[すす]むとみられる。', 'It is expected to pass at a distance from Honshu and then turn northeast and travel east of Japan.'],
             ['一方[いっぽう]、台風[たいふう]の周辺[しゅうへん]から暖[あたた]かく湿[しめ]った空気[くうき]が流[なが]れ込[こ]む影響[えいきょう]で、関東[かんとう]や伊豆諸島[いずしょとう]では四日[よっか]夜遅[よるおそ]くから五日[いつか]昼[ひる]ごろにかけて激[はげ]しい雨[あめ]が降[ふ]り、大雨[おおあめ]となるおそれがある。', 'Meanwhile, as warm, moist air flows in from around the typhoon, intense rain is expected in Kanto and the Izu Islands from late on the night of the 4th to around noon on the 5th, with a risk of heavy rain.'],
             ['気象庁[きしょうちょう]によると、五日[いつか]は千葉県[ちばけん]と神奈川県[かながわけん]東部[とうぶ]で警報級[けいほうきゅう]の大雨[おおあめ]となる可能性[かのうせい]がある。', 'According to the Japan Meteorological Agency, there is a chance of warning-level heavy rain in Chiba and eastern Kanagawa on the 5th.'],
             ['気象庁[きしょうちょう]は、土砂災害[どしゃさいがい]や低[ひく]い土地[とち]の浸水[しんすい]に注意[ちゅうい]するよう呼[よ]びかけている。', 'The agency is urging people to be careful about landslides and flooding of low-lying land.'],
@@ -4117,7 +4117,7 @@
           title: '新[あたら]しい　防災庁[ぼうさいちょう]が　できました',
           lines: [
             ['二日[ふつか]に、日本[にほん]に　新[あたら]しい　防災庁[ぼうさいちょう]が　できました。', 'On the 2nd, a new Disaster Management Agency was created in Japan.', '防災庁 (bōsaichō) is the Disaster Management Agency. 防災 means preparing for disasters.'],
-            ['地震[じしん]や　大[おお]きい　雨[あめ]の　ときに、国[くに]の　中心[ちゅうしん]に　なります。', 'In an earthquake or heavy rain, it will be the center for the country.'],
+            ['地震[じしん]や　大雨[おおあめ]の　ときに、国[くに]の　中心[ちゅうしん]に　なります。', 'In an earthquake or heavy rain, it will be the center for the country.'],
             ['はたらく　人[ひと]は　352人[にん]です。', 'The number of staff is 352.'],
             ['細野[ほその]大臣[だいじん]は、「水[みず]と　食[た]べ物[もの]を　三日分[みっかぶん]は　用意[ようい]してください」と　言[い]いました。', 'Minister Hosono said, "Please prepare water and food for at least three days."'],
             ['できれば　一週間分[いっしゅうかんぶん]　用意[ようい]してください。', 'If you can, please prepare for one week.'],
@@ -4128,7 +4128,7 @@
           title: '防災庁[ぼうさいちょう]が　発足[ほっそく]　国民[こくみん]に　備蓄[びちく]を　お願[ねが]い',
           lines: [
             ['政府[せいふ]は二日[ふつか]、新[あたら]しい防災庁[ぼうさいちょう]を作[つく]りました。', 'The government created the new Disaster Management Agency on the 2nd.'],
-            ['内閣[ないかく]の下[した]にあり、トップは総理大臣[そうりだいじん]です。', 'It is under the Cabinet, and the prime minister is at its head.'],
+            ['内閣[ないかく]の下[もと]にあり、トップは総理大臣[そうりだいじん]です。', 'It is under the Cabinet, and the prime minister is at its head.'],
             ['南海[なんかい]トラフの地震[じしん]や、東京[とうきょう]の真下[ました]で起[お]こる地震[じしん]に備[そな]えます。', 'It will prepare for an earthquake in the Nankai Trough and one directly under Tokyo.', 'The Nankai Trough is a deep sea area off the Pacific coast where a huge earthquake is expected.'],
             ['内閣府[ないかくふ]の防災[ぼうさい]の部署[ぶしょ]は220人[にん]ほどでしたが、防災庁[ぼうさいちょう]は352人[にん]で始[はじ]まりました。', 'The Cabinet Office disaster section had about 220 people, but the agency started with 352.'],
             ['細野[ほその]防災[ぼうさい]大臣[だいじん]は、国民[こくみん]や自治体[じちたい]に「緊急[きんきゅう]要請[ようせい]」を出[だ]しました。', 'Disaster Management Minister Hosono issued an "emergency request" to the public and local governments.'],
@@ -4342,7 +4342,7 @@
           lines: [
             ['匿名[とくめい]・流動型[りゅうどうがた]犯罪[はんざい]グループ（匿流[とくりゅう]）対策[たいさく]として、スマートフォンを遠隔[えんかく]で解析[かいせき]できるようにする警察官職務執行法[けいさつかんしょくむしっこうほう]改正案[かいせいあん]が三十日[さんじゅうにち]、衆院[しゅういん]本会議[ほんかいぎ]で審議入[しんぎい]りした。', 'A bill to amend the Police Duties Execution Act, which would make it possible to analyze smartphones remotely as a measure against anonymous and fluid criminal groups (tokuryū), went into deliberation at the Lower House plenary session on the 30th.', '審議入り means deliberation on a bill has started in the Diet.'],
             ['「シグナル」や「テレグラム」など秘匿性[ひとくせい]の高[たか]い通信[つうしん]アプリでやり取[と]りされる犯行[はんこう]計画[けいかく]を事前[じぜん]に把握[はあく]し、新[あら]たな被害[ひがい]の防止[ぼうし]につなげるのが狙[ねら]いだ。', 'The aim is to learn in advance of crime plans exchanged on highly secret messaging apps such as Signal and Telegram, and to link this to preventing new victims.'],
-            ['葉梨康弘[はなしやすひろ]国家公安委員長[こっかこうあんいいんちょう]は本会議[ほんかいぎ]で、犯人間[はんにんかん]や被害者[ひがいしゃ]との連絡[れんらく]に使[つか]われた端末[たんまつ]に接続[せつぞく]し、被害[ひがい]防止[ぼうし]に必要[ひつよう]な情報[じょうほう]を複写[ふくしゃ]、取得[しゅとく]すると述[の]べた。', 'National Public Safety Commission Chairman Yasuhiro Hanashi told the plenary session that police would connect to devices used to contact the culprits or victims and copy and obtain the information needed to prevent harm.'],
+            ['葉梨康弘[はなしやすひろ]国家公安委員長[こっかこうあんいいんちょう]は本会議[ほんかいぎ]で、犯人間[はんにんかん]や被害者[ひがいしゃ]との連絡[れんらく]に使[つか]われた端末[たんまつ]に接続[せつぞく]し、被害[ひがい]防止[ぼうし]に必要[ひつよう]な情報[じょうほう]を複写[ふくしゃ]、取得[しゅとく]すると述[の]べた。', 'National Public Safety Commission Chairman Yasuhiro Hanashi told the plenary session that police would connect to devices used for contact among the culprits or with victims and copy and obtain the information needed to prevent harm.'],
             ['政府[せいふ]は今月[こんげつ]十六日[じゅうろくにち]に改正案[かいせいあん]を閣議決定[かくぎけってい]しており、憲法[けんぽう]が保障[ほしょう]する通信[つうしん]の秘密[ひみつ]に配慮[はいりょ]し、事前[じぜん]に裁判官[さいばんかん]の許可状[きょかじょう]を得[え]ることなどを要件[ようけん]とした。', 'The government approved the bill in Cabinet on the 16th of this month, and, out of consideration for the secrecy of communications guaranteed by the Constitution, made things such as obtaining a judge\'s permit in advance a requirement.'],
             ['一方[いっぽう]、通信[つうしん]の秘密[ひみつ]やプライバシーを侵害[しんがい]するおそれがあるとの指摘[してき]もあり、運用[うんよう]の厳格[げんかく]さが問[と]われそうだ。', 'On the other hand, some point out that it may infringe on the secrecy of communications and privacy, so how strictly it is run is likely to be questioned.'],
             ['三十日[さんじゅうにち]は趣旨[しゅし]説明[せつめい]のあと、自民党[じみんとう]や国民民主党[こくみんみんしゅとう]などが質疑[しつぎ]を行[おこな]う予定[よてい]だった。', 'On the 30th, after the explanation of the bill\'s purpose, the Liberal Democratic Party, the Democratic Party for the People and others were scheduled to put questions.'],
@@ -4423,7 +4423,7 @@
             ['高市[たかいち]さんは、二十九日[にじゅうくにち]に　話[はなし]をしました。', 'Prime Minister Takaichi gave a talk on the 29th.'],
             ['十二月[じゅうにがつ]から、電気[でんき]とガスの　お金[かね]を　安[やす]くします。', 'From December, the government will make the cost of electricity and gas cheaper.'],
             ['ふつうの家[いえ]は、三[さん]か月[げつ]で　七千円[ななせんえん]ぐらい　安[やす]くなります。', 'A normal home will pay about 7,000 yen less over three months.'],
-            ['ガソリンの　お金[かね]は、いま　一[ひと]リットル　170円[えん]ぐらいです。', 'Gasoline now costs about 170 yen per liter.'],
+            ['ガソリンの　お金[かね]は、いま　一[いち]リットル　170円[えん]ぐらいです。', 'Gasoline now costs about 170 yen per liter.'],
             ['国[くに]は、ガソリンを安[やす]くするために、お金[かね]を出[だ]しています。', 'The government is paying money to keep gasoline cheap.'],
             ['でも、十二月[じゅうにがつ]から、この助[たす]けを　少[すこ]しずつ　小[ちい]さくします。', 'But from December, it will make this help smaller little by little.'],
           ],
@@ -4434,7 +4434,7 @@
             ['高市[たかいち]首相[しゅしょう]は二十九日[にじゅうくにち]、電気[でんき]・ガス代[だい]の支援[しえん]を十二月[じゅうにがつ]に始[はじ]めると話[はな]しました。', 'Prime Minister Takaichi said on the 29th that support for electricity and gas bills would start in December.'],
             ['支援[しえん]は来年[らいねん]の二月[にがつ]までで、ふつうの家[いえ]では、三[さん]か月[げつ]で七千円[ななせんえん]ぐらい安[やす]くなるそうです。', 'The support runs until February next year, and a typical household is said to pay about 7,000 yen less over three months.', 'The plan had first been for January to March; it was moved earlier because the cold begins in December.'],
             ['三月[さんがつ]は、天気[てんき]やエネルギーの値段[ねだん]を見[み]て、あとで決[き]めます。', 'For March, it will be decided later, after looking at the weather and energy prices.'],
-            ['ガソリンは、いま全国[ぜんこく]の平均[へいきん]が一[ひと]リットル170円[えん]ぐらいになるように、国[くに]がお金[かね]を出[だ]しています。', 'For gasoline, the government pays money so that the national average is now about 170 yen per liter.'],
+            ['ガソリンは、いま全国[ぜんこく]の平均[へいきん]が一[いち]リットル170円[えん]ぐらいになるように、国[くに]がお金[かね]を出[だ]しています。', 'For gasoline, the government pays money so that the national average is now about 170 yen per liter.'],
             ['この目標[もくひょう]の値段[ねだん]を、十二月[じゅうにがつ]から毎月[まいつき]五円[ごえん]ずつ上[あ]げる予定[よてい]です。', 'It plans to raise this target price by 5 yen every month from December.'],
             ['首相[しゅしょう]は、今[いま]は一日[いちにち]に百億円[ひゃくおくえん]以上[いじょう]かかっているので、少[すこ]しずつ減[へ]らしたいと話[はな]しました。', 'The prime minister said that it now costs more than 10 billion yen a day, so she wants to reduce it little by little.'],
           ],
@@ -4446,8 +4446,8 @@
             ['当初[とうしょ]は一月[いちがつ]から三月[さんがつ]を想定[そうてい]していたが、寒[さむ]さが本格化[ほんかくか]する十二月[じゅうにがつ]に前倒[まえだお]しする。', 'It had originally been planned for January to March, but it will be moved up to December, when the cold sets in in earnest.'],
             ['来年[らいねん]の二月[にがつ]までの三[さん]か月[げつ]で、標準的[ひょうじゅんてき]な家庭[かてい]の負担[ふたん]は七千円[ななせんえん]程度[ていど]減[へ]るとしている。', 'The government says the burden on a standard household will fall by about 7,000 yen over the three months to February next year.'],
             ['三月[さんがつ]分[ぶん]については、気候[きこう]やエネルギー価格[かかく]の動[うご]きを見極[みきわ]めたうえで対応[たいおう]を検討[けんとう]する。', 'For March, it will consider a response after watching the weather and energy prices.'],
-            ['一方[いっぽう]、政府[せいふ]はレギュラーガソリンの全国[ぜんこく]平均[へいきん]価格[かかく]を一[ひと]リットル170円[えん]程度[ていど]に抑[おさ]えるため補助金[ほじょきん]を出[だ]しているが、この基準[きじゅん]を十二月[じゅうにがつ]以降[いこう]、毎月[まいつき]五円[ごえん]ずつ引[ひ]き上[あ]げる。', 'Meanwhile, the government pays subsidies to hold the national average price of regular gasoline at about 170 yen per liter, but it will raise this benchmark by 5 yen every month from December.'],
-            ['首相[しゅしょう]は、現在[げんざい]は一日[いちにち]に百億円[ひゃくおくえん]超[こ]の税金[ぜいきん]が使[つか]われていると述[の]べ、持続[じぞく]できる制度[せいど]に移[うつ]したい考[かんが]えを示[しめ]した。', 'The prime minister said more than 10 billion yen in tax money is now spent each day, and indicated she wants to move to a sustainable system.'],
+            ['一方[いっぽう]、政府[せいふ]はレギュラーガソリンの全国[ぜんこく]平均[へいきん]価格[かかく]を一[いち]リットル170円[えん]程度[ていど]に抑[おさ]えるため補助金[ほじょきん]を出[だ]しているが、この基準[きじゅん]を十二月[じゅうにがつ]以降[いこう]、毎月[まいつき]五円[ごえん]ずつ引[ひ]き上[あ]げる。', 'Meanwhile, the government pays subsidies to hold the national average price of regular gasoline at about 170 yen per liter, but it will raise this benchmark by 5 yen every month from December.'],
+            ['首相[しゅしょう]は、現在[げんざい]は一日[いちにち]に百億円[ひゃくおくえん]超[ちょう]の税金[ぜいきん]が使[つか]われていると述[の]べ、持続[じぞく]できる制度[せいど]に移[うつ]したい考[かんが]えを示[しめ]した。', 'The prime minister said more than 10 billion yen in tax money is now spent each day, and indicated she wants to move to a sustainable system.'],
           ],
         },
       },
@@ -4482,7 +4482,7 @@
         N4: {
           title: '囲碁[いご]の名人戦[めいじんせん]、芝野虎丸[しばのとらまる]さんが一力遼[いちりきりょう]さんに勝[か]って名人[めいじん]に',
           lines: [
-            ['囲碁[いご]の名人戦[めいじんせん]七番勝負[しちばんしょうぶ]で、芝野虎丸[しばのとらまる]さんが四勝三敗[よんしょうさんぱい]で名人[めいじん]になりました。', 'In the seven-game Meijin match in Go, Toramaru Shibano became Meijin with four wins and three losses.', '七番勝負 (nanaban shōbu) is a match where the first to win four of seven games wins.'],
+            ['囲碁[いご]の名人戦[めいじんせん]七番勝負[しちばんしょうぶ]で、芝野虎丸[しばのとらまる]さんが四勝三敗[よんしょうさんぱい]で名人[めいじん]になりました。', 'In the seven-game Meijin match in Go, Toramaru Shibano became Meijin with four wins and three losses.', '七番勝負 (shichiban shōbu) is a match where the first to win four of seven games wins.'],
             ['相手[あいて]は、前[まえ]の名人[めいじん]の一力遼[いちりきりょう]さんでした。', 'His opponent was Ryo Ichiriki, the previous Meijin.'],
             ['最後[さいご]の第七局[だいななきょく]は、二十八日[にじゅうはちにち]と二十九日[にじゅうくにち]に、静岡県[しずおかけん]の伊豆市[いずし]で行[おこな]われました。', 'The last game, game 7, was held on the 28th and 29th in Izu City, Shizuoka.'],
             ['芝野[しばの]さんは白[しろ]を持[も]ち、二百十二手[にひゃくじゅうにて]で勝[か]ちました。', 'Mr. Shibano played White and won in 212 moves.'],
@@ -4636,7 +4636,7 @@
           title: '九月[くがつ]の物価[ぶっか]、2.1％上昇[じょうしょう]　九[きゅう]か月[げつ]ぶりに2％超[こ]え',
           lines: [
             ['二十三日[にじゅうさんにち]に発表[はっぴょう]された九月[くがつ]の全国[ぜんこく]消費者物価指数[しょうひしゃぶっかしすう]は、生鮮食品[せいせんしょくひん]を除[のぞ]くと、前[まえ]の年[とし]の同[おな]じ月[つき]より2.1％高[たか]くなりました。', 'The nationwide consumer price index for September, released on the 23rd, rose 2.1% from a year earlier excluding fresh food.'],
-            ['八月[はちがつ]は1.7％だったので、上[あ]がる速[はや]さが強[つよ]くなっています。', 'Since it was 1.7% in August, prices are rising faster.'],
+            ['八月[はちがつ]は1.7％だったので、上[あ]がり方[かた]が大[おお]きくなっています。', 'Since it was 1.7% in August, prices are rising faster.'],
             ['2％を超[こ]えたのは、九[きゅう]か月[げつ]ぶりです。', 'It is the first time in nine months that it has topped 2%.', '2% is the Bank of Japan\'s price target.'],
             ['生鮮食品[せいせんしょくひん]を除[のぞ]く食料[しょくりょう]は2.9％上[あ]がり、外食[がいしょく]や輸入[ゆにゅう]の牛肉[ぎゅうにく]の値上[ねあ]がりが目立[めだ]ちました。', 'Food excluding fresh food rose 2.9%, with higher prices for eating out and imported beef standing out.'],
             ['一方[いっぽう]、米[こめ]類[るい]は20.6％下[さ]がり、下[さ]がり方[かた]は過去[かこ]で最[もっと]も大[おお]きくなりました。', 'On the other hand, rice products fell 20.6%, the largest drop on record.'],
@@ -4695,7 +4695,7 @@
           ],
         },
         N3: {
-          title: '日本[にっぽん]シリーズ、ソフトバンクが二夜連続[ふたよるれんぞく]の延長[えんちょう]制[せい]し二連勝[にれんしょう]　第[だい]三戦[さんせん]は福岡[ふくおか]',
+          title: '日本[にっぽん]シリーズ、ソフトバンクが二夜連続[にやれんぞく]の延長[えんちょう]制[せい]し二連勝[にれんしょう]　第[だい]三戦[さんせん]は福岡[ふくおか]',
           lines: [
             ['プロ野球[やきゅう]の日本[にっぽん]シリーズは、セ・リーグ三位[さんい]からクライマックスシリーズを勝[か]ち上[あ]がったDeNAと、パ・リーグを制[せい]したソフトバンクの顔合[かおあ]わせとなっている。', 'The Japan Series pits DeNA, which advanced through the Climax Series from third place in the Central League, against SoftBank, the Pacific League winner.'],
             ['横浜[よこはま]で行[おこな]われた第[だい]一戦[いっせん]、第[だい]二戦[にせん]はいずれも延長[えんちょう]にもつれ込[こ]み、ソフトバンクが連勝[れんしょう]した。', 'Games 1 and 2, held in Yokohama, both went into extra innings, and SoftBank won them in a row.'],
@@ -5427,7 +5427,7 @@
             ['大阪府[おおさかふ]箕面市[みのおし]のアルカディアが提供[ていきょう]するクラウド型[がた]サービスへの不正[ふせい]アクセスで、全国[ぜんこく]20府県警[ふけんけい]の警察官[けいさつかん]・職員[しょくいん]の個人[こじん]情報[じょうほう]計[けい]約[やく]12万[まん]5000人分[にんぶん]が流出[りゅうしゅつ]した可能性[かのうせい]があることが、警察庁[けいさつちょう]への取材[しゅざい]で分[わ]かった。', 'Unauthorized access to a cloud service provided by Arcadia of Minoh, Osaka, may have leaked personal information on about 125,000 police officers and staff in total at 20 prefectural police forces nationwide, it has emerged from inquiries to the National Police Agency.', '取材で分かった "it became clear through (the reporter\'s) inquiries"; a standard newspaper phrase.'],
             ['共同通信[きょうどうつうしん]は対象[たいしょう]を22府県警[ふけんけい]と伝[つた]えており、報道[ほうどう]によって数字[すうじ]に違[ちが]いがある。', 'Kyodo News reports the number of forces as 22, so the figures differ between reports.'],
             ['流出[りゅうしゅつ]したおそれがあるのは、災害時[さいがいじ]の職員[しょくいん]安否[あんぴ]確認[かくにん]システムに登録[とうろく]された氏名[しめい]やメールアドレスなどで、大半[たいはん]は私用[しよう]の携帯電話[けいたいでんわ]のアドレスとみられる。', 'What may have leaked is names, email addresses and other details registered in the staff safety-confirmation system for disasters; most of the addresses are thought to be for private mobile phones.', '安否確認 "checking whether someone is safe".'],
-            ['防犯[ぼうはん]メールに登録[とうろく]した市民[しみん]や企業[きぎょう]のアドレス1万[まん]8000件[けん]超[こ]も、漏[も]えいした可能性[かのうせい]がある。', 'More than 18,000 addresses of citizens and companies registered for crime-prevention mail may also have leaked.', '〜超 "more than …".'],
+            ['防犯[ぼうはん]メールに登録[とうろく]した市民[しみん]や企業[きぎょう]のアドレス1万[まん]8000件[けん]超[ちょう]も、漏[ろう]えいした可能性[かのうせい]がある。', 'More than 18,000 addresses of citizens and companies registered for crime-prevention mail may also have leaked.', '〜超 "more than …".'],
             ['同社[どうしゃ]は、メディアサーバーの脆弱性[ぜいじゃくせい]が悪用[あくよう]され、ログイン用[よう]の情報[じょうほう]が盗[ぬす]まれた可能性[かのうせい]があるとしている。', 'The company says a vulnerability in a media server may have been exploited and login information stolen.', '脆弱性 "vulnerability"; 悪用 "to abuse, exploit".'],
             ['埼玉県警[さいたまけんけい]は十九日[じゅうくにち]、委託先[いたくさき]への不正[ふせい]アクセスにより約[やく]1万[まん]3000人分[にんぶん]が流出[りゅうしゅつ]した可能性[かのうせい]があると公表[こうひょう]している。', 'On the 19th, Saitama Prefectural Police announced that information on about 13,000 people may have leaked through unauthorized access to a contractor.', '委託先 "the party work is outsourced to".'],
             ['警察官[けいさつかん]の氏名[しめい]や所属[しょぞく]が悪用[あくよう]されれば、ニセ警官[けいかん]詐欺[さぎ]の被害[ひがい]が広[ひろ]がったり、捜査員[そうさいん]の身[み]に危険[きけん]が及[およ]んだりするおそれがあると指摘[してき]されている。', 'It has been pointed out that if officers\' names and units are misused, fake-police fraud could spread and investigators could be put in danger.', '身に危険が及ぶ "danger reaches one personally".'],
@@ -5506,7 +5506,7 @@
         N5: {
           title: '火星[かせい]の月[つき]へ行[い]くロケットが、飛[と]びました',
           lines: [
-            ['二十日[はつか]の朝[あさ]4時[じ]41分[ふん]に、ロケットが種子島[たねがしま]から飛[と]びました。', 'At 4:41 in the morning on the 20th, the rocket took off from Tanegashima.'],
+            ['二十日[はつか]の朝[あさ]4時[じ]41分[ぷん]に、ロケットが種子島[たねがしま]から飛[と]びました。', 'At 4:41 in the morning on the 20th, the rocket took off from Tanegashima.'],
             ['ロケットは「H3」です。', 'The rocket is the "H3".'],
             ['「MMX」という探査機[たんさき]を運[はこ]びました。', 'It carried a probe called "MMX".', '探査機 "space probe": a machine sent to explore.'],
             ['1時間[じかん]ぐらいあとで、MMXはロケットからはなれて、火星[かせい]のほうへ向[む]かいました。', 'About an hour later, MMX separated from the rocket and headed toward Mars.'],
@@ -5517,7 +5517,7 @@
         N4: {
           title: 'H3ロケット10号機[ごうき]、打[う]ち上[あ]げ成功[せいこう]　火星[かせい]の月[つき]へ探査機[たんさき]「MMX」',
           lines: [
-            ['JAXAは二十日[はつか]の午前[ごぜん]4時[じ]41分[ふん]、H3ロケット10号機[ごうき]を種子島[たねがしま]宇宙[うちゅう]センターから打[う]ち上[あ]げました。', 'At 4:41 a.m. on the 20th, JAXA launched the 10th H3 rocket from the Tanegashima Space Center.', '号機 counts rockets of one type: 10号機 = the 10th unit.'],
+            ['JAXAは二十日[はつか]の午前[ごぜん]4時[じ]41分[ぷん]、H3ロケット10号機[ごうき]を種子島[たねがしま]宇宙[うちゅう]センターから打[う]ち上[あ]げました。', 'At 4:41 a.m. on the 20th, JAXA launched the 10th H3 rocket from the Tanegashima Space Center.', '号機 counts rockets of one type: 10号機 = the 10th unit.'],
             ['ロケットは、火星[かせい]の月[つき]を調[しら]べる探査機[たんさき]「MMX」を載[の]せていました。', 'The rocket was carrying the "MMX" probe, which will study the moons of Mars.'],
             ['打[う]ち上[あ]げから約[やく]1時間後[じかんご]に、MMXはロケットから分[わ]かれて、予定[よてい]の軌道[きどう]に入[はい]りました。', 'About an hour after launch, MMX separated from the rocket and entered its planned orbit.', '軌道 "orbit".'],
             ['MMXは2027年[ねん]8月[がつ]ごろに火星[かせい]の近[ちか]くに着[つ]く予定[よてい]です。', 'MMX is expected to reach the area around Mars around August 2027.'],
@@ -5529,7 +5529,7 @@
         N3: {
           title: 'H3ロケット10号機[ごうき]の打[う]ち上[あ]げに成功[せいこう]　火星[かせい]衛星[えいせい]探査機[たんさき]「MMX」、約[やく]5年[ねん]の旅[たび]へ',
           lines: [
-            ['宇宙[うちゅう]航空[こうくう]研究[けんきゅう]開発[かいはつ]機構[きこう]（JAXA）は二十日[はつか]午前[ごぜん]4時[じ]41分[ふん]、火星[かせい]衛星[えいせい]探査機[たんさき]「MMX」を載[の]せたH3ロケット10号機[ごうき]を、鹿児島県[かごしまけん]の種子島[たねがしま]宇宙[うちゅう]センターから打[う]ち上[あ]げた。', 'At 4:41 a.m. on the 20th, the Japan Aerospace Exploration Agency (JAXA) launched the 10th H3 rocket, carrying the Martian moons probe "MMX", from the Tanegashima Space Center in Kagoshima Prefecture.'],
+            ['宇宙[うちゅう]航空[こうくう]研究[けんきゅう]開発[かいはつ]機構[きこう]（JAXA）は二十日[はつか]午前[ごぜん]4時[じ]41分[ぷん]、火星[かせい]衛星[えいせい]探査機[たんさき]「MMX」を載[の]せたH3ロケット10号機[ごうき]を、鹿児島県[かごしまけん]の種子島[たねがしま]宇宙[うちゅう]センターから打[う]ち上[あ]げた。', 'At 4:41 a.m. on the 20th, the Japan Aerospace Exploration Agency (JAXA) launched the 10th H3 rocket, carrying the Martian moons probe "MMX", from the Tanegashima Space Center in Kagoshima Prefecture.'],
             ['ロケットは打[う]ち上[あ]げの約[やく]1時間後[じかんご]にMMXを分離[ぶんり]し、計画[けいかく]どおりの軌道[きどう]に投入[とうにゅう]した。', 'About an hour after launch, the rocket separated MMX and put it into the planned orbit.', '軌道に投入する "to put into orbit"; 〜どおり "just as …".'],
             ['MMXは2027年[ねん]8月[がつ]ごろに火星[かせい]圏[けん]に到着[とうちゃく]し、衛星[えいせい]フォボスに着陸[ちゃくりく]して砂[すな]や岩石[がんせき]を採取[さいしゅ]する計画[けいかく]だ。', 'MMX plans to arrive in the Mars region around August 2027, land on the moon Phobos and collect sand and rock.', '火星圏 "the Mars region (near Mars)"; 採取 "collect, take".'],
             ['試料[しりょう]を積[つ]んだ探査機[たんさき]が地球[ちきゅう]に戻[もど]るのは、2031年[ねん]の予定[よてい]で、旅[たび]は約[やく]5年[ねん]に及[およ]ぶ。', 'The probe carrying the samples is due to return to Earth in 2031, so the journey will last about five years.', '〜に及ぶ "to extend to, to last as long as …".'],
@@ -5572,7 +5572,7 @@
             ['横浜市長選[よこはましちょうせん]は十八日[じゅうはちにち]に投票[とうひょう]があり、弁護士[べんごし]の原沢[はらさわ]敦美[あつみ]さん（59歳[さい]）が初[はじ]めて当選[とうせん]しました。', 'The Yokohama mayoral election was held on the 18th, and lawyer Atsumi Harasawa (59) was elected for the first time.', '初当選 "elected for the first time".'],
             ['原沢[はらさわ]さんは無所属[むしょぞく]の新人[しんじん]で、55万[まん]2207票[ひょう]をもらいました。', 'Ms. Harasawa, a newcomer running as an independent, received 552,207 votes.', '無所属 "independent (no party)". She won about 39.5% of the votes.'],
             ['前[まえ]の市長[しちょう]は、職員[しょくいん]へのパワーハラスメントの問題[もんだい]でやめました。', 'The previous mayor resigned over a power harassment problem involving city staff.'],
-            ['その前[まえ]の市長[しちょう]も立候補[りっこうほ]しましたが、3位[い]でした。', 'The former mayor also ran, but came in third.'],
+            ['前[まえ]の市長[しちょう]も立候補[りっこうほ]しましたが、3位[い]でした。', 'The former mayor also ran, but came in third.'],
             ['投票率[とうひょうりつ]は45.56%で、前回[ぜんかい]の41.64%より高[たか]くなりました。', 'Turnout was 45.56%, higher than the 41.64% last time.', '投票率 "voter turnout".'],
             ['横浜市[よこはまし]の女性[じょせい]の市長[しちょう]は、林[はやし]文子[ふみこ]さんに続[つづ]いて、二人目[ふたりめ]です。', 'She is the second woman to be mayor of Yokohama, after Fumiko Hayashi.'],
           ],
@@ -5630,7 +5630,7 @@
           ],
         },
         N3: {
-          title: '医療[いりょう]・福祉[ふくし]施設[しせつ]の給食業[きゅうしょくぎょう]、外国人[がいこくじん]の受[う]け入[い]れ再開[さいかい]へ　特定[とくてい]技能[ぎのう]の分野[ぶんや]を変更[へんこう]案[あん]',
+          title: '医療[いりょう]・福祉[ふくし]施設[しせつ]の給食業[きゅうしょくぎょう]、外国人[がいこくじん]の受[う]け入[い]れ再開[さいかい]へ　特定[とくてい]技能[ぎのう]の分野[ぶんや]変更[へんこう]案[あん]',
           lines: [
             ['政府[せいふ]は十九日[じゅうくにち]、有識者[ゆうしきしゃ]会議[かいぎ]で、在留[ざいりゅう]資格[しかく]「特定[とくてい]技能[ぎのう]」の「外食業[がいしょくぎょう]」分野[ぶんや]のうち、病院[びょういん]や介護[かいご]施設[しせつ]などの給食[きゅうしょく]業務[ぎょうむ]を別[べつ]の分野[ぶんや]で受[う]け入[い]れ直[なお]す案[あん]を示[しめ]した。', 'At a panel of experts on the 19th, the government presented a plan to accept meal-service work at hospitals, care facilities and the like, which falls under the "restaurant industry" field of the "Specified Skilled Worker" residence status, under a different field.', '有識者会議 "a panel of experts"; 受け入れ直す "to accept again (in a new way)".'],
             ['外食業[がいしょくぎょう]分野[ぶんや]では、2029年[ねん]3月[がつ]末[まつ]までの上限[じょうげん]5万人[まんにん]を超[こ]えると見込[みこ]まれるため、今年[ことし]4月[がつ]から新規[しんき]の受[う]け入[い]れが止[と]まっている。', 'In the restaurant industry field, accepting new workers has been stopped since April this year because the cap of 50,000 people through the end of March 2029 is expected to be exceeded.', '見込まれる "is expected / is forecast".'],
@@ -5690,7 +5690,7 @@
             ['全国[ぜんこく]の定点[ていてん]医療[いりょう]機関[きかん]1か所[しょ]あたりの患者[かんじゃ]数[すう]は12.81人[にん]で、前[まえ]の週[しゅう]の11.35人[にん]から増[ふ]えた。', 'The number of patients per designated reporting medical institution nationwide was 12.81, up from 11.35 the previous week.', '定点医療機関 are the clinics that report flu cases every week; the "per clinic" figure is used to compare weeks and regions.'],
             ['前年[ぜんねん]の同[おな]じ時期[じき]の約[やく]5倍[ばい]にあたる。', 'This is about five times the figure for the same period last year.'],
             ['都道府県[とどうふけん]別[べつ]では、沖縄[おきなわ]が31.34人[にん]で最[もっと]も多[おお]く、神奈川[かながわ]の21.60人[にん]、埼玉[さいたま]の20.99人[にん]などが続[つづ]いた。', 'By prefecture, Okinawa was the highest at 31.34, followed by Kanagawa at 21.60, Saitama at 20.99 and others.'],
-            ['注意報[ちゅういほう]の目安[めやす]とされる10人[にん]を超[こ]えたのは、29都道府県[とどふけん]だった。', 'Twenty-nine prefectures exceeded 10, the guideline for an advisory.', '目安 "a guideline, a rough standard".'],
+            ['注意報[ちゅういほう]の目安[めやす]とされる10人[にん]を超[こ]えたのは、29都道府県[とどうふけん]だった。', 'Twenty-nine prefectures exceeded 10, the guideline for an advisory.', '目安 "a guideline, a rough standard".'],
             ['休校[きゅうこう]や学級[がっきゅう]閉鎖[へいさ]などの措置[そち]をとった学校[がっこう]も多[おお]く、今季[こんき]は流行[りゅうこう]入[い]りが例年[れいねん]より早[はや]かったこともあり、専門家[せんもんか]は手洗[てあら]いなどの対策[たいさく]を呼[よ]びかけている。', 'Many schools took measures such as closing classes, and as the season also began earlier than usual, experts are urging precautions such as hand washing.', 'The season began in late August, the second earliest since records began in 1999 (apart from 2023, when the previous season simply continued).'],
           ],
         },
@@ -5830,7 +5830,7 @@
         N4: {
           title: '気象庁[きしょうちょう]、マグニチュード9.9の地震[じしん]の知[し]らせをまちがって出[だ]す',
           lines: [
-            ['十六日[じゅうろくにち]の昼[ひる]の12時[じ]半[はん]すぎ、気象庁[きしょうちょう]は、千島列島[ちしまれっとう]の近[ちか]くでマグニチュード9.9の地震[じしん]が起[お]きるという緊急[きんきゅう]地震[じしん]速報[そくほう]を出[だ]しました。', 'A little after 12:30 p.m. on the 16th, the JMA issued an emergency earthquake alert saying a magnitude 9.9 earthquake had occurred near the Kuril Islands.', '緊急地震速報 is the "Earthquake Early Warning" sent to phones and TVs just before strong shaking.'],
+            ['十六日[じゅうろくにち]の昼[ひる]の12時[じ]半[はん]すぎ、気象庁[きしょうちょう]は、千島列島[ちしまれっとう]の近[ちか]くでマグニチュード9.9の地震[じしん]が起[お]きたという緊急[きんきゅう]地震[じしん]速報[そくほう]を出[だ]しました。', 'A little after 12:30 p.m. on the 16th, the JMA issued an emergency earthquake alert saying a magnitude 9.9 earthquake had occurred near the Kuril Islands.', '緊急地震速報 is the "Earthquake Early Warning" sent to phones and TVs just before strong shaking.'],
             ['たくさんの人[ひと]のスマートフォンで、大[おお]きい警報[けいほう]の音[おと]が鳴[な]りました。', 'On the smartphones of many people, a loud alarm sounded.'],
             ['しかし、実際[じっさい]に起[お]きたのは、カムチャツカ半島[はんとう]の近[ちか]くのマグニチュード6.9の地震[じしん]でした。', 'However, what actually happened was a magnitude 6.9 earthquake near the Kamchatka Peninsula.'],
             ['日本[にっぽん]ではゆれがなく、津波[つなみ]の警報[けいほう]も出[で]ませんでした。', 'There was no shaking in Japan, and no tsunami warning was issued.'],
@@ -6311,7 +6311,7 @@
             ['ヤナ・カズオ農林水産相[のうりんすいさんしょう]は十四日[じゅうよっか]、高市[たかいち]早苗[さなえ]首相[しゅしょう]に辞表[じひょう]を提出[ていしゅつ]し、受理[じゅり]された。', 'Agriculture Minister Kazuo Yana submitted his resignation to Prime Minister Sanae Takaichi on the 14th, and it was accepted.', '農林水産相 is the newspaper short form of 農林水産大臣. 受理 "to accept (a document)".'],
             ['高市[たかいち]首相[しゅしょう]は記者団[きしゃだん]に対[たい]し、任命[にんめい]した責任[せきにん]を重[おも]く受[う]け止[と]めていると述[の]べた。', 'Takaichi told reporters that she takes seriously her responsibility for having appointed him.', '重く受け止める "to take (something) seriously" is a standard expression for officials.'],
             ['ヤナ氏[し]は、自身[じしん]を支持[しじ]しなかった市長[しちょう]の自治体[じちたい]への道路[どうろ]予算[よさん]を減[へ]らしたと受[う]け取[と]れる発言[はつげん]をしたと報[ほう]じられ、十月[じゅうがつ]五日[いつか]に撤回[てっかい]して謝罪[しゃざい]していた。', 'Mr. Yana had been reported to have made remarks that could be taken to mean road budgets were cut for municipalities whose mayors did not support him, and on October 5 he retracted them and apologized.', '氏 is a written-style "Mr." used in newspapers. 撤回 "to withdraw (a statement)".'],
-            ['このほか、選挙[せんきょ]運動[うんどう]で支持者[ししゃ]に無料[むりょう]のバスを提供[ていきょう]した疑[うたが]いも指摘[してき]されていた。', 'In addition, it had been pointed out that he was suspected of providing free buses to supporters during his election campaign.', 'The allegation is that this violated the Public Offices Election Law.'],
+            ['このほか、選挙[せんきょ]運動[うんどう]で支持者[しじしゃ]に無料[むりょう]のバスを提供[ていきょう]した疑[うたが]いも指摘[してき]されていた。', 'In addition, it had been pointed out that he was suspected of providing free buses to supporters during his election campaign.', 'The allegation is that this violated the Public Offices Election Law.'],
             ['野党[やとう]は辞任[じにん]を求[もと]め、参院[さんいん]では問責[もんせき]決議案[けつぎあん]の提出[ていしゅつ]を検討[けんとう]していたほか、食料品[しょくりょうひん]の消費税[しょうひぜい]を下[さ]げる法案[ほうあん]の審議[しんぎ]に応[おう]じない構[かま]えを見[み]せる党[とう]もあった。', 'The opposition demanded his resignation and was considering a censure motion in the upper house, and some parties also signaled they would not take part in deliberations on the bill to cut the consumption tax on food.', '参院 is short for 参議院 (House of Councillors). 構えを見せる "to show a stance of".'],
             ['高市[たかいち]内閣[ないかく]で閣僚[かくりょう]が不祥事[ふしょうじ]で辞任[じにん]するのは初[はじ]めてで、ヤナ氏[し]は九月[くがつ]十七日[じゅうしちにち]の内閣[ないかく]改造[かいぞう]で入閣[にゅうかく]したばかりだった。', 'This is the first time a cabinet minister has resigned over a scandal in the Takaichi cabinet; Mr. Yana had joined the cabinet only in the reshuffle on September 17.', '不祥事 "a scandal, an improper incident". 内閣改造 is a cabinet reshuffle.'],
             ['後任[こうにん]には、元[もと]農林水産[のうりんすいさん]副大臣[ふくだいじん]の武部新[たけべあらた]氏[し]が起用[きよう]される見通[みとお]しだ。', 'Arata Takebe, a former vice minister of agriculture, forestry and fisheries, is expected to be appointed as his successor.', '起用 "to appoint, to give a post to".'],
@@ -6490,7 +6490,7 @@
           title: '日本[にっぽん]のマンガとアニメを、世界[せかい]の国[くに]に広[ひろ]めます',
           lines: [
             ['日本[にっぽん]の外務省[がいむしょう]は、マンガとアニメを外国[がいこく]に広[ひろ]めたいと考[かんが]えています。', 'Japan\'s Foreign Ministry wants to spread manga and anime to foreign countries.', '外務省 is the Ministry of Foreign Affairs.'],
-            ['特[とく]に、南米[なんべい]やアフリカの国[くに]に、日本[にっぽん]のファンをふやしたいです。', 'In particular, it wants to increase Japan\'s fans in countries in South America and Africa.', 'The articles say "Latin America", which is mostly the same area as 南米 plus Central America.'],
+            ['特[とく]に、南米[なんべい]やアフリカの国[くに]に、日本[にっぽん]のファンをふやしたいと考[かんが]えています。', 'In particular, it wants to increase Japan\'s fans in countries in South America and Africa.', 'The articles say "Latin America", which is mostly the same area as 南米 plus Central America.'],
             ['そのために、来年度[らいねんど]のお金[かね]として、18億[おく]3000万[まん]円[えん]を国[くに]に頼[たの]んでいます。', 'For this, it is asking the government for 1.83 billion yen for next fiscal year.', 'This is a request in the budget plan (概算要求). The final amount may change.'],
             ['アニメのコンサートを開[ひら]いたり、日本語[にほんご]を勉強[べんきょう]するアプリを作[つく]ったりします。', 'It will hold anime concerts and make an app for studying Japanese.'],
             ['アプリには、マンガのキャラクターが出[で]てきます。', 'Manga characters will appear in the app.'],
@@ -6542,7 +6542,7 @@
             ['雨[あめ]がたくさん降[ふ]ると、道[みち]が水[みず]でいっぱいになることがあります。', 'When a lot of rain falls, roads can fill up with water.'],
             ['特[とく]に、線路[せんろ]の下[した]を通[とお]る、低[ひく]い道[みち]が危[あぶ]ないです。', 'Low roads that go under railways are especially dangerous.', 'These roads are called アンダーパス (underpasses).'],
             ['共同通信[きょうどうつうしん]が調[しら]べました。', 'Kyodo News did a survey.'],
-            ['県庁[けんちょう]がある市[し]では、この10年[ねん]ぐらいで、80か所[しょ]の道[みち]に車[くるま]が水[みず]に入[はい]りました。', 'In the cities with prefectural governments, cars were caught in the water on 80 roads in about the last ten years.', '県庁がある市 means prefectural capitals.'],
+            ['県庁[けんちょう]がある市[し]では、この10年[ねん]ぐらいで、80か所[しょ]の道[みち]で車[くるま]が水[みず]に入[はい]りました。', 'In the cities with prefectural governments, cars were caught in the water on 80 roads in about the last ten years.', '県庁がある市 means prefectural capitals.'],
             ['全部[ぜんぶ]で134台[だい]の車[くるま]が水[みず]に入[はい]りました。', 'In all, 134 cars were caught in the water.'],
             ['雨[あめ]が強[つよ]いときは、低[ひく]い道[みち]に入[はい]らないでください。', 'When the rain is heavy, please do not enter low roads.'],
           ],
@@ -6765,7 +6765,7 @@
           ],
         },
         N3: {
-          title: '金融庁[きんゆうちょう]、プルデンシャル生命[せいめい]などに3カ月[げつ]超[こ]の一部[いちぶ]業務[ぎょうむ]停止[ていし]命令[めいれい]',
+          title: '金融庁[きんゆうちょう]、プルデンシャル生命[せいめい]などに3カ月[げつ]超[ちょう]の一部[いちぶ]業務[ぎょうむ]停止[ていし]命令[めいれい]',
           lines: [
             ['金融庁[きんゆうちょう]は九日[ここのか]、元[もと]社員[しゃいん]らが顧客[こきゃく]から金銭[きんせん]をだまし取[と]っていた問題[もんだい]で、プルデンシャル生命[せいめい]とジブラルタ生命[せいめい]に対[たい]し、一部[いちぶ]業務[ぎょうむ]停止[ていし]命令[めいれい]を出[だ]した。', 'On the 9th, over the problem of former employees and others swindling customers out of money, the Financial Services Agency issued a partial business suspension order to Prudential Life and Gibraltar Life.', '〜に対し "toward, against" — the formal newspaper form of 〜に対して.'],
             ['停止[ていし]期間[きかん]は十三日[じゅうさんにち]から来年[らいねん]1月[がつ]31日[にち]までで、この間[あいだ]は新規[しんき]の保険[ほけん]契約[けいやく]を結[むす]ぶことができない。', 'The suspension runs from the 13th to January 31 next year, and during that time they cannot sign new insurance contracts.', '新規 "new (customers, contracts)".'],
@@ -6859,7 +6859,7 @@
         N4: {
           title: '公明党[こうめいとう]の新[あたら]しい代表[だいひょう]に岡本[おかもと]三成[みつなり]氏[し]',
           lines: [
-            ['公明党[こうめいとう]は三日[みっか]、東京[とうきょう]で党大会[とうたいかい]を開[ひら]き、岡本[おかもと]三成[みつなり]氏[し]を新[あたら]しい代表[だいひょう]に選[えら]びました。', 'On the 3rd, Komeito held a party convention in Tokyo and chose Mitsunari Okamoto as its new leader.', '氏 is a polite way to refer to a man in news writing, like さん.'],
+            ['公明党[こうめいとう]は三日[みっか]、東京[とうきょう]で党大会[とうたいかい]を開[ひら]き、岡本[おかもと]三成[みつなり]氏[し]を新[あたら]しい代表[だいひょう]に選[えら]びました。', 'On the 3rd, Komeito held a party convention in Tokyo and chose Mitsunari Okamoto as its new leader.', '氏 is a polite way to refer to a person in news writing, like さん.'],
             ['岡本[おかもと]氏[し]は、これまで党[とう]の政策[せいさく]をまとめる政務[せいむ]調査[ちょうさ]会長[かいちょう]でした。', 'Mr Okamoto had been the party\'s policy chief.', '政務調査会長 is often shortened to 政調会長 (policy chief).'],
             ['前[まえ]の代表[だいひょう]の竹谷[たけや]とし子[こ]氏[し]は、任期[にんき]が終[お]わりました。', 'The previous leader, Toshiko Takeya, reached the end of her term.', '任期 "term of office".'],
             ['代表[だいひょう]の任期[にんき]は二年[にねん]です。', 'The leader\'s term is two years.'],

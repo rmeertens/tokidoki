@@ -649,7 +649,7 @@
       why: 'A two-way conversation partner takes と. (友達に話す = tell a friend, one-way.)',
       not: { 'を': '友達を話す would mean “talk a friend”.', 'で': 'で would be the place or means.', 'や': 'や lists nouns (“A and B and so on”); it doesn’t attach to a verb.' } },
     { id: 'chigau1', level: 'N5', particle: 'と', before: '前[まえ]の答[こた]え', after: '違[ちが]う', en: 'to be different from the previous answer', wrong: ['に', 'を', 'で'],
-      why: 'Comparison verbs like 違う and 同じ take と for what is being compared.',
+      why: 'Comparison words like 違う and 同じ take と for what is being compared.',
       not: { 'に': '違う doesn’t take に.', 'を': '違う has no object.', 'で': 'で would be the place or means.' } },
     { id: 'omou1', level: 'N4', particle: 'と', before: 'いい', after: '思[おも]う', en: 'to think it’s good', wrong: ['を', 'に', 'が'],
       why: 'と quotes the content of what you think or say.',

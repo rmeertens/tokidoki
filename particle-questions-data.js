@@ -669,7 +669,7 @@
       Q('この{漢字|かんじ}は{子|こ}ども', '{読|よ}めます。', ['でも', 'しか', 'ほど', 'を'], 'demo', 'Even a child can read this kanji.',
         ['でも: even a child.', 'しか needs a negative: 子どもしか読めません.', 'ほど needs a negative to compare.', 'The child isn’t what is read.']),
       Q('この{問題|もんだい}は{誰|だれ}', 'わかります。', ['でも', 'を', 'に', 'ほど'], 'demo', 'Anyone can understand this problem.',
-        ['Question word + でも: anyone.', 'を: わかる doesn’t take を.', 'に would make 誰 the target.', 'ほど after a question word isn’t used.']),
+        ['Question word + でも: anyone.', 'を: わかる doesn’t take を.', 'に would make 誰 the target.', 'ほど doesn’t follow 誰.']),
       Q('レポートは{金曜日|きんようび}', '{出|だ}してください。', ['までに', 'まで', 'から', 'ほど'], 'madeni', 'Please hand in the report by Friday.',
         ['Handing in happens once — the deadline is までに.', 'まで is for an action that goes on until then: “keep handing it in until Friday”.', 'から would be “from Friday on”.', 'ほど is extent or comparison.']),
       Q('{夏休|なつやす}みは{八月|はちがつ}{三十一日|さんじゅういちにち}', 'です。', ['まで', 'までに', 'より', 'ほど'], 'made', 'Summer holidays go on until August 31.',

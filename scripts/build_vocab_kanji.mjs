@@ -254,6 +254,8 @@ const LISTED = new Map(); // written form → Set of readings
 const listWord = (w, r) => { if (!LISTED.has(w)) LISTED.set(w, new Set()); LISTED.get(w).add(r); };
 for (const w of WORDS) listWord(w[0], w[1]);
 for (const level of Object.values(globalThis.VOCAB_DATA)) for (const e of level) listWord(e.kanji, e.kana);
+// Real readings neither list has: 行く is also ゆく, 何か also なんか.
+for (const [w, r] of [["行く", "ゆく"], ["行き", "ゆき"], ["何か", "なんか"]]) listWord(w, r);
 
 let tokenizer;
 // kuromoji's readings of a whole written word (if it knows it as one word).

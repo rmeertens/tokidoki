@@ -52,7 +52,6 @@
     'ニャー': ['にゃー', 'meow', 'onomatopoeia'],
     'ブタ': ['ぶた', 'pig', 'noun'],
     'ブーブー': ['ぶーぶー', 'oink oink', 'onomatopoeia'],
-    'おそい': ['おそい', 'slow; late (遅い)', 'い-adjective'],
 
     // Short ones, N4
     '内容': ['ないよう', 'content(s)', 'noun'],
@@ -415,10 +414,10 @@
       title: '金曜日[きんようび]と日曜日[にちようび]', titleEn: 'Friday Crawls, Sunday Flies',
       punch: 'Weekend time flies, office time crawls. The Sunday-evening dread is so universal in Japan that it\'s named after a cartoon — find サザエさん症候群 among the N3 short ones.',
       sentences: [
-        { jp: '金曜日[きんようび] の 午後[ごご] は 、 時間[じかん] が とても おそい です 。', en: 'Friday afternoons go so slowly.',
-          grammar: ['i-adj-desu:おそいです', 'wa-ga:午後は、時間がとてもおそい'] },
-        { jp: '日曜日[にちようび] の 夜[よる] は 、 時間[じかん] が とても 早[はや]い です 。', en: 'Sunday evenings go so fast.',
-          grammar: ['i-adj-desu:早いです'] },
+        { jp: '金曜日[きんようび] の 午後[ごご] は 、 とても 長[なが]い です 。', en: 'Friday afternoons feel so long.',
+          grammar: ['i-adj-desu:長いです'] },
+        { jp: '日曜日[にちようび] の 夜[よる] は 、 とても 短[みじか]い です 。', en: 'Sunday evenings feel so short.',
+          grammar: ['i-adj-desu:短いです'] },
         { jp: 'どうして でしょう 。', en: 'I wonder why.',
           grammar: ['deshou:どうしてでしょう'] },
       ],

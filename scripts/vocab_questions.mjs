@@ -116,7 +116,7 @@ export function verbType(word, kana) {
   const end = kana.slice(-1);
   if (!ROWS[end]) return null;
   if (end !== "る") return "godan";
-  if (GODAN_RU.has(word)) return "godan";
+  if ([...GODAN_RU].some((g) => word.endsWith(g))) return "godan";
   return I_E_ROW.includes(kana.slice(-2, -1)) ? "ichidan" : "godan";
 }
 
