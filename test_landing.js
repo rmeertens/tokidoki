@@ -11,7 +11,7 @@ function ok(cond, label) {
   else { failed++; console.log(`  FAIL: ${label}`); }
 }
 
-const PAGES = ['verb-conjugation-chart', 'wa-vs-ga', 'jlpt-listening-practice', 'grammar-cheatsheet'];
+const PAGES = ['verb-conjugation-chart', 'te-form', 'wa-vs-ga', 'jlpt-listening-practice', 'grammar-cheatsheet'];
 const NO_QUIZ = ['verb-conjugation-chart', 'grammar-cheatsheet']; // the chart / list is the page
 const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
 

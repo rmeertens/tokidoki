@@ -81,7 +81,7 @@
 
 ## Generated pages
 
-- The landing pages (verb chart, は vs が, listening sampler and the big
+- The landing pages (verb chart, て-form chart + quiz, は vs が, listening sampler and the big
   grammar cheatsheet, `grammar-cheatsheet.html`) are written by
   `node scripts/render_landing_pages.mjs`. The cheatsheet's points are
   hand-written in `scripts/grammar_cheatsheet_data.mjs` (format at its top:
