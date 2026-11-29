@@ -400,6 +400,7 @@ const SCRIPTS = ['app.js', 'sync-merge.js', 'progress-stats.js', 'sync.js']
 
 // The hand-written blog posts (blog.html lists them, with these guides).
 const BLOG_POSTS = [
+  ['blog-jlpt-n5-study-guide.html', 'JLPT N5 Study Guide', "What's on the test & how to practise · blog post"],
   ['blog-ai-language-partner.html', 'AI as a Conversation Partner', 'One link to paste, starters & role-plays · blog post'],
   ['blog-japanese-for-tourists.html', 'Japanese for Tourists', 'Romaji & audio for every phrase · blog post'],
   ['blog-graded-stories.html', 'Learn Japanese with Graded Stories', 'How to read, and where to find stories · blog post'],

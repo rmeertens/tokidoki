@@ -1086,26 +1086,32 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://tokidoki.meertens.dev/blog-jlpt-n5-study-guide.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://tokidoki.meertens.dev/blog-ai-language-partner.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/blog-japanese-for-tourists.html</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/blog-graded-stories.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/blog-learning-japanese.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
