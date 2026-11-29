@@ -27,6 +27,172 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-11-29-seki-censure-rejected',
+      date: '2026-11-29',
+      emoji: '🏛️',
+      titleEn: 'A censure motion against Education Minister Yoshihiro Seki is voted down by just four votes in the Upper House',
+      sources: [
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUA270RH0X21C26A1000000/' },
+        { name: 'NTV News (NNN)', url: 'https://news.yahoo.co.jp/articles/1f808542f6e7d2eaf4e4042e6f9f726216287b41' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261127de82351' },
+        { name: 'Kumamoto Nichinichi (Kyodo)', url: 'https://kumanichi.com/articles/2058425' },
+      ],
+      quiz: [
+        ['What happened to the motion against Minister Seki?', 'It was voted down', 'It was passed', 'It was withdrawn', 'The vote was put off'],
+        ['How many votes did the motion lose by?', '4', '40', '1', '14'],
+        ['What did Minister Seki say after the vote?', 'He apologized and said he will stay on', 'He said he will resign', 'He refused to comment', 'He called an election'],
+      ],
+      levels: {
+        N5: {
+          title: '関[せき]大臣[だいじん]への　問責[もんせき]決議案[けつぎあん]、4票[ひょう]の　差[さ]で　否決[ひけつ]',
+          lines: [
+            ['関[せき]芳弘[よしひろ]さんは、学校[がっこう]や　科学[かがく]の　仕事[しごと]を　する　大臣[だいじん]です。', 'Yoshihiro Seki is the minister in charge of schools and science.', 'He is the Minister of Education, Culture, Sports, Science and Technology (文部科学大臣).'],
+            ['関[せき]さんは、お金[かね]を　集[あつ]める　パーティーの　ことで、問題[もんだい]に　なって　います。', 'Mr. Seki has come under fire over a fundraising party.', 'He held the party in a Diet members\' office building, which House rules do not allow, and ministry officials spoke to the company people who came.'],
+            ['野党[やとう]は、参議院[さんぎいん]に　「問責[もんせき]決議案[けつぎあん]」を　出[だ]しました。', 'The opposition parties put a "censure motion" to the House of Councillors.', '野党 are the parties outside the government. A 問責決議案 says the house no longer trusts a minister; it does not force him to go.'],
+            ['二十七日[にじゅうしちにち]に　議員[ぎいん]が　投票[とうひょう]を　しました。', 'The members voted on the 27th.'],
+            ['賛成[さんせい]は　120票[ぴょう]、反対[はんたい]は　124票[ひょう]でした。', 'There were 120 votes for and 124 against.'],
+            ['4票[ひょう]の　差[さ]で、決議案[けつぎあん]は　否決[ひけつ]されました。', 'The motion was voted down by four votes.', '否決 means a motion or bill is voted down.'],
+            ['関[せき]さんは　謝[あやま]って、「大臣[だいじん]の　仕事[しごと]を　続[つづ]けます」と　言[い]いました。', 'Mr. Seki apologized and said he will carry on as minister.'],
+          ],
+        },
+        N4: {
+          title: '関[せき]文部[もんぶ]科学[かがく]大臣[だいじん]の問責[もんせき]決議案[けつぎあん]、4票[ひょう]差[さ]で否決[ひけつ]',
+          lines: [
+            ['参議院[さんぎいん]で二十七日[にじゅうしちにち]、関[せき]芳弘[よしひろ]文部[もんぶ]科学[かがく]大臣[だいじん]への問責[もんせき]決議案[けつぎあん]の投票[とうひょう]が行[おこな]われました。', 'On the 27th, the House of Councillors voted on a censure motion against Education Minister Yoshihiro Seki.', 'A 問責決議案 (censure motion) says the house no longer trusts a minister. Unlike a no-confidence vote in the Lower House, it does not force him out.'],
+            ['関[せき]大臣[だいじん]は2024年[ねん]、議員[ぎいん]会館[かいかん]で政治[せいじ]資金[しきん]パーティーを開[ひら]きました。', 'In 2024, Minister Seki held a political fundraising party in a Diet members\' office building.', '議員会館 are the office buildings of the Diet members. The House rules do not allow such parties there.'],
+            ['そこでは、来[き]た会社[かいしゃ]の人[ひと]たちに、厚生[こうせい]労働省[ろうどうしょう]の職員[しょくいん]が説明[せつめい]をしていました。', 'There, officials from the health ministry gave explanations to the company people who came.'],
+            ['野党[やとう]の8つの党[とう]などは、これが問題[もんだい]だとして決議案[けつぎあん]を出[だ]しました。', 'Eight opposition parties and groups said this was wrong and put forward the motion.'],
+            ['投票[とうひょう]の結果[けっか]は賛成[さんせい]120票[ぴょう]、反対[はんたい]124票[ひょう]で、わずか4票[ひょう]の差[さ]で否決[ひけつ]されました。', 'The result was 120 votes for and 124 against, so the motion was voted down by just four votes.', 'わずか means "only, just".'],
+            ['与党[よとう]のほかに、野党[やとう]の日本[にほん]保守党[ほしゅとう]の二人[ふたり]なども反対[はんたい]しました。', 'Besides the ruling parties, two members of the opposition Conservative Party of Japan and others also voted against it.', '与党 are the parties in government.'],
+            ['関[せき]大臣[だいじん]は「ご迷惑[めいわく]、ご心配[しんぱい]をおかけし、深[ふか]くおわびを申[もう]し上[あ]げる」と話[はな]しました。', 'Minister Seki said, "I deeply apologize for the trouble and worry I have caused."', 'おわびを申し上げる is a very polite way to say "I apologize".'],
+          ],
+        },
+        N3: {
+          title: '関[せき]文科相[ぶんかしょう]の問責[もんせき]決議案[けつぎあん]、参院[さんいん]で4票[ひょう]差[さ]の否決[ひけつ]　野党[やとう]は追及[ついきゅう]続[つづ]ける構[かま]え',
+          lines: [
+            ['参院[さんいん]は二十七日[にじゅうしちにち]の本会議[ほんかいぎ]で、野党[やとう]8党派[とうは]が提出[ていしゅつ]した関[せき]芳弘[よしひろ]文部[もんぶ]科学[かがく]相[しょう]への問責[もんせき]決議案[けつぎあん]を、与党[よとう]などの反対[はんたい]多数[たすう]で否決[ひけつ]した。', 'In a plenary session on the 27th, the Upper House voted down, by a majority made up of the ruling parties and others, a censure motion against Education Minister Yoshihiro Seki put forward by eight opposition parties and groups.', '参院 is short for 参議院, 文科相 for 文部科学大臣. 本会議 is a full sitting of the house. 党派 covers parties and smaller groups.'],
+            ['投票[とうひょう]総数[そうすう]は244票[ひょう]で、賛成[さんせい]が120票[ぴょう]、反対[はんたい]が124票[ひょう]と、わずか4票[ひょう]の差[さ]だった。', 'Of the 244 votes cast, 120 were for and 124 against, a margin of only four votes.'],
+            ['関[せき]氏[し]は2024年[ねん]、衆院[しゅういん]の議員[ぎいん]会館[かいかん]で政治[せいじ]資金[しきん]パーティーを開[ひら]き、参加[さんか]した企業[きぎょう]関係者[かんけいしゃ]に厚生[こうせい]労働省[ろうどうしょう]の職員[しょくいん]が制度[せいど]を説明[せつめい]していたことが問題[もんだい]となっている。', 'Mr. Seki is under fire for holding a political fundraising party in a Lower House members\' office building in 2024, where health ministry officials explained a system to the company people who attended.', 'Holding such a party in the 議員会館 breaks the Lower House\'s rules, and the House has formally warned him. The officials explained the clinical trial system.'],
+            ['採決[さいけつ]で、与党[よとう]に加[くわ]えて、野党[やとう]の日本[にほん]保守党[ほしゅとう]の二人[ふたり]と無所属[むしょぞく]の議員[ぎいん]3人[にん]も反対[はんたい]に回[まわ]った。', 'In the vote, two members of the opposition Conservative Party of Japan and three independents joined the ruling parties in voting against.', '反対に回る means to end up on the "against" side. 無所属 means belonging to no party.'],
+            ['関[せき]氏[し]は「ご迷惑[めいわく]、ご心配[しんぱい]をおかけし、深[ふか]くおわびを申[もう]し上[あ]げる」と述[の]べ、職[しょく]にとどまる考[かんが]えを示[しめ]した。', 'Mr. Seki said, "I deeply apologize for the trouble and worry I have caused," and indicated that he intends to stay in his post.', '職にとどまる means to stay in one\'s job.'],
+            ['参院[さんいん]では消費税[しょうひぜい]減税[げんぜい]の関連[かんれん]法案[ほうあん]の審議[しんぎ]が再開[さいかい]される見通[みとお]しだが、野党[やとう]側[がわ]は今後[こんご]も追及[ついきゅう]を続[つづ]ける構[かま]えだ。', 'Debate on the consumption tax cut bills is expected to resume in the Upper House, but the opposition intends to keep pressing the issue.', '追及 is pressing someone with questions about a wrongdoing. 〜構えだ means "is ready to, intends to".'],
+            ['国会[こっかい]の会期[かいき]末[まつ]は十二月[じゅうにがつ]十二日[じゅうににち]で、法案[ほうあん]が成立[せいりつ]するかどうかはまだ見通[みとお]せない。', 'The Diet session ends on December 12, and it is still unclear whether the bills will pass.', '会期末 is the end of a Diet session. 見通せない means it can\'t be foreseen.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-11-29-ips-thymus-t-cells',
+      date: '2026-11-29',
+      emoji: '🧬',
+      titleEn: 'Kyoto University makes the "seeds" of immune T cells from iPS cells, which grow up in the thymus of mice',
+      sources: [
+        { name: 'CiRA, Kyoto University', url: 'https://www.cira.kyoto-u.ac.jp/j/pressrelease/news/261124-100000.html' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUF164P90W6A111C2000000/' },
+        { name: 'Yomiuri Shimbun', url: 'https://news.yahoo.co.jp/articles/f49d32df38b4c9a6b36bcfaf89ea957761922330' },
+        { name: 'Toonippo (Kyodo)', url: 'https://www.toonippo.co.jp/articles/-/2408027' },
+      ],
+      quiz: [
+        ['What did the Kyoto University team make from iPS cells?', 'Cells that grow into T cells', 'New red blood cells', 'A new kind of vaccine', 'Heart muscle cells'],
+        ['Where in the mice did the cells grow up?', 'In the thymus', 'In the brain', 'In the liver', 'In the bones'],
+        ['What kind of illness could this help treat in the future?', 'Illnesses where the immune system is weak', 'Broken bones', 'Bad eyesight', 'Tooth decay'],
+      ],
+      levels: {
+        N5: {
+          title: 'iPS細胞[さいぼう]から　体[からだ]を　守[まも]る　細胞[さいぼう]の　「もと」',
+          lines: [
+            ['京都[きょうと]大学[だいがく]の　グループが、新[あたら]しい　研究[けんきゅう]を　発表[はっぴょう]しました。', 'A group at Kyoto University has announced new research.'],
+            ['iPS細胞[さいぼう]から、T細胞[さいぼう]の　「もと」を　作[つく]りました。', 'They made the "seeds" of T cells from iPS cells.', 'iPS細胞 are stem cells made from ordinary body cells that can turn into many kinds of cells. 細胞 means cell.'],
+            ['T細胞[さいぼう]は、ウイルスなどから　体[からだ]を　守[まも]る　細胞[さいぼう]です。', 'T cells are cells that protect the body from viruses and other things.', 'T cells are part of the immune system (免疫).'],
+            ['この　「もと」を　ネズミの　体[からだ]に　入[い]れました。', 'They put these "seeds" into the bodies of mice.', 'ネズミ means mouse or rat. The mice had a weak immune system.'],
+            ['すると、胸[むね]の　近[ちか]くの　「胸腺[きょうせん]」で、いろいろな　T細胞[さいぼう]に　育[そだ]ちました。', 'Then they grew into many different T cells in the "thymus", near the chest.', 'The thymus (胸腺) is a small organ where T cells grow up.'],
+            ['体[からだ]を　守[まも]る　力[ちから]が　弱[よわ]い　病気[びょうき]の　治療[ちりょう]に　役[やく]に　立[た]つかもしれません。', 'It may help in treating illnesses where the body\'s defences are weak.', '役に立つ means to be useful. 治療 is medical treatment.'],
+            ['でも、まだ　ネズミでの　研究[けんきゅう]です。', 'But the research has only been done in mice so far.'],
+          ],
+        },
+        N4: {
+          title: '京都[きょうと]大学[だいがく]、iPS細胞[さいぼう]から胸腺[きょうせん]で育[そだ]つT細胞[さいぼう]の「もと」を作[つく]る',
+          lines: [
+            ['京都[きょうと]大学[だいがく]の金子[かねこ]新[しん]教授[きょうじゅ]たちのグループが、iPS細胞[さいぼう]を使[つか]った新[あたら]しい研究[けんきゅう]を発表[はっぴょう]しました。', 'A group led by Professor Shin Kaneko of Kyoto University has announced new research using iPS cells.', 'iPS細胞 (induced pluripotent stem cells) can be made from ordinary body cells and turned into many kinds of cells.'],
+            ['T細胞[さいぼう]は、ウイルスや細菌[さいきん]、がんなどと戦[たたか]う免疫[めんえき]の細胞[さいぼう]です。', 'T cells are immune cells that fight viruses, bacteria, cancer and so on.', '免疫 is the immune system. 細菌 are bacteria.'],
+            ['T細胞[さいぼう]は、胸[むね]にある「胸腺[きょうせん]」という所[ところ]で育[そだ]ちます。', 'T cells grow up in a place in the chest called the "thymus".'],
+            ['グループは、iPS細胞[さいぼう]から、胸腺[きょうせん]に入[はい]って育[そだ]つT細胞[さいぼう]の「もと」を作[つく]る方法[ほうほう]を見[み]つけました。', 'The group found a way to make, from iPS cells, the "seeds" of T cells that go into the thymus and grow up there.', 'The scientific name is T precursor cells (T前駆細胞).'],
+            ['免疫[めんえき]が弱[よわ]いネズミに入[い]れると、胸腺[きょうせん]でいろいろな種類[しゅるい]のT細胞[さいぼう]になりました。', 'When they were put into mice with a weak immune system, they became many different kinds of T cells in the thymus.', 'Different kinds of T cells are needed to fight many different germs.'],
+            ['免疫[めんえき]が弱[よわ]くなる病気[びょうき]などの治療[ちりょう]に使[つか]えると期待[きたい]されています。', 'It is hoped this can be used to treat illnesses in which the immune system becomes weak, among others.', '期待されている means "is hoped / expected".'],
+            ['研究[けんきゅう]の結果[けっか]は、アメリカの科学[かがく]雑誌[ざっし]に載[の]りました。', 'The results appeared in an American science journal.', 'The journal is Cell Stem Cell.'],
+          ],
+        },
+        N3: {
+          title: 'iPS細胞[さいぼう]から胸腺[きょうせん]に定着[ていちゃく]するT細胞[さいぼう]の「種[たね]」　京大[きょうだい]、免疫[めんえき]不全[ふぜん]の治療[ちりょう]に道[みち]',
+          lines: [
+            ['京都[きょうと]大学[だいがく]iPS細胞[さいぼう]研究所[けんきゅうじょ]の金子[かねこ]新[しん]教授[きょうじゅ]らのグループは、ヒトのiPS細胞[さいぼう]から、免疫[めんえき]を担[にな]うT細胞[さいぼう]のもとになる細胞[さいぼう]を効率[こうりつ]よく作[つく]る技術[ぎじゅつ]を開発[かいはつ]したと発表[はっぴょう]した。', 'A group led by Professor Shin Kaneko of Kyoto University\'s Center for iPS Cell Research and Application announced that it has developed a technique for efficiently making, from human iPS cells, the cells that T cells, which carry the immune system, grow from.', '担う means to carry or be responsible for. 効率よく means efficiently.'],
+            ['T細胞[さいぼう]は胸腺[きょうせん]で成熟[せいじゅく]し、ウイルスや細菌[さいきん]、がん細胞[さいぼう]などを攻撃[こうげき]する。', 'T cells mature in the thymus and attack viruses, bacteria, cancer cells and the like.', '成熟する means to mature, to fully grow up.'],
+            ['グループは、特定[とくてい]のたんぱく質[しつ]と化合物[かごうぶつ]を組[く]み合[あ]わせて培養[ばいよう]することで、胸腺[きょうせん]に定着[ていちゃく]する「T前駆[ぜんく]細胞[さいぼう]」を作[つく]り出[だ]すことに成功[せいこう]した。', 'By culturing the cells with a combination of a particular protein and chemical compounds, the group succeeded in producing "T precursor cells" that settle in the thymus.', '培養する means to grow cells in a lab. 前駆細胞 is a precursor cell. 定着する means to settle and take hold.'],
+            ['この細胞[さいぼう]を免疫[めんえき]不全[ふぜん]のマウスに移植[いしょく]したところ、胸腺[きょうせん]に定着[ていちゃく]して成熟[せいじゅく]し、さまざまな病原体[びょうげんたい]などに対応[たいおう]できる多様[たよう]なT細胞[さいぼう]ができたという。', 'When the cells were transplanted into mice with immunodeficiency, they settled in the thymus and matured, producing a diverse range of T cells able to deal with many different pathogens, the group says.', '免疫不全 is immunodeficiency. 〜たところ means "when (I) did ..., (this happened)". 病原体 are germs that cause disease.'],
+            ['がんを攻撃[こうげき]する遺伝子[いでんし]を組[く]み込[こ]んだ細胞[さいぼう]では、マウスの白血病[はっけつびょう]の細胞[さいぼう]が増[ふ]えるのを抑[おさ]えられたとしている。', 'The group also says that cells given a cancer-attacking gene held back the growth of leukaemia cells in mice.', 'This is the CAR-T approach: T cells given a gene that makes them target cancer. 〜としている reports what the group says.'],
+            ['新[あら]たなT細胞[さいぼう]を十分[じゅうぶん]に作[つく]れない免疫[めんえき]不全[ふぜん]や、骨髄[こつずい]移植[いしょく]などの後[あと]の治療[ちりょう]への応用[おうよう]が期待[きたい]される。', 'It is hoped this can be applied to treating immunodeficiencies in which the body cannot make enough new T cells, and to care after bone marrow transplants and similar treatments.', '応用 is putting research to practical use.'],
+            ['成果[せいか]はアメリカの科学誌[かがくし]に掲載[けいさい]されたが、まだマウスでの段階[だんかい]で、人[ひと]での治療[ちりょう]につなげるには研究[けんきゅう]が必要[ひつよう]だ。', 'The results were published in an American science journal, but they are still at the mouse stage, and more research is needed before they can lead to treatment in people.', 'The journal is Cell Stem Cell.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-11-29-morishita-softbank',
+      date: '2026-11-29',
+      emoji: '⚾',
+      titleEn: 'Baseball: Carp pitcher Masato Morishita decides to join SoftBank as a free agent, reportedly on a four-year deal worth about ¥2 billion',
+      sources: [
+        { name: 'Sports Hochi', url: 'https://news.yahoo.co.jp/articles/db26cad78b8cb68f24aa0e59971b0389daae347a' },
+        { name: 'Nishi Sports', url: 'https://news.yahoo.co.jp/articles/67b45b242d667aca0037bfa84cba134cc05de174' },
+        { name: 'Nikkan Sports', url: 'https://news.yahoo.co.jp/articles/e8daf45aa855ca379072e63d5802c2a9b87a06ab' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261104de70303' },
+        { name: 'Baseball Channel', url: 'https://www.baseballchannel.jp/npb/301874/2/' },
+      ],
+      quiz: [
+        ['Which team has Morishita decided to join?', 'SoftBank', 'Hiroshima', 'The Giants', 'DeNA'],
+        ['Which prefecture is Morishita from?', 'Oita', 'Hiroshima', 'Tokyo', 'Hokkaido'],
+        ['How many wins has Morishita had as a professional?', '60', '6', '16', '600'],
+      ],
+      levels: {
+        N5: {
+          title: '野球[やきゅう]の　森下[もりした]選手[せんしゅ]、ソフトバンクへ',
+          lines: [
+            ['森下[もりした]暢仁[まさと]選手[せんしゅ]は、広島[ひろしま]の　チームの　ピッチャーです。', 'Masato Morishita is a pitcher for the Hiroshima team.', 'The team is the Hiroshima Toyo Carp.'],
+            ['森下[もりした]選手[せんしゅ]は、ほかの　チームに　行[い]く　ことが　できる　「FA」を　使[つか]いました。', 'Morishita used his "free agency", which lets a player move to another team.', 'FA (free agent) rights come after years of play in Japanese professional baseball.'],
+            ['いくつかの　チームが、森下[もりした]選手[せんしゅ]に　来[き]て　ほしいと　思[おも]って　いました。', 'Several teams wanted Morishita to come to them.', '〜てほしい means "want (someone) to ...".'],
+            ['森下[もりした]選手[せんしゅ]は、ソフトバンクに　行[い]く　ことを　決[き]めました。', 'Morishita has decided to go to SoftBank.', 'The Fukuoka SoftBank Hawks play in Fukuoka, in Kyushu.'],
+            ['森下[もりした]選手[せんしゅ]は　大分県[おおいたけん]で　生[う]まれました。', 'Morishita was born in Oita Prefecture.'],
+            ['ソフトバンクは、同[おな]じ　九州[きゅうしゅう]の　福岡[ふくおか]の　チームです。', 'SoftBank is a team in Fukuoka, also in Kyushu.'],
+            ['プロで　60回[かい]　勝[か]った　ピッチャーです。', 'He is a pitcher who has won 60 games as a professional.'],
+          ],
+        },
+        N4: {
+          title: '広島[ひろしま]の森下[もりした]投手[とうしゅ]、FAでソフトバンクに入[はい]ることを決[き]める',
+          lines: [
+            ['プロ野球[やきゅう]、広島[ひろしま]カープの森下[もりした]暢仁[まさと]投手[とうしゅ]が、ソフトバンクに入[はい]ることを決[き]めたと伝[つた]えられました。', 'It has been reported that Masato Morishita, a pitcher for the Hiroshima Carp, has decided to join SoftBank.', '投手 is the formal word for pitcher. 伝えられる means "is reported".'],
+            ['森下[もりした]投手[とうしゅ]は今年[ことし]、ほかのチームと自由[じゆう]に話[はな]せるFAの権利[けんり]を使[つか]いました。', 'This year Morishita used his free-agent rights, which let him talk freely with other teams.', '権利 means a right.'],
+            ['広島[ひろしま]は残[のこ]ってほしいと言[い]っていましたが、巨人[きょじん]やDeNAなども森下[もりした]投手[とうしゅ]を取[と]ろうとしていました。', 'Hiroshima had asked him to stay, but the Giants, DeNA and others were also trying to sign him.', '巨人 is the Yomiuri Giants. 〜てほしい means "want (someone) to ...".'],
+            ['ソフトバンクとは、4年[ねん]で全部[ぜんぶ]で約[やく]20億円[おくえん]の契約[けいやく]になると報[ほう]じられています。', 'His contract with SoftBank is reported to be worth about 2 billion yen in total over four years.', '億 is a hundred million, so 20億円 is two billion yen. The amount is a press estimate.'],
+            ['森下[もりした]投手[とうしゅ]は大分県[おおいたけん]で生[う]まれ、ソフトバンクは同[おな]じ九州[きゅうしゅう]のチームです。', 'Morishita was born in Oita Prefecture, and SoftBank is a team from the same region, Kyushu.'],
+            ['プロになってから、これまでに60回[かい]勝[か]っています。', 'Since turning professional, he has won 60 games so far.'],
+            ['近[ちか]いうちに、森下[もりした]投手[とうしゅ]が正式[せいしき]に発表[はっぴょう]する予定[よてい]です。', 'Morishita is expected to make it official soon.', '近いうちに means "soon, before long".'],
+          ],
+        },
+        N3: {
+          title: '広島[ひろしま]・森下[もりした]、FAでソフトバンク入[い]りを決断[けつだん]　4年[ねん]総額[そうがく]20億円[おくえん]規模[きぼ]か',
+          lines: [
+            ['国内[こくない]フリーエージェント（FA）の権利[けんり]を行使[こうし]していた広島[ひろしま]の森下[もりした]暢仁[まさと]投手[とうしゅ]が、ソフトバンクへの移籍[いせき]を決断[けつだん]したことがわかった。', 'It has emerged that Hiroshima pitcher Masato Morishita, who had used his domestic free-agent rights, has decided to move to SoftBank.', '行使する means to exercise a right. 〜ことがわかった is a news phrase for "it has come to light that".'],
+            ['複数[ふくすう]のスポーツ紙[し]によると、契約[けいやく]は4年[ねん]総額[そうがく]20億円[おくえん]規模[きぼ]になる見込[みこ]みで、近[ちか]く正式[せいしき]に表明[ひょうめい]するという。', 'According to several sports papers, the deal is expected to be worth about 2 billion yen over four years, and he will announce it formally soon.', '総額 is the total amount. 〜規模 means "on the scale of". The figure is a press estimate.'],
+            ['森下[もりした]投手[とうしゅ]をめぐっては、残留[ざんりゅう]を求[もと]める広島[ひろしま]のほか、巨人[きょじん]やDeNAなども獲得[かくとく]を目指[めざ]し、争奪戦[そうだつせん]となっていた。', 'Besides Hiroshima, which wanted him to stay, the Giants, DeNA and others also tried to sign him, setting off a bidding war.', '〜をめぐって means "concerning, over". 争奪戦 is a fight to win something.'],
+            ['大分県[おおいたけん]出身[しゅっしん]の森下[もりした]投手[とうしゅ]にとって、九州[きゅうしゅう]が新[あら]たな本拠地[ほんきょち]となる。', 'For Morishita, who is from Oita Prefecture, Kyushu will become his new home ground.', '本拠地 is a team\'s home base.'],
+            ['森下[もりした]投手[とうしゅ]は2020年[ねん]に広島[ひろしま]に入団[にゅうだん]し、これまでにプロ通算[つうさん]60勝[しょう]を記録[きろく]している。', 'Morishita joined Hiroshima in 2020 and has recorded 60 career wins as a professional.', '入団する means to join a team. 通算 means in total, over a career.'],
+            ['今[こん]シーズンは7勝[しょう]11敗[はい]と負[ま]け越[こ]したが、先発[せんぱつ]の柱[はしら]として期待[きたい]されている。', 'This season he finished with more losses than wins, at 7–11, but he is expected to be a mainstay of the starting rotation.', '負け越す means to have more losses than wins. 柱 (pillar) here means a key player.'],
+            ['ソフトバンクは今[こん]オフのFAでの補強[ほきょう]を森下[もりした]投手[とうしゅ]に絞[しぼ]ったと報[ほう]じられている。', 'SoftBank is reported to have focused its free-agent strengthening this off-season on Morishita.', '補強 is strengthening a team with new players. オフ is the off-season.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-11-28-third-child-10-million',
       date: '2026-11-28',
       emoji: '👶',

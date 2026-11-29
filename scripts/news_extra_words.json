@@ -16433,5 +16433,425 @@
     "ひとりあたり",
     "per person",
     "expression"
+  ],
+  "4票": [
+    "よんひょう",
+    "four votes",
+    "number + counter"
+  ],
+  "否決": [
+    "ひけつ",
+    "voting down, rejection (of a motion or bill)",
+    "noun"
+  ],
+  "芳弘": [
+    "よしひろ",
+    "Yoshihiro (given name)",
+    "name"
+  ],
+  "関芳弘": [
+    "せきよしひろ",
+    "Yoshihiro Seki (Minister of Education)",
+    "name"
+  ],
+  "120票": [
+    "ひゃくにじゅっぴょう",
+    "120 votes",
+    "number + counter"
+  ],
+  "124票": [
+    "ひゃくにじゅうよんひょう",
+    "124 votes",
+    "number + counter"
+  ],
+  "244票": [
+    "にひゃくよんじゅうよんひょう",
+    "244 votes",
+    "number + counter"
+  ],
+  "4票差": [
+    "よんひょうさ",
+    "a margin of four votes",
+    "number + counter"
+  ],
+  "会館": [
+    "かいかん",
+    "hall, (office) building",
+    "noun"
+  ],
+  "議員会館": [
+    "ぎいんかいかん",
+    "Diet members' office building",
+    "noun"
+  ],
+  "保守党": [
+    "ほしゅとう",
+    "conservative party",
+    "noun"
+  ],
+  "日本保守党": [
+    "にほんほしゅとう",
+    "Conservative Party of Japan",
+    "organization"
+  ],
+  "文科相": [
+    "ぶんかしょう",
+    "Education Minister (short for 文部科学大臣)",
+    "noun"
+  ],
+  "党派": [
+    "とうは",
+    "party, political group",
+    "noun"
+  ],
+  "文部科学相": [
+    "もんぶかがくしょう",
+    "Minister of Education, Culture, Sports, Science and Technology",
+    "noun"
+  ],
+  "文部": [
+    "もんぶ",
+    "education (in ministry names)",
+    "noun"
+  ],
+  "問責決議案": [
+    "もんせきけつぎあん",
+    "censure motion",
+    "noun"
+  ],
+  "決議案": [
+    "けつぎあん",
+    "draft resolution, motion",
+    "noun"
+  ],
+  "iPS細胞": [
+    "アイピーエスさいぼう",
+    "iPS cells (induced pluripotent stem cells)",
+    "noun"
+  ],
+  "iPS": [
+    "アイピーエス",
+    "iPS (induced pluripotent stem cells)",
+    "noun"
+  ],
+  "京都大": [
+    "きょうとだい",
+    "Kyoto University",
+    "organization"
+  ],
+  "京都大学": [
+    "きょうとだいがく",
+    "Kyoto University",
+    "organization"
+  ],
+  "京大": [
+    "きょうだい",
+    "Kyoto University (short)",
+    "organization"
+  ],
+  "iPS細胞研究所": [
+    "アイピーエスさいぼうけんきゅうじょ",
+    "Center for iPS Cell Research and Application (CiRA)",
+    "organization"
+  ],
+  "ネズミ": [
+    "ねずみ",
+    "mouse, rat",
+    "noun"
+  ],
+  "胸腺": [
+    "きょうせん",
+    "thymus",
+    "noun"
+  ],
+  "金子": [
+    "かねこ",
+    "Kaneko (Shin Kaneko, Kyoto University professor)",
+    "name"
+  ],
+  "金子新": [
+    "かねこしん",
+    "Shin Kaneko (Kyoto University professor)",
+    "name"
+  ],
+  "細菌": [
+    "さいきん",
+    "bacteria, germs",
+    "noun"
+  ],
+  "免疫": [
+    "めんえき",
+    "immunity, the immune system",
+    "noun"
+  ],
+  "定着": [
+    "ていちゃく",
+    "settling in, taking hold",
+    "noun"
+  ],
+  "不全": [
+    "ふぜん",
+    "failure, insufficiency (of an organ or function)",
+    "noun"
+  ],
+  "免疫不全": [
+    "めんえきふぜん",
+    "immunodeficiency",
+    "noun"
+  ],
+  "ヒト": [
+    "ひと",
+    "human (as a species, in science)",
+    "noun"
+  ],
+  "効率": [
+    "こうりつ",
+    "efficiency",
+    "noun"
+  ],
+  "成熟": [
+    "せいじゅく",
+    "maturing, ripening",
+    "noun"
+  ],
+  "たんぱく質": [
+    "たんぱくしつ",
+    "protein",
+    "noun"
+  ],
+  "化合物": [
+    "かごうぶつ",
+    "chemical compound",
+    "noun"
+  ],
+  "化合": [
+    "かごう",
+    "chemical combination",
+    "noun"
+  ],
+  "前駆": [
+    "ぜんく",
+    "precursor",
+    "noun"
+  ],
+  "前駆細胞": [
+    "ぜんくさいぼう",
+    "precursor cell",
+    "noun"
+  ],
+  "T前駆細胞": [
+    "ティーぜんくさいぼう",
+    "T precursor cell",
+    "noun"
+  ],
+  "T細胞": [
+    "ティーさいぼう",
+    "T cell",
+    "noun"
+  ],
+  "作り出す": [
+    "つくりだす",
+    "to produce, to create",
+    "verb"
+  ],
+  "マウス": [
+    "まうす",
+    "(lab) mouse",
+    "noun"
+  ],
+  "移植": [
+    "いしょく",
+    "transplant",
+    "noun"
+  ],
+  "多様": [
+    "たよう",
+    "diverse, varied",
+    "na-adjective"
+  ],
+  "白血病": [
+    "はっけつびょう",
+    "leukaemia",
+    "noun"
+  ],
+  "作れる": [
+    "つくれる",
+    "can make",
+    "verb"
+  ],
+  "骨髄": [
+    "こつずい",
+    "bone marrow",
+    "noun"
+  ],
+  "掲載": [
+    "けいさい",
+    "publication (in a journal or paper)",
+    "noun"
+  ],
+  "病原体": [
+    "びょうげんたい",
+    "pathogen, germ",
+    "noun"
+  ],
+  "森下": [
+    "もりした",
+    "Morishita (Masato Morishita, baseball pitcher)",
+    "name"
+  ],
+  "森下暢仁": [
+    "もりしたまさと",
+    "Masato Morishita (baseball pitcher)",
+    "name"
+  ],
+  "暢仁": [
+    "まさと",
+    "Masato (given name)",
+    "name"
+  ],
+  "FA": [
+    "エフエー",
+    "free agent (FA)",
+    "noun"
+  ],
+  "60回": [
+    "ろくじゅっかい",
+    "60 times",
+    "number + counter"
+  ],
+  "カープ": [
+    "かーぷ",
+    "the (Hiroshima) Carp",
+    "organization"
+  ],
+  "広島カープ": [
+    "ひろしまかーぷ",
+    "Hiroshima Toyo Carp (baseball team)",
+    "organization"
+  ],
+  "話せる": [
+    "はなせる",
+    "can talk",
+    "verb"
+  ],
+  "4年": [
+    "よねん",
+    "four years",
+    "number + counter"
+  ],
+  "約20億円": [
+    "やくにじゅうおくえん",
+    "about 2 billion yen",
+    "number + counter"
+  ],
+  "20億円": [
+    "にじゅうおくえん",
+    "2 billion yen",
+    "number + counter"
+  ],
+  "60勝": [
+    "ろくじゅっしょう",
+    "60 wins",
+    "number + counter"
+  ],
+  "11敗": [
+    "じゅういっぱい",
+    "11 losses",
+    "number + counter"
+  ],
+  "決断": [
+    "けつだん",
+    "decision, making up one's mind",
+    "noun"
+  ],
+  "フリーエージェント": [
+    "ふりーえーじぇんと",
+    "free agent",
+    "noun"
+  ],
+  "行使": [
+    "こうし",
+    "exercise (of a right)",
+    "noun"
+  ],
+  "移籍": [
+    "いせき",
+    "transfer (to another team)",
+    "noun"
+  ],
+  "をめぐって": [
+    "をめぐって",
+    "concerning, over",
+    "expression"
+  ],
+  "残留": [
+    "ざんりゅう",
+    "staying on, remaining",
+    "noun"
+  ],
+  "争奪": [
+    "そうだつ",
+    "scramble, contest for",
+    "noun"
+  ],
+  "争奪戦": [
+    "そうだつせん",
+    "bidding war, scramble",
+    "noun"
+  ],
+  "本拠地": [
+    "ほんきょち",
+    "home base, home ground",
+    "noun"
+  ],
+  "入団": [
+    "にゅうだん",
+    "joining a team",
+    "noun"
+  ],
+  "負け越す": [
+    "まけこす",
+    "to have more losses than wins",
+    "verb"
+  ],
+  "オフ": [
+    "おふ",
+    "off-season",
+    "noun"
+  ],
+  "補強": [
+    "ほきょう",
+    "strengthening, reinforcement (of a team)",
+    "noun"
+  ],
+  "大分": [
+    "おおいた",
+    "Oita (prefecture in Kyushu)",
+    "place name"
+  ],
+  "大分県": [
+    "おおいたけん",
+    "Oita Prefecture",
+    "place name"
+  ],
+  "関": [
+    "せき",
+    "Seki (Yoshihiro Seki, Minister of Education)",
+    "name"
+  ],
+  "柱": [
+    "はしら",
+    "pillar; (figuratively) mainstay, key player",
+    "noun"
+  ],
+  "スポーツ紙": [
+    "すぽーつし",
+    "sports newspaper",
+    "noun"
+  ],
+  "科学誌": [
+    "かがくし",
+    "science journal",
+    "noun"
   ]
 }
