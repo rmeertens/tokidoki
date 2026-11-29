@@ -194,7 +194,7 @@ ok(/class="jr-sent" data-sid="3:0"/.test(wh) || !W.lines[R.segKey('{雨|あめ}�
 
 const html = fs.readFileSync('jlpt-reading.html', 'utf8');
 ok(html.includes('data-mode="jlpt-reading"') && html.includes('jlpt-reading.js') && html.includes('jlpt-reading-data.js'), 'page loads its scripts');
-ok(html.includes('<link rel="canonical" href="https://tokidoki.meertens.dev/jlpt-reading.html">') && html.includes('og:url" content="https://tokidoki.meertens.dev/jlpt-reading.html"') && html.includes('G-XXWYNZC7YH') && html.includes('og-image.png') && html.includes('favicon.svg'), 'page head');
+ok(html.includes('<link rel="canonical" href="https://tokidoki.meertens.dev/jlpt-reading.html">') && html.includes('og:url" content="https://tokidoki.meertens.dev/jlpt-reading.html"') && html.includes('G-0TTFWCZ1B1') && html.includes('og-image.png') && html.includes('favicon.svg'), 'page head');
 ok((html.match(/<h1[ >]/g) || []).length === 1 && /<section id="seo-content"[^>]*>\s*<h1>/.test(html), 'one h1, first in #seo-content');
 for (const id of ['jr-panel', 'jr-panel-body', 'jr-panel-close', 'jr-tools', 'jr-view-text', 'jr-view-sentences', 'jr-opt-english', 'jr-english-wrap', 'jr-tools-hint', 'jr-levels', 'jr-list-short', 'jr-list-info', 'jr-level-progress', 'jr-opt-furigana', 'jr-opt-furigana-q', 'screen-jlpt-reading', 'jr-title', 'jr-quit', 'jr-instructions', 'jr-paper', 'jr-questions', 'jr-after', 'jr-score', 'jr-score-msg', 'jr-translation', 'jr-words', 'btn-jr-next', 'btn-jr-retry', 'btn-jr-home', 'btn-jr-reset']) {
   ok(html.includes(`id="${id}"`), `page has #${id}`);

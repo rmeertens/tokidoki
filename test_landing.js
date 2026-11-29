@@ -34,7 +34,7 @@ for (const name of PAGES) {
   ok(html.includes(`<link rel="canonical" href="${url}">`), `${file}: canonical`);
   ok(html.includes(`<meta property="og:url" content="${url}">`), `${file}: og:url`);
   ok(html.includes('og-image.png') && html.includes('summary_large_image'), `${file}: share image`);
-  ok(html.includes('G-XXWYNZC7YH'), `${file}: Google tag`);
+  ok(html.includes('G-0TTFWCZ1B1'), `${file}: Google tag`);
   ok((html.match(/<h1[ >]/g) || []).length === 1, `${file}: exactly one h1`);
   ok(html.includes('landing.js'), `${file}: landing.js`);
   ok(sitemap.includes(`<loc>${url}</loc>`), `${file}: in sitemap.xml`);

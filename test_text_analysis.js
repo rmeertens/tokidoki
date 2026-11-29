@@ -119,7 +119,7 @@ ok(syncJs.includes('window.TokidokiAccount') && syncJs.includes("new Event('toki
 // ─── The page ──────────────────────────────────────────────────────────────
 const html = fs.readFileSync('text-analysis.html', 'utf8');
 ok(html.includes('data-mode="text-analysis"') && html.includes('text-analysis.js') && html.includes('claude-feedback.js'), 'page loads its scripts');
-ok(html.includes('<link rel="canonical" href="https://tokidoki.meertens.dev/text-analysis.html">') && html.includes('G-XXWYNZC7YH'), 'page head');
+ok(html.includes('<link rel="canonical" href="https://tokidoki.meertens.dev/text-analysis.html">') && html.includes('G-0TTFWCZ1B1'), 'page head');
 ok((html.match(/<h1[ >]/g) || []).length === 1, 'one h1');
 ok(fs.readFileSync('sitemap.xml', 'utf8').includes('/text-analysis.html</loc>'), 'in sitemap.xml');
 ok(fs.readFileSync('app.js', 'utf8').includes("mode === 'text-analysis'"), 'app.js leaves the page to text-analysis.js');

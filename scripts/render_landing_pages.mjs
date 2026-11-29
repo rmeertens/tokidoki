@@ -384,12 +384,12 @@ ${STYLE}  <link rel="stylesheet" href="landing.css?v=8">
   <meta name="theme-color" content="#16141b" media="(prefers-color-scheme: dark)">
   <script type="application/ld+json">${json(ld)}</script>
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXWYNZC7YH"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0TTFWCZ1B1"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-XXWYNZC7YH');
+    gtag('config', 'G-0TTFWCZ1B1');
   </script>
 </head>
 <body data-mode="guide">

@@ -8,7 +8,7 @@
 
 ## SEO and analytics
 
-- Every page's `<head>` carries the Google tag (G-XXWYNZC7YH), a unique
+- Every page's `<head>` carries the Google tag (G-0TTFWCZ1B1), a unique
   title and description, canonical + `og:url`, the shared share image
   (`og-image.png`, 1200×630, `summary_large_image`), and the favicon links.
   Copy the head of an existing page when adding one, and add it to
