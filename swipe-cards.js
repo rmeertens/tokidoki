@@ -17,6 +17,10 @@
 //     back.
 //
 // Works with touch, pen and mouse; vertical drags still scroll the page.
+// Selecting text never swipes: a mouse drag that starts on the card's text
+// selects it (a drag from the card's empty space still swipes), and a drag
+// stops as soon as any text on the card is selected (a long-press on a
+// phone, dragging the selection handles).
 //
 // A card marked `data-no-swipe` (Bunkei, Verbs) keeps only tap to show the answer:
 // no dragging, no tap-left / tap-right grading and no swipe hint.
@@ -41,6 +45,27 @@
   }
   const swipable = card => !card.hasAttribute('data-no-swipe');
 
+  // Text on this card is selected (or being selected).
+  function selecting(card) {
+    const sel = global.getSelection && global.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return false;
+    return sel.containsNode(card, true) || card.contains(sel.anchorNode) || card.contains(sel.focusNode);
+  }
+
+  // The point is on a glyph of the target's own text, not the space around it.
+  function overText(target, x, y) {
+    if (!doc.createRange) return false;
+    for (const node of target.childNodes) {
+      if (node.nodeType !== 3 || !node.textContent.trim()) continue;
+      const range = doc.createRange();
+      range.selectNodeContents(node);
+      for (const r of range.getClientRects()) {
+        if (x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return true;
+      }
+    }
+    return false;
+  }
+
   const revealButton = card => [...card.querySelectorAll('.btn-reveal')].find(visible) || null;
   const gradeButton = (card, right) => {
     const btn = card.querySelector(right ? '.grade-buttons .btn-easy' : '.grade-buttons .btn-again');
@@ -60,8 +85,7 @@
     }
     const card = cardOf(e.target);
     if (!card || e.target.closest(IGNORE)) return;
-    const sel = global.getSelection && global.getSelection();
-    if (sel && !sel.isCollapsed && card.contains(sel.anchorNode)) return; // selecting text
+    if (selecting(card)) return; // selecting text
     if (swipable(card) && gradeButton(card, false) && gradeButton(card, true)) {
       const r = card.getBoundingClientRect();
       e.preventDefault();
@@ -105,6 +129,8 @@
     const card = cardOf(e.target);
     if (!card || !swipable(card) || card.classList.contains('swipe-flying')) return;
     if (e.target.closest('input, textarea, select, canvas, .kana-canvas-wrap')) return;
+    if (selecting(card)) return; // adjusting a selection
+    if (e.pointerType === 'mouse' && overText(e.target, e.clientX, e.clientY)) return; // selecting text
     // Gradable now, or once its answer is shown (not while typing an answer).
     if (!(gradeButton(card, false) && gradeButton(card, true)) && !revealButton(card)) return;
     drag = { card, id: e.pointerId, x: e.clientX, y: e.clientY, dx: 0, active: false };
@@ -134,8 +160,23 @@
   doc.addEventListener('touchend', () => { touch = null; }, { passive: true });
   doc.addEventListener('touchcancel', () => { touch = null; }, { passive: true });
 
+  // Drops the drag in progress, springing the card back if it had moved.
+  function cancelDrag() {
+    if (!drag) return;
+    const { card, active } = drag;
+    drag = null;
+    touch = null;
+    if (active) { lockPage(false); clearTilt(card, true); }
+  }
+  // Once text on the card is being selected, it isn't a swipe…
+  const dropForSelection = () => !!drag && selecting(drag.card) && (cancelDrag(), true);
+  doc.addEventListener('selectionchange', dropForSelection);
+  // …nor is a long-press (selecting a word, or the copy menu).
+  doc.addEventListener('contextmenu', cancelDrag);
+
   doc.addEventListener('pointermove', e => {
     if (!drag || e.pointerId !== drag.id) return;
+    if (dropForSelection()) return;
     const dx = e.clientX - drag.x;
     const dy = e.clientY - drag.y;
     if (!drag.active) {
