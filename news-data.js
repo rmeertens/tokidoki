@@ -27,6 +27,170 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-11-30-food-price-hikes',
+      date: '2026-11-30',
+      emoji: '🍅',
+      titleEn: 'Food makers line up price rises for January to March, some over 10%, ahead of the planned tax cut on food',
+      sources: [
+        { name: 'Shikoku Shimbun (Kyodo)', url: 'https://www.shikoku-np.co.jp/national/economy/article.aspx?id=20261128000410' },
+        { name: 'Daily Sports (Kyodo)', url: 'https://www.daily.co.jp/society/economics/2026/11/28/0021083037.shtml' },
+        { name: 'Jiji Press via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/103adc9d0fe2089cf0477c9ce7cc99227411e2fb' },
+      ],
+      quiz: [
+        ['How many products is Kagome raising the price of?', '409', '49', '4,090', '13'],
+        ['What is planned for the consumption tax on food from April?', 'It will go down from 8% to 1%', 'It will go up from 8% to 10%', 'It will be removed completely', 'It will stay at 8%'],
+        ['Why are the food makers raising their prices?', 'Materials and transport cost more', 'The consumption tax is going up', 'Fewer people are buying food', 'The shops asked them to'],
+      ],
+      levels: {
+        N5: {
+          title: '来年[らいねん]の　はじめ、食[た]べ物[もの]が　高[たか]く　なります',
+          lines: [
+            ['来年[らいねん]の　一月[いちがつ]から　三月[さんがつ]に、たくさんの　食[た]べ物[もの]が　高[たか]く　なります。', 'From January to March next year, a lot of food will get more expensive.'],
+            ['食[た]べ物[もの]を　作[つく]る　会社[かいしゃ]が、次々[つぎつぎ]に　値段[ねだん]を　上[あ]げます。', 'One food maker after another is raising its prices.', '次々に means "one after another".'],
+            ['カゴメは、ケチャップや　ソースなど、409の　商品[しょうひん]を　高[たか]く　します。', 'Kagome will raise the price of 409 products, such as ketchup and sauces.', 'Kagome is a big maker of tomato products.'],
+            ['家[いえ]で　使[つか]う　商品[しょうひん]は、いちばん　大[おお]きい　もので　13%　高[たか]く　なります。', 'For products used at home, the biggest rise is about 13%.'],
+            ['材料[ざいりょう]や、物[もの]を　運[はこ]ぶ　お金[かね]が　高[たか]く　なったからです。', 'This is because materials and the cost of transporting goods have gone up.'],
+            ['政府[せいふ]は　四月[しがつ]から、食[た]べ物[もの]の　消費税[しょうひぜい]を　8%から　1%に　下[さ]げる　予定[よてい]です。', 'The government plans to cut the consumption tax on food from 8% to 1% from April.', '消費税 is the tax paid on things you buy.'],
+            ['でも、値段[ねだん]が　10%より　多[おお]く　上[あ]がる　物[もの]も　あって、あまり　安[やす]く　ならない　かもしれません。', 'But some prices are going up by more than 10%, so food may not get much cheaper.'],
+          ],
+        },
+        N4: {
+          title: '食品[しょくひん]の値上[ねあ]げ、来年[らいねん]一月[いちがつ]から三月[さんがつ]に次々[つぎつぎ]と',
+          lines: [
+            ['食品[しょくひん]を作[つく]る会社[かいしゃ]が、来年[らいねん]の一月[いちがつ]から三月[さんがつ]にかけて値上[ねあ]げすることを次々[つぎつぎ]に発表[はっぴょう]しています。', 'Food makers are announcing one after another that they will raise prices from January to March next year.', '値上げ is a price rise; 〜にかけて means "over the period from ... to ...".'],
+            ['カゴメは二十四日[にじゅうよっか]、ケチャップやソースなど409品目[ひんもく]の値段[ねだん]を、二月[にがつ]一日[ついたち]から上[あ]げると発表[はっぴょう]しました。', 'On the 24th, Kagome announced it will raise the prices of 409 items, such as ketchup and sauces, from February 1.', '品目 is a counter for kinds of product. The new prices apply to goods delivered from February 1.'],
+            ['家庭用[かていよう]の商品[しょうひん]は、最大[さいだい]で13.1%高[たか]くなります。', 'Products for the home will go up by as much as 13.1%.'],
+            ['キッコーマンも三月[さんがつ]一日[ついたち]から、ケチャップなど58品目[ひんもく]を値上[ねあ]げします。', 'Kikkoman will also raise the prices of 58 items, including ketchup, from March 1.'],
+            ['材料[ざいりょう]の野菜[やさい]のほか、入[い]れ物[もの]や物[もの]を運[はこ]ぶためのお金[かね]が高[たか]くなっているためです。', 'This is because, besides the vegetables they are made from, containers and transport have become more expensive.'],
+            ['政府[せいふ]は四月[しがつ]から、食[た]べ物[もの]や飲[の]み物[もの]の消費税[しょうひぜい]を8%から1%に下[さ]げる予定[よてい]です。', 'The government plans to cut the consumption tax on food and drinks from 8% to 1% from April.'],
+            ['税金[ぜいきん]が下[さ]がった後[あと]は値上[ねあ]げしにくくなると考[かんが]えて、その前[まえ]に値段[ねだん]を上[あ]げる会社[かいしゃ]もあるようです。', 'Some companies seem to be raising prices before the cut, thinking it will be hard to do so once the tax has gone down.', '〜にくい means "hard to ...".'],
+          ],
+        },
+        N3: {
+          title: '食品[しょくひん]値上[ねあ]げ、来年[らいねん]一月[いちがつ]〜三月[さんがつ]に相次[あいつ]ぐ　消費[しょうひ]減税[げんぜい]の効果[こうか]打[う]ち消[け]す10%超[ちょう]も',
+          lines: [
+            ['食品[しょくひん]や飲料[いんりょう]の値上[ねあ]げが、来年[らいねん]一月[いちがつ]から三月[さんがつ]にかけて相次[あいつ]ぐことが分[わ]かった。', 'It has emerged that price rises for food and drinks will come one after another from January to March next year.', '相次ぐ means "to happen one after another".'],
+            ['カゴメは二十四日[にじゅうよっか]、トマトケチャップやソースなど家庭用[かていよう]と業務用[ぎょうむよう]の計[けい]409品目[ひんもく]を、二月[にがつ]一日[ついたち]納品[のうひん]分[ぶん]から値上[ねあ]げすると発表[はっぴょう]した。', 'On the 24th, Kagome announced it will raise the prices of a total of 409 items for homes and businesses, such as tomato ketchup and sauces, from deliveries on February 1.', '業務用 means "for business use" (restaurants and so on). 〜納品分 means "goods delivered from ...".'],
+            ['家庭用[かていよう]の上[あ]げ幅[はば]は最大[さいだい]13.1%で、原料[げんりょう]の農産物[のうさんぶつ]に加[くわ]え、容器[ようき]や包装[ほうそう]の費用[ひよう]、物流費[ぶつりゅうひ]の高騰[こうとう]が理由[りゆう]だという。', 'The biggest rise for home products is 13.1%, and the company says the reason is the soaring cost of containers, packaging and logistics as well as of the farm produce it uses.', '上げ幅 is the size of a rise. 高騰 is a sharp rise in prices.'],
+            ['キッコーマンもケチャップなど58品目[ひんもく]を、三月[さんがつ]一日[ついたち]納品[のうひん]分[ぶん]から値上[ねあ]げする。', 'Kikkoman will also raise the prices of 58 items, including ketchup, from deliveries on March 1.'],
+            ['中東[ちゅうとう]情勢[じょうせい]の緊張[きんちょう]が長引[ながび]き、原材料[げんざいりょう]や人件費[じんけんひ]の上昇[じょうしょう]が続[つづ]いていることが背景[はいけい]にある。', 'Behind this are the long-running tensions in the Middle East and the continuing rise in the cost of raw materials and labour.', '情勢 is "the situation". 人件費 are labour costs.'],
+            ['政府[せいふ]は四月[しがつ]から飲食料品[いんしょくりょうひん]の消費[しょうひ]税率[ぜいりつ]を8%から1%に引[ひ]き下[さ]げる予定[よてい]だが、10%を超[こ]える値上[ねあ]げは減税[げんぜい]の効果[こうか]を打[う]ち消[け]すことになる。', 'The government plans to lower the consumption tax rate on food and drinks from 8% to 1% from April, but price rises of more than 10% would cancel out the effect of the tax cut.', '打ち消す means "to cancel out".'],
+            ['減税[げんぜい]後[ご]は値上[ねあ]げしにくくなるとみて、その前[まえ]に駆[か]け込[こ]みで価格[かかく]を上[あ]げる動[うご]きもあるとみられる。', 'Some makers appear to be rushing to raise prices before the cut, expecting it to be hard to do so afterwards.', '駆け込みで means doing something in a rush just before a deadline.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-11-30-basketball-world-cup',
+      date: '2026-11-30',
+      emoji: '🏀',
+      titleEn: 'Basketball: Japan come from 17 points down to beat Qatar and qualify for a third World Cup in a row',
+      sources: [
+        { name: 'Kyodo via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/12123e145c3030c019081425ffd0990ff2f0e930' },
+        { name: 'TBS NEWS DIG via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/85acf4d432471470dc4f0be3b4830a306ad27c05' },
+        { name: 'THE DIGEST via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/f3b45a08f35e9a94710a3116a356026c5bb45730' },
+        { name: 'Sports Hochi via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/4ec8ceac554d221f11fe7e6460089a200d39fc61' },
+      ],
+      quiz: [
+        ['Where was the game against Qatar played?', 'In Qatar', 'In Japan', 'In Lebanon', 'In the United States'],
+        ['How far behind was Japan at half-time?', '17 points', '7 points', '13 points', '11 points'],
+        ['What was the final score?', 'Japan 84, Qatar 73', 'Qatar 84, Japan 73', 'Japan 73, Qatar 49', 'Japan 86, Qatar 82'],
+      ],
+      levels: {
+        N5: {
+          title: 'バスケットボール　日本[にほん]、ワールドカップに　出[で]ます',
+          lines: [
+            ['バスケットボールの　日本[にほん]の　男子[だんし]チームが、ワールドカップに　出[で]る　ことが　決[き]まりました。', 'It has been decided that Japan\'s men\'s basketball team will go to the World Cup.'],
+            ['二十九日[にじゅうくにち]に、カタールの　ドーハで　カタールと　試合[しあい]を　しました。', 'On the 29th, they played Qatar in Doha, Qatar.', 'Doha is the capital of Qatar.'],
+            ['前半[ぜんはん]が　終[お]わった　とき、日本[にほん]は　17点[てん]　負[ま]けて　いました。', 'When the first half ended, Japan were 17 points behind.'],
+            ['でも、後半[こうはん]は　日本[にほん]が　とても　強[つよ]かったです。', 'But in the second half, Japan were very strong.'],
+            ['日本[にほん]は　84対[たい]73で　勝[か]ちました。', 'Japan won 84 to 73.'],
+            ['日本[にほん]は　3回[かい]　続[つづ]けて、ワールドカップに　出[で]ます。', 'Japan will play at the World Cup for the third time in a row.'],
+            ['ワールドカップは　来年[らいねん]の　八月[はちがつ]に　カタールで　あります。', 'The World Cup will be held in Qatar in August next year.'],
+          ],
+        },
+        N4: {
+          title: 'バスケ男子[だんし]日本[にほん]、カタールに逆転[ぎゃくてん]してワールドカップへ',
+          lines: [
+            ['バスケットボールのワールドカップのアジア予選[よせん]で、日本[にほん]の男子[だんし]代表[だいひょう]が二十九日[にじゅうくにち]、カタールのドーハでカタールと試合[しあい]をしました。', 'In the Asian qualifiers for the basketball World Cup, Japan\'s men\'s national team played Qatar in Doha, Qatar, on the 29th.', 'バスケ is short for バスケットボール.'],
+            ['日本[にほん]は前半[ぜんはん]を32対[たい]49で終[お]え、17点[てん]も負[ま]けていました。', 'Japan ended the first half 32 to 49, a full 17 points behind.', '17点も: も after a number stresses that it is a lot.'],
+            ['しかし後半[こうはん]は、52対[たい]24と相手[あいて]を大[おお]きく上回[うわまわ]りました。', 'But in the second half they far outscored Qatar, 52 to 24.', '上回る means "to be more than".'],
+            ['日本[にほん]は84対[たい]73で逆転[ぎゃくてん]して勝[か]ち、ワールドカップに出[で]られることが決[き]まりました。', 'Japan turned the game around and won 84 to 73, making sure of a place at the World Cup.'],
+            ['日本[にほん]はこれで勝[か]ちが8回[かい]、負[ま]けが2回[かい]になり、試合[しあい]がまだ二[ふた]つ残[のこ]っていますが、出場[しゅつじょう]が決[き]まりました。', 'Japan now have 8 wins and 2 losses, and their place is sure even with two games still to play.'],
+            ['ワールドカップに出[で]るのは3大会[たいかい]連続[れんぞく]で、前[まえ]の世界[せかい]選手権[せんしゅけん]も入[い]れると7回目[かいめ]です。', 'It will be their third World Cup in a row, and their seventh counting the World Championships that came before it.', 'Before 2010 the tournament was called the World Championship (世界選手権).'],
+            ['大会[たいかい]は来年[らいねん]の八月[はちがつ]から、カタールで行[おこな]われます。', 'The tournament will be held in Qatar from August next year.'],
+          ],
+        },
+        N3: {
+          title: 'バスケ男子[だんし]、最大[さいだい]17点[てん]差[さ]を逆転[ぎゃくてん]しカタール破[やぶ]る　3大会[たいかい]連続[れんぞく]のワールドカップ出場[しゅつじょう]',
+          lines: [
+            ['バスケットボール男子[だんし]のワールドカップ・アジア2次[じ]予選[よせん]で、日本[にほん]代表[だいひょう]は二十九日[にじゅうくにち]、ドーハでカタールと対戦[たいせん]し、84対[たい]73で勝[か]った。', 'In the second round of the Asian qualifiers for the basketball World Cup, Japan\'s men played Qatar in Doha on the 29th and won 84 to 73.', '2次予選 is the second round of qualifying.'],
+            ['世界[せかい]ランキング22位[い]の日本[にほん]は、74位[い]のカタールに前半[ぜんはん]を32対[たい]49でリードされ、苦[くる]しい展開[てんかい]となった。', 'Japan, 22nd in the world rankings, trailed 74th-ranked Qatar 32 to 49 at half-time, a hard start.', '展開 is how a game unfolds.'],
+            ['しかし後半[こうはん]は攻撃[こうげき]がかみ合[あ]い、52対[たい]24で圧倒[あっとう]して最大[さいだい]17点[てん]差[さ]をひっくり返[かえ]した。', 'But in the second half their attack clicked, and they overwhelmed Qatar 52 to 24, overturning a deficit of up to 17 points.', 'かみ合う means things fit together and work. ひっくり返す means "to turn over, overturn".'],
+            ['これで8勝[しょう]2敗[はい]となり、2試合[しあい]を残[のこ]してグループ3位[い]以内[いない]が確定[かくてい]し、3大会[たいかい]連続[れんぞく]のワールドカップ出場[しゅつじょう]を決[き]めた。', 'This took them to 8 wins and 2 losses, guaranteeing a top-three place in the group with two games left and sealing a third World Cup in a row.'],
+            ['前身[ぜんしん]の世界[せかい]選手権[せんしゅけん]を含[ふく]めると、7度目[どめ]の出場[しゅつじょう]となる。', 'Counting the World Championships that came before it, this will be Japan\'s seventh appearance.', '前身 is what something used to be before it took its present form.'],
+            ['本大会[ほんたいかい]は来年[らいねん]八月[はちがつ]下旬[げじゅん]から、カタールで開[ひら]かれる。', 'The tournament itself will be held in Qatar from late August next year.', '本大会 is the main tournament, after the qualifiers. 下旬 is the last third of a month.'],
+            ['本大会[ほんたいかい]でアジアの国[くに]の中[なか]で最上位[さいじょうい]になれば、2028年[ねん]のロサンゼルス五輪[ごりん]の出場権[しゅつじょうけん]も得[え]られる。', 'If Japan finish highest of the Asian teams there, they will also win a place at the 2028 Los Angeles Olympics.', '五輪 is short for オリンピック.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-11-30-murase-big-air',
+      date: '2026-11-30',
+      emoji: '🏂',
+      titleEn: 'Snowboarding: Olympic champion Kokomo Murase wins the first big air World Cup of the season, with Hiroto Ogiwara third',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026112900167&g=spo&m=rss' },
+        { name: 'Daily Sports', url: 'https://www.daily.co.jp/general/2026/11/30/0021087503.shtml' },
+        { name: 'Shikoku Shimbun (Kyodo)', url: 'https://www.shikoku-np.co.jp/sports/general/article.aspx?id=20261129000100' },
+        { name: 'BACKSIDE', url: 'https://backside.jp/news-1864/' },
+      ],
+      quiz: [
+        ['Where was the competition held?', 'Innsbruck, Austria', 'Sapporo, Japan', 'Milan, Italy', 'Doha, Qatar'],
+        ['What place did Hiroto Ogiwara finish in?', '3rd', '1st', '2nd', '5th'],
+        ['What did Murase win at this year\'s Olympics?', 'A gold medal', 'A silver medal', 'A bronze medal', 'No medal'],
+      ],
+      levels: {
+        N5: {
+          title: 'スノーボード　村瀬[むらせ]選手[せんしゅ]が　1位[い]',
+          lines: [
+            ['スノーボードの　ワールドカップが、オーストリアの　インスブルックで　ありました。', 'A snowboarding World Cup was held in Innsbruck, Austria.'],
+            ['二十八日[にじゅうはちにち]の　ビッグエアで、村瀬[むらせ]心椛[ここも]選手[せんしゅ]が　1位[い]に　なりました。', 'In the big air on the 28th, Kokomo Murase came first.', 'In big air, riders go off one big jump and do tricks in the air.'],
+            ['村瀬[むらせ]選手[せんしゅ]は　22歳[さい]です。', 'Murase is 22 years old.'],
+            ['今年[ことし]の　オリンピックで、金[きん]メダルを　取[と]りました。', 'She won a gold medal at this year\'s Olympics.'],
+            ['ジャンプを　2回[かい]　して、点[てん]は　全部[ぜんぶ]で　178点[てん]でした。', 'She jumped twice and scored 178 points in all.'],
+            ['男子[だんし]は　荻原[おぎわら]大翔[ひろと]選手[せんしゅ]が　3位[い]でした。', 'In the men\'s event, Hiroto Ogiwara came third.'],
+            ['村瀬[むらせ]選手[せんしゅ]は　「ちゃんと　自分[じぶん]を　信[しん]じて　やった」と　話[はな]しました。', 'Murase said, "I really believed in myself and went for it."'],
+          ],
+        },
+        N4: {
+          title: 'スノーボード・ワールドカップ、五輪[ごりん]金[きん]の村瀬[むらせ]選手[せんしゅ]が優勝[ゆうしょう]',
+          lines: [
+            ['スノーボードのワールドカップのビッグエアで、今[こん]シーズン最初[さいしょ]の大会[たいかい]が二十八日[にじゅうはちにち]、オーストリアのインスブルックで行[おこな]われました。', 'The first big air snowboarding World Cup of the season was held in Innsbruck, Austria, on the 28th.'],
+            ['女子[じょし]は、ミラノ・コルティナ五輪[ごりん]で金[きん]メダルを取[と]った村瀬[むらせ]心椛[ここも]選手[せんしゅ]が優勝[ゆうしょう]しました。', 'In the women\'s event, Kokomo Murase, who won gold at the Milano Cortina Olympics, took the title.', 'The Milano Cortina Winter Olympics were held in Italy in February 2026.'],
+            ['今[こん]シーズンから決勝[けっしょう]は2回[かい]のジャンプの合計[ごうけい]で決[き]まるようになり、村瀬[むらせ]選手[せんしゅ]は178点[てん]でした。', 'From this season the final is decided by the total of two jumps, and Murase scored 178 points.', '〜ようになる means "it has come to be that ...".'],
+            ['1回目[かいめ]は89.25点[てん]、2回目[かいめ]は88.75点[てん]で、どちらも高[たか]い点[てん]でした。', 'Her first jump scored 89.25 and her second 88.75, both high scores.'],
+            ['2位[い]のベルギーの選手[せんしゅ]とは、8.5点[てん]の差[さ]がありました。', 'She finished 8.5 points ahead of the Belgian rider in second place.'],
+            ['男子[だんし]では、荻原[おぎわら]大翔[ひろと]選手[せんしゅ]が3位[い]に入[はい]りました。', 'In the men\'s event, Hiroto Ogiwara finished third.'],
+            ['村瀬[むらせ]選手[せんしゅ]は「ちゃんと自分[じぶん]を信[しん]じてやった」と話[はな]しました。', 'Murase said, "I really believed in myself and went for it."'],
+          ],
+        },
+        N3: {
+          title: 'スノーボード・ワールドカップ、村瀬[むらせ]心椛[ここも]がビッグエア開幕戦[かいまくせん]で優勝[ゆうしょう]　荻原[おぎわら]大翔[ひろと]3位[い]',
+          lines: [
+            ['スノーボードのワールドカップ・ビッグエアの今季[こんき]開幕戦[かいまくせん]が二十八日[にじゅうはちにち]、オーストリアのインスブルックで行[おこな]われ、女子[じょし]は村瀬[むらせ]心椛[ここも]が優勝[ゆうしょう]した。', 'The season-opening big air snowboarding World Cup was held in Innsbruck, Austria, on the 28th, and Kokomo Murase won the women\'s event.', '今季 means "this season", 開幕戦 the opening event.'],
+            ['村瀬[むらせ]は今年[ことし]二月[にがつ]のミラノ・コルティナ冬季[とうき]五輪[ごりん]の金[きん]メダリストで、今季[こんき]初[はつ]勝利[しょうり]となった。', 'Murase, gold medallist at the Milano Cortina Winter Olympics in February, took her first win of the season.'],
+            ['今季[こんき]から決勝[けっしょう]は2本[ほん]の合計[ごうけい]で競[きそ]う方式[ほうしき]となり、村瀬[むらせ]は89.25点[てん]と88.75点[てん]をそろえ、合計[ごうけい]178点[てん]をマークした。', 'From this season the final is decided on the total of two runs, and Murase put together 89.25 and 88.75 for a total of 178 points.', '本 counts runs here. そろえる means to make both equally good; マークする is to record a score.'],
+            ['2位[い]のベルギーの選手[せんしゅ]には8.5点[てん]の大差[たいさ]をつけ、五輪[ごりん]女王[じょおう]の実力[じつりょく]を見[み]せた。', 'She finished a big 8.5 points clear of the Belgian rider in second place, showing the class of an Olympic champion.', '女王 (queen) is used in sport for a woman champion.'],
+            ['ビッグエアでのワールドカップ優勝[ゆうしょう]は2023年[ねん]十二月[じゅうにがつ]以来[いらい]で、通算[つうさん]4勝目[しょうめ]だという。', 'It is her first big air World Cup win since December 2023, and her fourth in all.', '通算 means "in total, over a whole career".'],
+            ['男子[だんし]では荻原[おぎわら]大翔[ひろと]が合計[ごうけい]172.75点[てん]で3位[い]に入[はい]った。', 'In the men\'s event, Hiroto Ogiwara was third with a total of 172.75 points.'],
+            ['村瀬[むらせ]は「ちゃんと自分[じぶん]を信[しん]じてやった」と大会[たいかい]を振[ふ]り返[かえ]った。', 'Looking back on the event, Murase said, "I really believed in myself and went for it."', '振り返る means "to look back on".'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-11-29-seki-censure-rejected',
       date: '2026-11-29',
       emoji: '🏛️',
