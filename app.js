@@ -2152,27 +2152,35 @@
 
   function autoKanji(typed, pieces) {
     const t = kataToHira(typed);
+    const isWord = ([spelling, r]) => r.length > 1 || /[一-鿿々ァ-ヶ]/.test(spelling);
+    // What has to be typed for a piece to convert: its reading, and for a
+    // kanji read with one kana (行 い, 好 す) the kana after it too (いき),
+    // so the い of だいがく typed in another word order doesn't become 行.
+    const keys = pieces.map(([spelling, r], j) => {
+      const next = pieces[j + 1];
+      return r.length === 1 && /[一-鿿々]/.test(spelling) && next && /^[ぁ-ゖ]$/.test(next[0]) ? r + next[1] : r;
+    });
     let out = '', i = 0, k = 0;
     while (i < typed.length) {
+      // Still typing a word (the next one, or one from elsewhere in the
+      // sentence in another word order): leave it be.
+      const rest = t.slice(i);
+      if (pieces.some((p, j) => (j === k || isWord(p)) && rest.length < keys[j].length && keys[j].startsWith(rest))) { out += typed.slice(i); break; }
       // The next piece (or one of the few after it, after a slip) whose
       // whole reading is typed here (or that's already converted).
-      // Still typing the next word: leave it be.
-      const rest = t.slice(i);
-      if (pieces[k] && rest.length < pieces[k][1].length && pieces[k][1].startsWith(rest)) { out += typed.slice(i); break; }
       let hit = -1, len = 0;
       for (let j = k; j < Math.min(pieces.length, k + 4); j++) {
         const [spelling, r] = pieces[j];
-        const word = r.length > 1 || /[一-鿿々ァ-ヶ]/.test(spelling);
-        if (j > k && !word) continue;
+        if (j > k && !isWord(pieces[j])) continue;
         if (typed.startsWith(spelling, i)) { hit = j; len = spelling.length; break; }
-        if (r && t.startsWith(r, i)) { hit = j; len = r.length; break; }
+        if (r && t.startsWith(keys[j], i)) { hit = j; len = r.length; break; }
       }
       // A word typed somewhere else in the sentence (another word order):
-      // anywhere, as long as its reading is more than one kana.
+      // anywhere, as long as more than one kana says it's that word.
       if (hit === -1) {
         for (let j = 0; j < pieces.length; j++) {
           const [spelling, r] = pieces[j];
-          if (r.length > 1 && /[一-鿿々ァ-ヶ]/.test(spelling) && t.startsWith(r, i)) { hit = j; len = r.length; break; }
+          if (keys[j].length > 1 && /[一-鿿々ァ-ヶ]/.test(spelling) && t.startsWith(keys[j], i)) { hit = j; len = r.length; break; }
         }
       }
       if (hit === -1) { out += typed[i]; i++; continue; }
