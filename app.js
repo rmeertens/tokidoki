@@ -1962,7 +1962,11 @@
     const kanjiEl = $('#card-kanji');
     if (isEnToJa) {
       // Hover (or tap) an English word to see the Japanese word for it.
-      if (window.EnHover) EnHover.render(kanjiEl, sourceText, { ja: sentence.ja, kana: EnHover.kanaOfRuby(sentence.jaHtml || sentence.ja) });
+      // On the Sentences page the answer's own words (sentences-words.js)
+      // say exactly which Japanese word each English one is: "park" a car
+      // is 止める there, not 公園.
+      const vocab = window.EnHover && translateSource === 'sentences' ? EnHover.sentenceVocab(window.SENTENCE_WORDS, translateLineId(card)) : null;
+      if (window.EnHover) EnHover.render(kanjiEl, sourceText, { ja: sentence.ja, kana: EnHover.kanaOfRuby(sentence.jaHtml || sentence.ja), vocab });
       else kanjiEl.textContent = sourceText;
     } else {
       kanjiEl.innerHTML = settings.showFurigana ? (sentence.jaHtml || sentence.ja) : sentence.ja;

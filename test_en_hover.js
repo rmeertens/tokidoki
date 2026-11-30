@@ -73,5 +73,63 @@ Object.values(global.TRANSLATE_SENTENCES).flat().forEach(s => {
 });
 ok(hinted / words > 0.3, `Sentences page: ${hinted} of ${words} words get a hint from the sentence`);
 
+// Hints in the sense the sentence uses the word. On the Sentences page the
+// answer's own words (sentences-words.js) say which Japanese word it is.
+require('./sentences-words.js');
+const sentence = ja => {
+  for (const [ch, list] of Object.entries(global.TRANSLATE_SENTENCES)) {
+    const i = list.findIndex(s => s.ja === ja);
+    if (i >= 0) return { en: list[i].en, ja, kana: H.kanaOfRuby(list[i].jaHtml), vocab: H.sentenceVocab(global.SENTENCE_WORDS, `${ch}:${i}`) };
+  }
+  throw new Error(`no sentence ${ja}`);
+};
+const hintOf = (ja, word) => {
+  const s = sentence(ja);
+  const h = H.hints(s.en, s).find(x => x.text.toLowerCase() === word);
+  return h ? h.res : null;
+};
+const foundAs = (ja, word, want) => {
+  const r = hintOf(ja, word);
+  ok(!!(r && r.found && r.found[0].ja === want), `${ja}: “${word}” → ${want}, got ${JSON.stringify(r && (r.found || r.suggested).map(e => e.ja))}${r && !r.found ? ' (dictionary)' : ''}`);
+};
+foundAs('ここに車を止めないでください。', 'park', '止める');
+foundAs('公園で散歩しました。', 'park', '公園');
+foundAs('私はメガネをかけています。', 'wear', 'かける');
+foundAs('彼はジーンズをはいています。', 'wearing', 'はく');
+foundAs('私は映画を見ません。', 'watch', '見る');
+foundAs('母は晩ご飯を作ります。', 'dinner', '晩御飯');
+foundAs('レストランを予約しました。', 'reserved', '予約');
+foundAs('駅の近くのホテルを予約しておきました。', 'booked', '予約');
+foundAs('この店でカードが使えます。', 'card', 'カード');
+foundAs('来てくれてありがとうございました。', 'coming', '来る');
+ok((hintOf('冬休みに北海道へ行くつもりです。', 'break').found || []).some(e => e.ja === '休み'), '“winter break” → 休み');
+foundAs('今、一時です。', "o'clock", '～時');
+foundAs('毎日練習したのに、試合に負けました。', 'even though', 'のに');
+foundAs('電車の中で寝てしまいました。', 'fell asleep', '寝る');
+foundAs('テレビをつけてください。', 'turn on', 'つける');
+ok(!(hintOf('来てくれてありがとうございました。', 'coming').found.some(e => e.ja === '暮れる')), 'くれる (give) is not 暮れる');
+ok(!(hintOf('試合に負けても、がっかりしないでください。', 'lose').found.some(e => e.ja === 'がっかり')), '“lose” is not がっかり (“lose heart”)');
+ok(hintOf('富士山に登ったことがありますか。', 'ever') === null, 'no hint for “ever” (〜たことがある)');
+ok(hintOf('「行きたくない」と言いました。', 'want') === null, 'no hint for “want to” (〜たい)');
+ok(hintOf('冬と夏とどちらが好きですか。', 'better') === null, 'no hint for “like better”');
+// Without the sentence's words, a dictionary guess must still fit: a verb
+// for "don't park", "I watch"; no 育てる ("bring up") for "bring".
+const rain = { ja: '雨が降っています。' };
+ok(H.lookup('park', rain, 'a', "don't") === null, 'no 公園 for “don\'t park”');
+ok(first(H.lookup('watch', rain, 'TV', 'I')) === '見る', '“I watch” → 見る, not 時計');
+ok(first(H.lookup('watch', rain, '', 'this')) === '時計', '“this watch” → 時計');
+ok(!(H.lookup('bring', rain) || { suggested: [] }).suggested.some(e => e.ja === '育てる'), 'no 育てる for “bring”');
+
+// Across the Sentences page, few words are left to a dictionary guess.
+let guessed = 0, hintedAll = 0;
+Object.entries(global.TRANSLATE_SENTENCES).forEach(([ch, list]) => list.forEach((s, i) => {
+  H.hints(s.en, { ja: s.ja, kana: H.kanaOfRuby(s.jaHtml), vocab: H.sentenceVocab(global.SENTENCE_WORDS, `${ch}:${i}`) }).forEach(({ res }) => {
+    if (!res) return;
+    hintedAll++;
+    if (!res.found) guessed++;
+  });
+}));
+ok(guessed / hintedAll < 0.03, `Sentences page: ${guessed} of ${hintedAll} hints are dictionary guesses`);
+
 console.log(`\n${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

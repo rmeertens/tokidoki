@@ -19,7 +19,7 @@ import { GRAMMAR_EXTRA, detectGrammar } from './jp_grammar.mjs';
 const { TRANSLATE_SENTENCES, STORY_GRAMMAR } = loadSiteData(['sentences-data.js', 'stories-data.js', 'mystery-words.js', 'memes-data.js', 'memes-data-2.js']);
 
 const readJson = f => JSON.parse(readFileSync(path.join(ROOT, 'scripts', f), 'utf8'));
-const { segment } = await createWordFinder({
+const { segment, lookup } = await createWordFinder({
   extra: { ...readJson('phrase_extra_words.json'), ...readJson('sentence_extra_words.json') },
   // Words kuromoji misreads in these sentences (いい after と as 言う,
   // かどうか as 銅貨), kept whole.
@@ -166,6 +166,16 @@ export const rubyToMarkup = html => html
   .replace(/<ruby>(.*?)<rp>\(<\/rp><rt>(.*?)<\/rt><rp>\)<\/rp><\/ruby>/g, '$1[$2]')
   .replace(/<ruby>(.*?)<rt>(.*?)<\/rt><\/ruby>/g, '$1[$2]');
 
+// Words kuromoji links to the wrong entry, told apart by the word as written
+// (with its furigana): [entry, pattern] → the right entry. 降[ふ]りそう is
+// 降る (rain), not 降りる (get off); 下さいました is 下さる (gave), not 下さい.
+const FIXES = [
+  ['降りる', /^降\[ふ\]/, lookup('降る', 'ふる')],
+  ['十分', /^十分\[じ[ゅ]?っぷん\]/, ['十分(じゅっぷん)', ['じゅっぷん', 'ten minutes', 'number + counter']]],
+  ['下さい', /^下\[くだ\]さいま/, ['下さる', ['くださる', 'to give (me) (honorific くれる)', 'う-verb (irregular)']]],
+];
+const fixed = (key, src) => (FIXES.find(([k, rx]) => k === key[0] && rx.test(src)) || [, , key])[2];
+
 const gloss = {};
 const grammarUsed = new Set();
 const lines = {};
@@ -179,8 +189,9 @@ function analyse(chapter, id, markup) {
       if (key.miss.length > 1) misses.set(key.miss, (misses.get(key.miss) || []).concat(id));
       words.push(src);
     } else if (key) {
-      gloss[key[0]] = key[1];
-      words.push([src, key[0]]);
+      const k = fixed(key, src);
+      gloss[k[0]] = k[1];
+      words.push([src, k[0]]);
     } else words.push(src);
   });
   const w = words.reduce((acc, t) => {

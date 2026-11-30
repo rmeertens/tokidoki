@@ -55,6 +55,31 @@ Object.entries(TRANSLATE_SENTENCES).forEach(([ch, list]) => {
     });
   });
 });
+// Words in the sense the sentence uses them: kuromoji's wrong links put
+// right in tokenize_sentences.mjs (FIXES), meanings in
+// sentence_extra_words.json.
+const lineOf = ja => Object.entries(TRANSLATE_SENTENCES).flatMap(([ch, list]) => list.map((s, i) => [s, `${ch}:${i}`])).find(([s]) => s.ja === ja);
+[
+  ['ここに車を止めないでください。', '止める', /park/],
+  ['明日は雨が降りそうです。', '降る', /rain/],
+  ['私が寝ている間に、雨が降りました。', '降る', /rain/],
+  ['先生がお菓子を下さいました。', '下さる', /give/],
+  ['家から駅まで歩いて十分かかります。', '十分(じゅっぷん)', /ten minutes/],
+  ['家から駅まで歩いて十分かかります。', 'かかる', /take \(time/],
+  ['今、一時です。', '一時(いちじ)', /one o'clock/],
+  ['私はメガネをかけています。', 'かける', /wear/],
+  ['電気をつけました。', 'つける', /turn on/],
+  ['エアコンがついています。', 'つく', /be on/],
+  ['駅への行き方を教えていただけませんか。', '方(かた)', /way of/],
+  ['田中さんは来年結婚するんだって。', 'だって', /I hear/],
+  ['毎日薬を飲まなければいけません。', '飲む', /medicine/],
+].forEach(([ja, key, rx]) => {
+  const [, id] = lineOf(ja) || [];
+  const line = id && SENTENCE_WORDS.lines[id];
+  const has = line && line.w.some(p => typeof p !== 'string' && p[1] === key);
+  check(has && rx.test(SENTENCE_WORDS.gloss[key][1]), `${ja}: ${key} should be there meaning ${rx} — ${stale}`);
+});
+
 Object.keys(SENTENCE_WORDS.lines).forEach(id => check(lineIds.has(id), `sentences-words.js has a line ${id} that no longer exists — ${stale}`));
 const lines = Object.values(SENTENCE_WORDS.lines);
 check(lines.filter(l => l.g.length).length / lines.length > 0.9, 'fewer than 90% of sentences have any grammar');

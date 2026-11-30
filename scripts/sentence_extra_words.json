@@ -638,5 +638,125 @@
     "おる",
     "to be — humble of いる (おります, 〜ております)",
     "verb (humble)"
+  ],
+  "かかる": [
+    "かかる",
+    "to take (time, money); (a phone call) to come in",
+    "う-verb"
+  ],
+  "つける": [
+    "つける",
+    "to turn on (a light, the TV); to attach (気をつける: to be careful)",
+    "ichidan verb"
+  ],
+  "かける": [
+    "かける",
+    "to make (a phone call); to wear (glasses); to hang",
+    "ichidan verb"
+  ],
+  "つく": [
+    "つく",
+    "to come on, to be on (a light, the air conditioner); to be attached",
+    "verb"
+  ],
+  "出る": [
+    "でる",
+    "to leave, to go out; to attend (授業に出る); to come out (せきが出る, 元気が出る)",
+    "ichidan verb"
+  ],
+  "送る": [
+    "おくる",
+    "to send; to take (someone) somewhere, to see off",
+    "う-verb"
+  ],
+  "休む": [
+    "やすむ",
+    "to rest; to take a day off, to miss (school, work)",
+    "う-verb"
+  ],
+  "飲む": [
+    "のむ",
+    "to drink; to take (medicine)",
+    "う-verb"
+  ],
+  "止める": [
+    "とめる",
+    "to stop (something); to park (a car)",
+    "ichidan verb"
+  ],
+  "おかけ": [
+    "おかけ",
+    "humble お〜する of かける: make (a call); cause (trouble: ご迷惑をおかけしました = sorry for the trouble)",
+    "humble verb stem"
+  ],
+  "いける": [
+    "いける",
+    "(〜てはいけない) must not; (〜なければいけない) must",
+    "ichidan verb"
+  ],
+  "寝る": [
+    "ねる",
+    "to sleep, to go to bed",
+    "ichidan verb"
+  ],
+  "入れる": [
+    "いれる",
+    "to put in; to make (tea, coffee)",
+    "ichidan verb"
+  ],
+  "直す": [
+    "なおす",
+    "to fix, to repair; to correct",
+    "う-verb"
+  ],
+  "吸う": [
+    "すう",
+    "to breathe in; to smoke (たばこを吸う)",
+    "う-verb"
+  ],
+  "ほう": [
+    "ほう",
+    "direction, side; (AのほうがB) A is more B; (〜たほうがいい) had better",
+    "noun"
+  ],
+  "よう": [
+    "よう",
+    "way, manner; (〜ように) so that; (〜ようになる) come to, become able to",
+    "noun"
+  ],
+  "間": [
+    "あいだ",
+    "between (AとBの間); while, during (〜間に)",
+    "noun"
+  ],
+  "早い": [
+    "はやい",
+    "early; quick (早く: quickly, soon)",
+    "い-adjective"
+  ],
+  "痩せる": [
+    "やせる",
+    "to lose weight (痩せている: to be thin)",
+    "ichidan verb"
+  ],
+  "太る": [
+    "ふとる",
+    "to gain weight (太っている: to be overweight)",
+    "う-verb"
+  ],
+  "だって": [
+    "だって",
+    "(at the end: 〜んだって) I hear that…; (at the start) but, because",
+    "expression"
+  ],
+  "一時(いちじ)": [
+    "いちじ",
+    "one o'clock",
+    "number + counter"
+  ],
+  "方(かた)": [
+    "かた",
+    "(〜方) way of …ing (行き方: how to get there); person (polite)",
+    "noun"
   ]
 }

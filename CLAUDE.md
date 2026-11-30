@@ -125,7 +125,16 @@
   (kuromoji, as above) from `sentences-data.js`. Re-run it after changing a
   sentence; missing words go in `scripts/sentence_extra_words.json`, and
   grammar the shared rules miss goes in `SENTENCE_RULES` there.
-  `test_sentences.js` fails if it's stale.
+  A meaning there is shared by every sentence with that word, so give
+  several-sense words (かける, つける) the senses the sentences use, and
+  words kuromoji links to the wrong entry (降[ふ]りそう → 降りる) go in
+  `FIXES` in the script. `test_sentences.js` fails if it's stale.
+- The English of an English → Japanese card has hover hints (`en-hover.js`).
+  On the Sentences page they come from that sentence's words in
+  `sentences-words.js`, so "park" in "don't park a car" is the answer's
+  止める, not 公園; an English word for a sense the meanings don't give goes
+  in `SENSES` there, used only when the answer has that word.
+  `test_en_hover.js` holds such cases.
 - Words in the Listening script can be tapped for their meaning (a panel
   like Story Fill-in's, with ＋ flashcards). They come from
   `listening-words.js`, built by `node scripts/tokenize_listening.mjs`
