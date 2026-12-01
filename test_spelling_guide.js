@@ -69,6 +69,32 @@ const check = (ok, msg) => { if (!ok) { failed++; console.error('FAIL:', msg); }
   check(fs.existsSync(OUT), `${OUT} missing — run node scripts/render_spelling_guide.mjs`);
   check(fs.readFileSync('kanji.html', 'utf8').includes('vocab-sheets/tokidoki-tricky-spellings-n5-n4.pdf'), 'kanji.html has no link to the guide');
 
+  // The practice sheets: every guide word once per level, the blanks give
+  // the word back, no two questions alike, the counters as in the tables.
+  const { levelSheet, gapped, hint, counterItems, outFile } = await import('./scripts/render_spelling_practice.mjs');
+  for (const level of ['N5', 'N4']) {
+    const { a, b, c } = levelSheet(level);
+    const mine = words.filter((w) => w.level === level);
+    check(a.length + b.length === mine.length, `${level} practice: ${a.length + b.length} of ${mine.length} words`);
+    const shownA = a.map((w) => w.word + '|' + hint(w));
+    check(new Set(shownA).size === shownA.length, `${level} practice A: two questions look alike`);
+    const shownB = b.map((w) => gapped(w).text + '|' + hint(w));
+    check(new Set(shownB).size === shownB.length, `${level} practice B: two questions look alike`);
+    for (const w of b) {
+      const g = gapped(w);
+      check(g.gaps.length > 0, `${level} ${w.word}: nothing to fill in`);
+      let i = 0;
+      check(g.text.replace(/\u0000/g, () => g.gaps[i++]) === w.kana, `${level} ${w.word}: blanks don't give the word back`);
+    }
+    check(c.length === 45 && c.filter((x) => x[2]).length >= 30, `${level} practice C: ${c.length} counters`);
+    check(fs.existsSync(outFile(level)), `${outFile(level)} missing — run node scripts/render_spelling_practice.mjs`);
+  }
+  const counters = Object.fromEntries(counterItems().map(([shown, r]) => [shown, r]));
+  for (const [shown, want] of [['10分', 'じゅっぷん'], ['300', 'さんびゃく'], ['6本', 'ろっぽん'], ['4人', 'よにん'], ['1日 (date)', 'ついたち'], ['8歳', 'はっさい'], ['何階', 'なんがい']]) {
+    check(counters[shown] === want, `counter ${shown}: ${counters[shown]}, want ${want}`);
+  }
+  check(fs.readFileSync('kanji.html', 'utf8').includes('vocab-sheets/tokidoki-tricky-spellings-practice-n5.pdf'), 'kanji.html has no link to the practice sheets');
+
   if (failed) { console.error(`${failed} failed`); process.exit(1); }
   console.log(`spelling guide: ${words.length} words OK`);
 })();

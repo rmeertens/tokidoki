@@ -210,7 +210,12 @@
   sound change only where the kanji is usually read otherwise); words it
   doesn't split are read whole. `node scripts/render_spelling_guide.mjs`, then
   `node scripts/stamp_sheet_belts.mjs vocab-sheets`; `test_spelling_guide.js`
-  holds words with what their "watch" column must say.
+  holds words with what their "watch" column must say. The same words are
+  practice sheets, `tokidoki-tricky-spellings-practice-n5.pdf` (n4), by
+  `node scripts/render_spelling_practice.mjs` (stamp as above): write the
+  reading of the kanji words, fill in the hidden kana of the kana words (one
+  same-width blank per trap), read 45 counters from the guide's tables, in a
+  seeded order, answers last. Words written alike get a hint in `HINTS`.
 
 - JLPT Reading (`jlpt-reading.html`, `jlpt-reading.js`, scores in
   `tokidoki_jlpt_reading`) practises the reading section's practical texts,

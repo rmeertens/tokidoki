@@ -89,7 +89,7 @@ export function trapNotes(w) {
 }
 
 // The first sense or two of a meaning, short enough for one line.
-function shortMeaning(m) {
+export function shortMeaning(m) {
   let s = m.split(";")[0].trim();
   const parts = s.split(/,\s*/);
   s = parts[0];
@@ -159,7 +159,7 @@ function soundTables() {
 // ─── Numbers and counters ────────────────────────────────────────────────────
 
 // The changed ones are bold.
-const COUNTERS = [
+export const COUNTERS = [
   ["", "number", "分 minutes", "本 long things", "杯 cups", "匹 animals", "百 hundreds", "千 thousands", "階 floors", "個 things", "歳 years old", "冊 books"],
   ["1", "いち", "<b>いっぷん</b>", "<b>いっぽん</b>", "<b>いっぱい</b>", "<b>いっぴき</b>", "ひゃく", "せん", "<b>いっかい</b>", "<b>いっこ</b>", "<b>いっさい</b>", "<b>いっさつ</b>"],
   ["2", "に", "にふん", "にほん", "にはい", "にひき", "にひゃく", "にせん", "にかい", "にこ", "にさい", "にさつ"],
@@ -173,7 +173,7 @@ const COUNTERS = [
   ["10", "じゅう", "<b>じゅっぷん</b>", "<b>じゅっぽん</b>", "<b>じゅっぱい</b>", "<b>じゅっぴき</b>", "—", "—", "<b>じゅっかい</b>", "<b>じゅっこ</b>", "<b>じゅっさい</b>", "<b>じゅっさつ</b>"],
   ["?", "なん", "なん<b>ぷ</b>ん", "なん<b>ぼ</b>ん", "なん<b>ば</b>い", "なん<b>び</b>き", "なん<b>びゃ</b>く", "なん<b>ぜ</b>ん", "なん<b>が</b>い", "なんこ", "なんさい", "なんさつ"],
 ];
-const SPECIAL = [
+export const SPECIAL = [
   ["", "つ things", "人 people", "日 date", "月 month", "時 o’clock"],
   ["1", "ひとつ", "<b>ひとり</b>", "<b>ついたち</b>", "いちがつ", "いちじ"],
   ["2", "ふたつ", "<b>ふたり</b>", "<b>ふつか</b>", "にがつ", "にじ"],
@@ -328,9 +328,7 @@ export function guideHtml() {
   table.words th { font-size: 6.8pt; color: #666; text-align: left; padding: 0.4mm 0.8mm; border-bottom: 0.35mm solid #bbb; font-weight: 600; }
   table.words td { padding: 0.55mm 0.8mm; border-bottom: 0.2mm solid #ece7dd; vertical-align: baseline; }
   table.words tr { break-inside: avoid; }
-  table.words { table-layout: fixed; }
-  table.words th:nth-child(1) { width: 19%; } table.words th:nth-child(2) { width: 23%; }
-  table.words th:nth-child(3) { width: 27%; } table.words th:nth-child(4) { width: 31%; }
+  table.words th:nth-child(3) { width: 27%; }
   table.words .w { font-size: 8.6pt; white-space: nowrap; }
   table.words .r { font-size: 8.6pt; white-space: nowrap; }
   table.words .n { font-size: 6.6pt; color: #444; }
