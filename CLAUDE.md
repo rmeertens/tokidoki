@@ -200,6 +200,18 @@
   `<build>/vocab vocab-sheets`, then `stamp_sheet_belts.mjs`.
   `test_vocab_questions.js` covers all of it.
 
+- The tricky-spellings guide, `vocab-sheets/tokidoki-tricky-spellings-n5-n4.pdf`
+  (linked from `kanji.html`): rules for small ゃゅょ, long vowels (おう / えい
+  and the おお words), っ, ぱ / ば, づ / ぢ and katakana ー / ッ, the
+  numbers and counters (hand-written in `scripts/render_spelling_guide.mjs`),
+  the N5 / N4 kanji by sound, short or long, and every N5 and N4 word with
+  such a trap. The traps are found by `scripts/spelling_traps.mjs`, kanji by
+  kanji from `guess-words-data.js`'s split (long / short only in on'yomi, a
+  sound change only where the kanji is usually read otherwise); words it
+  doesn't split are read whole. `node scripts/render_spelling_guide.mjs`, then
+  `node scripts/stamp_sheet_belts.mjs vocab-sheets`; `test_spelling_guide.js`
+  holds words with what their "watch" column must say.
+
 - JLPT Reading (`jlpt-reading.html`, `jlpt-reading.js`, scores in
   `tokidoki_jlpt_reading`) practises the reading section's practical texts,
   N5 to N2: 内容理解（短文） — a notice, email, memo or invitation with one
