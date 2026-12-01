@@ -111,7 +111,7 @@
         <div>
           <p class="lis-hero-kicker" lang="ja">いろいろ · Name them all</p>
           <h2 class="lis-hero-title">Misc</h2>
-          <p class="lis-hero-sub">Quick recall quizzes for the little lists you just have to know — type every answer you can think of and press Enter to check it.</p>
+          <p class="lis-hero-sub">Quick recall quizzes for the little lists you just have to know — type every answer you can think of before you give up.</p>
         </div>
       </section>
 
@@ -139,7 +139,8 @@
             <button type="button" role="radio" data-order="section">Shuffle per category</button>
             <button type="button" role="radio" data-order="all">Shuffle everything</button>
           </div>
-          <label class="kana-script-toggle misc-shuffle-row" id="misc-retype-row"><input type="checkbox" id="misc-retype"> Type answers again after the results</label>
+          <label class="kana-script-toggle misc-shuffle-row" id="misc-enter-row" title="On: Enter checks each answer, and a wrong one shows the right answer straight away. Off: an answer counts the moment it's right."><input type="checkbox" id="misc-enter"> Check answers on Enter</label>
+          <label class="kana-script-toggle misc-shuffle-row" id="misc-retype-row" title="Type a wrong answer again, right after you see the right one (or click any answer to type it again)."><input type="checkbox" id="misc-retype"> Type wrong answers again</label>
         </div>
         <div id="misc-body"></div>
         <div class="particle-explanation misc-result hidden" id="misc-result" aria-live="polite"></div>
@@ -155,7 +156,7 @@
   <script src="verbs.js?v=8"></script>
   <script src="romaji.js"></script>
   <script src="spelling-data.js?v=1"></script>
-  <script src="misc.js?v=20"></script>
+  <script src="misc.js?v=21"></script>
   <script src="kanji-cards.js?v=2"></script>
   <script src="swipe-cards.js?v=6"></script>
   <script src="app.js?v=89"></script>

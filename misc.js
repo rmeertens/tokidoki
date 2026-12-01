@@ -4,11 +4,12 @@
 //
 // A quiz is made of sections. In a "find" section the answers are hidden and
 // you type them in any order into one box; in a "fill" section each prompt is
-// shown and you type its answer next to it. Either way Enter checks what
-// you typed (nothing counts while you type, which would give the length of
-// an answer away): a wrong fill answer is marked at once, crossed out next to
-// the right one. Romaji turns into kana as you type, and Give up shows what
-// you missed. The pure parts are exported for test_misc.js.
+// shown and you type its answer next to it. With "Check answers on Enter"
+// (on unless switched off) Enter checks what you typed — nothing counts
+// while you type, which would give the length of an answer away — and a
+// wrong fill answer is marked at once, crossed out next to the right one;
+// switched off, an answer counts the moment it's right. Romaji turns into
+// kana as you type, and Give up shows what you missed. The pure parts are exported for test_misc.js.
 (function (global) {
   'use strict';
 
@@ -1599,12 +1600,17 @@
       renderQuiz();
       // Only prompts you answer one by one have an order worth mixing up, and
       // only typed ones answers worth typing again.
-      $('#misc-toggles').classList.toggle('hidden', !quiz.sections.some(sec => sec.type !== 'find'));
+      // The order only matters with prompts; "check on Enter" wherever you type.
+      $('#misc-order').classList.toggle('hidden', !quiz.sections.some(sec => sec.type !== 'find'));
+      $('#misc-toggles').classList.toggle('hidden', !quiz.sections.some(sec => sec.type !== 'find')
+        && !quiz.sections.some(sec => sec.type !== 'choice'));
       $('#misc-retype-row').classList.toggle('hidden', !quiz.sections.some(sec => sec.type === 'fill'));
       $('#misc-retype').checked = !!settings.retype;
+      $('#misc-enter-row').classList.toggle('hidden', !quiz.sections.some(sec => sec.type !== 'choice'));
+      $('#misc-enter').checked = enterMode();
       renderTabs();
       renderOrder();
-      $('#misc-body').classList.remove('misc-retype-on');
+      retypeOn();
       orderRows();
       updateScore();
       clearInterval(timer);
@@ -1719,13 +1725,24 @@
 
     const rowEl = (si, i) => document.querySelector(`#misc-body tr[data-section="${si}"][data-row="${i}"]`);
 
+    // Checked on Enter (the default), or the moment it's right.
+    const enterMode = () => settings.enterCheck !== false;
+
     function onInput(inp, enter) {
-      if (over) { if (inp.dataset.retype) onRetype(inp, enter); return; }
+      if (inp.dataset.retype) { onRetype(inp, enter); return; }
+      if (over) return;
       const si = +inp.dataset.section;
       const sec = quiz.sections[si];
       const text = enter && Romaji ? Romaji.flush(inp) : inp.value;
       const box = inp.closest('.misc-section');
-      if (!enter || !text.trim()) return;
+      const checkNow = enter || !enterMode();
+      if (!checkNow || !text.trim()) return;
+      const shake = () => {
+        inp.classList.remove('misc-wrong');
+        void inp.offsetWidth;
+        inp.classList.add('misc-wrong');
+      };
+      let copy = null; // a row whose right answer to type before going on
       if (sec.type === 'find') {
         const hits = matchItems(sec, text, found[si]);
         const miss = box.querySelector('.misc-miss');
@@ -1733,29 +1750,39 @@
           hits.forEach(i => reveal(si, i, 'found'));
           inp.value = '';
           miss.textContent = '';
-        } else {
+        } else if (enter) {
           const s = normalize(text);
           const again = matchItems(sec, text).length;
           miss.textContent = again ? 'Already got that one.' : (sec.miss && sec.miss(s)) || 'Not one of them.';
-          inp.classList.remove('misc-wrong');
-          void inp.offsetWidth;
-          inp.classList.add('misc-wrong');
+          shake();
           inp.select();
         }
       } else {
         const i = +inp.dataset.row;
         const right = matchItems({ items: [sec.items[i]] }, text).length > 0;
-        const goNext = () => {
-          const open = [...document.querySelectorAll('#misc-body input')];
-          const next = open.slice(open.indexOf(inp)).concat(open).find(x => !x.disabled);
-          if (next) next.focus();
-        };
-        if (right) reveal(si, i, 'found');
-        else { wrong[si].add(i); reveal(si, i, 'missed', text); }
-        goNext();
+        if (right) {
+          reveal(si, i, 'found');
+          focusNext(inp);
+        } else if (enterMode()) {
+          wrong[si].add(i);
+          reveal(si, i, 'missed', text);
+          // With "Type wrong answers again" on, type the right answer now.
+          if (settings.retype) copy = rowEl(si, i);
+          else focusNext(inp);
+        } else {
+          shake();
+        }
       }
       updateScore();
       if (allAnswered()) finish();
+      if (copy) startRetype(copy, true);
+    }
+
+    // The next box still to answer, after this one.
+    function focusNext(inp) {
+      const open = [...document.querySelectorAll('#misc-body input')];
+      const next = open.slice(open.indexOf(inp) + 1).concat(open).find(x => !x.disabled && x !== inp);
+      if (next) next.focus();
     }
 
     const allAnswered = () => found.every((f, s) => f.size + wrong[s].size === quiz.sections[s].items.length);
@@ -1788,7 +1815,8 @@
         inp.classList.add('hidden');
         const cell = inp.parentElement;
         const was = typed ? `<s class="misc-typed">${esc(typed.trim())}</s>` : '';
-        cell.insertAdjacentHTML('beforeend', `<span class="misc-answer" lang="ja">${was}${it.answerHtml || esc(it.answer)}</span>`
+        // Before the box, so typing it again happens under the answer.
+        inp.insertAdjacentHTML('beforebegin', `<span class="misc-answer" lang="ja">${was}${it.answerHtml || esc(it.answer)}</span>`
           + (it.card ? deckButtonHtml(it.card.word) : ''));
       } else if (sec.type === 'choice') {
         row.querySelectorAll('.misc-choice').forEach(b => {
@@ -1800,24 +1828,31 @@
       }
     }
 
-    // ─── Typing answers again after the results ──────────────────────────────
+    // ─── Typing answers again ─────────────────────────────────────────────────
     // With the option on, clicking a fill answer hides it and opens its box
     // again; typing it right shows it in green. The score stays as it was.
+    // Checking on Enter, that works during the quiz too, and a wrong answer
+    // opens its box straight away under the right one, to type it right
+    // before going on ("copy").
+
+    const canRetype = () => !!settings.retype && (over || enterMode());
 
     function retypeOn() {
-      $('#misc-body').classList.toggle('misc-retype-on', over && !!settings.retype);
+      $('#misc-body').classList.toggle('misc-retype-on', canRetype());
     }
 
-    function startRetype(row) {
+    function startRetype(row, copy = false) {
       const inp = row.querySelector('input');
       const answer = row.querySelector('.misc-answer');
       if (!inp || !answer) return;
       row.classList.remove('misc-retyped');
-      answer.classList.add('hidden');
+      answer.classList.toggle('hidden', !copy);
+      row.classList.toggle('misc-copying', copy);
       inp.value = '';
       inp.dataset.retype = '1';
       inp.disabled = false;
       inp.classList.remove('hidden', 'misc-wrong');
+      inp.placeholder = copy ? 'Type it right' : '';
       inp.focus();
     }
 
@@ -1827,6 +1862,8 @@
       delete inp.dataset.retype;
       inp.disabled = true;
       inp.classList.add('hidden');
+      inp.placeholder = '';
+      row.classList.remove('misc-copying');
       row.querySelector('.misc-answer').classList.remove('hidden');
       if (right) row.classList.add('misc-retyped');
     }
@@ -1834,18 +1871,27 @@
     function onRetype(inp, enter) {
       const sec = quiz.sections[+inp.dataset.section];
       const text = enter && Romaji ? Romaji.flush(inp) : inp.value;
-      if (!enter || !text.trim()) return;
+      if (!(enter || !enterMode()) || !text.trim()) return;
+      const row = inp.closest('tr');
+      const copy = row.classList.contains('misc-copying');
       if (matchItems({ items: [sec.items[+inp.dataset.row]] }, text).length) {
         endRetype(inp, true);
+        if (!over) { focusNext(inp); return; }
         // On to the next answer still to get right, if any.
         const rows = [...document.querySelectorAll('#misc-body .misc-table-fill tr[data-row]')];
-        const at = rows.indexOf(inp.closest('tr'));
+        const at = rows.indexOf(row);
         const next = rows.slice(at + 1).concat(rows.slice(0, at))
           .find(r => r.classList.contains('misc-missed') && !r.classList.contains('misc-retyped'));
         if (next) startRetype(next);
-      } else {
-        // Wrong again: the answer comes back (still red); click it to retry.
-        endRetype(inp, false);
+      } else if (enter) {
+        // Wrong again: with the answer in view, try again; otherwise the
+        // answer comes back (still red) — click it to retry.
+        if (copy) {
+          inp.classList.remove('misc-wrong');
+          void inp.offsetWidth;
+          inp.classList.add('misc-wrong');
+          inp.select();
+        } else endRetype(inp, false);
       }
     }
 
@@ -1941,8 +1987,14 @@
       if (btn) { toggleCard(btn.dataset.word); return; }
       const choice = e.target.closest('.misc-choice');
       if (choice) { onChoice(choice); return; }
+    });
+    // On pointer down, not click: opening it closes another empty box first,
+    // and the rows shifting under the pointer would lose the click.
+    $('#misc-body').addEventListener('pointerdown', e => {
       const answer = e.target.closest('.misc-table-fill .misc-answer');
-      if (answer && over && settings.retype) startRetype(answer.closest('tr'));
+      if (!answer || e.target.closest('.misc-deck-btn') || !canRetype()) return;
+      e.preventDefault();
+      startRetype(answer.closest('tr'));
     });
     // Escape, or leaving the box empty, shows the answer again.
     $('#misc-body').addEventListener('keydown', e => {
@@ -1953,6 +2005,11 @@
     });
     $('#misc-retype').addEventListener('change', e => {
       settings.retype = e.target.checked;
+      saveSettings(settings);
+      if (quiz) retypeOn();
+    });
+    $('#misc-enter').addEventListener('change', e => {
+      settings.enterCheck = e.target.checked;
       saveSettings(settings);
       if (quiz) retypeOn();
     });
