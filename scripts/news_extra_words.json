@@ -17138,5 +17138,395 @@
     "はちかい",
     "eight times",
     "number + counter"
+  ],
+  "465人": [
+    "よんひゃくろくじゅうごにん",
+    "465 people",
+    "number + counter"
+  ],
+  "434人": [
+    "よんひゃくさんじゅうよにん",
+    "434 people",
+    "number + counter"
+  ],
+  "289人": [
+    "にひゃくはちじゅうきゅうにん",
+    "289 people",
+    "number + counter"
+  ],
+  "176人": [
+    "ひゃくななじゅうろくにん",
+    "176 people",
+    "number + counter"
+  ],
+  "145人": [
+    "ひゃくよんじゅうごにん",
+    "145 people",
+    "number + counter"
+  ],
+  "289": [
+    "にひゃくはちじゅうきゅう",
+    "289",
+    "number + counter"
+  ],
+  "176": [
+    "ひゃくななじゅうろく",
+    "176",
+    "number + counter"
+  ],
+  "145": [
+    "ひゃくよんじゅうご",
+    "145",
+    "number + counter"
+  ],
+  "465": [
+    "よんひゃくろくじゅうご",
+    "465",
+    "number + counter"
+  ],
+  "434": [
+    "よんひゃくさんじゅうよん",
+    "434",
+    "number + counter"
+  ],
+  "10": [
+    "じゅう",
+    "ten",
+    "number + counter"
+  ],
+  "1200": [
+    "せんにひゃく",
+    "1,200",
+    "number + counter"
+  ],
+  "200": [
+    "にひゃく",
+    "200",
+    "number + counter"
+  ],
+  "2725": [
+    "にせんななひゃくにじゅうご",
+    "2,725",
+    "number + counter"
+  ],
+  "2107": [
+    "にせんひゃくなな",
+    "2,107",
+    "number + counter"
+  ],
+  "491": [
+    "よんひゃくきゅうじゅういち",
+    "491",
+    "number + counter"
+  ],
+  "31減": [
+    "さんじゅういちげん",
+    "a cut of 31",
+    "number + counter"
+  ],
+  "710億円": [
+    "ななひゃくじゅうおくえん",
+    "71 billion yen",
+    "number + counter"
+  ],
+  "約710億円": [
+    "やくななひゃくじゅうおくえん",
+    "about 71 billion yen",
+    "number + counter"
+  ],
+  "1250円": [
+    "せんにひゃくごじゅうえん",
+    "1,250 yen",
+    "number + counter"
+  ],
+  "1600億円": [
+    "せんろっぴゃくおくえん",
+    "160 billion yen",
+    "number + counter"
+  ],
+  "1600億円超": [
+    "せんろっぴゃくおくえんちょう",
+    "over 160 billion yen",
+    "number + counter"
+  ],
+  "約300億円": [
+    "やくさんびゃくおくえん",
+    "about 30 billion yen",
+    "number + counter"
+  ],
+  "約11年": [
+    "やくじゅういちねん",
+    "about eleven years",
+    "number + counter"
+  ],
+  "約3割": [
+    "やくさんわり",
+    "about 30 percent",
+    "number + counter"
+  ],
+  "14回目": [
+    "じゅうよんかいめ",
+    "the 14th time",
+    "number + counter"
+  ],
+  "第14回": [
+    "だいじゅうよんかい",
+    "the 14th",
+    "number + counter"
+  ],
+  "2107編": [
+    "にせんひゃくななへん",
+    "2,107 works (stories)",
+    "number + counter"
+  ],
+  "491編": [
+    "よんひゃくきゅうじゅういっぺん",
+    "491 works (stories)",
+    "number + counter"
+  ],
+  "比例": [
+    "ひれい",
+    "proportion; (here) proportional representation",
+    "noun"
+  ],
+  "比例代表": [
+    "ひれいだいひょう",
+    "proportional representation",
+    "noun"
+  ],
+  "定数": [
+    "ていすう",
+    "fixed number (of seats)",
+    "noun"
+  ],
+  "改革": [
+    "かいかく",
+    "reform",
+    "noun"
+  ],
+  "四国": [
+    "しこく",
+    "Shikoku (island and region)",
+    "place name"
+  ],
+  "国民民主党": [
+    "こくみんみんしゅとう",
+    "Democratic Party for the People",
+    "organization"
+  ],
+  "国民民主": [
+    "こくみんみんしゅ",
+    "Democratic Party for the People (short)",
+    "organization"
+  ],
+  "日本維新の会": [
+    "にっぽんいしんのかい",
+    "Nippon Ishin no Kai (Japan Innovation Party)",
+    "organization"
+  ],
+  "ドント式": [
+    "どんとしき",
+    "D'Hondt method (of sharing out seats)",
+    "noun"
+  ],
+  "修正サンラグ式": [
+    "しゅうせいさんらぐしき",
+    "modified Sainte-Laguë method (of sharing out seats)",
+    "noun"
+  ],
+  "中小": [
+    "ちゅうしょう",
+    "small and medium-sized",
+    "noun"
+  ],
+  "統合": [
+    "とうごう",
+    "merger, integration",
+    "noun"
+  ],
+  "再編": [
+    "さいへん",
+    "reorganization",
+    "noun"
+  ],
+  "民意": [
+    "みんい",
+    "will of the people, public opinion",
+    "noun"
+  ],
+  "反映": [
+    "はんえい",
+    "reflection (of opinion)",
+    "noun"
+  ],
+  "ココイチ": [
+    "ここいち",
+    "CoCo Ichi (CoCo Ichibanya curry chain)",
+    "organization"
+  ],
+  "壱番屋": [
+    "いちばんや",
+    "Ichibanya (company running CoCo Ichibanya)",
+    "organization"
+  ],
+  "ハウス食品": [
+    "はうすしょくひん",
+    "House Foods",
+    "organization"
+  ],
+  "ハウス食品グループ本社": [
+    "はうすしょくひんぐるーぷほんしゃ",
+    "House Foods Group (holding company)",
+    "organization"
+  ],
+  "スパイス": [
+    "すぱいす",
+    "spice",
+    "noun"
+  ],
+  "本社": [
+    "ほんしゃ",
+    "head office",
+    "noun"
+  ],
+  "KKR": [
+    "けーけーあーる",
+    "KKR (US investment fund)",
+    "organization"
+  ],
+  "売却": [
+    "ばいきゃく",
+    "sale (of a company, property)",
+    "noun"
+  ],
+  "TOB": [
+    "てぃーおーびー",
+    "tender offer (TOB)",
+    "noun"
+  ],
+  "投じる": [
+    "とうじる",
+    "to invest, put in (money)",
+    "verb"
+  ],
+  "手放す": [
+    "てばなす",
+    "to let go of, part with",
+    "verb"
+  ],
+  "還元": [
+    "かんげん",
+    "giving back (e.g. profits to shareholders)",
+    "noun"
+  ],
+  "株主還元": [
+    "かぶぬしかんげん",
+    "returns to shareholders",
+    "noun"
+  ],
+  "応募": [
+    "おうぼ",
+    "application, entry (to a contest, offer)",
+    "noun"
+  ],
+  "星新一": [
+    "ほししんいち",
+    "Shinichi Hoshi (writer, 1926–1997)",
+    "name"
+  ],
+  "アイデア": [
+    "あいであ",
+    "idea",
+    "noun"
+  ],
+  "ショートショート": [
+    "しょーとしょーと",
+    "short-short story (very short fiction)",
+    "noun"
+  ],
+  "日経": [
+    "にっけい",
+    "Nikkei (newspaper)",
+    "organization"
+  ],
+  "日本経済新聞社": [
+    "にほんけいざいしんぶんしゃ",
+    "Nikkei Inc. (newspaper company)",
+    "organization"
+  ],
+  "短編": [
+    "たんぺん",
+    "short story, short piece",
+    "noun"
+  ],
+  "名手": [
+    "めいしゅ",
+    "master, expert",
+    "noun"
+  ],
+  "冠する": [
+    "かんする",
+    "to put (a name) at the head of, name after",
+    "verb"
+  ],
+  "理系": [
+    "りけい",
+    "the sciences (as opposed to humanities)",
+    "noun"
+  ],
+  "掲げる": [
+    "かかげる",
+    "to hold up; to set out (a goal)",
+    "verb"
+  ],
+  "創作": [
+    "そうさく",
+    "creation (of a work)",
+    "noun"
+  ],
+  "冠す": [
+    "かんす",
+    "to name (something) after, put a name on",
+    "verb"
+  ],
+  "中国ブロック": [
+    "ちゅうごくぶろっく",
+    "Chugoku block (election region in western Japan)",
+    "noun"
+  ],
+  "四国ブロック": [
+    "しこくぶろっく",
+    "Shikoku block (election region)",
+    "noun"
+  ],
+  "10ブロック": [
+    "じゅうぶろっく",
+    "10 blocks (election regions)",
+    "number + counter"
+  ],
+  "参考人": [
+    "さんこうにん",
+    "expert witness (invited to a Diet committee)",
+    "noun"
+  ],
+  "米投資ファンド": [
+    "べいとうしふぁんど",
+    "US investment fund",
+    "noun"
+  ],
+  "米ファンド": [
+    "べいふぁんど",
+    "US (investment) fund",
+    "noun"
+  ],
+  "取締役会": [
+    "とりしまりやくかい",
+    "board of directors",
+    "noun"
+  ],
+  "専門店": [
+    "せんもんてん",
+    "specialist shop / restaurant",
+    "noun"
   ]
 }
