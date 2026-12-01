@@ -106,27 +106,45 @@ export function levelSheet(level) {
   const words = trapWords().filter((w) => w.level === level);
   const key = (w) => w.word + "|" + w.kana;
   const a = shuffled(words.filter((w) => w.source === "kanji" || w.source === "whole"), key, level + "A");
-  const b = shuffled(words.filter((w) => w.source === "hiragana" || w.source === "katakana"), key, level + "B");
+  const b = shuffled(words.filter((w) => w.source === "hiragana"), key, level + "B");
+  // Katakana words are written from their English alone: with boxes, the
+  // boxes give away where the ー and ッ go.
+  const k = shuffled(words.filter((w) => w.source === "katakana"), key, level + "K");
   // Counters: mostly the forms that change (bold in the guide's tables),
   // a few that don't.
   const all = shuffled(counterItems(), (x) => x[0], level + "C");
   const changed = all.filter((x) => x[2]);
   const same = all.filter((x) => !x[2]);
   const c = shuffled([...changed.slice(0, COUNT_ITEMS - 9), ...same.slice(0, 9)], (x) => x[0], level + "C2");
-  return { level, a, b, c };
+  return { level, a, b, k, c };
 }
 
 const blank = `<span class="gap"></span>`;
 
 // Hints for words written alike: 十 is じゅう as a number, とお counting things.
 const HINTS = { "十|じゅう": "Ten (the number)", "十|とお": "Ten (things: ひとつ, ふたつ…)" };
-export const hint = (w) => HINTS[w.word + "|" + w.kana] || shortMeaning(w.meaning);
+// Katakana words are asked by their English only, so it must point to one
+// word, without spelling it out (not "lit: white shirt").
+const KATAKANA_HINTS = {
+  "カップ": "Cup (a mug, a teacup)", "コップ": "Glass (to drink from)",
+  "ワイシャツ": "Dress shirt (white, for work)", "シャツ": "Shirt",
+  "アパート": "Apartment", "デパート": "Department store", "カレー": "Curry (and rice)",
+  "ストーブ": "Heater (stove)", "フィルム": "Film (for a camera)", "パーティー": "Party",
+  "ページ": "Page", "メートル": "Metre", "レコード": "Record (vinyl)",
+  "オートバイ": "Motorbike", "パート": "Part-time job", "オーバー": "Overcoat",
+  "チェックする": "To check", "コピーする": "To copy", "スポーツ": "Sport(s)",
+};
+export const hint = (w) => HINTS[w.word + "|" + w.kana]
+  || (w.source === "katakana" && KATAKANA_HINTS[w.kana]) || shortMeaning(w.meaning);
+// Other spellings that count too.
+export const ALTS = { "コンピュータ": ["コンピューター"], "パーティー": ["パーティ"] };
 
 export function sheetHtml(level) {
-  const { a, b, c } = levelSheet(level);
+  const { a, b, k, c } = levelSheet(level);
   let n = 0;
   const numA = a.map((w) => ({ n: ++n, w }));
   const numB = b.map((w) => ({ n: ++n, w, g: gapped(w) }));
+  const numK = k.map((w) => ({ n: ++n, w }));
   const numC = c.map(([shown, reading]) => ({ n: ++n, shown, reading }));
   // The questions, or the same pages with the answers written in: every
   // answer in its question's place, the same size, so the answers' first
@@ -163,11 +181,15 @@ The rules are in the guide, tokidoki-tricky-spellings-n5-n4.pdf (tokidoki.meerte
     section(`A · Write the reading in hiragana (${numA.length})`, "", 2, numA.map(({ n, w }) => `<span class="n">${n}</span><span class="w">${esc(w.word)}</span>${answers
       ? `<span class="a">${markedReading(w)}</span><span class="m note">${esc(trapNotes(w).join(" · "))}</span>`
       : `<span class="m">${esc(hint(w))}</span>`}`), "");
-    section(`B · Fill in the missing kana (${numB.length})`, "Each box hides one or two kana: っ / ッ, ー, a small ゃ ゅ ょ, or the second half of a long vowel.", 3,
+    section(`B · Fill in the missing kana (${numB.length})`, "Each box hides one or two kana: っ, a small ゃ ゅ ょ, or the second half of a long vowel.", 4,
       numB.map(({ n, w, g }) => `<span class="n">${n}</span>${answers
         ? `<span class="kana">${markedReading(w)}</span><span class="m note">${esc(g.gaps.join(" · "))}</span>`
         : `<span class="kana">${esc(g.text).split("\u0000").join(blank)}</span><span class="m">${esc(hint(w))}</span>`}`), "fill");
-    section(`C · How do you read these? (${numC.length})`, "Numbers with a counter: 1, 6, 8, 10 often take っ, 3 and 何 often ば / ぱ, and 4, 7, 9 have their own forms.", 4,
+    section(`C · Write in katakana (${numK.length})`, "Watch the long ー, the small ッ and the small ャ ュ ョ ィ ェ ォ.", 4,
+      numK.map(({ n, w }) => `<span class="n">${n}</span>${answers
+        ? `<span class="kana">${markedReading(w)}</span><span class="m note">${esc([...trapNotes(w), ...(ALTS[w.kana] || []).map((x) => "or " + x)].join(" · "))}</span>`
+        : `<span class="en">${esc(hint(w))}</span>`}`), "kata");
+    section(`D · How do you read these? (${numC.length})`, "Numbers with a counter: 1, 6, 8, 10 often take っ, 3 and 何 often ば / ぱ, and 4, 7, 9 have their own forms.", 4,
       numC.map(({ n, shown, reading }) => `<span class="n">${n}</span><span class="w">${esc(shown).replace(" (date)", '<small>date</small>')}</span>${answers ? `<span class="a">${esc(reading)}</span>` : ""}`), "cnt");
     return html;
   };
@@ -197,7 +219,8 @@ The rules are in the guide, tokidoki-tricky-spellings-n5-n4.pdf (tokidoki.meerte
   .q .m { position: absolute; top: 0.3mm; left: 8mm; right: 0; font-size: 6.8pt; color: #777; text-align: right; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
   .q.fill { border-bottom: none; }
   .q .kana { font-size: 12pt; white-space: nowrap; }
-  .gap { display: inline-block; width: 7.5mm; height: 6.2mm; border: 0.3mm solid #888; border-radius: 0.8mm; vertical-align: -1.2mm; margin: 0 0.6mm; background: #fff; }
+  .gap { display: inline-block; width: 7.5mm; height: 5.2mm; border: 0.3mm solid #888; border-radius: 0.8mm; vertical-align: -1.2mm; margin: 0 0.6mm; background: #fff; }
+  .q.kata .en { font-size: 8.6pt; color: #333; align-self: flex-start; padding-top: 0.4mm; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .q.cnt { gap: 1.5mm; }
   .q.cnt .w { font-size: 11.5pt; min-width: 14mm; white-space: nowrap; }
   .q.cnt .w small { font-family: 'Segoe UI', sans-serif; font-size: 6.5pt; color: #777; margin-left: 0.5mm; }

@@ -213,8 +213,11 @@
   holds words with what their "watch" column must say. The same words are
   practice sheets, `tokidoki-tricky-spellings-practice-n5.pdf` (n4), by
   `node scripts/render_spelling_practice.mjs` (stamp as above): write the
-  reading of the kanji words, fill in the hidden kana of the kana words (one
-  same-width blank per trap), read 45 counters from the guide's tables, in a
+  reading of the kanji words, fill in the hidden kana of the hiragana words
+  (one same-width blank per trap), write the katakana words from their
+  English alone (`KATAKANA_HINTS` where the list's English would be unclear
+  or spell the word out; other accepted spellings in `ALTS`), read 45
+  counters from the guide's tables, in a
   seeded order, numbered down each column, then the answers laid out exactly
   like the questions (each in its question's place; the script splits the
   pages itself, with fixed row heights, so both halves break alike). Words

@@ -73,9 +73,13 @@ const check = (ok, msg) => { if (!ok) { failed++; console.error('FAIL:', msg); }
   // the word back, no two questions alike, the counters as in the tables.
   const { levelSheet, gapped, hint, counterItems, outFile } = await import('./scripts/render_spelling_practice.mjs');
   for (const level of ['N5', 'N4']) {
-    const { a, b, c } = levelSheet(level);
+    const { a, b, k, c } = levelSheet(level);
     const mine = words.filter((w) => w.level === level);
-    check(a.length + b.length === mine.length, `${level} practice: ${a.length + b.length} of ${mine.length} words`);
+    check(a.length + b.length + k.length === mine.length, `${level} practice: ${a.length + b.length + k.length} of ${mine.length} words`);
+    check(b.every((w) => w.source === 'hiragana') && k.every((w) => w.source === 'katakana'), `${level} practice: B is hiragana, C katakana`);
+    const shownK = k.map((w) => hint(w));
+    check(new Set(shownK).size === shownK.length, `${level} practice C: two katakana words with the same English`);
+    for (const w of k) check(!/lit:/.test(hint(w)), `${level} ${w.kana}: the English spells the word out (${hint(w)})`);
     const shownA = a.map((w) => w.word + '|' + hint(w));
     check(new Set(shownA).size === shownA.length, `${level} practice A: two questions look alike`);
     const shownB = b.map((w) => gapped(w).text + '|' + hint(w));
@@ -102,17 +106,19 @@ const check = (ok, msg) => { if (!ok) { failed++; console.error('FAIL:', msg); }
   const Misc = require('./misc.js');
   for (const level of ['n5', 'n4']) {
     const quiz = Misc.QUIZZES.find((q) => q.id === `spelling-${level}`);
-    check(quiz && quiz.group === 'spelling' && quiz.sections.length === 3, `misc: no spelling-${level} quiz`);
+    check(quiz && quiz.group === 'spelling' && quiz.sections.length === 4, `misc: no spelling-${level} quiz`);
     if (!quiz) continue;
-    const { a, b, c } = levelSheet(level.toUpperCase());
-    check(quiz.sections[0].items.length === a.length && quiz.sections[1].items.length === b.length && quiz.sections[2].items.length === c.length, `misc spelling-${level}: not the practice sheet's questions`);
+    const { a, b, k, c } = levelSheet(level.toUpperCase());
+    check(quiz.sections[0].items.length === a.length && quiz.sections[1].items.length === b.length
+      && quiz.sections[2].items.length === k.length && quiz.sections[3].items.length === c.length, `misc spelling-${level}: not the practice sheet's questions`);
   }
   const n5 = Misc.QUIZZES.find((q) => q.id === 'spelling-n5');
   const rowOf = (si, prompt) => n5.sections[si].items.findIndex((it) => it.prompt === prompt);
   const accepts = (si, prompt, typed) => Misc.matchItems({ items: [n5.sections[si].items[rowOf(si, prompt)]] }, typed).length === 1;
   check(accepts(0, '学校', 'gakkou') && !accepts(0, '学校', 'gakou'), 'misc: 学校 is がっこう, not がこう');
   check(accepts(0, '去年', 'kyonen') && !accepts(0, '去年', 'kyounen'), 'misc: 去年 is きょねん, not きょうねん');
-  check(accepts(1, 'コ＿ヒ＿', 'ko-hi-') && !accepts(1, 'コ＿ヒ＿', 'kohi'), 'misc: コーヒー typed ko-hi-');
+  check(accepts(2, 'Coffee', 'ko-hi-') && accepts(2, 'Coffee', 'コーヒー') && !accepts(2, 'Coffee', 'kohi'), 'misc: コーヒー typed ko-hi-');
+  check(accepts(1, 'ち＿と', 'chotto') && !accepts(1, 'ち＿と', 'choto'), 'misc: ちょっと');
 
   if (failed) { console.error(`${failed} failed`); process.exit(1); }
   console.log(`spelling guide: ${words.length} words OK`);

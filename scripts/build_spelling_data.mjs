@@ -11,7 +11,7 @@ import { writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { LEVELS } from "./spelling_traps.mjs";
-import { levelSheet, gapped, hint } from "./render_spelling_practice.mjs";
+import { levelSheet, gapped, hint, ALTS } from "./render_spelling_practice.mjs";
 import { markedReading, trapNotes } from "./render_spelling_guide.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -20,10 +20,11 @@ export const DATA_FILE = path.join(ROOT, "spelling-data.js");
 export function spellingData() {
   const out = {};
   for (const level of LEVELS) {
-    const { a, b, c } = levelSheet(level);
+    const { a, b, k, c } = levelSheet(level);
     out[level] = {
       a: a.map((w) => [w.word, w.kana, hint(w), markedReading(w), trapNotes(w).join(" · ")]),
       b: b.map((w) => { const g = gapped(w); return [g.text, w.kana, hint(w), markedReading(w), g.gaps.join(" · ")]; }),
+      k: k.map((w) => [w.kana, hint(w), markedReading(w), trapNotes(w).join(" · "), ALTS[w.kana] || []]),
       c: c.map(([shown, reading]) => [shown, reading]),
     };
   }
@@ -41,13 +42,15 @@ export function spellingFile() {
   // The "Tricky spellings" quiz of the Misc page, per level, the questions of
   // the practice sheets (vocab-sheets/tokidoki-tricky-spellings-practice-*):
   // a — [word, reading, hint, reading with its traps marked, what to watch];
-  // b — [word with each trap as \\u0000, word, hint, marked word, the hidden
-  // kana]; c — [number + counter, reading ("a / b" when both are said)].
+  // b — [hiragana word with each trap as \\u0000, word, hint, marked word,
+  // the hidden kana]; k — [katakana word, its English, marked word, what to
+  // watch, other spellings that count]; c — [number + counter, reading
+  // ("a / b" when both are said)].
   // The marked readings use the guide's classes (t-long, t-short, t-tsu…).
 
   global.SPELLING_PRACTICE = {
 ${Object.entries(data).map(([level, d]) => `    ${level}: {
-${["a", "b", "c"].map((k) => `      ${k}: [\n${rows(d[k]).replace(/^ {6}/gm, "        ")}\n      ],`).join("\n")}
+${["a", "b", "k", "c"].map((k) => `      ${k}: [\n${rows(d[k]).replace(/^ {6}/gm, "        ")}\n      ],`).join("\n")}
     },`).join("\n")}
   };
 
