@@ -27,6 +27,171 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-01-lower-house-seat-cut',
+      date: '2026-12-01',
+      emoji: '🗳️',
+      titleEn: 'A bill to cut 31 proportional representation seats from the Lower House passes the House, but time is short in the Upper House',
+      sources: [
+        { name: 'Sankei Shimbun via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/2ea4782ef00b2a1a2c04ca02803f72ec91c81e4b' },
+        { name: 'Hokkoku Shimbun (Kyodo)', url: 'https://www.hokkoku.co.jp/articles/-/2307107' },
+        { name: 'Tokyo Shimbun', url: 'https://www.tokyo-np.co.jp/article/531747' },
+        { name: 'Jiji Press via Infoseek', url: 'https://news.infoseek.co.jp/article/jiji_2026113000856/' },
+      ],
+      quiz: [
+        ['How many seats would the bill cut from the House of Representatives?', '31', '13', '45', '465'],
+        ['Which seats would be cut?', 'Only proportional representation seats', 'Only single-seat district seats', 'Both kinds equally', 'Seats in the House of Councillors'],
+        ['What happens to the bill next?', 'It is debated in the House of Councillors', 'It goes to the Supreme Court', 'It becomes law at once', 'It goes back to the committee'],
+      ],
+      levels: {
+        N5: {
+          title: '衆議院[しゅうぎいん]の　議員[ぎいん]を　31人[にん]　減[へ]らす　案[あん]、衆議院[しゅうぎいん]で　可決[かけつ]',
+          lines: [
+            ['衆議院[しゅうぎいん]の　議員[ぎいん]の　数[かず]を　減[へ]らす　法律[ほうりつ]の　案[あん]が　あります。', 'There is a bill to reduce the number of members of the House of Representatives.', '衆議院 is the House of Representatives, the lower house of Japan\'s parliament (国会).'],
+            ['一日[ついたち]、衆議院[しゅうぎいん]で　この　案[あん]が　可決[かけつ]されました。', 'On the 1st, the bill was passed by the House of Representatives.', '可決 means a bill or motion is passed by a vote.'],
+            ['今[いま]、衆議院[しゅうぎいん]の　議員[ぎいん]は　465人[にん]です。', 'At the moment, the House of Representatives has 465 members.'],
+            ['この　案[あん]では、31人[にん]　減[へ]って、434人[にん]に　なります。', 'Under the bill, the number goes down by 31 to 434.'],
+            ['減[へ]るのは、「比例[ひれい]代表[だいひょう]」で　選[えら]ばれる　議員[ぎいん]だけです。', 'Only the members elected by "proportional representation" would be cut.', 'In proportional representation, people vote for a party, and each party gets seats by its share of the votes.'],
+            ['自民党[じみんとう]と　日本[にっぽん]維新[いしん]の会[かい]と　国民[こくみん]民主党[みんしゅとう]が　賛成[さんせい]しました。', 'The Liberal Democratic Party, Nippon Ishin no Kai and the Democratic Party for the People voted for it.'],
+            ['これから　参議院[さんぎいん]で　話[はな]し合[あ]いますが、国会[こっかい]は　十二日[じゅうににち]までで、時間[じかん]が　あまり　ありません。', 'Next it will be discussed in the House of Councillors, but the Diet sits only until the 12th, so there is not much time.', '参議院 is the House of Councillors, the upper house. A bill must pass both houses to become law.'],
+          ],
+        },
+        N4: {
+          title: '衆議院[しゅうぎいん]の議員[ぎいん]を31人[にん]減[へ]らす法案[ほうあん]、衆議院[しゅうぎいん]を通過[つうか]',
+          lines: [
+            ['衆議院[しゅうぎいん]の議員[ぎいん]の数[かず]を31人[にん]減[へ]らす法案[ほうあん]が、一日[ついたち]の衆議院[しゅうぎいん]の本会議[ほんかいぎ]で可決[かけつ]されました。', 'A bill to cut the number of members of the House of Representatives by 31 was passed at a plenary session of the House on the 1st.', '法案 is a bill. 本会議 is a meeting of the whole house.'],
+            ['自民党[じみんとう]、日本[にっぽん]維新[いしん]の会[かい]、国民[こくみん]民主党[みんしゅとう]の3つの党[とう]が一緒[いっしょ]に出[だ]した法案[ほうあん]です。', 'The bill was put forward together by three parties: the Liberal Democratic Party, Nippon Ishin no Kai and the Democratic Party for the People.'],
+            ['今[いま]の衆議院[しゅうぎいん]の議員[ぎいん]は465人[にん]で、小選挙区[しょうせんきょく]で289人[にん]、比例[ひれい]代表[だいひょう]で176人[にん]が選[えら]ばれています。', 'The House now has 465 members: 289 are elected in single-seat districts and 176 by proportional representation.', 'In a 小選挙区 (single-seat district) one winner is elected. In 比例代表 people vote for a party, and seats go to parties by their share of the votes.'],
+            ['法案[ほうあん]では比例[ひれい]代表[だいひょう]だけを145人[にん]に減[へ]らして、全部[ぜんぶ]で434人[にん]になります。', 'The bill cuts only the proportional representation seats, to 145, so there will be 434 in all.'],
+            ['比例[ひれい]代表[だいひょう]の中国[ちゅうごく]ブロックと四国[しこく]ブロックを一[ひと]つにまとめることも入[はい]っています。', 'It also merges the Chugoku and Shikoku proportional representation blocks into one.', 'Proportional representation seats are elected in regional blocks. 中国 here is the Chugoku region of western Japan, not China.'],
+            ['国民[こくみん]民主党[みんしゅとう]のほかの野党[やとう]は、いろいろな人[ひと]の意見[いけん]が国会[こっかい]に届[とど]きにくくなるとして、反対[はんたい]しました。', 'The opposition parties other than the Democratic Party for the People voted against it, saying it would make it harder for different views to reach the Diet.', '野党 are the parties outside the government. 〜にくい means "hard to ...".'],
+            ['法案[ほうあん]はこれから参議院[さんぎいん]で話[はな]し合[あ]われますが、国会[こっかい]は十二日[じゅうににち]に終[お]わるので、今[いま]の国会[こっかい]で成立[せいりつ]するかどうかは分[わ]かりません。', 'The bill will now be discussed in the House of Councillors, but the Diet session ends on the 12th, so it is not clear whether it will pass in this session.', '成立 means a bill becomes law.'],
+          ],
+        },
+        N3: {
+          title: '衆院[しゅういん]比例[ひれい]定数[ていすう]31減[げん]法案[ほうあん]が衆院[しゅういん]通過[つうか]　参院[さんいん]での成立[せいりつ]は不透明[ふとうめい]',
+          lines: [
+            ['衆院[しゅういん]の比例[ひれい]代表[だいひょう]の定数[ていすう]を31削減[さくげん]する選挙[せんきょ]制度[せいど]改革[かいかく]法案[ほうあん]が一日[ついたち]、衆院[しゅういん]本会議[ほんかいぎ]で自民[じみん]、日本[にっぽん]維新[いしん]の会[かい]、国民[こくみん]民主[みんしゅ]の3党[とう]の賛成[さんせい]多数[たすう]で可決[かけつ]され、衆院[しゅういん]を通過[つうか]した。', 'On the 1st, an electoral reform bill to cut the number of proportional representation seats in the Lower House by 31 was passed at a plenary session with the votes of the LDP, Nippon Ishin no Kai and the Democratic Party for the People, and cleared the House.', '衆院 is short for 衆議院. 定数 is the fixed number of seats. 賛成多数 means by a majority in favour.'],
+            ['小選挙区[しょうせんきょく]の289は維持[いじ]し、比例[ひれい]代表[だいひょう]を176から145に減[へ]らすことで、総定数[そうていすう]は465から434となる。', 'The 289 single-seat district seats stay, and by cutting proportional representation from 176 to 145, the total goes from 465 to 434.'],
+            ['比例[ひれい]の議席[ぎせき]配分[はいぶん]を、ドント式[しき]から中小[ちゅうしょう]政党[せいとう]に配分[はいぶん]されやすい「修正[しゅうせい]サンラグ式[しき]」に変[か]えるほか、中国[ちゅうごく]ブロックと四国[しこく]ブロックを統合[とうごう]して、全国[ぜんこく]を10ブロックに再編[さいへん]する。', 'Besides changing the way proportional seats are shared out from the D\'Hondt method to a "modified Sainte-Laguë" method, which gives seats more easily to small and mid-sized parties, it merges the Chugoku and Shikoku blocks, leaving 10 blocks.', 'D\'Hondt and Sainte-Laguë are ways of turning votes into seats. 中国 here is the Chugoku region.'],
+            ['審議[しんぎ]では、意見[いけん]を聞[き]かれた参考人[さんこうにん]4人[にん]全員[ぜんいん]が、法案[ほうあん]に否定的[ひていてき]な考[かんが]えを示[しめ]していた。', 'During the debate, all four expert witnesses who were asked for their views had spoken against the bill.', '参考人 are outside experts invited to give their opinions to a Diet committee.'],
+            ['国民[こくみん]民主[みんしゅ]以外[いがい]の野党[やとう]は、多様[たよう]な民意[みんい]を反映[はんえい]する機能[きのう]が損[そこ]なわれるなどとして反対[はんたい]した。', 'The opposition parties apart from the Democratic Party for the People voted against it, saying among other things that it would weaken the system\'s ability to reflect a wide range of public opinion.', '民意 is the will of the people. 損なわれる means "to be damaged, weakened".'],
+            ['3党[とう]は今国会[こんこっかい]での成立[せいりつ]を目指[めざ]すが、与党[よとう]が少数[しょうすう]の参院[さんいん]で審議[しんぎ]が順調[じゅんちょう]に進[すす]むかは不透明[ふとうめい]だ。', 'The three parties aim to pass it into law in this Diet session, but it is unclear whether debate will go smoothly in the Upper House, where the ruling side is in the minority.', '不透明 means "unclear, uncertain".'],
+            ['十二日[じゅうににち]の会期末[かいきまつ]が迫[せま]る中[なか]、会期[かいき]の延長[えんちょう]は避[さ]けられないとの見方[みかた]も広[ひろ]がっている。', 'With the end of the session on the 12th drawing near, more and more people think that extending the session cannot be avoided.', '会期末 is the end of a Diet session. 〜中 here means "while, as".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-01-coco-ichibanya-kkr',
+      date: '2026-12-01',
+      emoji: '🍛',
+      titleEn: 'House Foods sells Ichibanya, which runs the CoCo Ichibanya curry chain, to US fund KKR for about ¥71 billion',
+      sources: [
+        { name: 'nippon.com (Jiji Press)', url: 'https://www.nippon.com/en/articles/-/58202' },
+        { name: 'The Japan Times', url: 'https://www.japantimes.co.jp/business/2026/12/01/companies/kkr-japan-curry-chain-ichibanya/' },
+        { name: 'KKR press release', url: 'https://www.kkr.com/content/dam/kkr/country-sites/jp/press-release/2026/261130%20KKR%E3%80%81CoCo%E5%A3%B1%E7%95%AA%E5%B1%8B%E3%82%92%E5%B1%95%E9%96%8B%E3%81%99%E3%82%8B%E5%A3%B1%E7%95%AA%E5%B1%8B%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E5%85%AC%E9%96%8B%E8%B2%B7%E4%BB%98%E3%81%91%E3%82%92%E7%99%BA%E8%A1%A8.pdf' },
+        { name: 'Infoseek News (Kyodo)', url: 'https://news.infoseek.co.jp/article/kyodo_1500106216561705971/' },
+      ],
+      quiz: [
+        ['What kind of restaurant is CoCo Ichibanya?', 'A curry restaurant', 'A ramen shop', 'A sushi restaurant', 'A hamburger chain'],
+        ['Who is buying Ichibanya?', 'An American investment fund', 'The Japanese government', 'A Chinese food company', 'Its own workers'],
+        ['How much will House Foods get for Ichibanya?', 'About ¥71 billion', 'About ¥7.1 billion', 'About ¥710 billion', 'About ¥71 million'],
+      ],
+      levels: {
+        N5: {
+          title: 'カレーの　「ココイチ」の　会社[かいしゃ]、アメリカの　会社[かいしゃ]に',
+          lines: [
+            ['「ココイチ」は、日本[にほん]で　とても　有名[ゆうめい]な　カレーの　店[みせ]です。', '"CoCo Ichi" is a very famous curry restaurant in Japan.', 'Its full name is CoCo Ichibanya (CoCo壱番屋). ココイチ is its short name.'],
+            ['日本[にほん]に　1200より　多[おお]い　店[みせ]が　あって、外国[がいこく]にも　店[みせ]が　あります。', 'It has more than 1,200 restaurants in Japan, and restaurants abroad too.'],
+            ['ココイチの　会社[かいしゃ]は　「壱番屋[いちばんや]」で、ハウス食品[しょくひん]の　グループの　会社[かいしゃ]です。', 'The company behind CoCo Ichi is Ichibanya, and it belongs to the House Foods group.', 'House Foods is a big food maker, known for its curry roux.'],
+            ['三十日[さんじゅうにち]、ハウス食品[しょくひん]は、壱番屋[いちばんや]を　アメリカの　会社[かいしゃ]に　売[う]ると　言[い]いました。', 'On the 30th, House Foods said it will sell Ichibanya to an American company.', 'The buyer is KKR, a US investment fund.'],
+            ['値段[ねだん]は　だいたい　710億円[おくえん]です。', 'The price is about ¥71 billion.', '億 is a hundred million, so 710億 is 71 billion.'],
+            ['ハウス食品[しょくひん]は　2015年[ねん]から　壱番屋[いちばんや]を　グループに　入[い]れて　いました。', 'House Foods had had Ichibanya in its group since 2015.'],
+            ['ハウス食品[しょくひん]は、この　お金[かね]を　スパイスの　仕事[しごと]などに　使[つか]います。', 'House Foods will use the money for its spice business and other things.'],
+          ],
+        },
+        N4: {
+          title: 'ハウス食品[しょくひん]、「ココイチ」の壱番屋[いちばんや]をアメリカのファンドに売[う]る',
+          lines: [
+            ['ハウス食品[しょくひん]グループ本社[ほんしゃ]は三十日[さんじゅうにち]、カレーの店[みせ]「ココイチ」をやっている壱番屋[いちばんや]を、アメリカの投資[とうし]ファンドのKKRに売[う]ると発表[はっぴょう]しました。', 'On the 30th, House Foods Group announced that it will sell Ichibanya, which runs the CoCo Ichi curry restaurants, to the American investment fund KKR.', '投資ファンド is an investment fund. ココイチ is short for CoCo Ichibanya.'],
+            ['売[う]る値段[ねだん]は約[やく]710億円[おくえん]です。', 'The sale price is about ¥71 billion.'],
+            ['KKRは、ほかの人[ひと]が持[も]っている株[かぶ]も1株[かぶ]1250円[えん]で買[か]う予定[よてい]で、全部[ぜんぶ]で1600億円[おくえん]より多[おお]くなりそうです。', 'KKR plans to buy the shares other people hold too, at ¥1,250 a share, so the total looks set to be more than ¥160 billion.', '株 is a share in a company.'],
+            ['ココイチは日本[にほん]に1200以上[いじょう]、アメリカなど12の国[くに]や地域[ちいき]に200以上[いじょう]の店[みせ]があります。', 'CoCo Ichi has more than 1,200 restaurants in Japan and more than 200 in 12 countries and regions, including the US.'],
+            ['ハウス食品[しょくひん]は2015年[ねん]から壱番屋[いちばんや]を子会社[こがいしゃ]として持[も]っていました。', 'House Foods has owned Ichibanya as a subsidiary since 2015.', '子会社 is a company owned by another company.'],
+            ['売[う]ったお金[かね]は、スパイスの事業[じぎょう]や株主[かぶぬし]のために使[つか]うということです。', 'It says it will use the money from the sale for its spice business and for its shareholders.', '〜ということです is used to pass on what someone said.'],
+            ['株[かぶ]の買[か]い取[と]りは来年[らいねん]一月[いちがつ]の終[お]わりごろに始[はじ]まる予定[よてい]で、その後[あと]、壱番屋[いちばんや]の株[かぶ]は市場[しじょう]で買[か]えなくなります。', 'The buying of the shares is set to start around the end of January next year, after which Ichibanya\'s shares will no longer be traded on the market.', 'The company will be taken off the stock exchange (上場廃止).'],
+          ],
+        },
+        N3: {
+          title: 'ハウス食品[しょくひん]、壱番屋[いちばんや]を米[べい]ファンドに710億円[おくえん]で売却[ばいきゃく]　買収[ばいしゅう]総額[そうがく]は1600億円[おくえん]以上[いじょう]',
+          lines: [
+            ['ハウス食品[しょくひん]グループ本社[ほんしゃ]は三十日[さんじゅうにち]、カレー専門店[せんもんてん]「ココイチ」を運営[うんえい]する子会社[こがいしゃ]の壱番屋[いちばんや]を、米[べい]投資[とうし]ファンドのKKRに約[やく]710億円[おくえん]で売却[ばいきゃく]すると発表[はっぴょう]した。', 'On the 30th, House Foods Group announced that it will sell its subsidiary Ichibanya, which runs the CoCo Ichi curry chain, to the US investment fund KKR for about ¥71 billion.', '米 (べい) is short for America in news writing. 運営する means "to run, operate".'],
+            ['KKRは一般[いっぱん]株主[かぶぬし]から1株[かぶ]1250円[えん]で株式[かぶしき]を買[か]い取[と]るTOBを、来年[らいねん]一月[いちがつ]下旬[げじゅん]をめどに始[はじ]める。', 'KKR will start a tender offer (TOB) to buy shares from ordinary shareholders at ¥1,250 a share, aiming for late January next year.', 'TOB (株式公開買い付け) is a public offer to buy a company\'s shares. 〜をめどに means "aiming for".'],
+            ['買収[ばいしゅう]総額[そうがく]は1600億円[おくえん]を超[こ]える見通[みとお]しで、TOBが成立[せいりつ]すれば壱番屋[いちばんや]は上場[じょうじょう]廃止[はいし]となる。', 'The total cost of the takeover is expected to exceed ¥160 billion, and if the offer succeeds, Ichibanya will be delisted.', '上場廃止 means a company\'s shares are taken off the stock exchange.'],
+            ['壱番屋[いちばんや]は国内[こくない]に1200以上[いじょう]、米国[べいこく]など海外[かいがい]12の国[くに]・地域[ちいき]に200以上[いじょう]の店舗[てんぽ]を展開[てんかい]している。', 'Ichibanya has more than 1,200 restaurants in Japan and more than 200 in 12 countries and regions abroad, including the US.', '展開する here means "to run (shops) across an area".'],
+            ['ハウス食品[しょくひん]は2015年[ねん]に約[やく]300億円[おくえん]を投[とう]じて壱番屋[いちばんや]を子会社[こがいしゃ]化[か]したが、約[やく]11年[ねん]で手放[てばな]すことになる。', 'House Foods spent about ¥30 billion to make Ichibanya a subsidiary in 2015, and will now let it go after about 11 years.', '投じる means "to put in (money)". 手放す means "to let go of, part with".'],
+            ['売却[ばいきゃく]で得[え]た資金[しきん]は、スパイス事業[じぎょう]への投資[とうし]や株主[かぶぬし]還元[かんげん]に充[あ]てるという。', 'It says it will put the money from the sale into investment in its spice business and returns to shareholders.', '株主還元 is giving money back to shareholders. 充てる means "to use (money) for".'],
+            ['壱番屋[いちばんや]の取締役会[とりしまりやくかい]もTOBへの賛同[さんどう]を表明[ひょうめい]し、株主[かぶぬし]に応募[おうぼ]を勧[すす]めている。', 'Ichibanya\'s board has also come out in support of the tender offer and is recommending that shareholders sell their shares into it.', '取締役会 is a company\'s board of directors. 賛同 is agreement, support.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-01-hoshi-shinichi-award-ends',
+      date: '2026-12-01',
+      emoji: '📚',
+      titleEn: 'The Hoshi Shinichi Award for short science-based stories, which also took entries written by AI, will end after its 14th round',
+      sources: [
+        { name: 'Hoshi Shinichi Award (official site)', url: 'https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130' },
+        { name: 'Kyodo via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/b645abbec87dded6743721c69f1272249b01292d' },
+        { name: 'ITmedia NEWS via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/18e99a68a8bc1b0c452253b51bbd67ed5faa65e7' },
+        { name: 'TechnoEdge', url: 'https://www.techno-edge.net/article/2026/12/01/5857.html' },
+      ],
+      quiz: [
+        ['After which round will the Hoshi Shinichi Award end?', 'The 14th', 'The 4th', 'The 41st', 'The 140th'],
+        ['What kind of stories does the award look for?', 'Short stories built on scientific ideas', 'Long historical novels', 'Poems about nature', 'Picture books for small children'],
+        ['What kind of entry did the award also accept?', 'Stories written by AI', 'Only stories written by hand', 'Comics', 'Songs'],
+      ],
+      levels: {
+        N5: {
+          title: '「星[ほし]新一[しんいち]賞[しょう]」が　終[お]わります',
+          lines: [
+            ['星[ほし]新一[しんいち]は、とても　短[みじか]い　小説[しょうせつ]で　有名[ゆうめい]な　作家[さっか]です。', 'Shinichi Hoshi is a writer famous for very short stories.', 'Hoshi Shinichi (1926–1997) wrote over 1,000 "short-short" stories (ショートショート).'],
+            ['この　人[ひと]の　名前[なまえ]の　「星[ほし]新一[しんいち]賞[しょう]」と　いう　賞[しょう]が　あります。', 'There is a prize named after him, the "Hoshi Shinichi Award".', '賞 is a prize or award.'],
+            ['科学[かがく]の　アイデアを　使[つか]った　短[みじか]い　小説[しょうせつ]を　集[あつ]めて　います。', 'It collects short stories that use scientific ideas.'],
+            ['この　賞[しょう]が、今[いま]　選[えら]んで　いる　14回目[かいめ]で　終[お]わります。', 'The award will end with its 14th round, which is being judged now.'],
+            ['14回目[かいめ]には、2725の　小説[しょうせつ]が　集[あつ]まりました。', '2,725 stories were sent in for the 14th round.'],
+            ['この　賞[しょう]には、AIが　書[か]いた　小説[しょうせつ]も　出[だ]す　ことが　できました。', 'Stories written by AI could also be entered for this award.'],
+            ['賞[しょう]の　人[ひと]たちは、「役割[やくわり]を　一定[いってい]程度[ていど]　果[は]たした」と　説明[せつめい]しました。', 'The people running the award explained that it had "done its job to a certain extent".', '役割を果たす means "to play one\'s role, do one\'s job". 一定程度 means "to a certain degree".'],
+          ],
+        },
+        N4: {
+          title: '短[みじか]い小説[しょうせつ]の「星[ほし]新一[しんいち]賞[しょう]」、14回目[かいめ]で終[お]わりに',
+          lines: [
+            ['日本[にほん]経済[けいざい]新聞社[しんぶんしゃ]が2013年[ねん]に始[はじ]めた「星[ほし]新一[しんいち]賞[しょう]」が、今[いま]選[えら]んでいる14回目[かいめ]で終[お]わることになりました。', 'The Hoshi Shinichi Award, which the Nikkei newspaper started in 2013, will end with its 14th round, which is being judged now.', '〜ことになりました is used for something that has been decided.'],
+            ['三十日[さんじゅうにち]に、賞[しょう]の公式[こうしき]サイトで発表[はっぴょう]されました。', 'It was announced on the award\'s official website on the 30th.'],
+            ['星[ほし]新一[しんいち]は「ショートショート」というとても短[みじか]い小説[しょうせつ]をたくさん書[か]いた作家[さっか]で、賞[しょう]はこの人[ひと]の名前[なまえ]から付[つ]けられました。', 'Shinichi Hoshi was a writer who wrote many very short stories called "short-shorts", and the award was named after him.'],
+            ['科学[かがく]のアイデアを使[つか]った小説[しょうせつ]を集[あつ]めて、AIなど人間[にんげん]ではないものが書[か]いた作品[さくひん]も受[う]け付[つ]けてきました。', 'It collected stories that use scientific ideas, and has also accepted works written by non-humans such as AI.'],
+            ['前回[ぜんかい]の13回目[かいめ]では、2107の作品[さくひん]の中[なか]で、491の作品[さくひん]が、一部[いちぶ]にAIを使[つか]って書[か]かれていました。', 'In the previous, 13th round, 491 of the 2,107 works had been partly written using AI.'],
+            ['最後[さいご]になる14回目[かいめ]には、前回[ぜんかい]より約[やく]3割[わり]多[おお]い2725の作品[さくひん]が集[あつ]まりました。', 'For the 14th and last round, 2,725 works came in, about 30% more than last time.', '3割 is 30%.'],
+            ['賞[しょう]の実行[じっこう]委員会[いいんかい]は「役割[やくわり]を一定[いってい]程度[ていど]果[は]たした」と説明[せつめい]していて、最後[さいご]の賞[しょう]は来年[らいねん]二月[にがつ]に贈[おく]られます。', 'The award\'s organising committee explained that it had "done its job to a certain extent", and the last prizes will be given in February next year.', '実行委員会 is an organising committee.'],
+          ],
+        },
+        N3: {
+          title: '日経[にっけい]「星[ほし]新一[しんいち]賞[しょう]」、第[だい]14回[かい]で終了[しゅうりょう]へ　AIによる応募[おうぼ]も受[う]け付[つ]け',
+          lines: [
+            ['日本[にほん]経済[けいざい]新聞社[しんぶんしゃ]が主催[しゅさい]する短編[たんぺん]小説[しょうせつ]の公募[こうぼ]文学賞[ぶんがくしょう]「星[ほし]新一[しんいち]賞[しょう]」が、現在[げんざい]選考[せんこう]中[ちゅう]の第[だい]14回[かい]で終了[しゅうりょう]することになった。', 'The Hoshi Shinichi Award, an open literary prize for short stories run by the Nikkei newspaper, will end with its 14th round, now being judged.', '公募 means anyone can enter. 選考中 means "in the middle of judging".'],
+            ['実行[じっこう]委員会[いいんかい]が三十日[さんじゅうにち]、公式[こうしき]サイトで発表[はっぴょう]した。', 'The organising committee announced it on the official website on the 30th.'],
+            ['同賞[どうしょう]は、ショートショートの名手[めいしゅ]として知[し]られる作家[さっか]、星[ほし]新一[しんいち]の名[な]を冠[かん]し、「理系[りけい]文学[ぶんがく]」を掲[かか]げて2013年[ねん]に創設[そうせつ]された。', 'The award, which bears the name of Shinichi Hoshi, a writer known as a master of the short-short story, was set up in 2013 under the banner of "science-minded literature".', '同賞 means "this award". 名を冠する means "to carry someone\'s name". 理系 refers to the sciences.'],
+            ['創設[そうせつ]時[じ]から人工[じんこう]知能[ちのう]など人間[にんげん]以外[いがい]による応募[おうぼ]も受[う]け付[つ]けてきたことで知[し]られ、前回[ぜんかい]は応募[おうぼ]2107編[へん]の中[なか]で491編[へん]が一部[いちぶ]AIによる創作[そうさく]と認[みと]められた。', 'It is known for having accepted entries by non-humans such as artificial intelligence from the start, and last time 491 of the 2,107 entries were recognised as partly created by AI.', '編 is a counter for stories and poems.'],
+            ['前回[ぜんかい]は一般[いっぱん]部門[ぶもん]で受賞[じゅしょう]した4作品[さくひん]の中[なか]で、グランプリを含[ふく]む3作品[さくひん]が創作[そうさく]の過程[かてい]でAIを使用[しよう]していた。', 'Last time, three of the four prize-winning works in the general section, including the grand prix, had used AI while being written.', '部門 is a section of a contest. The award also has a junior section.'],
+            ['最終回[さいしゅうかい]となる第[だい]14回[かい]には、前回[ぜんかい]より約[やく]3割[わり]多[おお]い計[けい]2725作品[さくひん]が寄[よ]せられ、審査[しんさ]は来年[らいねん]一月[いちがつ]まで続[つづ]く。', 'The 14th and final round received a total of 2,725 works, about 30% more than last time, and judging will go on until January next year.', '寄せられる means "to be sent in".'],
+            ['実行[じっこう]委員会[いいんかい]は終了[しゅうりょう]の理由[りゆう]について、「創設[そうせつ]当初[とうしょ]に掲[かか]げた役割[やくわり]を一定[いってい]程度[ていど]果[は]たすことができた」と説明[せつめい]している。', 'On why it is ending, the organising committee explains that the award "has been able, to a certain extent, to play the role it set out to play when it was founded".', '当初 means "at first, at the start".'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-11-30-food-price-hikes',
       date: '2026-11-30',
       emoji: '🍅',
