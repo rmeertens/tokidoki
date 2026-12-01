@@ -128,6 +128,49 @@ export function sheetHtml(level) {
   const numA = a.map((w) => ({ n: ++n, w }));
   const numB = b.map((w) => ({ n: ++n, w, g: gapped(w) }));
   const numC = c.map(([shown, reading]) => ({ n: ++n, shown, reading }));
+  // The questions, or the same pages with the answers written in: every
+  // answer in its question's place, the same size, so the answers' first
+  // page answers page 1. Laid out here, not by the browser, so both halves
+  // break the same way: fixed heights, and each page's share of a section as
+  // its own grid, numbered down the left column first.
+  const PAGE = 268; // mm of content on an A4 page (271, less a little slack)
+  const ROW = 9, HEAD = 23, H2 = 11.5, INTRO = 6, MIN_ROWS = 3;
+  const body = (answers) => {
+    let left = PAGE;
+    let html = `<div class="head"><h1>Tricky spellings: ${level} practice${answers ? " — answers" : ""}</h1>
+<p class="intro">Every ${level} word that's easy to say and hard to spell — small ゃ ゅ ょ, long vowels (おう, えい, the few おお), small っ, ぱ / ば —
+in a mixed-up order. Write without looking, then check with the answers after the questions, laid out the same way; each answer says what to watch.
+The rules are in the guide, tokidoki-tricky-spellings-n5-n4.pdf (tokidoki.meertens.dev, Printables).</p></div>`;
+    left -= HEAD;
+    const newPage = () => { html += `<div class="page"></div>`; left = PAGE; };
+    const section = (title, intro, cols, cells, cls) => {
+      const head = H2 + (intro ? INTRO : 0);
+      if (left < head + MIN_ROWS * ROW) newPage();
+      html += `<div class="h2"><h2>${title}</h2></div>${intro ? `<p class="intro one">${intro}</p>` : ""}`;
+      left -= head;
+      let i = 0;
+      while (i < cells.length) {
+        let rows = Math.floor(left / ROW);
+        if (rows < 1) { newPage(); rows = Math.floor(left / ROW); }
+        const take = Math.min(cells.length - i, rows * cols);
+        const used = Math.ceil(take / cols);
+        html += `<div class="cols c${cols}" style="grid-template-rows: repeat(${used}, ${ROW}mm)">${cells.slice(i, i + take).map((c) => `<div class="q ${cls}">${c}</div>`).join("")}</div>`;
+        left -= used * ROW;
+        i += take;
+        if (i < cells.length) newPage();
+      }
+    };
+    section(`A · Write the reading in hiragana (${numA.length})`, "", 2, numA.map(({ n, w }) => `<span class="n">${n}</span><span class="w">${esc(w.word)}</span>${answers
+      ? `<span class="a">${markedReading(w)}</span><span class="m note">${esc(trapNotes(w).join(" · "))}</span>`
+      : `<span class="m">${esc(hint(w))}</span>`}`), "");
+    section(`B · Fill in the missing kana (${numB.length})`, "Each box hides one or two kana: っ / ッ, ー, a small ゃ ゅ ょ, or the second half of a long vowel.", 3,
+      numB.map(({ n, w, g }) => `<span class="n">${n}</span>${answers
+        ? `<span class="kana">${markedReading(w)}</span><span class="m note">${esc(g.gaps.join(" · "))}</span>`
+        : `<span class="kana">${esc(g.text).split("\u0000").join(blank)}</span><span class="m">${esc(hint(w))}</span>`}`), "fill");
+    section(`C · How do you read these? (${numC.length})`, "Numbers with a counter: 1, 6, 8, 10 often take っ, 3 and 何 often ば / ぱ, and 4, 7, 9 have their own forms.", 4,
+      numC.map(({ n, shown, reading }) => `<span class="n">${n}</span><span class="w">${esc(shown).replace(" (date)", '<small>date</small>')}</span>${answers ? `<span class="a">${esc(reading)}</span>` : ""}`), "cnt");
+    return html;
+  };
   return `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><title>${esc(title(level))}</title>
 <style>
@@ -139,22 +182,28 @@ export function sheetHtml(level) {
   h2 { font-size: 11pt; margin: 3mm 0 1.5mm; padding: 1mm 2mm; background: #f3ece0; border-left: 1.2mm solid #b3261e; break-after: avoid; }
   .intro { font-size: 8.3pt; color: #555; margin: 1mm 0 2mm; }
   .page { break-before: page; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; }
-  .grid.three { grid-template-columns: 1fr 1fr 1fr; column-gap: 5mm; }
-  .q { position: relative; display: flex; align-items: flex-end; gap: 2mm; height: 10.2mm; border-bottom: 0.25mm solid #bbb; break-inside: avoid; padding-bottom: 0.8mm; }
+  /* Numbered down the left column first, then the next (on each page). */
+  .cols { display: grid; grid-auto-flow: column; }
+  .cols.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 7mm; }
+  .cols.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 5mm; }
+  .cols.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 5mm; }
+  .head { height: 23mm; overflow: hidden; }
+  .h2 { height: 11.5mm; padding-top: 3mm; overflow: hidden; }
+  .h2 h2 { margin: 0; }
+  .intro.one { height: 6mm; margin: 0; white-space: nowrap; overflow: hidden; }
+  .q { position: relative; display: flex; align-items: flex-end; gap: 2mm; height: 9mm; overflow: hidden; border-bottom: 0.25mm solid #bbb; break-inside: avoid; padding-bottom: 0.8mm; }
   .q .n { width: 6mm; color: #999; font-size: 7pt; text-align: right; flex: none; }
   .q .w { font-size: 12.5pt; flex: none; }
   .q .m { position: absolute; top: 0.3mm; left: 8mm; right: 0; font-size: 6.8pt; color: #777; text-align: right; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-  .q.fill { border-bottom: none; height: 10.2mm; }
+  .q.fill { border-bottom: none; }
   .q .kana { font-size: 12pt; white-space: nowrap; }
   .gap { display: inline-block; width: 7.5mm; height: 6.2mm; border: 0.3mm solid #888; border-radius: 0.8mm; vertical-align: -1.2mm; margin: 0 0.6mm; background: #fff; }
-  .q.cnt .w { font-size: 12pt; min-width: 22mm; }
-  .ans { display: grid; grid-template-columns: 1fr 1fr 1fr; column-gap: 4mm; font-size: 7.6pt; }
-  .ans div { padding: 0.45mm 0; border-bottom: 0.2mm solid #ece7dd; break-inside: avoid; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .ans .n { color: #999; display: inline-block; width: 6mm; text-align: right; margin-right: 1mm; font-size: 6.8pt; }
-  .ans .w { font-size: 8.4pt; }
-  .ans .r { font-size: 8.4pt; margin: 0 1mm; }
-  .ans .note { color: #666; font-size: 6.5pt; }
+  .q.cnt { gap: 1.5mm; }
+  .q.cnt .w { font-size: 11.5pt; min-width: 14mm; white-space: nowrap; }
+  .q.cnt .w small { font-family: 'Segoe UI', sans-serif; font-size: 6.5pt; color: #777; margin-left: 0.5mm; }
+  .q .a { font-family: 'IPAPGothic', 'IPAGothic', 'Noto Sans CJK JP', sans-serif; font-size: 12.5pt; white-space: nowrap; margin-left: 2mm; }
+  .q.cnt .a { font-size: 11pt; margin-left: 0; }
+  .q .m.note { color: #555; }
   .t-long { color: #b3261e; font-weight: 700; text-decoration: underline; text-decoration-thickness: 0.3mm; text-underline-offset: 0.4mm; }
   .t-short { color: #1d5fb8; font-weight: 700; text-decoration: underline dotted; text-decoration-thickness: 0.3mm; text-underline-offset: 0.4mm; }
   .t-oo { color: #8a1a6b; font-weight: 700; text-decoration: underline double; }
@@ -164,28 +213,9 @@ export function sheetHtml(level) {
   .t-dzu { color: #00796b; font-weight: 700; background: #d9f0ec; }
   .t-bar, .t-ka { color: #1f7a3a; font-weight: 700; }
 </style></head><body>
-<h1>Tricky spellings: ${level} practice</h1>
-<p class="intro">Every ${level} word that's easy to say and hard to spell — small ゃ ゅ ょ, long vowels (おう, えい, the few おお), small っ, ぱ / ば —
-in a mixed-up order. Write without looking, then check with the answers on the last pages; each answer says what to watch.
-The rules are in the guide, tokidoki-tricky-spellings-n5-n4.pdf (tokidoki.meertens.dev, Printables).</p>
-
-<h2>A · Write the reading in hiragana (${numA.length})</h2>
-<div class="grid">${numA.map(({ n, w }) => `<div class="q"><span class="n">${n}</span><span class="w">${esc(w.word)}</span><span class="m">${esc(hint(w))}</span></div>`).join("")}</div>
-
-<h2>B · Fill in the missing kana (${numB.length})</h2>
-<p class="intro">Each box hides one or two kana: っ / ッ, ー, a small ゃ ゅ ょ, or the second half of a long vowel.</p>
-<div class="grid three">${numB.map(({ n, w, g }) => `<div class="q fill"><span class="n">${n}</span><span class="kana">${esc(g.text).split("\u0000").join(blank)}</span><span class="m">${esc(shortMeaning(w.meaning))}</span></div>`).join("")}</div>
-
-<h2 class="page">C · How do you read these? (${numC.length})</h2>
-<p class="intro">Numbers with a counter: 1, 6, 8, 10 often take っ, 3 and 何 often ば / ぱ, and 4, 7, 9 have their own forms.</p>
-<div class="grid three">${numC.map(({ n, shown }) => `<div class="q cnt"><span class="n">${n}</span><span class="w">${esc(shown)}</span></div>`).join("")}</div>
-
-<h2 class="page">Answers</h2>
-<div class="ans">
-${numA.map(({ n, w }) => `<div><span class="n">${n}</span><span class="w">${esc(w.word)}</span><span class="r">${markedReading(w)}</span><span class="note">${trapNotes(w).map(esc).join(" · ")}</span></div>`).join("")}
-${numB.map(({ n, w, g }) => `<div><span class="n">${n}</span><span class="r">${markedReading(w)}</span><span class="note">${g.gaps.map(esc).join(" · ")}</span></div>`).join("")}
-${numC.map(({ n, shown, reading }) => `<div><span class="n">${n}</span><span class="w">${esc(shown)}</span><span class="r">${esc(reading)}</span></div>`).join("")}
-</div>
+${body(false)}
+<div class="page"></div>
+${body(true)}
 </body></html>`;
 }
 

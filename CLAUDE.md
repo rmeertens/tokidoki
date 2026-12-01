@@ -215,7 +215,10 @@
   `node scripts/render_spelling_practice.mjs` (stamp as above): write the
   reading of the kanji words, fill in the hidden kana of the kana words (one
   same-width blank per trap), read 45 counters from the guide's tables, in a
-  seeded order, answers last. Words written alike get a hint in `HINTS`.
+  seeded order, numbered down each column, then the answers laid out exactly
+  like the questions (each in its question's place; the script splits the
+  pages itself, with fixed row heights, so both halves break alike). Words
+  written alike get a hint in `HINTS`.
   The Misc page has the same questions as a quiz, "Tricky spellings" with
   N5 / N4 tabs (`spelling-n5`, `spelling-n4` in `misc.js`), from
   `spelling-data.js`, written by `node scripts/build_spelling_data.mjs`:
