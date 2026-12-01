@@ -4,9 +4,11 @@
 //
 // A quiz is made of sections. In a "find" section the answers are hidden and
 // you type them in any order into one box; in a "fill" section each prompt is
-// shown and you type its answer next to it. Either way an answer counts the
-// moment it's right, romaji turns into kana as you type, and Give up shows
-// what you missed. The pure parts are exported for test_misc.js.
+// shown and you type its answer next to it. Either way Enter checks what
+// you typed (nothing counts while you type, which would give the length of
+// an answer away): a wrong fill answer is marked at once, crossed out next to
+// the right one. Romaji turns into kana as you type, and Give up shows what
+// you missed. The pure parts are exported for test_misc.js.
 (function (global) {
   'use strict';
 
@@ -1343,8 +1345,7 @@
       glyph: '発',
       title: 'Tricky spellings: small ゃ, long vowels, っ',
       ja: 'まちがえやすい読み方',
-      desc: `Is it しゅっぱつ or しゅうぱつ, きょねん or きょうねん? Every ${level} word that's easy to say and hard to spell — small ゃ ゅ ょ, long vowels, っ, ぱ / ば — and the counters (じゅっぷん, さんびゃく). Press Enter to check each answer: a wrong one shows the right spelling at once. The rules and printable sheets: Practice Sheets → Tricky spellings.`,
-      checkOnEnter: true,
+      desc: `Is it しゅっぱつ or しゅうぱつ, きょねん or きょうねん? Every ${level} word that's easy to say and hard to spell — small ゃ ゅ ょ, long vowels, っ, ぱ / ば — and the counters (じゅっぷん, さんびゃく). The rules and printable sheets: Practice Sheets → Tricky spellings.`,
       sections: spellingSections(SPELLING[level]),
     })),
     {
@@ -1541,7 +1542,7 @@
 
     let quiz = null;
     let found = [];       // per section, a Set of item indices
-    let wrong = [];       // per section, the multiple-choice items answered wrong
+    let wrong = [];       // per section, the items answered wrong (checked on Enter)
     let started = 0;
     let timer = null;
     let over = false;
@@ -1724,6 +1725,7 @@
       const sec = quiz.sections[si];
       const text = enter && Romaji ? Romaji.flush(inp) : inp.value;
       const box = inp.closest('.misc-section');
+      if (!enter || !text.trim()) return;
       if (sec.type === 'find') {
         const hits = matchItems(sec, text, found[si]);
         const miss = box.querySelector('.misc-miss');
@@ -1731,10 +1733,13 @@
           hits.forEach(i => reveal(si, i, 'found'));
           inp.value = '';
           miss.textContent = '';
-        } else if (enter && text.trim()) {
+        } else {
           const s = normalize(text);
           const again = matchItems(sec, text).length;
           miss.textContent = again ? 'Already got that one.' : (sec.miss && sec.miss(s)) || 'Not one of them.';
+          inp.classList.remove('misc-wrong');
+          void inp.offsetWidth;
+          inp.classList.add('misc-wrong');
           inp.select();
         }
       } else {
@@ -1745,22 +1750,9 @@
           const next = open.slice(open.indexOf(inp)).concat(open).find(x => !x.disabled);
           if (next) next.focus();
         };
-        // Checked only on Enter (the spelling quizzes): no counting while
-        // typing, which would give the length away (じしょ before you add う),
-        // and a wrong answer is marked straight away, with the right spelling.
-        if (quiz.checkOnEnter) {
-          if (!enter || !text.trim()) return;
-          if (right) reveal(si, i, 'found');
-          else { wrong[si].add(i); reveal(si, i, 'missed', text); }
-          goNext();
-        } else if (right) {
-          reveal(si, i, 'found');
-          goNext();
-        } else if (enter) {
-          inp.classList.remove('misc-wrong');
-          void inp.offsetWidth;
-          inp.classList.add('misc-wrong');
-        }
+        if (right) reveal(si, i, 'found');
+        else { wrong[si].add(i); reveal(si, i, 'missed', text); }
+        goNext();
       }
       updateScore();
       if (allAnswered()) finish();
@@ -1842,6 +1834,7 @@
     function onRetype(inp, enter) {
       const sec = quiz.sections[+inp.dataset.section];
       const text = enter && Romaji ? Romaji.flush(inp) : inp.value;
+      if (!enter || !text.trim()) return;
       if (matchItems({ items: [sec.items[+inp.dataset.row]] }, text).length) {
         endRetype(inp, true);
         // On to the next answer still to get right, if any.
@@ -1850,10 +1843,9 @@
         const next = rows.slice(at + 1).concat(rows.slice(0, at))
           .find(r => r.classList.contains('misc-missed') && !r.classList.contains('misc-retyped'));
         if (next) startRetype(next);
-      } else if (enter) {
-        inp.classList.remove('misc-wrong');
-        void inp.offsetWidth;
-        inp.classList.add('misc-wrong');
+      } else {
+        // Wrong again: the answer comes back (still red); click it to retry.
+        endRetype(inp, false);
       }
     }
 

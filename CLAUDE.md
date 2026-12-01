@@ -223,9 +223,9 @@
   N5 / N4 tabs (`spelling-n5`, `spelling-n4` in `misc.js`), from
   `spelling-data.js`, written by `node scripts/build_spelling_data.mjs`:
   re-run it after changing the traps or the sheets (`test_spelling_guide.js`
-  fails while it's stale). Its answers are checked only on Enter
-  (`checkOnEnter`): counting while typing would give the length away, and a
-  wrong answer is marked at once, crossed out next to the right spelling.
+  fails while it's stale). Like every Misc quiz, its answers are checked
+  only on Enter: counting while typing would give the length away, and a
+  wrong fill answer is marked at once, crossed out next to the right one.
 
 - JLPT Reading (`jlpt-reading.html`, `jlpt-reading.js`, scores in
   `tokidoki_jlpt_reading`) practises the reading section's practical texts,
