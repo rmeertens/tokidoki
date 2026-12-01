@@ -1375,6 +1375,19 @@
   // watch.
   function spellingSections(d) {
     const watch = note => note ? ` <span class="misc-prompt-en">${esc(note)}</span>` : '';
+    // Kana words, asked by their English only: no boxes to show where the
+    // っ, ー or う goes.
+    const kanaSection = (label, rows) => ({
+      type: 'fill',
+      label,
+      columns: ['English', 'Spelled'],
+      items: rows.map(([word, hint, marked, note, alts]) => ({
+        prompt: hint,
+        answer: word,
+        accept: [word, ...alts],
+        answerHtml: `<span class="misc-spell">${marked}</span>${watch([note, ...alts.map(x => `or ${x}`)].filter(Boolean).join(' · '))}`,
+      })),
+    });
     return [
       {
         type: 'fill',
@@ -1387,28 +1400,8 @@
           answerHtml: `<span class="misc-spell">${marked}</span>${watch(note)}`,
         })),
       },
-      {
-        type: 'fill',
-        label: 'Type the whole word — each box hides っ, a small ゃ ゅ ょ or half a long vowel',
-        columns: ['Word', 'Spelled'],
-        items: d.b.map(([gapped, word, hint, marked, hidden]) => ({
-          prompt: gapped.replace(/\u0000/g, '＿'),
-          promptHtml: `${gapped.split('\u0000').map(esc).join('<span class="misc-gap"></span>')} <span class="misc-prompt-en">${esc(hint)}</span>`,
-          answer: word,
-          answerHtml: `<span class="misc-spell">${marked}</span>${watch(hidden)}`,
-        })),
-      },
-      {
-        type: 'fill',
-        label: 'Write in katakana — watch ー, ッ and the small ャ ュ ョ ィ ェ ォ',
-        columns: ['English', 'Katakana'],
-        items: (d.k || []).map(([word, hint, marked, note, alts]) => ({
-          prompt: hint,
-          answer: word,
-          accept: [word, ...alts],
-          answerHtml: `<span class="misc-spell">${marked}</span>${watch([note, ...alts.map(x => `or ${x}`)].filter(Boolean).join(' · '))}`,
-        })),
-      },
+      kanaSection('Write in hiragana — watch っ, the small ゃ ゅ ょ and the long vowels', d.b || []),
+      kanaSection('Write in katakana — watch ー, ッ and the small ャ ュ ョ ィ ェ ォ', d.k || []),
       {
         type: 'fill',
         label: 'Numbers with a counter: how are they read?',

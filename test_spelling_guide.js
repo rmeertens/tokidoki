@@ -71,7 +71,7 @@ const check = (ok, msg) => { if (!ok) { failed++; console.error('FAIL:', msg); }
 
   // The practice sheets: every guide word once per level, the blanks give
   // the word back, no two questions alike, the counters as in the tables.
-  const { levelSheet, gapped, hint, counterItems, outFile } = await import('./scripts/render_spelling_practice.mjs');
+  const { levelSheet, hint, counterItems, outFile } = await import('./scripts/render_spelling_practice.mjs');
   for (const level of ['N5', 'N4']) {
     const { a, b, k, c } = levelSheet(level);
     const mine = words.filter((w) => w.level === level);
@@ -82,14 +82,8 @@ const check = (ok, msg) => { if (!ok) { failed++; console.error('FAIL:', msg); }
     for (const w of k) check(!/lit:/.test(hint(w)), `${level} ${w.kana}: the English spells the word out (${hint(w)})`);
     const shownA = a.map((w) => w.word + '|' + hint(w));
     check(new Set(shownA).size === shownA.length, `${level} practice A: two questions look alike`);
-    const shownB = b.map((w) => gapped(w).text + '|' + hint(w));
-    check(new Set(shownB).size === shownB.length, `${level} practice B: two questions look alike`);
-    for (const w of b) {
-      const g = gapped(w);
-      check(g.gaps.length > 0, `${level} ${w.word}: nothing to fill in`);
-      let i = 0;
-      check(g.text.replace(/\u0000/g, () => g.gaps[i++]) === w.kana, `${level} ${w.word}: blanks don't give the word back`);
-    }
+    const shownB = b.map((w) => hint(w));
+    check(new Set(shownB).size === shownB.length, `${level} practice B: two hiragana words with the same English`);
     check(c.length === 45 && c.filter((x) => x[2]).length >= 30, `${level} practice C: ${c.length} counters`);
     check(fs.existsSync(outFile(level)), `${outFile(level)} missing — run node scripts/render_spelling_practice.mjs`);
   }
@@ -118,7 +112,7 @@ const check = (ok, msg) => { if (!ok) { failed++; console.error('FAIL:', msg); }
   check(accepts(0, '学校', 'gakkou') && !accepts(0, '学校', 'gakou'), 'misc: 学校 is がっこう, not がこう');
   check(accepts(0, '去年', 'kyonen') && !accepts(0, '去年', 'kyounen'), 'misc: 去年 is きょねん, not きょうねん');
   check(accepts(2, 'Coffee', 'ko-hi-') && accepts(2, 'Coffee', 'コーヒー') && !accepts(2, 'Coffee', 'kohi'), 'misc: コーヒー typed ko-hi-');
-  check(accepts(1, 'ち＿と', 'chotto') && !accepts(1, 'ち＿と', 'choto'), 'misc: ちょっと');
+  check(accepts(1, 'A little, a bit', 'chotto') && !accepts(1, 'A little, a bit', 'choto'), 'misc: ちょっと');
 
   if (failed) { console.error(`${failed} failed`); process.exit(1); }
   console.log(`spelling guide: ${words.length} words OK`);

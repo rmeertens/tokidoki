@@ -5,10 +5,12 @@
 // The same words as the guide (scripts/spelling_traps.mjs), as exercises
 // to fill in by hand, in a fixed shuffled order:
 //   A. every word with kanji: write its reading in hiragana;
-//   B. the hiragana and katakana words: fill in the missing kana — each
-//      trap (っ, ー, small ゃ / ャ, the う of a long vowel) is a blank of
-//      the same width, so the blank doesn't tell how much goes in;
-//   C. numbers with a counter (6本, 10分, 300, 4人): write how they're read.
+//   B. the hiragana words (ちょっと, りっぱ), from their English alone:
+//      write them in hiragana;
+//   C. the katakana words (ノート, ベッド), from their English: write them;
+//   D. numbers with a counter (6本, 10分, 300, 4人): write how they're read.
+// No boxes or letters to go on: where the っ / ー / ゃ / う goes is the
+// question.
 // The answers, coloured and with what to watch, are on the last pages.
 //
 //   node scripts/render_spelling_practice.mjs [--html <dir>]
@@ -32,38 +34,6 @@ function hash(s) {
   return h;
 }
 const shuffled = (list, key, salt) => list.slice().sort((a, b) => hash(salt + key(a)) - hash(salt + key(b)) || key(a).localeCompare(key(b)));
-
-// ─── Fill in the missing kana ────────────────────────────────────────────────
-
-// The kana a hiragana / katakana word's traps hide: っ / ッ, ー, the small
-// ゃ / ャ, the う / い / お of a long vowel, づ.
-function hiddenAt(w) {
-  const hide = new Set();
-  for (const t of w.traps) {
-    if (t.kind === "tsu" || t.kind === "dzu" || t.kind === "p" || t.kind === "voice") hide.add(t.at);
-    else if (t.kind === "bar" || t.kind === "ka" || t.kind === "small" || t.kind === "oo") hide.add(t.at + 1);
-    else if (t.kind === "long") hide.add(t.at + t.len - 1);
-  }
-  return hide;
-}
-
-// The word with each run of hidden kana as one blank: ち（　）と for ちょっと.
-// Also the hidden runs, the answers.
-export function gapped(w) {
-  const chars = [...w.kana];
-  const hide = hiddenAt(w);
-  let text = "";
-  const gaps = [];
-  for (let i = 0; i < chars.length;) {
-    if (!hide.has(i)) { text += chars[i++]; continue; }
-    let j = i;
-    while (hide.has(j)) j++;
-    gaps.push(chars.slice(i, j).join(""));
-    text += "\u0000";
-    i = j;
-  }
-  return { text, gaps };
-}
 
 // ─── Numbers and counters ────────────────────────────────────────────────────
 
@@ -106,9 +76,9 @@ export function levelSheet(level) {
   const words = trapWords().filter((w) => w.level === level);
   const key = (w) => w.word + "|" + w.kana;
   const a = shuffled(words.filter((w) => w.source === "kanji" || w.source === "whole"), key, level + "A");
+  // The kana words are written from their English alone: boxes would give
+  // away where the っ, ー and う go.
   const b = shuffled(words.filter((w) => w.source === "hiragana"), key, level + "B");
-  // Katakana words are written from their English alone: with boxes, the
-  // boxes give away where the ー and ッ go.
   const k = shuffled(words.filter((w) => w.source === "katakana"), key, level + "K");
   // Counters: mostly the forms that change (bold in the guide's tables),
   // a few that don't.
@@ -119,15 +89,28 @@ export function levelSheet(level) {
   return { level, a, b, k, c };
 }
 
-const blank = `<span class="gap"></span>`;
-
 // Hints for words written alike: 十 is じゅう as a number, とお counting things.
 const HINTS = { "十|じゅう": "Ten (the number)", "十|とお": "Ten (things: ひとつ, ふたつ…)" };
-// Katakana words are asked by their English only, so it must point to one
-// word, without spelling it out (not "lit: white shirt").
-const KATAKANA_HINTS = {
+// Kana words are asked by their English only, so it must point to one word
+// (ええ and そう are both "Yes" in the list; やっと and とうとう both "At
+// last"), without spelling it out (not "lit: white shirt").
+const KANA_HINTS = {
+  // Hiragana
+  "ああ": "Ah! Oh! (surprise)", "あっち": "Over there (casual)", "こっち": "This way (casual)",
+  "そっち": "There, by you (casual)", "どっち": "Which one? (casual)",
+  "いいえ": "No (polite)", "ええ": "Yes (softer than はい)", "そう": "So, that's right",
+  "さあ": "Come on! / Hmm…", "じゃ": "Well then (casual)", "そうして": "And then, like that",
+  "ちょっと": "A little, a bit", "どうして": "Why", "どうぞ": "Please, go ahead", "どうも": "Thanks; very",
+  "まっすぐ": "Straight ahead", "もう": "Already", "もっと": "More", "ゆっくりと": "Slowly",
+  "りっぱ": "Splendid, fine", "おじいさん": "Grandfather", "おばあさん": "Grandmother",
+  "すっと": "Swiftly, quietly", "とうとう": "In the end, after all", "やっと": "At last (with relief)",
+  "しっかり": "Firmly, steadily", "いらっしゃる": "To come / go (honorific)", "おっしゃる": "To say (honorific)",
+  "ちっとも": "Not at all (+ negative)", "さっき": "A little while ago", "すっかり": "Completely",
+  "ごちそう": "A feast, a treat", "はっきり": "Clearly", "おもちゃ": "Toy", "びっくりする": "To be surprised",
+  "こう": "Like this, in this way", "きっと": "Surely, certainly", "もうすぐ": "Very soon",
+  // Katakana
   "カップ": "Cup (a mug, a teacup)", "コップ": "Glass (to drink from)",
-  "ワイシャツ": "Dress shirt (white, for work)", "シャツ": "Shirt",
+  "ワイシャツ": "Dress shirt (for work)", "シャツ": "Shirt",
   "アパート": "Apartment", "デパート": "Department store", "カレー": "Curry (and rice)",
   "ストーブ": "Heater (stove)", "フィルム": "Film (for a camera)", "パーティー": "Party",
   "ページ": "Page", "メートル": "Metre", "レコード": "Record (vinyl)",
@@ -135,7 +118,7 @@ const KATAKANA_HINTS = {
   "チェックする": "To check", "コピーする": "To copy", "スポーツ": "Sport(s)",
 };
 export const hint = (w) => HINTS[w.word + "|" + w.kana]
-  || (w.source === "katakana" && KATAKANA_HINTS[w.kana]) || shortMeaning(w.meaning);
+  || ((w.source === "hiragana" || w.source === "katakana") && KANA_HINTS[w.kana]) || shortMeaning(w.meaning);
 // Other spellings that count too.
 export const ALTS = { "コンピュータ": ["コンピューター"], "パーティー": ["パーティ"] };
 
@@ -143,7 +126,7 @@ export function sheetHtml(level) {
   const { a, b, k, c } = levelSheet(level);
   let n = 0;
   const numA = a.map((w) => ({ n: ++n, w }));
-  const numB = b.map((w) => ({ n: ++n, w, g: gapped(w) }));
+  const numB = b.map((w) => ({ n: ++n, w }));
   const numK = k.map((w) => ({ n: ++n, w }));
   const numC = c.map(([shown, reading]) => ({ n: ++n, shown, reading }));
   // The questions, or the same pages with the answers written in: every
@@ -181,10 +164,10 @@ The rules are in the guide, tokidoki-tricky-spellings-n5-n4.pdf (tokidoki.meerte
     section(`A · Write the reading in hiragana (${numA.length})`, "", 2, numA.map(({ n, w }) => `<span class="n">${n}</span><span class="w">${esc(w.word)}</span>${answers
       ? `<span class="a">${markedReading(w)}</span><span class="m note">${esc(trapNotes(w).join(" · "))}</span>`
       : `<span class="m">${esc(hint(w))}</span>`}`), "");
-    section(`B · Fill in the missing kana (${numB.length})`, "Each box hides one or two kana: っ, a small ゃ ゅ ょ, or the second half of a long vowel.", 4,
-      numB.map(({ n, w, g }) => `<span class="n">${n}</span>${answers
-        ? `<span class="kana">${markedReading(w)}</span><span class="m note">${esc(g.gaps.join(" · "))}</span>`
-        : `<span class="kana">${esc(g.text).split("\u0000").join(blank)}</span><span class="m">${esc(hint(w))}</span>`}`), "fill");
+    section(`B · Write in hiragana (${numB.length})`, "Watch the small っ, the small ゃ ゅ ょ and the long vowels (おう, いい, ああ).", 4,
+      numB.map(({ n, w }) => `<span class="n">${n}</span>${answers
+        ? `<span class="kana">${markedReading(w)}</span><span class="m note">${esc(trapNotes(w).join(" · "))}</span>`
+        : `<span class="en">${esc(hint(w))}</span>`}`), "kata");
     section(`C · Write in katakana (${numK.length})`, "Watch the long ー, the small ッ and the small ャ ュ ョ ィ ェ ォ.", 4,
       numK.map(({ n, w }) => `<span class="n">${n}</span>${answers
         ? `<span class="kana">${markedReading(w)}</span><span class="m note">${esc([...trapNotes(w), ...(ALTS[w.kana] || []).map((x) => "or " + x)].join(" · "))}</span>`
@@ -219,8 +202,7 @@ The rules are in the guide, tokidoki-tricky-spellings-n5-n4.pdf (tokidoki.meerte
   .q .m { position: absolute; top: 0.3mm; left: 8mm; right: 0; font-size: 6.8pt; color: #777; text-align: right; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
   .q.fill { border-bottom: none; }
   .q .kana { font-size: 12pt; white-space: nowrap; }
-  .gap { display: inline-block; width: 7.5mm; height: 5.2mm; border: 0.3mm solid #888; border-radius: 0.8mm; vertical-align: -1.2mm; margin: 0 0.6mm; background: #fff; }
-  .q.kata .en { font-size: 8.6pt; color: #333; align-self: flex-start; padding-top: 0.4mm; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .q.kata .en { font-size: 8.2pt; color: #333; align-self: flex-start; padding-top: 0.4mm; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .q.cnt { gap: 1.5mm; }
   .q.cnt .w { font-size: 11.5pt; min-width: 14mm; white-space: nowrap; }
   .q.cnt .w small { font-family: 'Segoe UI', sans-serif; font-size: 6.5pt; color: #777; margin-left: 0.5mm; }
