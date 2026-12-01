@@ -95,6 +95,25 @@ const check = (ok, msg) => { if (!ok) { failed++; console.error('FAIL:', msg); }
   }
   check(fs.readFileSync('kanji.html', 'utf8').includes('vocab-sheets/tokidoki-tricky-spellings-practice-n5.pdf'), 'kanji.html has no link to the practice sheets');
 
+  // The Misc page's quiz: spelling-data.js is up to date, and every
+  // question's answer is accepted, typed in romaji too.
+  const { spellingFile, DATA_FILE } = await import('./scripts/build_spelling_data.mjs');
+  check(fs.readFileSync(DATA_FILE, 'utf8') === spellingFile(), 'spelling-data.js is stale — run node scripts/build_spelling_data.mjs');
+  const Misc = require('./misc.js');
+  for (const level of ['n5', 'n4']) {
+    const quiz = Misc.QUIZZES.find((q) => q.id === `spelling-${level}`);
+    check(quiz && quiz.group === 'spelling' && quiz.sections.length === 3, `misc: no spelling-${level} quiz`);
+    if (!quiz) continue;
+    const { a, b, c } = levelSheet(level.toUpperCase());
+    check(quiz.sections[0].items.length === a.length && quiz.sections[1].items.length === b.length && quiz.sections[2].items.length === c.length, `misc spelling-${level}: not the practice sheet's questions`);
+  }
+  const n5 = Misc.QUIZZES.find((q) => q.id === 'spelling-n5');
+  const rowOf = (si, prompt) => n5.sections[si].items.findIndex((it) => it.prompt === prompt);
+  const accepts = (si, prompt, typed) => Misc.matchItems({ items: [n5.sections[si].items[rowOf(si, prompt)]] }, typed).length === 1;
+  check(accepts(0, '学校', 'gakkou') && !accepts(0, '学校', 'gakou'), 'misc: 学校 is がっこう, not がこう');
+  check(accepts(0, '去年', 'kyonen') && !accepts(0, '去年', 'kyounen'), 'misc: 去年 is きょねん, not きょうねん');
+  check(accepts(1, 'コ＿ヒ＿', 'ko-hi-') && !accepts(1, 'コ＿ヒ＿', 'kohi'), 'misc: コーヒー typed ko-hi-');
+
   if (failed) { console.error(`${failed} failed`); process.exit(1); }
   console.log(`spelling guide: ${words.length} words OK`);
 })();

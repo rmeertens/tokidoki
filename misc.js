@@ -18,6 +18,10 @@
   /* global ALL_ADJECTIVES */
   const ADJECTIVES = typeof ALL_ADJECTIVES !== 'undefined' ? ALL_ADJECTIVES
     : typeof require !== 'undefined' ? require('./verbs.js').ALL_ADJECTIVES : [];
+  // The tricky-spellings questions, per level (spelling-data.js, built by
+  // scripts/build_spelling_data.mjs).
+  const SPELLING = global.SPELLING_PRACTICE
+    || (typeof require !== 'undefined' ? require('./spelling-data.js') : {});
   const STORE_KEY = 'tokidoki_misc';
   const SETTINGS_KEY = 'tokidoki_misc_settings';
 
@@ -1331,6 +1335,17 @@
         ].map(([prompt, answer]) => ({ prompt, answer })),
       }],
     },
+    // One quiz per level, as tabs.
+    ...['N5', 'N4'].filter(level => SPELLING[level]).map(level => ({
+      id: `spelling-${level.toLowerCase()}`,
+      group: 'spelling',
+      tab: level,
+      glyph: '発',
+      title: 'Tricky spellings: small ゃ, long vowels, っ',
+      ja: 'まちがえやすい読み方',
+      desc: `Is it しゅっぱつ or しゅうぱつ, きょねん or きょうねん? Every ${level} word that's easy to say and hard to spell — small ゃ ゅ ょ, long vowels, っ, ぱ / ば — and the counters (じゅっぷん, さんびゃく). The rules and printable sheets: Practice Sheets → Tricky spellings.`,
+      sections: spellingSections(SPELLING[level]),
+    })),
     {
       id: 'counters',
       glyph: '枚',
@@ -1348,6 +1363,49 @@
       }],
     },
   ];
+
+  // ─── Tricky spellings ───────────────────────────────────────────────────────
+
+  // The three sections of one level: write the reading of the kanji words,
+  // type the kana words whose traps are boxes, read the counters. Answers
+  // show the trap coloured (t-long, t-short… as on the PDF guide) and what to
+  // watch.
+  function spellingSections(d) {
+    const watch = note => note ? ` <span class="misc-prompt-en">${esc(note)}</span>` : '';
+    return [
+      {
+        type: 'fill',
+        label: 'Write the reading in hiragana',
+        columns: ['Word', 'Reading'],
+        items: d.a.map(([word, kana, hint, marked, note]) => ({
+          prompt: word,
+          promptHtml: `${esc(word)} <span class="misc-prompt-en">${esc(hint)}</span>`,
+          answer: kana,
+          answerHtml: `<span class="misc-spell">${marked}</span>${watch(note)}`,
+        })),
+      },
+      {
+        type: 'fill',
+        label: 'Type the whole word — each box hides っ, ー, a small ゃ ゅ ょ or half a long vowel',
+        columns: ['Word', 'Spelled'],
+        items: d.b.map(([gapped, word, hint, marked, hidden]) => ({
+          prompt: gapped.replace(/\u0000/g, '＿'),
+          promptHtml: `${gapped.split('\u0000').map(esc).join('<span class="misc-gap"></span>')} <span class="misc-prompt-en">${esc(hint)}</span>`,
+          answer: word,
+          answerHtml: `<span class="misc-spell">${marked}</span>${watch(hidden)}`,
+        })),
+      },
+      {
+        type: 'fill',
+        label: 'Numbers with a counter: how are they read?',
+        columns: ['Number', 'Reading'],
+        items: d.c.map(([shown, reading]) => {
+          const forms = reading.split(' / ');
+          return { prompt: shown, answer: forms[0], answerHtml: esc(reading), accept: forms };
+        }),
+      },
+    ];
+  }
 
   // ─── Matching ──────────────────────────────────────────────────────────────
 

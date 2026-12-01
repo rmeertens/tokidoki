@@ -216,6 +216,11 @@
   reading of the kanji words, fill in the hidden kana of the kana words (one
   same-width blank per trap), read 45 counters from the guide's tables, in a
   seeded order, answers last. Words written alike get a hint in `HINTS`.
+  The Misc page has the same questions as a quiz, "Tricky spellings" with
+  N5 / N4 tabs (`spelling-n5`, `spelling-n4` in `misc.js`), from
+  `spelling-data.js`, written by `node scripts/build_spelling_data.mjs`:
+  re-run it after changing the traps or the sheets (`test_spelling_guide.js`
+  fails while it's stale).
 
 - JLPT Reading (`jlpt-reading.html`, `jlpt-reading.js`, scores in
   `tokidoki_jlpt_reading`) practises the reading section's practical texts,

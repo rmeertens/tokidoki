@@ -7872,6 +7872,14 @@ a.chapter-card.news-headline-card {
 .misc-prompt rt, .misc-answer rt { font-size: 0.55em; font-weight: 400; }
 .misc-answer { font-size: 1.05rem; font-weight: 700; color: var(--green); padding: 0 4px; }
 .misc-missed .misc-answer { color: var(--red); }
+/* Tricky spellings: the trap in an answer, underlined (long / short / おお) or
+   highlighted (っ, small ゃ, ぱ, ー), keeping the answer's green or red. */
+.misc-gap { display: inline-block; width: 1.6em; height: 1.15em; margin: 0 2px; vertical-align: -0.2em; border: 1.5px solid var(--text-dim); border-radius: 3px; }
+.misc-spell .t-long { text-decoration: underline 2px; text-underline-offset: 3px; }
+.misc-spell .t-short { text-decoration: underline dotted 2px; text-underline-offset: 3px; }
+.misc-spell .t-oo { text-decoration: underline double; text-underline-offset: 3px; }
+.misc-spell .t-tsu, .misc-spell .t-small, .misc-spell .t-p, .misc-spell .t-voice,
+.misc-spell .t-dzu, .misc-spell .t-bar, .misc-spell .t-ka { background: rgba(240, 180, 40, 0.28); border-radius: 3px; }
 .misc-deck-btn {
   margin-left: 8px;
   width: 28px;
