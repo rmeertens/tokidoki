@@ -7874,6 +7874,7 @@ a.chapter-card.news-headline-card {
 .misc-missed .misc-answer { color: var(--red); }
 /* Tricky spellings: the trap in an answer, underlined (long / short / おお) or
    highlighted (っ, small ゃ, ぱ, ー), keeping the answer's green or red. */
+.misc-typed { color: var(--red); font-weight: 400; margin-right: 8px; text-decoration-thickness: 2px; }
 .misc-gap { display: inline-block; width: 1.6em; height: 1.15em; margin: 0 2px; vertical-align: -0.2em; border: 1.5px solid var(--text-dim); border-radius: 3px; }
 .misc-spell .t-long { text-decoration: underline 2px; text-underline-offset: 3px; }
 .misc-spell .t-short { text-decoration: underline dotted 2px; text-underline-offset: 3px; }

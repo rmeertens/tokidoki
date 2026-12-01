@@ -103,6 +103,7 @@ const check = (ok, msg) => { if (!ok) { failed++; console.error('FAIL:', msg); }
   for (const level of ['n5', 'n4']) {
     const quiz = Misc.QUIZZES.find((q) => q.id === `spelling-${level}`);
     check(quiz && quiz.group === 'spelling' && quiz.sections.length === 3, `misc: no spelling-${level} quiz`);
+    check(quiz && quiz.checkOnEnter === true, `misc spelling-${level}: answers must be checked on Enter, not while typing`);
     if (!quiz) continue;
     const { a, b, c } = levelSheet(level.toUpperCase());
     check(quiz.sections[0].items.length === a.length && quiz.sections[1].items.length === b.length && quiz.sections[2].items.length === c.length, `misc spelling-${level}: not the practice sheet's questions`);

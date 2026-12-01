@@ -1343,7 +1343,8 @@
       glyph: '発',
       title: 'Tricky spellings: small ゃ, long vowels, っ',
       ja: 'まちがえやすい読み方',
-      desc: `Is it しゅっぱつ or しゅうぱつ, きょねん or きょうねん? Every ${level} word that's easy to say and hard to spell — small ゃ ゅ ょ, long vowels, っ, ぱ / ば — and the counters (じゅっぷん, さんびゃく). The rules and printable sheets: Practice Sheets → Tricky spellings.`,
+      desc: `Is it しゅっぱつ or しゅうぱつ, きょねん or きょうねん? Every ${level} word that's easy to say and hard to spell — small ゃ ゅ ょ, long vowels, っ, ぱ / ば — and the counters (じゅっぷん, さんびゃく). Press Enter to check each answer: a wrong one shows the right spelling at once. The rules and printable sheets: Practice Sheets → Tricky spellings.`,
+      checkOnEnter: true,
       sections: spellingSections(SPELLING[level]),
     })),
     {
@@ -1738,11 +1739,23 @@
         }
       } else {
         const i = +inp.dataset.row;
-        if (matchItems({ items: [sec.items[i]] }, text).length) {
-          reveal(si, i, 'found');
+        const right = matchItems({ items: [sec.items[i]] }, text).length > 0;
+        const goNext = () => {
           const open = [...document.querySelectorAll('#misc-body input')];
           const next = open.slice(open.indexOf(inp)).concat(open).find(x => !x.disabled);
           if (next) next.focus();
+        };
+        // Checked only on Enter (the spelling quizzes): no counting while
+        // typing, which would give the length away (じしょ before you add う),
+        // and a wrong answer is marked straight away, with the right spelling.
+        if (quiz.checkOnEnter) {
+          if (!enter || !text.trim()) return;
+          if (right) reveal(si, i, 'found');
+          else { wrong[si].add(i); reveal(si, i, 'missed', text); }
+          goNext();
+        } else if (right) {
+          reveal(si, i, 'found');
+          goNext();
         } else if (enter) {
           inp.classList.remove('misc-wrong');
           void inp.offsetWidth;
@@ -1767,7 +1780,8 @@
       if (allAnswered()) finish();
     }
 
-    function reveal(si, i, how) {
+    // typed: a wrong answer to show crossed out next to the right one.
+    function reveal(si, i, how, typed = '') {
       const sec = quiz.sections[si];
       if (how === 'found') found[si].add(i);
       const row = rowEl(si, i);
@@ -1781,7 +1795,8 @@
         // clicked to type it again after the results.
         inp.classList.add('hidden');
         const cell = inp.parentElement;
-        cell.insertAdjacentHTML('beforeend', `<span class="misc-answer" lang="ja">${it.answerHtml || esc(it.answer)}</span>`
+        const was = typed ? `<s class="misc-typed">${esc(typed.trim())}</s>` : '';
+        cell.insertAdjacentHTML('beforeend', `<span class="misc-answer" lang="ja">${was}${it.answerHtml || esc(it.answer)}</span>`
           + (it.card ? deckButtonHtml(it.card.word) : ''));
       } else if (sec.type === 'choice') {
         row.querySelectorAll('.misc-choice').forEach(b => {
