@@ -27,6 +27,169 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-02-gsdf-10000-cut',
+      date: '2026-12-02',
+      emoji: '🪖',
+      titleEn: 'Japan considers cutting the Ground Self-Defense Force\'s authorized strength by about 10,000 over ten years',
+      sources: [
+        { name: 'South China Morning Post (Kyodo)', url: 'https://www.scmp.com/news/asia/east-asia/article/3376504/japan-plans-shrink-army-10000-turning-ai-and-drones-amid-falling-births' },
+        { name: 'news.jp (Kyodo)', url: 'https://news.jp/i/1500467092478378103' },
+        { name: 'Yomiuri Shimbun via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/a8b304e1b830d2ae1bad0f3be3ecbbd19630d247' },
+      ],
+      quiz: [
+        ['By how many people may the Ground Self-Defense Force\'s authorized strength be cut?', 'About 10,000', 'About 1,000', 'About 20,000', 'About 149,000'],
+        ['Why is the cut being considered?', 'Fewer children are born, so not enough people join', 'The war in Europe has ended', 'The budget for defense was cut in half', 'The bases are too old'],
+        ['What does the plan want to use more of?', 'Drones and AI', 'Horses and bicycles', 'Soldiers from other countries', 'Old tanks'],
+      ],
+      levels: {
+        N5: {
+          title: '陸上[りくじょう]自衛隊[じえいたい]、1万[まん]人[にん]　減[へ]らす　かも',
+          lines: [
+            ['防衛省[ぼうえいしょう]は、陸上[りくじょう]自衛隊[じえいたい]の　定員[ていいん]を　減[へ]らす　ことを　考[かんが]えて　います。', 'The Ministry of Defense is thinking about reducing the authorized strength of the Ground Self-Defense Force.', '防衛省 is the Ministry of Defense. 陸上自衛隊 is the Ground Self-Defense Force, Japan\'s army. 定員 is the fixed number of people a group may have.'],
+            ['今[いま]の　定員[ていいん]は　約[やく]14万[まん]9000人[にん]です。', 'The authorized strength now is about 149,000.'],
+            ['10年[ねん]ぐらいで、約[やく]1万[まん]人[にん]　減[へ]らす　計画[けいかく]です。', 'The plan is to cut it by about 10,000 in around ten years.'],
+            ['子[こ]どもが　少[すく]なく　なって、自衛隊[じえいたい]に　入[はい]る　人[ひと]が　足[た]りません。', 'With fewer children, not enough people are joining the Self-Defense Forces.'],
+            ['今[いま]も、2万[まん]人[にん]　以上[いじょう]　足[た]りません。', 'Even now, it is more than 20,000 people short.'],
+            ['人[ひと]の　代[か]わりに、ドローンや　AIを　もっと　使[つか]う　つもりです。', 'Instead of people, it plans to use more drones and AI.'],
+            ['政府[せいふ]は　今月[こんげつ]、国[くに]を　守[まも]る　ための　大切[たいせつ]な　文書[ぶんしょ]を　新[あたら]しく　します。', 'This month, the government will update important documents on defending the country.', 'These are Japan\'s three key security policy documents, which the government plans to revise by the end of the year.'],
+          ],
+        },
+        N4: {
+          title: '陸上[りくじょう]自衛隊[じえいたい]の定員[ていいん]、10年[ねん]で1万[まん]人[にん]減[へ]らす案[あん]',
+          lines: [
+            ['防衛省[ぼうえいしょう]が、陸上[りくじょう]自衛隊[じえいたい]の定員[ていいん]を10年[ねん]ぐらいで約[やく]1万[まん]人[にん]減[へ]らすことを考[かんが]えていると、共同[きょうどう]通信[つうしん]が伝[つた]えました。', 'Kyodo News reported that the Ministry of Defense is considering cutting the Ground Self-Defense Force\'s authorized strength by about 10,000 over roughly ten years.', '定員 is the fixed number of people a group may have. 共同通信 (Kyodo News) is a Japanese news agency.'],
+            ['今[いま]の定員[ていいん]は約[やく]14万[まん]9000人[にん]ですが、これを約[やく]13万[まん]9000人[にん]にする案[あん]です。', 'The authorized strength is now about 149,000, and the plan would make it about 139,000.'],
+            ['少子化[しょうしか]で若[わか]い人[ひと]が減[へ]っていて、自衛官[じえいかん]になる人[ひと]がなかなか集[あつ]まりません。', 'Because of the falling birthrate there are fewer young people, and it is hard to find people to become SDF members.', '少子化 is the falling number of children being born. 自衛官 are the members of the Self-Defense Forces.'],
+            ['陸上[りくじょう]自衛隊[じえいたい]には今[いま]、定員[ていいん]の86％ぐらいの人[ひと]しかいません。', 'The Ground Self-Defense Force now has only about 86% of its authorized strength.'],
+            ['人[ひと]が少[すく]なくても国[くに]を守[まも]れるように、ドローンやAIをもっと使[つか]うつもりです。', 'So that the country can be defended even with fewer people, it plans to use more drones and AI.'],
+            ['東北[とうほく]方面隊[ほうめんたい]と、東京[とうきょう]などを守[まも]る東部[とうぶ]方面隊[ほうめんたい]を、5年[ねん]ぐらい後[あと]に一[ひと]つにする案[あん]もあります。', 'There is also a plan to merge the Northeastern Army and the Eastern Army, which defends Tokyo and other areas, in about five years.', '方面隊 are the GSDF\'s five regional armies.'],
+            ['政府[せいふ]は、今月[こんげつ]新[あたら]しくする安全[あんぜん]保障[ほしょう]の3つの文書[ぶんしょ]に、自衛官[じえいかん]の定員[ていいん]を減[へ]らすことを書[か]くつもりです。', 'The government plans to write the cut in SDF numbers into its three security documents, which it will revise this month.', '安全保障 means national security.'],
+          ],
+        },
+        N3: {
+          title: '陸自[りくじ]定員[ていいん]、10年[ねん]で約[やく]1万[まん]人[にん]削減[さくげん]へ　少子化[しょうしか]で人手[ひとで]不足[ぶそく]',
+          lines: [
+            ['共同[きょうどう]通信[つうしん]によると、防衛省[ぼうえいしょう]は陸上[りくじょう]自衛隊[じえいたい]の定員[ていいん]を今後[こんご]10年[ねん]程度[ていど]で約[やく]1万[まん]人[にん]削減[さくげん]する方向[ほうこう]で検討[けんとう]している。', 'According to Kyodo News, the Ministry of Defense is considering cutting the Ground Self-Defense Force\'s authorized strength by about 10,000 over the next ten years or so.', '〜方向で検討している means "is considering, leaning towards".'],
+            ['現在[げんざい]約[やく]14万[まん]9000人[にん]の定員[ていいん]を約[やく]13万[まん]9000人[にん]に改[あらた]める案[あん]で、少子化[しょうしか]による深刻[しんこく]な人手[ひとで]不足[ぶそく]が背景[はいけい]にある。', 'The plan would change the authorized strength from about 149,000 now to about 139,000, against a background of serious staff shortages caused by the falling birthrate.'],
+            ['陸自[りくじ]の実際[じっさい]の人数[にんずう]は定員[ていいん]を2万[まん]人[にん]以上[いじょう]下回[したまわ]っており、充足率[じゅうそくりつ]は約[やく]86％にとどまっている。', 'The actual number of GSDF members is more than 20,000 below the authorized strength, which is only about 86% filled.', '陸自 is short for 陸上自衛隊. 充足率 is the share of posts that are filled.'],
+            ['無人機[むじんき]や人工[じんこう]知能[ちのう]（AI）を活用[かつよう]し、少[すく]ない人数[にんずう]でも任務[にんむ]を果[は]たせる態勢[たいせい]を目指[めざ]すとみられる。', 'It is expected to aim for a set-up that can carry out its missions with fewer people by making use of drones and artificial intelligence (AI).', '無人機 are unmanned aircraft, drones.'],
+            ['東北[とうほく]方面隊[ほうめんたい]を、首都圏[しゅとけん]を含[ふく]む11都県[とけん]を担当[たんとう]する東部[とうぶ]方面隊[ほうめんたい]と5年[ねん]後[ご]をめどに統合[とうごう]する案[あん]も含[ふく]まれている。', 'The plan also includes merging the Northeastern Army with the Eastern Army, which covers 11 prefectures including the Tokyo area, in about five years.', '首都圏 is the Tokyo metropolitan area. 〜をめどに means "aiming for, by around".'],
+            ['政府[せいふ]は年内[ねんない]に改定[かいてい]する安全[あんぜん]保障[ほしょう]関連[かんれん]3文書[ぶんしょ]に、自衛官[じえいかん]の定員[ていいん]削減[さくげん]を盛[も]り込[こ]む方針[ほうしん]だ。', 'The government intends to include the cut in SDF personnel numbers in the three security-related documents it will revise within the year.', '盛り込む means "to include, to write into (a plan)".'],
+            ['ただ、部隊[ぶたい]の縮小[しゅくしょう]には地元[じもと]の自治体[じちたい]の反発[はんぱつ]も予想[よそう]され、調整[ちょうせい]は難航[なんこう]するおそれがある。', 'However, local governments are expected to push back against smaller units, so talks may run into difficulty.', '自治体 are local governments (prefectures, cities, towns). 難航する means "to make slow, difficult progress".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-02-shodo-unesco-listed',
+      date: '2026-12-02',
+      emoji: '🖌️',
+      titleEn: 'UNESCO adds Japanese calligraphy (shodo) to its Intangible Cultural Heritage list',
+      sources: [
+        { name: 'Agency for Cultural Affairs', url: 'https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94471501.html' },
+        { name: 'Ministry of Foreign Affairs (statement by the Foreign Minister)', url: 'https://www.mofa.go.jp/mofaj/press/danwa/pageit_000001_03368.html' },
+        { name: 'Jiji Press via nippon.com', url: 'https://www.nippon.com/ja/articles/-/58271' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUD253KU0V21C26A1000000/' },
+      ],
+      quiz: [
+        ['What did UNESCO decide on the 1st?', 'To list shodo as Intangible Cultural Heritage', 'To list Mount Fuji as World Heritage', 'To remove shodo from its list', 'To hold a calligraphy contest'],
+        ['How many Japanese items are now on the Intangible Cultural Heritage list?', '24', '12', '21', '30'],
+        ['Which Japanese item was added before shodo, in 2024?', 'Traditional sake-making', 'Washoku (Japanese food)', 'Sumo', 'Origami'],
+      ],
+      levels: {
+        N5: {
+          title: '「書道[しょどう]」が　ユネスコの　無形文化遺産[むけいぶんかいさん]に',
+          lines: [
+            ['一日[ついたち]、日本[にほん]の「書道[しょどう]」が　ユネスコの　無形文化遺産[むけいぶんかいさん]に　なりました。', 'On the 1st, Japanese calligraphy (shodo) became a UNESCO Intangible Cultural Heritage.', '無形文化遺産 (Intangible Cultural Heritage) means living traditions such as crafts, festivals and skills, not buildings. In November a UNESCO body had recommended it; this is the final decision.'],
+            ['書道[しょどう]は、筆[ふで]と　墨[すみ]で　字[じ]を　書[か]く　文化[ぶんか]です。', 'Shodo is the art of writing characters with a brush and ink.', '筆 is a brush; 墨 is ink made from soot, rubbed with water on a stone.'],
+            ['中国[ちゅうごく]で　ユネスコの　会議[かいぎ]が　あって、決[き]まりました。', 'It was decided at a UNESCO meeting in China.', 'The meeting is UNESCO\'s intergovernmental committee, held this year in Xiamen, China.'],
+            ['日本[にほん]の　無形文化遺産[むけいぶんかいさん]は、これで　24件[けん]に　なりました。', 'With this, Japan now has 24 items of Intangible Cultural Heritage.'],
+            ['この　前[まえ]は、2024年[ねん]の「伝統的[でんとうてき]酒造[さけづく]り」でした。', 'The one before this was "traditional sake-making" in 2024.', '伝統的酒造り is the traditional way of making sake and other Japanese drinks with kōji mould.'],
+            ['日本[にほん]では、子[こ]どもも　学校[がっこう]で　書道[しょどう]を　習[なら]います。', 'In Japan, children also learn calligraphy at school.'],
+            ['政府[せいふ]は、世界[せかい]の　人[ひと]が　もっと　日本[にほん]を　分[わ]かって　くれると　いいと　言[い]って　います。', 'The government says it hopes people around the world will understand Japan better.'],
+          ],
+        },
+        N4: {
+          title: '「書道[しょどう]」が無形文化遺産[むけいぶんかいさん]に　日本[にほん]で24件[けん]目[め]',
+          lines: [
+            ['ユネスコは一日[ついたち]、日本[にほん]の「書道[しょどう]」を無形文化遺産[むけいぶんかいさん]に登録[とうろく]することを決[き]めました。', 'On the 1st, UNESCO decided to add Japanese calligraphy (shodo) to its Intangible Cultural Heritage list.', '登録 means registration, being put on a list.'],
+            ['中国[ちゅうごく]で開[ひら]かれている政府間[せいふかん]委員会[いいんかい]で決[き]まりました。', 'It was decided at the intergovernmental committee being held in China.', '政府間委員会 is UNESCO\'s committee of member countries that makes the final decision.'],
+            ['書道[しょどう]は筆[ふで]と墨[すみ]を使[つか]って字[じ]を書[か]く文化[ぶんか]で、中国[ちゅうごく]から伝[つた]わった後[あと]、日本[にほん]で独自[どくじ]に発展[はってん]しました。', 'Shodo is the art of writing characters with a brush and ink; it came from China and then developed in its own way in Japan.', '独自に means "in its own way".'],
+            ['委員会[いいんかい]は、書道[しょどう]が字[じ]で表現[ひょうげん]する方法[ほうほう]であり、昔[むかし]の文学[ぶんがく]を表[あらわ]す方法[ほうほう]でもあると評価[ひょうか]しました。', 'The committee praised shodo as a way of expressing things through characters and also a way of presenting classical literature.'],
+            ['日本[にほん]は2024年[ねん]3月[がつ]に登録[とうろく]を提案[ていあん]しましたが、すぐには審査[しんさ]されず、2025年[ねん]3月[がつ]にもう一度[いちど]提案[ていあん]しました。', 'Japan proposed it in March 2024, but it was not reviewed right away, so Japan proposed it again in March 2025.'],
+            ['日本[にほん]の無形文化遺産[むけいぶんかいさん]は、2024年[ねん]の「伝統的[でんとうてき]酒造[さけづく]り」に続[つづ]いて、24件[けん]目[め]です。', 'Following "traditional sake-making" in 2024, it is Japan\'s 24th item of Intangible Cultural Heritage.', '件 counts items or cases; 〜目 makes an ordinal (24件目 = the 24th).'],
+            ['書道[しょどう]は、学校[がっこう]の授業[じゅぎょう]やお正月[しょうがつ]の書[か]き初[ぞ]めなどで、今[いま]も日本人[にほんじん]の生活[せいかつ]の中[なか]にあります。', 'Through school lessons and kakizome at New Year, calligraphy is still part of Japanese people\'s lives today.', '書き初め (kakizome) is the first calligraphy of the year, written in early January.'],
+          ],
+        },
+        N3: {
+          title: '「書道[しょどう]」無形文化遺産[むけいぶんかいさん]に登録[とうろく]決定[けってい]　国内[こくない]24件[けん]目[め]',
+          lines: [
+            ['国連[こくれん]教育[きょういく]科学[かがく]文化[ぶんか]機関[きかん]（ユネスコ）の政府間[せいふかん]委員会[いいんかい]は一日[ついたち]、日本[にほん]が提案[ていあん]していた「書道[しょどう]」を無形文化遺産[むけいぶんかいさん]に登録[とうろく]することを決[き]めた。', 'On the 1st, the intergovernmental committee of the United Nations Educational, Scientific and Cultural Organization (UNESCO) decided to list shodo, proposed by Japan, as Intangible Cultural Heritage.'],
+            ['委員会[いいんかい]は中国[ちゅうごく]のアモイで開[ひら]かれており、事前[じぜん]に審査[しんさ]した評価[ひょうか]機関[きかん]が11月[がつ]に登録[とうろく]を勧告[かんこく]していた。', 'The committee is meeting in Xiamen, China, and the evaluation body that had reviewed the proposal beforehand recommended the listing in November.', 'アモイ is Xiamen, a city in southeastern China. 勧告 is a formal recommendation.'],
+            ['委員会[いいんかい]は、書道[しょどう]が文字[もじ]による表現[ひょうげん]手段[しゅだん]であるとともに、古典[こてん]文学[ぶんがく]を表現[ひょうげん]する手段[しゅだん]としても用[もち]いられ、伝統[でんとう]文化[ぶんか]の振興[しんこう]にも寄与[きよ]していると評価[ひょうか]した。', 'The committee said shodo is a means of expression through characters, is also used to present classical literature, and helps to promote traditional culture.', '〜であるとともに means "as well as being ...". 寄与する means "to contribute".'],
+            ['書道[しょどう]は中国[ちゅうごく]から伝[つた]わった後[あと]、仮名[かな]の誕生[たんじょう]などを経[へ]て日本[にほん]で独自[どくじ]に発展[はってん]し、書[か]き初[ぞ]めや学校[がっこう]の授業[じゅぎょう]などを通[とお]して暮[く]らしに根付[ねづ]いている。', 'After coming from China, shodo developed in its own way in Japan, through the birth of kana among other things, and it is rooted in daily life through kakizome, school lessons and more.', '〜を経て means "going through, after". 根付く means "to take root".'],
+            ['政府[せいふ]は2024年[ねん]3月[がつ]に登録[とうろく]を提案[ていあん]したが、審査[しんさ]の対象[たいしょう]とならず、2025年[ねん]3月[がつ]に再[さい]提案[ていあん]していた。', 'The government proposed the listing in March 2024, but it was not taken up for review, so it proposed it again in March 2025.'],
+            ['日本[にほん]からの新規[しんき]登録[とうろく]は、2024年[ねん]の「伝統的[でんとうてき]酒造[さけづく]り」以来[いらい]で、24件[けん]目[め]となる。', 'It is Japan\'s first new listing since "traditional sake-making" in 2024, and its 24th in all.'],
+            ['外務[がいむ]大臣[だいじん]は談話[だんわ]で、登録[とうろく]を機[き]に世界[せかい]の人々[ひとびと]の日本[にほん]への理解[りかい]がさらに深[ふか]まることを期待[きたい]するとした。', 'In a statement, the Foreign Minister expressed the hope that the listing will deepen people\'s understanding of Japan around the world.', '談話 is an official statement. 〜を機に means "taking ... as an opportunity".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-02-rikuryu-buzzword',
+      date: '2026-12-02',
+      emoji: '⛸️',
+      titleEn: '"Riku-Ryu", the Olympic champion figure skating pair, wins the 2026 buzzword of the year',
+      sources: [
+        { name: 'Kyodo News PR Wire', url: 'https://kyodonewsprwire.jp/corp/shioj/12778/' },
+        { name: 'FNN via Yahoo! News', url: 'https://news.yahoo.co.jp/pickup/6604677' },
+        { name: 'Nikkan Sports via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/4dde236be0ab80108a3aa7d27523af5698b6c777' },
+      ],
+      quiz: [
+        ['Which word won this year\'s grand prize?', 'Riku-Ryu', 'Chiikawa', 'Gengoka (putting into words)', 'Josei shusho (woman prime minister)'],
+        ['Who are "Riku-Ryu"?', 'A figure skating pair', 'A comedy duo', 'Two baseball players', 'A pop group'],
+        ['What did they win at the Milan Cortina Olympics?', 'A gold medal', 'A silver medal', 'A bronze medal', 'Nothing; they did not take part'],
+      ],
+      levels: {
+        N5: {
+          title: '今年[ことし]の　流行語[りゅうこうご]大賞[たいしょう]は「りくりゅう」',
+          lines: [
+            ['一日[ついたち]、今年[ことし]の「新語[しんご]・流行語[りゅうこうご]大賞[たいしょう]」が　発表[はっぴょう]されました。', 'On the 1st, this year\'s "New Words and Buzzwords Award" was announced.', '流行語 are words that are popular or "in fashion" this year. 大賞 means grand prize.'],
+            ['これは、今年[ことし]　よく　使[つか]われた　言葉[ことば]を　選[えら]ぶ　賞[しょう]です。', 'It is a prize that picks words that were used a lot this year.'],
+            ['一番[いちばん]の　賞[しょう]は「りくりゅう」でした。', 'The top prize went to "Riku-Ryu".'],
+            ['「りくりゅう」は、フィギュアスケートの　三浦[みうら]璃来[りく]さんと　木原[きはら]龍一[りゅういち]さんの　ペアです。', '"Riku-Ryu" is the figure skating pair Riku Miura and Ryuichi Kihara.', 'The nickname joins the start of their first names: Riku + Ryū(ichi).'],
+            ['二人[ふたり]は　2月[がつ]の　ミラノ・コルティナ　オリンピックで　金[きん]メダルを　取[と]りました。', 'The two won a gold medal at the Milan Cortina Olympics in February.'],
+            ['日本[にほん]の　ペアで　初[はじ]めての　金[きん]メダルでした。', 'It was the first gold medal for a Japanese pair.'],
+            ['ほかに「ちいかわ」なども　トップ10に　入[はい]りました。', 'Words such as "Chiikawa" also made the top 10.', 'Chiikawa is a very popular series of cute cartoon characters.'],
+          ],
+        },
+        N4: {
+          title: '新語[しんご]・流行語[りゅうこうご]大賞[たいしょう]に「りくりゅう」',
+          lines: [
+            ['今年[ことし]話題[わだい]になった言葉[ことば]を選[えら]ぶ「新語[しんご]・流行語[りゅうこうご]大賞[たいしょう]」が一日[ついたち]に発表[はっぴょう]され、年間[ねんかん]大賞[たいしょう]は「りくりゅう」に決[き]まりました。', 'The "New Words and Buzzwords Award", which picks the words people talked about this year, was announced on the 1st, and the grand prize went to "Riku-Ryu".', '話題になる means "to become a topic of conversation".'],
+            ['「りくりゅう」は、フィギュアスケートのペア、三浦[みうら]璃来[りく]さんと木原[きはら]龍一[りゅういち]さんの呼[よ]び方[かた]です。', '"Riku-Ryu" is what people call the figure skating pair Riku Miura and Ryuichi Kihara.', 'The nickname joins the start of their first names: Riku + Ryū(ichi).'],
+            ['二人[ふたり]は2月[がつ]のミラノ・コルティナオリンピックで、ショートプログラムは5位[い]でした。', 'At the Milan Cortina Olympics in February, the two were fifth after the short program.'],
+            ['しかし、フリーで世界[せかい]で一番[いちばん]高[たか]い点[てん]を出[だ]して、逆転[ぎゃくてん]で金[きん]メダルを取[と]りました。', 'But in the free skate they scored the highest points in the world ever and came from behind to win gold.', '逆転 means turning a losing position into a win.'],
+            ['日本[にほん]のペアが金[きん]メダルを取[と]ったのは、初[はじ]めてです。', 'It was the first time a Japanese pair won a gold medal.'],
+            ['トップ10には、ほかに「ちいかわ（現象[げんしょう]）」や「言語化[げんごか]」などが選[えら]ばれました。', 'Other words in the top 10 included "Chiikawa (phenomenon)" and "gengoka" (putting things into words).', '現象 means phenomenon; Chiikawa is a hugely popular series of cartoon characters. 言語化 means putting feelings or ideas into words.'],
+            ['去年[きょねん]の大賞[たいしょう]は、高市[たかいち]首相[しゅしょう]の「働[はたら]いて働[はたら]いて働[はたら]いて働[はたら]いて働[はたら]いてまいります」と「女性[じょせい]首相[しゅしょう]」でした。', 'Last year\'s grand prize went to Prime Minister Takaichi\'s "I will work, work, work, work and work" and "woman prime minister".', 'Sanae Takaichi said this when she became leader of the LDP in 2025, before becoming Japan\'s first woman prime minister.'],
+          ],
+        },
+        N3: {
+          title: '新語[しんご]・流行語[りゅうこうご]大賞[たいしょう]に「りくりゅう」　五輪[ごりん]ペアで日本[にほん]初[はつ]の金[きん]',
+          lines: [
+            ['その年[とし]に話題[わだい]となった言葉[ことば]に贈[おく]られる第[だい]43回[かい]「新語[しんご]・流行語[りゅうこうご]大賞[たいしょう]」が一日[ついたち]発表[はっぴょう]され、年間[ねんかん]大賞[たいしょう]に「りくりゅう」が選[えら]ばれた。', 'The 43rd "New Words and Buzzwords Award", given to words that were talked about during the year, was announced on the 1st, and "Riku-Ryu" was chosen for the grand prize.', '贈られる means "to be awarded, presented".'],
+            ['「りくりゅう」は、フィギュアスケート・ペアの三浦[みうら]璃来[りく]さんと木原[きはら]龍一[りゅういち]さんの愛称[あいしょう]だ。', '"Riku-Ryu" is the nickname of the figure skating pair Riku Miura and Ryuichi Kihara.', '愛称 is an affectionate nickname.'],
+            ['二人[ふたり]は2月[がつ]のミラノ・コルティナ冬季[とうき]五輪[ごりん]で、ショートプログラム5位[い]から、フリーで世界[せかい]歴代[れきだい]最高[さいこう]得点[とくてん]をマークした。', 'At the Milan Cortina Winter Olympics in February, the two came from fifth place after the short program to post the highest free skate score ever.', '五輪 is the Olympics. 歴代最高 means the best ever. マークする means "to record (a score)".'],
+            ['逆転[ぎゃくてん]で日本[にほん]のペアとして初[はじ]めての金[きん]メダルを獲得[かくとく]し、日本中[にほんじゅう]で大[おお]きな話題[わだい]となった。', 'They came from behind to win the first gold medal for a Japanese pair, and it became big news all over Japan.'],
+            ['トップテンは順位[じゅんい]なしで発表[はっぴょう]され、「ちいかわ（現象[げんしょう]）」や「言語化[げんごか]」なども選[えら]ばれた。', 'The top ten were announced without a ranking, and words such as "Chiikawa (phenomenon)" and "gengoka" (putting into words) were also chosen.', 'Chiikawa is a hugely popular series of cartoon characters. 言語化 means putting feelings or ideas into words.'],
+            ['表彰式[ひょうしょうしき]は東京[とうきょう]都内[とない]で開[ひら]かれた。', 'The award ceremony was held in Tokyo.'],
+            ['昨年[さくねん]の年間[ねんかん]大賞[たいしょう]は、高市[たかいち]早苗[さなえ]首相[しゅしょう]の「働[はたら]いて働[はたら]いて働[はたら]いて働[はたら]いて働[はたら]いてまいります」と「女性[じょせい]首相[しゅしょう]」だった。', 'Last year\'s grand prize went to Prime Minister Sanae Takaichi\'s "I will work, work, work, work and work" and "woman prime minister".', 'まいります is the humble form of 行く / 〜ていく.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-01-lower-house-seat-cut',
       date: '2026-12-01',
       emoji: '🗳️',

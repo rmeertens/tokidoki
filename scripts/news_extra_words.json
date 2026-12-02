@@ -17528,5 +17528,310 @@
     "せんもんてん",
     "specialist shop / restaurant",
     "noun"
+  ],
+  "陸上自衛隊": [
+    "りくじょうじえいたい",
+    "Ground Self-Defense Force (GSDF)",
+    "organization"
+  ],
+  "陸自": [
+    "りくじ",
+    "GSDF (short for 陸上自衛隊)",
+    "organization"
+  ],
+  "陸上": [
+    "りくじょう",
+    "on land; ground (forces)",
+    "noun"
+  ],
+  "1万人": [
+    "いちまんにん",
+    "10,000 people",
+    "number + counter"
+  ],
+  "約1万人": [
+    "やくいちまんにん",
+    "about 10,000 people",
+    "number + counter"
+  ],
+  "2万人": [
+    "にまんにん",
+    "20,000 people",
+    "number + counter"
+  ],
+  "約14万9000人": [
+    "やくじゅうよんまんきゅうせんにん",
+    "about 149,000 people",
+    "number + counter"
+  ],
+  "約13万9000人": [
+    "やくじゅうさんまんきゅうせんにん",
+    "about 139,000 people",
+    "number + counter"
+  ],
+  "86％": [
+    "はちじゅうろくパーセント",
+    "86 percent",
+    "number + counter"
+  ],
+  "約86％": [
+    "やくはちじゅうろくパーセント",
+    "about 86 percent",
+    "number + counter"
+  ],
+  "5年後": [
+    "ごねんご",
+    "five years later",
+    "number + counter"
+  ],
+  "守れる": [
+    "まもれる",
+    "can protect, can defend",
+    "verb"
+  ],
+  "方面隊": [
+    "ほうめんたい",
+    "regional army (of the GSDF)",
+    "noun"
+  ],
+  "東北方面隊": [
+    "とうほくほうめんたい",
+    "Northeastern Army (GSDF)",
+    "organization"
+  ],
+  "東部方面隊": [
+    "とうぶほうめんたい",
+    "Eastern Army (GSDF)",
+    "organization"
+  ],
+  "改める": [
+    "あらためる",
+    "to change, to revise",
+    "verb"
+  ],
+  "人数": [
+    "にんずう",
+    "number of people",
+    "noun"
+  ],
+  "充足率": [
+    "じゅうそくりつ",
+    "fill rate (share of posts filled)",
+    "noun"
+  ],
+  "任務": [
+    "にんむ",
+    "duty, mission",
+    "noun"
+  ],
+  "果たせる": [
+    "はたせる",
+    "can carry out, can accomplish",
+    "verb"
+  ],
+  "態勢": [
+    "たいせい",
+    "set-up, posture, readiness",
+    "noun"
+  ],
+  "都県": [
+    "とけん",
+    "Tokyo and prefectures",
+    "noun"
+  ],
+  "11都県": [
+    "じゅういちとけん",
+    "Tokyo and 10 prefectures (11 in all)",
+    "number + counter"
+  ],
+  "部隊": [
+    "ぶたい",
+    "(military) unit",
+    "noun"
+  ],
+  "酒造り": [
+    "さけづくり",
+    "sake-making, brewing",
+    "noun"
+  ],
+  "伝統的酒造り": [
+    "でんとうてきさけづくり",
+    "traditional sake-making (kōji brewing)",
+    "noun"
+  ],
+  "独自": [
+    "どくじ",
+    "own, original, unique",
+    "noun"
+  ],
+  "書き初め": [
+    "かきぞめ",
+    "first calligraphy of the New Year",
+    "noun"
+  ],
+  "古典": [
+    "こてん",
+    "classics, classical (literature)",
+    "noun"
+  ],
+  "古典文学": [
+    "こてんぶんがく",
+    "classical literature",
+    "noun"
+  ],
+  "寄与": [
+    "きよ",
+    "contribution",
+    "noun"
+  ],
+  "を通して": [
+    "をとおして",
+    "through, by way of",
+    "expression"
+  ],
+  "根付く": [
+    "ねづく",
+    "to take root",
+    "verb"
+  ],
+  "談話": [
+    "だんわ",
+    "(official) statement, talk",
+    "noun"
+  ],
+  "大賞": [
+    "たいしょう",
+    "grand prize",
+    "noun"
+  ],
+  "年間大賞": [
+    "ねんかんたいしょう",
+    "grand prize of the year",
+    "noun"
+  ],
+  "新語": [
+    "しんご",
+    "new word",
+    "noun"
+  ],
+  "流行語": [
+    "りゅうこうご",
+    "buzzword, vogue word",
+    "noun"
+  ],
+  "新語・流行語大賞": [
+    "しんご・りゅうこうごたいしょう",
+    "New Words and Buzzwords Award",
+    "noun"
+  ],
+  "りくりゅう": [
+    "りくりゅう",
+    "Riku-Ryu (nickname of skaters Riku Miura and Ryuichi Kihara)",
+    "name"
+  ],
+  "三浦璃来": [
+    "みうらりく",
+    "Riku Miura (figure skater)",
+    "name"
+  ],
+  "三浦": [
+    "みうら",
+    "Miura (family name)",
+    "name"
+  ],
+  "璃来": [
+    "りく",
+    "Riku (given name)",
+    "name"
+  ],
+  "木原龍一": [
+    "きはらりゅういち",
+    "Ryuichi Kihara (figure skater)",
+    "name"
+  ],
+  "龍一": [
+    "りゅういち",
+    "Ryuichi (given name)",
+    "name"
+  ],
+  "ペア": [
+    "ペア",
+    "pair",
+    "noun"
+  ],
+  "愛称": [
+    "あいしょう",
+    "nickname, pet name",
+    "noun"
+  ],
+  "トップテン": [
+    "トップテン",
+    "top ten",
+    "noun"
+  ],
+  "トップ10": [
+    "トップテン",
+    "top 10",
+    "noun"
+  ],
+  "順位": [
+    "じゅんい",
+    "ranking, place",
+    "noun"
+  ],
+  "表彰": [
+    "ひょうしょう",
+    "commendation, award",
+    "noun"
+  ],
+  "表彰式": [
+    "ひょうしょうしき",
+    "award ceremony",
+    "noun"
+  ],
+  "ちいかわ": [
+    "ちいかわ",
+    "Chiikawa (cartoon characters)",
+    "noun"
+  ],
+  "言語化": [
+    "げんごか",
+    "putting into words",
+    "noun"
+  ],
+  "冬季五輪": [
+    "とうきごりん",
+    "Winter Olympics",
+    "noun"
+  ],
+  "歴代最高": [
+    "れきだいさいこう",
+    "best ever, all-time high",
+    "noun"
+  ],
+  "高市早苗": [
+    "たかいちさなえ",
+    "Sanae Takaichi (Prime Minister)",
+    "name"
+  ],
+  "第43回": [
+    "だいよんじゅうさんかい",
+    "the 43rd",
+    "number + counter"
+  ],
+  "24件": [
+    "にじゅうよんけん",
+    "24 items",
+    "number + counter"
+  ],
+  "無人機": [
+    "むじんき",
+    "unmanned aircraft, drone",
+    "noun"
+  ],
+  "呼び方": [
+    "よびかた",
+    "way of calling, what someone is called",
+    "noun"
   ]
 }
