@@ -27,6 +27,168 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-03-cool-japan-fund-abolish',
+      date: '2026-12-03',
+      emoji: '💴',
+      titleEn: 'An expert panel will recommend closing the Cool Japan Fund before its 2034 deadline, after losses of about ¥54 billion',
+      sources: [
+        { name: 'Tokyo Shimbun (Kyodo)', url: 'https://www.tokyo-np.co.jp/article/532144' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUA188DP0Y6A111C2000000/' },
+        { name: 'nippon.com (Jiji)', url: 'https://www.nippon.com/ja/articles/-/58318' },
+      ],
+      quiz: [
+        ['How much has the Cool Japan Fund lost in total?', 'About ¥54 billion', 'About ¥5.4 billion', 'About ¥540 billion', 'About ¥54 million'],
+        ['What will the expert panel recommend?', 'Closing the fund before 2034', 'Giving the fund more money', 'Moving the fund to Osaka', 'Keeping the fund until 2050'],
+        ['What was the fund set up to help sell abroad?', 'Japanese anime, food and other culture', 'Japanese cars and machines', 'Electricity from Japan', 'Land in Japan'],
+      ],
+      levels: {
+        N5: {
+          title: 'クールジャパン機構[きこう]を　なくす　案[あん]',
+          lines: [
+            ['クールジャパン機構[きこう]は、日本[にほん]の　アニメや　食[た]べ物[もの]などを　外国[がいこく]で　売[う]る　会社[かいしゃ]を　助[たす]ける　ところです。', 'The Cool Japan Fund is an organization that helps companies selling Japanese anime, food and more abroad.', 'クールジャパン機構 (the Cool Japan Fund) puts money into such companies. 機構 means "organization".'],
+            ['2013年[ねん]に　できて、お金[かね]の　多[おお]くは　国[くに]が　出[だ]しました。', 'It was set up in 2013, and most of its money came from the government.'],
+            ['でも、損[そん]が　だんだん　大[おお]きく　なって、全部[ぜんぶ]で　約[やく]540億[おく]円[えん]に　なりました。', 'But its losses grew and grew, to about ¥54 billion in total.', '損 means "loss" (money lost).'],
+            ['経済産業省[けいざいさんぎょうしょう]の　専門家[せんもんか]の　会議[かいぎ]が、7月[がつ]から　この　問題[もんだい]を　調[しら]べて　いました。', 'An expert panel of the Ministry of Economy, Trade and Industry has been looking into the problem since July.', '経済産業省 is the Ministry of Economy, Trade and Industry (METI).'],
+            ['会議[かいぎ]は、機構[きこう]を　なくす　ように　言[い]う　ことを　決[き]めました。', 'The panel has decided to recommend closing the fund.'],
+            ['機構[きこう]は　2034年[ねん]まで　続[つづ]く　予定[よてい]でしたが、それより　早[はや]く　なくす　案[あん]です。', 'The fund was meant to run until 2034, but the plan is to close it sooner.'],
+            ['新[あたら]しく　お金[かね]を　出[だ]す　ことも　やめる　ように　言[い]う　ようです。', 'It seems the panel will also call for an end to new investments.'],
+          ],
+        },
+        N4: {
+          title: 'クールジャパン機構[きこう]、なくすことを提案[ていあん]へ　損[そん]は540億[おく]円[えん]',
+          lines: [
+            ['クールジャパン機構[きこう]は、アニメや日本[にほん]の食[しょく]などを海外[かいがい]に広[ひろ]める会社[かいしゃ]にお金[かね]を出[だ]すために、2013年[ねん]に作[つく]られました。', 'The Cool Japan Fund was set up in 2013 to invest in companies spreading anime, Japanese food and more abroad.', '機構 means "organization". 海外 means "overseas, abroad".'],
+            ['お金[かね]の多[おお]くは国[くに]が出[だ]していますが、失敗[しっぱい]した投資[とうし]が多[おお]く、損[そん]は全部[ぜんぶ]で約[やく]540億[おく]円[えん]になりました。', 'Most of its money comes from the government, but many investments went badly, and its losses reached about ¥54 billion in total.', '投資 means "investment". 損 means "loss".'],
+            ['経済産業省[けいざいさんぎょうしょう]は7月[がつ]から専門家[せんもんか]の会議[かいぎ]を開[ひら]いて、どうしてこんなに損[そん]が出[で]たのかを調[しら]べてきました。', 'Since July, the Ministry of Economy, Trade and Industry has held an expert panel looking into why the losses were so large.'],
+            ['共同[きょうどう]通信[つうしん]によると、この会議[かいぎ]は機構[きこう]をなくすことを提案[ていあん]すると決[き]めました。', 'According to Kyodo News, the panel has decided to propose closing the fund.'],
+            ['機構[きこう]は2034年[ねん]まで続[つづ]く予定[よてい]でしたが、それを待[ま]たないでなくすという案[あん]です。', 'The fund was meant to run until 2034, and the plan is to close it without waiting for that.'],
+            ['最後[さいご]の報告書[ほうこくしょ]には、新[あたら]しい投資[とうし]をやめることも書[か]かれる予定[よてい]です。', 'The final report is also expected to say that new investments should stop.'],
+            ['機構[きこう]は法律[ほうりつ]で作[つく]られたので、なくすには法律[ほうりつ]を変[か]えることなどが必要[ひつよう]になりそうです。', 'Because the fund was created by law, closing it will probably need steps such as changing the law.'],
+          ],
+        },
+        N3: {
+          title: 'クールジャパン機構[きこう]、期限[きげん]待[ま]たず廃止[はいし]提言[ていげん]へ　累積[るいせき]損失[そんしつ]540億[おく]円[えん]',
+          lines: [
+            ['共同[きょうどう]通信[つうしん]によると、経済産業省[けいざいさんぎょうしょう]の有識者[ゆうしきしゃ]会議[かいぎ]は、官民[かんみん]ファンドのクールジャパン機構[きこう]を2034年[ねん]の設置[せっち]期限[きげん]を待[ま]たずに廃止[はいし]するよう提言[ていげん]する方針[ほうしん]を固[かた]めた。', 'According to Kyodo News, an expert panel of the Ministry of Economy, Trade and Industry has decided to recommend closing the public-private Cool Japan Fund without waiting for its 2034 deadline.', '有識者会議 is a panel of experts. 官民ファンド is a fund backed by both government and private money. 方針を固める means "to settle on a course".'],
+            ['同[どう]機構[きこう]は2013年[ねん]、アニメや食[しょく]など日本[にほん]の文化[ぶんか]や商品[しょうひん]の海外[かいがい]展開[てんかい]を支援[しえん]するために設立[せつりつ]された。', 'The fund was set up in 2013 to help Japanese culture and products such as anime and food expand overseas.', '同機構 means "the said organization", the one just named.'],
+            ['出資[しゅっし]の大半[たいはん]は政府[せいふ]が担[にな]っているが、投資[とうし]の失敗[しっぱい]が相次[あいつ]ぎ、2025年度[ねんど]末[まつ]の累積[るいせき]損失[そんしつ]は約[やく]540億[おく]円[えん]に膨[ふく]らんだ。', 'The government provides most of its capital, but failed investments followed one after another, and its accumulated losses swelled to about ¥54 billion by the end of fiscal 2025.', '累積損失 means "accumulated losses". 年度 is the fiscal year, April to March.'],
+            ['会議[かいぎ]は7月[がつ]から統廃合[とうはいごう]を前提[ぜんてい]に議論[ぎろん]し、赤字[あかじ]が膨[ふく]らんだ原因[げんいん]などを検証[けんしょう]してきた。', 'Since July the panel has been discussing the fund on the premise that it would be merged or closed, examining why its losses grew.', '統廃合 means "merging or closing (organizations)".'],
+            ['年内[ねんない]にまとめる最終[さいしゅう]報告書[ほうこくしょ]には、新規[しんき]投資[とうし]の停止[ていし]も盛[も]り込[こ]まれる見通[みとお]しだ。', 'The final report, to be put together within the year, is expected to also call for a halt to new investments.', '盛り込む means "to include, to write into (a plan)".'],
+            ['機構[きこう]は法律[ほうりつ]に基[もと]づいて設立[せつりつ]されたため、廃止[はいし]には法改正[ほうかいせい]などの手続[てつづ]きが必要[ひつよう]になるとみられる。', 'Because the fund was established under a law, closing it is expected to require steps such as a change in the law.'],
+            ['経済産業省[けいざいさんぎょうしょう]は、この報告書[ほうこくしょ]を踏[ふ]まえて廃止[はいし]を決[き]める方針[ほうしん]だ。', 'The ministry intends to decide on closing the fund based on the report.', '〜を踏まえて means "based on, taking into account".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-03-imanaga-rangers',
+      date: '2026-12-03',
+      emoji: '⚾',
+      titleEn: 'Baseball: Shota Imanaga leaves the Cubs and signs a three-year deal with the Texas Rangers, reportedly worth $51 million',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261201de84448' },
+        { name: 'Daily Sports', url: 'https://www.daily.co.jp/mlb/2026/12/01/0021092057.shtml' },
+        { name: 'Mynavi News', url: 'https://news.mynavi.jp/article/20261129-5441935/' },
+      ],
+      quiz: [
+        ['Which team will Imanaga play for next?', 'The Texas Rangers', 'The Chicago Cubs', 'The Yokohama DeNA BayStars', 'The New York Yankees'],
+        ['How long is his new contract?', 'Three years', 'One year', 'Five years', 'Ten years'],
+        ['How many games did he win this season?', '11', '3', '21', '4'],
+      ],
+      levels: {
+        N5: {
+          title: '今永[いまなが]選手[せんしゅ]、レンジャーズへ',
+          lines: [
+            ['大[だい]リーグの　レンジャーズは、今永昇太[いまながしょうた]選手[せんしゅ]と　3年[ねん]の　契約[けいやく]を　しました。', 'The Rangers of Major League Baseball have signed Shota Imanaga to a three-year contract.', '大リーグ is Major League Baseball. 契約 means "contract".'],
+            ['今永[いまなが]選手[せんしゅ]は　左手[ひだりて]で　投[な]げる　ピッチャーです。', 'Imanaga is a pitcher who throws with his left hand.'],
+            ['今年[ことし]まで　3年[ねん]、カブスで　プレーしました。', 'Until this year he played for the Cubs for three years.'],
+            ['今年[ことし]は　11回[かい]　勝[か]って、10回[かい]　負[ま]けました。', 'This season he won 11 games and lost 10.'],
+            ['お金[かね]は　3年[ねん]で　5100万[まん]ドル、約[やく]81億[おく]円[えん]だと　言[い]われて　います。', 'The money is said to be $51 million over three years, about ¥8.1 billion.'],
+            ['レンジャーズは　アメリカの　テキサス州[しゅう]の　チームです。', 'The Rangers are a team from the US state of Texas.'],
+            ['来年[らいねん]は、大[だい]リーグで　4年目[ねんめ]の　シーズンです。', 'Next year will be his fourth season in the major leagues.', '〜年目 means "the …th year".'],
+          ],
+        },
+        N4: {
+          title: '今永[いまなが]投手[とうしゅ]、レンジャーズと3年[ねん]契約[けいやく]',
+          lines: [
+            ['大[だい]リーグのレンジャーズは11月[がつ]30日[にち]、今永昇太[いまながしょうた]投手[とうしゅ]と3年[ねん]の契約[けいやく]をしたと発表[はっぴょう]しました。', 'On 30 November, the Major League Baseball team the Rangers announced a three-year contract with pitcher Shota Imanaga.', 'In Japan it was already 1 December. 投手 means "pitcher".'],
+            ['契約[けいやく]のお金[かね]は3年[ねん]で全部[ぜんぶ]で5100万[まん]ドル、日本[にほん]のお金[かね]で約[やく]81億[おく]円[えん]だと伝[つた]えられています。', 'The contract is reported to be worth $51 million in total over three years, about ¥8.1 billion.'],
+            ['今永[いまなが]投手[とうしゅ]は33歳[さい]の左[ひだり]ピッチャーで、2024年[ねん]に横浜[よこはま]DeNAからカブスに行[い]きました。', 'Imanaga is a 33-year-old left-handed pitcher who moved from Yokohama DeNA to the Cubs in 2024.', '横浜DeNA is the Yokohama DeNA BayStars, a Japanese team.'],
+            ['カブスで3年[ねん]プレーして、今年[ことし]のシーズンの後[あと]、フリーエージェントになっていました。', 'He played for the Cubs for three years and became a free agent after this season.', 'A free agent (フリーエージェント, FA) is a player who can sign with any team.'],
+            ['今年[ことし]は32試合[しあい]に先発[せんぱつ]して、11勝[しょう]10敗[ぱい]でした。', 'This season he started 32 games and went 11–10.', '先発 means "starting (pitcher)". 〜勝〜敗 is a win–loss record.'],
+            ['レンジャーズでは、サイ・ヤング賞[しょう]を2回[かい]取[と]ったデグロム投手[とうしゅ]などといっしょに、先発[せんぱつ]で投[な]げる予定[よてい]です。', 'With the Rangers he is expected to start games alongside pitchers such as Jacob deGrom, who has won the Cy Young Award twice.', 'The Cy Young Award goes to the best pitcher in each league.'],
+            ['来年[らいねん]は大[だい]リーグで4年目[ねんめ]のシーズンになります。', 'Next year will be his fourth season in the major leagues.'],
+          ],
+        },
+        N3: {
+          title: '今永[いまなが]、レンジャーズと3年[ねん]契約[けいやく]　総額[そうがく]5100万[まん]ドル',
+          lines: [
+            ['アメリカの大[だい]リーグ、レンジャーズは11月[がつ]30日[にち]（日本[にほん]時間[じかん]12月[がつ]一日[ついたち]）、カブスからフリーエージェント（FA）になっていた今永昇太[いまながしょうた]投手[とうしゅ]と3年[ねん]契約[けいやく]を結[むす]んだと正式[せいしき]に発表[はっぴょう]した。', 'On 30 November (1 December Japan time), the Rangers of US Major League Baseball officially announced that they had signed Shota Imanaga, who had become a free agent from the Cubs, to a three-year contract.', '米 is short for アメリカ (the US). 契約を結ぶ means "to sign a contract".'],
+            ['アメリカのメディアによると、契約[けいやく]は3年[ねん]総額[そうがく]5100万[まん]ドル（約[やく]81億[おく]円[えん]）とみられる。', 'According to US media, the contract is believed to be worth $51 million (about ¥8.1 billion) in total over three years.', '総額 means "total amount".'],
+            ['33歳[さい]の左腕[さわん]は2024年[ねん]に横浜[よこはま]DeNAからカブスに移籍[いせき]し、1年目[ねんめ]から先発[せんぱつ]の柱[はしら]として活躍[かつやく]した。', 'The 33-year-old left-hander moved from Yokohama DeNA to the Cubs in 2024 and was a mainstay of the rotation from his first year.', '左腕 (さわん) means "left-handed pitcher". 柱 here means "pillar, mainstay".'],
+            ['3年目[ねんめ]の今季[こんき]は32試合[しあい]に先発[せんぱつ]し、2年[ねん]ぶりの2けた勝利[しょうり]となる11勝[しょう]10敗[ぱい]、防御率[ぼうぎょりつ]3.77の成績[せいせき]を残[のこ]した。', 'In his third season this year he started 32 games and went 11–10, his first double-figure win total in two years, with an ERA of 3.77.', '2けた means "double figures". 防御率 is the earned run average (ERA).'],
+            ['レンジャーズでは、サイ・ヤング賞[しょう]を2度[ど]受賞[じゅしょう]したデグロム投手[とうしゅ]やイオバルディ投手[とうしゅ]らと先発[せんぱつ]ローテーションを組[く]む見込[みこ]みだ。', 'With the Rangers he is expected to form the starting rotation with pitchers such as two-time Cy Young Award winner Jacob deGrom and Nathan Eovaldi.'],
+            ['レンジャーズはテキサス州[しゅう]を本拠地[ほんきょち]とし、アメリカン・リーグ西[にし]地区[ちく]に所属[しょぞく]している。', 'The Rangers are based in Texas and play in the American League West.', '本拠地 means "home base".'],
+            ['日本人[にほんじん]投手[とうしゅ]では、かつてダルビッシュ有[ゆう]投手[とうしゅ]もレンジャーズで活躍[かつやく]した。', 'Among Japanese pitchers, Yu Darvish also once starred for the Rangers.', 'Darvish pitched for the Rangers from 2012 to 2017. かつて means "once, formerly".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-03-shibetsu-scallops-butter',
+      date: '2026-12-03',
+      emoji: '🧈',
+      titleEn: 'Shibetsu in Hokkaido gives every household free scallops and butter, as it does each year',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261202de85133' },
+        { name: 'HBC News Hokkaido via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/35ecc07deba90bb0d87ff009cc01ce440350e67a' },
+        { name: 'Kushiro Shimbun', url: 'https://kushironews.jp/2026/12/03/723682/' },
+      ],
+      quiz: [
+        ['What did every household in the town get?', 'Scallops and butter', 'Salmon and rice', 'Crab and cheese', 'Cash'],
+        ['About how many households got them?', 'About 2,300', 'About 230', 'About 23,000', 'About 230,000'],
+        ['Where is Shibetsu?', 'In Hokkaido', 'In Okinawa', 'In Kyushu', 'In Tokyo'],
+      ],
+      levels: {
+        N5: {
+          title: '町[まち]の　全部[ぜんぶ]の　家[いえ]に　ホタテと　バター',
+          lines: [
+            ['北海道[ほっかいどう]の　標津町[しべつちょう]で、町[まち]の　全部[ぜんぶ]の　家[いえ]に　ホタテと　バターが　配[くば]られました。', 'In Shibetsu, a town in Hokkaido, scallops and butter were handed out to every home in the town.', '配られる means "to be handed out". ホタテ are scallops.'],
+            ['標津町[しべつちょう]は、魚[さかな]が　たくさん　とれて、牛[うし]も　たくさん　いる　町[まち]です。', 'Shibetsu is a town where lots of fish are caught and there are many cows.', 'Fishing and dairy farming are the town\'s big industries.'],
+            ['毎年[まいとし]、町[まち]の　人[ひと]に　ただで　あげて　います。', 'Every year they give these to the townspeople for free.', 'ただで means "for free".'],
+            ['漁協[ぎょきょう]は　一[ひと]つの　家[いえ]に　ホタテを　2キロ　あげました。', 'The fishing cooperative gave each home 2 kilograms of scallops.', '漁協 is a fishing cooperative, a group of local fishermen. 2 kg is about 8 scallops.'],
+            ['農協[のうきょう]は　バターを　2箱[はこ]と、牛乳[ぎゅうにゅう]の　券[けん]を　あげました。', 'The farming cooperative gave two boxes of butter and a voucher for milk.', '農協 is a farming cooperative. 券 is a ticket or voucher.'],
+            ['町[まち]の　約[やく]2300の　家[いえ]が　もらいました。', 'About 2,300 homes in the town received them.'],
+            ['物[もの]の　値段[ねだん]が　高[たか]いので、町[まち]の　人[ひと]は　とても　喜[よろこ]んで　います。', 'Because prices are high, the townspeople are very happy.'],
+          ],
+        },
+        N4: {
+          title: '標津町[しべつちょう]、すべての世帯[せたい]にホタテとバター',
+          lines: [
+            ['北海道[ほっかいどう]の東[ひがし]にある標津町[しべつちょう]で二日[ふつか]、町[まち]のすべての世帯[せたい]にホタテとバターが無料[むりょう]で配[くば]られました。', 'On the 2nd, in Shibetsu in eastern Hokkaido, scallops and butter were handed out free to every household in the town.', '世帯 means "household". 無料 means "free of charge".'],
+            ['漁業[ぎょぎょう]と酪農[らくのう]がさかんなこの町[まち]で、毎年[まいとし]行[おこな]われていることです。', 'It happens every year in this town, where fishing and dairy farming thrive.', '漁業 is fishing (as an industry), 酪農 is dairy farming.'],
+            ['標津[しべつ]漁協[ぎょきょう]は、1世帯[せたい]に約[やく]2キロ、8枚[まい]ぐらいのホタテを用意[ようい]しました。', 'The Shibetsu fishing cooperative prepared about 2 kilograms of scallops, around eight, for each household.', '漁協 is a fishing cooperative. 枚 counts flat things, also scallops in their shells.'],
+            ['農協[のうきょう]からは、200グラムのバター2箱[はこ]と、400円[えん]分[ぶん]の牛乳[ぎゅうにゅう]と交換[こうかん]できる券[けん]が配[くば]られました。', 'From the farming cooperative came two 200-gram boxes of butter and a voucher that can be exchanged for ¥400 worth of milk.', '〜円分 means "…yen\'s worth".'],
+            ['町[まち]の約[やく]2300世帯[せたい]が受[う]け取[と]りました。', 'About 2,300 households in the town received them.'],
+            ['物[もの]の値段[ねだん]が上[あ]がり続[つづ]けているので、町[まち]の人[ひと]たちはとても喜[よろこ]んでいました。', 'With prices still rising, the townspeople were very pleased.'],
+            ['今年[ことし]はホタテが去年[きょねん]より1割[わり]ぐらい多[おお]くとれて、漁協[ぎょきょう]は来年[らいねん]も配[くば]りたいと話[はな]しています。', 'This year about 10% more scallops were caught than last year, and the cooperative says it wants to hand them out next year too.', '1割 is 10%.'],
+          ],
+        },
+        N3: {
+          title: '標津町[しべつちょう]で全世帯[ぜんせたい]にホタテとバター　物価[ぶっか]高[だか]の中[なか]、恒例[こうれい]の無料[むりょう]配付[はいふ]',
+          lines: [
+            ['北海道[ほっかいどう]東部[とうぶ]の標津町[しべつちょう]で二日[ふつか]、町内[ちょうない]の全世帯[ぜんせたい]を対象[たいしょう]にしたホタテとバターの無料[むりょう]配付[はいふ]が行[おこな]われた。', 'On the 2nd, in Shibetsu in eastern Hokkaido, scallops and butter were handed out free to every household in the town.', '〜を対象にした means "aimed at, for". 配付 means "handing out".'],
+            ['漁業[ぎょぎょう]と酪農[らくのう]が盛[さか]んな同町[どうちょう]で毎年[まいとし]恒例[こうれい]となっている取[と]り組[く]みで、物価[ぶっか]高[だか]が続[つづ]く中[なか]、今年[ことし]も実施[じっし]された。', 'It is a yearly custom in the town, where fishing and dairy farming thrive, and it went ahead again this year as prices keep rising.', '恒例 means "customary, held every year". 物価高 means "high prices".'],
+            ['標津[しべつ]漁協[ぎょきょう]が1世帯[せたい]あたり約[やく]2キロ（8枚[まい]ほど）のホタテを、標津町[しべつちょう]農協[のうきょう]が200グラム入[い]りのバター2箱[はこ]を用意[ようい]した。', 'The Shibetsu fishing cooperative prepared about 2 kilograms of scallops (around eight) per household, and the Shibetsu farming cooperative two 200-gram boxes of butter.', '漁協 and 農協 are fishing and farming cooperatives. 〜あたり means "per".'],
+            ['スーパーなどで400円[えん]分[ぶん]の牛乳[ぎゅうにゅう]と引[ひ]き換[か]えられる「牛乳[ぎゅうにゅう]贈答[ぞうとう]券[けん]」も添[そ]えられ、約[やく]2300世帯[せたい]に配[くば]られた。', 'A "milk gift voucher" that can be exchanged for ¥400 worth of milk at supermarkets and other shops came with them, and they went to about 2,300 households.', '引き換える means "to exchange (a voucher) for".'],
+            ['受[う]け取[と]った町民[ちょうみん]からは、刺身[さしみ]やバター焼[や]きにして味[あじ]わうと喜[よろこ]ぶ声[こえ]が聞[き]かれた。', 'Townspeople who received them were happy, saying they would enjoy the scallops raw as sashimi or fried in butter.', 'バター焼き is food fried in butter. 声が聞かれた means "people were heard saying".'],
+            ['標津[しべつ]漁協[ぎょきょう]によると、今年[ことし]のホタテの水揚[みずあ]げは前年[ぜんねん]より1割[わり]ほど多[おお]かったという。', 'According to the Shibetsu fishing cooperative, this year\'s scallop catch was about 10% bigger than last year\'s.', '水揚げ is the catch landed at port.'],
+            ['漁協[ぎょきょう]は、来年[らいねん]も無料[むりょう]配付[はいふ]を続[つづ]けたい考[かんが]えだ。', 'The cooperative intends to continue the free handout next year too.', '〜たい考えだ means "intends to, would like to".'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-02-gsdf-10000-cut',
       date: '2026-12-02',
       emoji: '🪖',
