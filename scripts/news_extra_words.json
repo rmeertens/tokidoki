@@ -18228,5 +18228,400 @@
     "にせんにじゅうごねんどまつ",
     "end of fiscal 2025 (March 2026)",
     "number + counter"
+  ],
+  "6万円": [
+    "ろくまんえん",
+    "60,000 yen",
+    "number + counter"
+  ],
+  "1665円": [
+    "せんろっぴゃくろくじゅうごえん",
+    "1,665 yen",
+    "number + counter"
+  ],
+  "5万9944円": [
+    "ごまんきゅうせんきゅうひゃくよんじゅうよえん",
+    "59,944 yen",
+    "number + counter"
+  ],
+  "オープンAI": [
+    "オープンエーアイ",
+    "OpenAI (American AI company)",
+    "organization"
+  ],
+  "ソフトバンクグループ": [
+    "ソフトバンクグループ",
+    "SoftBank Group",
+    "organization"
+  ],
+  "1週間ぶり": [
+    "いっしゅうかんぶり",
+    "for the first time in a week",
+    "number + counter"
+  ],
+  "約1週間ぶり": [
+    "やくいっしゅうかんぶり",
+    "for the first time in about a week",
+    "number + counter"
+  ],
+  "七日ぶり": [
+    "なのかぶり",
+    "for the first time in seven days",
+    "number + counter"
+  ],
+  "7営業日ぶり": [
+    "ななえいぎょうびぶり",
+    "for the first time in seven trading days",
+    "number + counter"
+  ],
+  "TOPIX": [
+    "トピックス",
+    "TOPIX (Tokyo Stock Price Index)",
+    "noun"
+  ],
+  "69ポイント": [
+    "ろくじゅうきゅうポイント",
+    "69 points",
+    "number + counter"
+  ],
+  "69ポイント安": [
+    "ろくじゅうきゅうポイントやす",
+    "down 69 points",
+    "number + counter"
+  ],
+  "6万円割れ": [
+    "ろくまんえんわれ",
+    "falling below 60,000 yen",
+    "noun"
+  ],
+  "1665円17銭安": [
+    "せんろっぴゃくろくじゅうごえんじゅうななせんやす",
+    "down 1,665.17 yen",
+    "number + counter"
+  ],
+  "5万9944円73銭": [
+    "ごまんきゅうせんきゅうひゃくよんじゅうよえんななじゅうさんせん",
+    "59,944.73 yen",
+    "number + counter"
+  ],
+  "優勢": [
+    "ゆうせい",
+    "upper hand, dominance",
+    "noun"
+  ],
+  "6万2157円": [
+    "ろくまんにせんひゃくごじゅうななえん",
+    "62,157 yen",
+    "number + counter"
+  ],
+  "ペース": [
+    "ペース",
+    "pace",
+    "noun"
+  ],
+  "先物": [
+    "さきもの",
+    "futures (contracts to buy or sell later)",
+    "noun"
+  ],
+  "総崩れ": [
+    "そうくずれ",
+    "complete collapse, rout",
+    "noun"
+  ],
+  "高値": [
+    "たかね",
+    "high price",
+    "noun"
+  ],
+  "秋篠宮": [
+    "あきしののみや",
+    "Prince Akishino (Crown Prince, the Emperor's younger brother)",
+    "name"
+  ],
+  "紀子": [
+    "きこ",
+    "Kiko (Princess Akishino)",
+    "name"
+  ],
+  "15日": [
+    "じゅうごにち",
+    "the 15th (of the month)",
+    "number + counter"
+  ],
+  "シリキット": [
+    "シリキット",
+    "Sirikit (Thai Queen Mother)",
+    "name"
+  ],
+  "葬式": [
+    "そうしき",
+    "funeral",
+    "noun"
+  ],
+  "93歳": [
+    "きゅうじゅうさんさい",
+    "93 years old",
+    "number + counter"
+  ],
+  "22回": [
+    "にじゅうにかい",
+    "22 times",
+    "number + counter"
+  ],
+  "計22回": [
+    "けいにじゅうにかい",
+    "22 times in all",
+    "number + counter"
+  ],
+  "4回": [
+    "よんかい",
+    "four times",
+    "number + counter"
+  ],
+  "王宮": [
+    "おうきゅう",
+    "royal palace",
+    "noun"
+  ],
+  "王宮前広場": [
+    "おうきゅうまえひろば",
+    "the square in front of the Grand Palace (Sanam Luang)",
+    "place name"
+  ],
+  "政府専用機": [
+    "せいふせんようき",
+    "government plane",
+    "noun"
+  ],
+  "参列": [
+    "さんれつ",
+    "attending (a ceremony, funeral)",
+    "noun"
+  ],
+  "了解": [
+    "りょうかい",
+    "approval, consent",
+    "noun"
+  ],
+  "プミポン": [
+    "プミポン",
+    "Bhumibol (late King of Thailand)",
+    "name"
+  ],
+  "国王": [
+    "こくおう",
+    "king",
+    "noun"
+  ],
+  "ワチラロンコン": [
+    "ワチラロンコン",
+    "Vajiralongkorn (King of Thailand)",
+    "name"
+  ],
+  "営む": [
+    "いとなむ",
+    "to hold (a ceremony); to run (a business)",
+    "verb"
+  ],
+  "親交": [
+    "しんこう",
+    "close friendship",
+    "noun"
+  ],
+  "立ち寄る": [
+    "たちよる",
+    "to stop by, to drop in",
+    "verb"
+  ],
+  "立ち寄り": [
+    "たちより",
+    "stopover, short stop on the way",
+    "noun"
+  ],
+  "王室": [
+    "おうしつ",
+    "royal family",
+    "noun"
+  ],
+  "うかがえる": [
+    "うかがえる",
+    "can be seen, is evident",
+    "verb"
+  ],
+  "タヒチ島": [
+    "タヒチとう",
+    "Tahiti (island)",
+    "place name"
+  ],
+  "モーレア島": [
+    "モーレアとう",
+    "Moorea (island)",
+    "place name"
+  ],
+  "タヒチ": [
+    "タヒチ",
+    "Tahiti",
+    "place name"
+  ],
+  "7000万年": [
+    "ななせんまんねん",
+    "70 million years",
+    "number + counter"
+  ],
+  "約7000万年": [
+    "やくななせんまんねん",
+    "about 70 million years",
+    "number + counter"
+  ],
+  "15億年": [
+    "じゅうごおくねん",
+    "1.5 billion years",
+    "number + counter"
+  ],
+  "広島大学": [
+    "ひろしまだいがく",
+    "Hiroshima University",
+    "organization"
+  ],
+  "40個": [
+    "よんじゅっこ",
+    "40 (things)",
+    "number + counter"
+  ],
+  "40試料": [
+    "よんじゅっしりょう",
+    "40 samples",
+    "number + counter"
+  ],
+  "マグマ": [
+    "マグマ",
+    "magma",
+    "noun"
+  ],
+  "海洋研究開発機構": [
+    "かいようけんきゅうかいはつきこう",
+    "Japan Agency for Marine-Earth Science and Technology (JAMSTEC)",
+    "organization"
+  ],
+  "海洋": [
+    "かいよう",
+    "ocean, sea",
+    "noun"
+  ],
+  "南太平洋": [
+    "みなみたいへいよう",
+    "South Pacific",
+    "place name"
+  ],
+  "地上": [
+    "ちじょう",
+    "above ground, the surface",
+    "noun"
+  ],
+  "オスミウム": [
+    "オスミウム",
+    "osmium (a chemical element)",
+    "noun"
+  ],
+  "レニウム": [
+    "レニウム",
+    "rhenium (a chemical element)",
+    "noun"
+  ],
+  "元素": [
+    "げんそ",
+    "chemical element",
+    "noun"
+  ],
+  "下部": [
+    "かぶ",
+    "lower part",
+    "noun"
+  ],
+  "取り込む": [
+    "とりこむ",
+    "to take in, to incorporate",
+    "verb"
+  ],
+  "地表": [
+    "ちひょう",
+    "the Earth's surface",
+    "noun"
+  ],
+  "推定": [
+    "すいてい",
+    "estimate, estimation",
+    "noun"
+  ],
+  "抜け出す": [
+    "ぬけだす",
+    "to escape, to slip out",
+    "verb"
+  ],
+  "痕跡": [
+    "こんせき",
+    "trace, mark",
+    "noun"
+  ],
+  "深部": [
+    "しんぶ",
+    "deep part, depths",
+    "noun"
+  ],
+  "高温": [
+    "こうおん",
+    "high temperature",
+    "noun"
+  ],
+  "マントルプルーム": [
+    "マントルプルーム",
+    "mantle plume (hot rock rising through the mantle)",
+    "noun"
+  ],
+  "学術誌": [
+    "がくじゅつし",
+    "academic journal",
+    "noun"
+  ],
+  "学術": [
+    "がくじゅつ",
+    "learning, scholarship",
+    "noun"
+  ],
+  "捕獲岩": [
+    "ほかくがん",
+    "xenolith (rock carried up from deep underground)",
+    "noun"
+  ],
+  "マントル捕獲岩": [
+    "マントルほかくがん",
+    "mantle xenolith",
+    "noun"
+  ],
+  "17銭安": [
+    "じゅうななせんやす",
+    "down 17 sen (0.17 yen)",
+    "number + counter"
+  ],
+  "73銭": [
+    "ななじゅうさんせん",
+    "73 sen (0.73 yen)",
+    "number + counter"
+  ],
+  "王太后": [
+    "おうたいごう",
+    "queen mother",
+    "noun"
+  ],
+  "深さ": [
+    "ふかさ",
+    "depth",
+    "noun"
+  ],
+  "跡": [
+    "あと",
+    "trace, mark (left behind)",
+    "noun"
   ]
 }

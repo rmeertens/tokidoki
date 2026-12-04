@@ -27,6 +27,170 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-04-nikkei-openai-fall',
+      date: '2026-12-04',
+      emoji: '📉',
+      titleEn: 'The Nikkei falls 1,665 points to below 60,000 after a report that OpenAI\'s sales are behind target',
+      sources: [
+        { name: 'Chunichi Shimbun (Kyodo)', url: 'https://www.chunichi.co.jp/article/1348854' },
+        { name: 'Bloomberg', url: 'https://www.bloomberg.com/jp/news/articles/2026-12-04/TPHSE3KK3NYB00' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOFL043ID0U6A201C2000000/' },
+        { name: 'Zaikei (Fisco)', url: 'https://www.zaikei.co.jp/article/20261204/880650.html' },
+      ],
+      quiz: [
+        ['Where did the Nikkei average end on the 4th?', 'Just under 60,000 (59,944)', 'Just over 62,000', 'Just under 50,000', 'Exactly 60,000'],
+        ['What news made share prices fall?', 'That OpenAI\'s sales are below the company\'s target', 'That OpenAI was bought by SoftBank', 'That a big earthquake hit Tokyo', 'That Japan will raise taxes on shares'],
+        ['Why were SoftBank Group\'s shares sold?', 'It has put money into OpenAI', 'It makes cars', 'It is closing down', 'Its boss left the company'],
+      ],
+      levels: {
+        N5: {
+          title: '日経平均[にっけいへいきん]が　6万[まん]円[えん]より　下[さ]がりました',
+          lines: [
+            ['四日[よっか]、日本[にっぽん]の　株[かぶ]の　値段[ねだん]が　大[おお]きく　下[さ]がりました。', 'On the 4th, stock prices in Japan fell a lot.', '株 are shares (stocks) in a company.'],
+            ['日経平均[にっけいへいきん]は　1665円[えん]　下[さ]がって、5万[まん]9944円[えん]に　なりました。', 'The Nikkei average fell 1,665 yen to 59,944 yen.', '日経平均 is the average price of 225 big companies on the Tokyo stock market.'],
+            ['朝[あさ]は　6万[まん]2000円[えん]より　高[たか]く　なりましたが、昼[ひる]から　急[きゅう]に　下[さ]がりました。', 'In the morning it went above 62,000 yen, but from midday it suddenly fell.'],
+            ['アメリカの　AIの　会社[かいしゃ]「オープンAI」の　売[う]り上[あ]げが、会社[かいしゃ]の　目標[もくひょう]より　少[すく]ない　という　ニュースが　ありました。', 'There was news that the sales of the American AI company OpenAI are below the company\'s target.', '売り上げ means sales (money from selling). 目標 means target, goal. OpenAI makes ChatGPT.'],
+            ['それで、オープンAIに　お金[かね]を　出[だ]して　いる　ソフトバンクグループなどの　株[かぶ]が　売[う]られました。', 'So shares of companies such as SoftBank Group, which has put money into OpenAI, were sold.'],
+            ['日経平均[にっけいへいきん]が　6万[まん]円[えん]より　下[さ]がったのは　1週間[しゅうかん]ぶりです。', 'It is the first time in a week that the Nikkei average has gone below 60,000 yen.', '〜ぶり means "for the first time in (a time)".'],
+            ['日経平均[にっけいへいきん]が　下[さ]がったのも　七日[なのか]ぶりでした。', 'It was also the first fall in the Nikkei average in seven (trading) days.'],
+          ],
+        },
+        N4: {
+          title: '日経平均[にっけいへいきん]が1665円[えん]下[さ]がる　オープンAIのニュースで',
+          lines: [
+            ['四日[よっか]の東京[とうきょう]株式[かぶしき]市場[しじょう]で、日経平均[にっけいへいきん]株価[かぶか]が大[おお]きく下[さ]がりました。', 'On the Tokyo stock market on the 4th, the Nikkei average fell sharply.', '株式市場 is the stock market; 株価 is a share price.'],
+            ['終[お]わりの値段[ねだん]は前[まえ]の日[ひ]より1665円[えん]安[やす]い5万[まん]9944円[えん]で、1週間[しゅうかん]ぶりに6万[まん]円[えん]より低[ひく]くなりました。', 'It closed 1,665 yen lower than the day before, at 59,944 yen, below 60,000 yen for the first time in a week.'],
+            ['朝[あさ]は上[あ]がっていて、一時[いちじ]6万[まん]2000円[えん]を超[こ]えていました。', 'In the morning it was rising, and at one point it was above 62,000 yen.', '一時 means "for a while, at one point".'],
+            ['でもお昼[ひる]ごろ、アメリカのオープンAIの売[う]り上[あ]げが会社[かいしゃ]の目標[もくひょう]に届[とど]いていないというニュースが伝[つた]わりました。', 'But around midday, news came that the sales of America\'s OpenAI are not reaching the company\'s target.', '目標に届く means "to reach a target".'],
+            ['このため、オープンAIにお金[かね]を出[だ]しているソフトバンクグループの株[かぶ]は、一時[いちじ]10％下[さ]がりました。', 'Because of this, shares of SoftBank Group, which has put money into OpenAI, fell 10% at one point.'],
+            ['半導体[はんどうたい]など、AIに関係[かんけい]がある会社[かいしゃ]の株[かぶ]もたくさん売[う]られました。', 'Shares of companies connected with AI, such as semiconductor makers, were also sold a lot.', '半導体 are semiconductors, the chips used in computers and phones.'],
+            ['日経平均[にっけいへいきん]が下[さ]がったのは七日[なのか]ぶりで、TOPIXも69ポイント下[さ]がりました。', 'It was the Nikkei\'s first fall in seven (trading) days, and the TOPIX also fell 69 points.', 'TOPIX is another index of the Tokyo stock market, made from many more companies.'],
+          ],
+        },
+        N3: {
+          title: '日経平均[にっけいへいきん]、1665円[えん]安[やす]で6万[まん]円[えん]割[わ]れ　オープンAI報道[ほうどう]でAI関連[かんれん]株[かぶ]に売[う]り',
+          lines: [
+            ['四日[よっか]の東京[とうきょう]株式[かぶしき]市場[しじょう]で日経平均[にっけいへいきん]株価[かぶか]は大幅[おおはば]に反落[はんらく]し、終値[おわりね]は前日[ぜんじつ]比[ひ]1665円[えん]17銭[せん]安[やす]の5万[まん]9944円[えん]73銭[せん]だった。', 'On the Tokyo stock market on the 4th, the Nikkei average fell back sharply, closing at 59,944.73 yen, down 1,665.17 yen from the day before.', '反落 means "to fall back after rising". 終値 is the closing price. 前日比 means "compared with the day before".'],
+            ['下落[げらく]は7営業日[えいぎょうび]ぶりで、6万[まん]円[えん]を割[わ]り込[こ]むのは約[やく]1週間[しゅうかん]ぶりとなった。', 'It was the first fall in seven trading days, and the first time in about a week that it went below 60,000 yen.', '営業日 is a business day (here, a day the market is open). 割り込む means "to fall below (a level)".'],
+            ['午前[ごぜん]は買[か]いが優勢[ゆうせい]で、一時[いちじ]6万[まん]2157円[えん]まで上昇[じょうしょう]する場面[ばめん]もあった。', 'In the morning buying had the upper hand, and at one point it rose as high as 62,157 yen.', '優勢 means "having the upper hand".'],
+            ['しかし、アメリカのオープンAIの売上高[うりあげだか]が社内[しゃない]目標[もくひょう]を下回[したまわ]るペースで推移[すいい]しているとの報道[ほうどう]を受[う]け、昼休[ひるやす]み中[ちゅう]に先物[さきもの]が急落[きゅうらく]した。', 'But after a report that US OpenAI\'s sales are running below its internal target, futures plunged during the lunch break.', '推移する means "to move, to run (over time)". 先物 are futures.'],
+            ['午後[ごご]はオープンAIに出資[しゅっし]するソフトバンクグループが一時[いちじ]10％安[やす]となるなど、半導体[はんどうたい]を含[ふく]むAI関連[かんれん]株[かぶ]が総崩[そうくず]れとなった。', 'In the afternoon AI-related shares, semiconductors included, collapsed across the board, with SoftBank Group, an investor in OpenAI, down 10% at one point.', '出資する means "to invest in". 総崩れ means "a complete collapse, all falling together".'],
+            ['これまでの値上[ねあ]がりで高値[たかね]への警戒感[けいかいかん]も強[つよ]まっており、利益[りえき]確定[かくてい]の売[う]りが膨[ふく]らんだとみられる。', 'After the recent rise there was also growing caution about prices being too high, and profit-taking sales appear to have swelled.', '利益確定の売り is profit-taking: selling shares to lock in a gain.'],
+            ['TOPIX（東証[とうしょう]株価[かぶか]指数[しすう]）も69ポイント安[やす]と大[おお]きく下落[げらく]した。', 'The TOPIX (Tokyo Stock Price Index) also fell sharply, by 69 points.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-04-akishino-thailand',
+      date: '2026-12-04',
+      emoji: '🇹🇭',
+      titleEn: 'Crown Prince and Princess Akishino will visit Thailand for the funeral of Queen Mother Sirikit',
+      sources: [
+        { name: 'Tokyo Shimbun (Kyodo)', url: 'https://www.tokyo-np.co.jp/article/532610' },
+        { name: 'nippon.com (Jiji)', url: 'https://www.nippon.com/ja/articles/-/58382' },
+        { name: 'KSB (ANN)', url: 'https://news.ksb.co.jp/ann/article/17104982' },
+        { name: 'Imperial Household Agency', url: 'https://www.kunaicho.go.jp/watch/activity/schedule03/2026tha/index.html' },
+      ],
+      quiz: [
+        ['Why are Prince and Princess Akishino going to Thailand?', 'To attend the Queen Mother\'s funeral', 'To watch a football match', 'To open a new Japanese school', 'For a holiday'],
+        ['On which day is the funeral?', 'The 16th', 'The 4th', 'The 24th', 'The 1st'],
+        ['How many times has Prince Akishino been to Thailand so far?', '22 times', 'Twice', '12 times', '93 times'],
+      ],
+      levels: {
+        N5: {
+          title: '秋篠宮[あきしののみや]さまが　タイへ　行[い]きます',
+          lines: [
+            ['秋篠宮[あきしののみや]さまと　紀子[きこ]さまが、15日[にち]から　17日[にち]まで　タイへ　行[い]きます。', 'Prince Akishino and Princess Kiko will go to Thailand from the 15th to the 17th.', 'Crown Prince Akishino is the Emperor\'s younger brother and first in line to the throne. Kiko is his wife.'],
+            ['タイの　シリキット王太后[おうたいごう]の　お葬式[そうしき]に　出[で]ます。', 'They will attend the funeral of Thailand\'s Queen Mother Sirikit.', '王太后 is a queen mother, the mother of the king. お葬式 is a funeral.'],
+            ['王太后[おうたいごう]は　去年[きょねん]の　10月[がつ]に　93歳[さい]で　亡[な]くなりました。', 'The Queen Mother died last October at the age of 93.', '亡くなる is a polite word for "to die".'],
+            ['お葬式[そうしき]は　16日[にち]に　バンコクで　あります。', 'The funeral will be held in Bangkok on the 16th.'],
+            ['四日[よっか]、政府[せいふ]の　会議[かいぎ]で　この　訪問[ほうもん]が　決[き]まりました。', 'On the 4th, the visit was decided at a government (cabinet) meeting.', '訪問 means "a visit".'],
+            ['秋篠宮[あきしののみや]さまは　今[いま]までに　22回[かい]　タイへ　行[い]きました。', 'Prince Akishino has been to Thailand 22 times so far.', 'This counts short stops on the way to other countries too.'],
+            ['王太后[おうたいごう]にも　何回[なんかい]も　会[あ]って　いました。', 'He had also met the Queen Mother many times.'],
+          ],
+        },
+        N4: {
+          title: '秋篠宮[あきしののみや]ご夫妻[ふさい]、タイの王太后[おうたいごう]のお葬式[そうしき]へ',
+          lines: [
+            ['秋篠宮[あきしののみや]ご夫妻[ふさい]が、15日[にち]から17日[にち]までタイを訪問[ほうもん]することになりました。', 'Prince and Princess Akishino will visit Thailand from the 15th to the 17th.', 'ご夫妻 is a polite word for a married couple.'],
+            ['去年[きょねん]10月[がつ]に93歳[さい]で亡[な]くなったシリキット王太后[おうたいごう]のお葬式[そうしき]に出[で]るためです。', 'It is to attend the funeral of Queen Mother Sirikit, who died last October at 93.', '王太后 is a queen mother, the mother of the king.'],
+            ['四日[よっか]の閣議[かくぎ]で、この訪問[ほうもん]が認[みと]められました。', 'The visit was approved at the cabinet meeting on the 4th.', '閣議 is a meeting of the cabinet (the prime minister and ministers).'],
+            ['宮内庁[くないちょう]によると、タイ政府[せいふ]がお葬式[そうしき]の日程[にってい]を発表[はっぴょう]したため、出[で]ることが決[き]まりました。', 'According to the Imperial Household Agency, it was decided after the Thai government announced the funeral\'s schedule.', '宮内庁 is the Imperial Household Agency, which looks after the imperial family.'],
+            ['ご夫妻[ふさい]は15日[にち]に政府[せいふ]専用機[せんようき]で羽田[はねだ]空港[くうこう]を出発[しゅっぱつ]します。', 'The couple will leave Haneda Airport on the 15th on a government plane.', '政府専用機 is a plane kept for government use.'],
+            ['そして16日[にち]、首都[しゅと]バンコクの王宮[おうきゅう]前[まえ]広場[ひろば]で行[おこな]われるお葬式[そうしき]に出[で]る予定[よてい]です。', 'Then on the 16th they will attend the funeral, held at the square in front of the Grand Palace in the capital, Bangkok.', '王宮前広場 is Sanam Luang, the royal ground by the Grand Palace.'],
+            ['秋篠宮[あきしののみや]さまは今[いま]までに22回[かい]タイを訪[おとず]れていて、王太后[おうたいごう]にも何度[なんど]も会[あ]っていました。', 'Prince Akishino has visited Thailand 22 times so far and had met the Queen Mother many times.', 'The 22 visits include short stops on the way to other countries.'],
+          ],
+        },
+        N3: {
+          title: '秋篠宮[あきしののみや]ご夫妻[ふさい]、15日[にち]からタイ訪問[ほうもん]　シリキット王太后[おうたいごう]の葬儀[そうぎ]に参列[さんれつ]',
+          lines: [
+            ['秋篠宮[あきしののみや]ご夫妻[ふさい]が、タイのシリキット王太后[おうたいごう]の葬儀[そうぎ]に参列[さんれつ]するため、15日[にち]から17日[にち]の日程[にってい]で同国[どうこく]を訪問[ほうもん]することが四日[よっか]の閣議[かくぎ]で了解[りょうかい]された。', 'The cabinet approved on the 4th a visit by Prince and Princess Akishino to Thailand from the 15th to the 17th, to attend the funeral of Queen Mother Sirikit.', '葬儀に参列する means "to attend a funeral". 同国 means "that country", the one just named. 閣議で了解される means "to be approved by the cabinet".'],
+            ['王太后[おうたいごう]はプミポン前[ぜん]国王[こくおう]の妃[きさき]で、現在[げんざい]のワチラロンコン国王[こくおう]の母[はは]で、昨年[さくねん]10月[がつ]に93歳[さい]で死去[しきょ]した。', 'The Queen Mother, wife of the late King Bhumibol and mother of the present King Vajiralongkorn, died last October at 93.', '前国王 means "the former king". 妃 means "queen, consort".'],
+            ['宮内庁[くないちょう]によると、タイ政府[せいふ]が葬儀[そうぎ]の日程[にってい]などを発表[はっぴょう]したことを受[う]けて、参列[さんれつ]が決[き]まった。', 'According to the Imperial Household Agency, their attendance was decided after the Thai government announced the funeral\'s schedule and other details.', '〜を受けて means "in response to".'],
+            ['ご夫妻[ふさい]は15日[にち]に政府[せいふ]専用機[せんようき]で羽田[はねだ]空港[くうこう]を出発[しゅっぱつ]し、16日[にち]に首都[しゅと]バンコクの王宮[おうきゅう]前[まえ]広場[ひろば]で営[いとな]まれる葬儀[そうぎ]に参列[さんれつ]する予定[よてい]だ。', 'The couple will leave Haneda Airport on a government plane on the 15th, and on the 16th attend the funeral held at the square in front of the Grand Palace in the capital, Bangkok.', '葬儀が営まれる means "a funeral is held". 王宮前広場 is Sanam Luang.'],
+            ['秋篠宮[あきしののみや]さまはプミポン前[ぜん]国王[こくおう]の葬儀[そうぎ]にも参列[さんれつ]しており、現[げん]国王[こくおう]との親交[しんこう]も深[ふか]い。', 'Prince Akishino also attended the funeral of the late King Bhumibol and is close to the present king.', '親交が深い means "to have a close friendship".'],
+            ['これまでに立[た]ち寄[よ]りを含[ふく]めて計[けい]22回[かい]タイを訪[おとず]れ、王太后[おうたいごう]との面会[めんかい]も重[かさ]ねてきたという。', 'He has visited Thailand 22 times in all, counting stopovers, and is said to have met the Queen Mother many times.', '立ち寄り means a short stop on the way. 面会を重ねる means "to meet again and again".'],
+            ['このうち公式[こうしき]訪問[ほうもん]は4回[かい]にのぼり、皇室[こうしつ]とタイ王室[おうしつ]との交流[こうりゅう]の深[ふか]さがうかがえる。', 'Four of these were official visits, which shows how deep the ties between Japan\'s imperial family and the Thai royal family are.', '〜にのぼる means "to reach (a number)". うかがえる means "can be seen, is evident".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-04-pacific-plate-old-mantle',
+      date: '2026-12-04',
+      emoji: '🪨',
+      titleEn: 'Rocks from Tahiti show mantle more than 1.5 billion years old under the much younger Pacific plate',
+      sources: [
+        { name: 'JAMSTEC', url: 'https://www.jamstec.go.jp/j/about/press_release/20261201/' },
+        { name: 'Hiroshima University', url: 'https://www.hiroshima-u.ac.jp/news/101680' },
+        { name: 'Progress in Earth and Planetary Science', url: 'https://doi.org/10.1186/s40645-026-00858-z' },
+      ],
+      quiz: [
+        ['Where were the rocks the team studied found?', 'On Tahiti and Moorea in the South Pacific', 'On Mount Fuji', 'In Hokkaido', 'At the South Pole'],
+        ['How old is the record found in some of the rocks?', 'More than 1.5 billion years', 'About 70 million years', 'About 15,000 years', 'About 150 years'],
+        ['How many rocks did the team study?', '40', '4', '400', '15'],
+      ],
+      levels: {
+        N5: {
+          title: '太平洋[たいへいよう]の　下[した]に　とても　古[ふる]い　岩[いわ]',
+          lines: [
+            ['地球[ちきゅう]の　表面[ひょうめん]は、「プレート」と　いう　大[おお]きな　岩[いわ]の　板[いた]で　できて　います。', 'The surface of the Earth is made of big slabs of rock called "plates".', '表面 means surface. 板 means a board or slab.'],
+            ['南[みなみ]の　太平洋[たいへいよう]の　タヒチ島[とう]の　あたりの　プレートは、7000万[まん]年[ねん]ぐらい　前[まえ]に　できました。', 'The plate around the island of Tahiti in the South Pacific formed about 70 million years ago.', 'Tahiti is an island in French Polynesia.'],
+            ['広島[ひろしま]大学[だいがく]などの　チームが、タヒチ島[とう]と　モーレア島[とう]の　岩[いわ]を　40個[こ]　調[しら]べました。', 'A team from Hiroshima University and other places studied 40 rocks from Tahiti and Moorea.'],
+            ['この　岩[いわ]は、火山[かざん]の　マグマが　地球[ちきゅう]の　深[ふか]い　ところから　運[はこ]んだ　ものです。', 'These rocks were carried up from deep inside the Earth by volcanic magma.', 'マグマ is magma, melted rock under the ground.'],
+            ['調[しら]べると、15億[おく]年[ねん]より　前[まえ]の　ことが　わかる　岩[いわ]が　ありました。', 'When they studied them, there were rocks that tell of things from more than 1.5 billion years ago.', '億 is a hundred million: 15億 = 1.5 billion.'],
+            ['プレートより　ずっと　古[ふる]い　ものが、プレートの　下[した]の　ほうに　あった　ことが　わかりました。', 'They found that something much older than the plate was in its lower part.'],
+            ['地球[ちきゅう]の　中[なか]の　歴史[れきし]を　知[し]る　ための　大切[たいせつ]な　研究[けんきゅう]です。', 'It is important research for learning the history of the inside of the Earth.'],
+          ],
+        },
+        N4: {
+          title: '太平洋[たいへいよう]プレートの下[した]に15億[おく]年[ねん]以上[いじょう]前[まえ]の記録[きろく]',
+          lines: [
+            ['広島[ひろしま]大学[だいがく]や海洋[かいよう]研究[けんきゅう]開発[かいはつ]機構[きこう]などのチームが一日[ついたち]、地球[ちきゅう]の中[なか]の古[ふる]い歴史[れきし]がわかる研究[けんきゅう]を発表[はっぴょう]しました。', 'On the 1st, a team from Hiroshima University, the Japan Agency for Marine-Earth Science and Technology and others announced research that reveals the ancient history of the inside of the Earth.', '海洋研究開発機構 (JAMSTEC) is Japan\'s agency for research on the oceans and the Earth.'],
+            ['チームは、南[みなみ]太平洋[たいへいよう]のタヒチ島[とう]とモーレア島[とう]で集[あつ]めた「マントル捕獲岩[ほかくがん]」40個[こ]を調[しら]べました。', 'The team studied 40 "mantle xenoliths" collected on Tahiti and Moorea in the South Pacific.', 'マントル is the mantle, the thick layer of rock under the Earth\'s crust.'],
+            ['マントル捕獲岩[ほかくがん]は、地下[ちか]の深[ふか]いところにある岩[いわ]が、マグマといっしょに地上[ちじょう]に運[はこ]ばれてきたものです。', 'Mantle xenoliths are rocks from deep underground that were carried up to the surface along with magma.'],
+            ['このあたりの太平洋[たいへいよう]プレートは7000万[まん]年[ねん]ぐらい前[まえ]にできましたが、一部[いちぶ]の岩[いわ]には15億[おく]年[ねん]以上[いじょう]前[まえ]にマントルが溶[と]けた跡[あと]が残[のこ]っていました。', 'The Pacific plate here formed about 70 million years ago, but some of the rocks kept traces of the mantle melting more than 1.5 billion years ago.', '跡 means a trace, a mark left behind.'],
+            ['いつのことかは、岩[いわ]の中[なか]の元素[げんそ]を使[つか]って調[しら]べました。', 'They worked out when it happened using elements in the rocks.', '元素 means a chemical element. The team used rhenium and osmium.'],
+            ['チームは、古[ふる]いマントルが地球[ちきゅう]の深[ふか]いところから上[あ]がってくる熱[あつ]い流[なが]れに運[はこ]ばれて、プレートに入[はい]ったのかもしれないと考[かんが]えています。', 'The team thinks the old mantle may have been carried by a hot flow rising from deep in the Earth and become part of the plate.', 'Such a hot rising flow is called a mantle plume.'],
+            ['この研究[けんきゅう]は、11月[がつ]に外国[がいこく]の科学[かがく]雑誌[ざっし]に載[の]りました。', 'The research appeared in an international science journal in November.', 'The journal is Progress in Earth and Planetary Science.'],
+          ],
+        },
+        N3: {
+          title: '太平洋[たいへいよう]プレート下[か]に15億[おく]年[ねん]以上[いじょう]前[まえ]のマントル　タヒチの岩石[がんせき]から',
+          lines: [
+            ['広島[ひろしま]大学[だいがく]や海洋[かいよう]研究[けんきゅう]開発[かいはつ]機構[きこう]などの研究[けんきゅう]グループは一日[ついたち]、太平洋[たいへいよう]プレートの下部[かぶ]に15億[おく]年[ねん]以上[いじょう]前[まえ]のマントル物質[ぶっしつ]が残[のこ]っている証拠[しょうこ]を見[み]つけたと発表[はっぴょう]した。', 'On the 1st, a research group from Hiroshima University, the Japan Agency for Marine-Earth Science and Technology and others announced that it had found evidence of mantle material more than 1.5 billion years old remaining in the lower part of the Pacific plate.', '海洋研究開発機構 is JAMSTEC. 下部 means "lower part". 証拠 means evidence.'],
+            ['グループは、南[みなみ]太平洋[たいへいよう]のタヒチ島[とう]とモーレア島[とう]で採取[さいしゅ]されたマントル捕獲岩[ほかくがん]40試料[しりょう]を分析[ぶんせき]した。', 'The group analyzed 40 samples of mantle xenoliths collected on Tahiti and Moorea in the South Pacific.', '採取する means "to collect (samples)". 試料 is a sample for study.'],
+            ['マントル捕獲岩[ほかくがん]とは、地下[ちか]深[ふか]くの岩石[がんせき]がマグマに取[と]り込[こ]まれ、地表[ちひょう]まで運[はこ]ばれたものだ。', 'Mantle xenoliths are rocks from deep underground that were taken up by magma and carried to the surface.', '〜とは…ものだ is a way of defining a word.'],
+            ['年代[ねんだい]の推定[すいてい]に有効[ゆうこう]な元素[げんそ]を調[しら]べた結果[けっか]、タヒチ島[とう]の岩石[がんせき]の一部[いちぶ]に、15億[おく]年[ねん]以上[いじょう]前[まえ]にマントルが溶[と]けてマグマが抜[ぬ]け出[だ]した痕跡[こんせき]が残[のこ]っていた。', 'Studying elements that are useful for estimating ages, they found that some of the rocks from Tahiti kept traces of the mantle melting and magma escaping more than 1.5 billion years ago.', 'The elements were rhenium and osmium (their isotopes). 痕跡 means a trace.'],
+            ['この海域[かいいき]の太平洋[たいへいよう]プレートは約[やく]7000万[まん]年[ねん]前[まえ]にできたとされ、それよりはるかに古[ふる]い物質[ぶっしつ]が保存[ほぞん]されていたことになる。', 'The Pacific plate in this area is thought to have formed about 70 million years ago, which means material far older than that had been preserved.', '〜ことになる here means "this means that…".'],
+            ['グループは、古[ふる]いマントルが地球[ちきゅう]深部[しんぶ]から上昇[じょうしょう]する高温[こうおん]のマントルプルームによって運[はこ]ばれ、プレートに取[と]り込[こ]まれた可能性[かのうせい]があると考[かんが]えている。', 'The group believes the old mantle may have been carried by a hot mantle plume rising from deep in the Earth and taken into the plate.', 'A mantle plume is a column of hot rock rising through the mantle.'],
+            ['成果[せいか]は11月[がつ]、国際[こくさい]学術誌[がくじゅつし]に掲載[けいさい]された。', 'The findings were published in an international academic journal in November.', 'The journal is Progress in Earth and Planetary Science. 掲載する means "to publish (in a journal)".'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-03-cool-japan-fund-abolish',
       date: '2026-12-03',
       emoji: '💴',
