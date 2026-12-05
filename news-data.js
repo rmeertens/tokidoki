@@ -27,6 +27,171 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-05-overseas-same-sex-marriage',
+      date: '2026-12-05',
+      emoji: '⚖️',
+      titleEn: 'A family court says a same-sex marriage made in France is valid in Japan too, a first',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026120403886&g=soc' },
+        { name: 'Tokyo Shimbun (Kyodo)', url: 'https://www.tokyo-np.co.jp/article/532628' },
+        { name: 'MBS News (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/c5bc1c6f2b45b7b44508442f2c2391d4f4923096' },
+        { name: 'Japan Today (Reuters)', url: 'https://japantoday.com/category/national/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say' },
+      ],
+      quiz: [
+        ['Where did the two women get married?', 'In France', 'In Japan', 'In the United States', 'In Taiwan'],
+        ['What did the court tell Amagasaki city to do?', 'Accept their marriage papers', 'Pay the couple money', 'Change Japan\'s marriage law', 'Close the case'],
+        ['In which year did the couple marry?', '2018', '2023', '2026', '2010'],
+      ],
+      levels: {
+        N5: {
+          title: 'フランスで　結婚[けっこん]した　女性[じょせい]　二人[ふたり]、「日本[にほん]でも　結婚[けっこん]」',
+          lines: [
+            ['日本人[にほんじん]の　女性[じょせい]と　フランス人[じん]の　女性[じょせい]が、2018年[ねん]に　フランスで　結婚[けっこん]しました。', 'A Japanese woman and a French woman got married in France in 2018.', 'In France two women or two men can marry. Japanese law does not have same-sex marriage.'],
+            ['二人[ふたり]は　2023年[ねん]に、兵庫県[ひょうごけん]の　尼崎市[あまがさきし]に　結婚[けっこん]の　書類[しょるい]を　出[だ]しました。', 'In 2023 the two handed in their marriage papers to Amagasaki city in Hyogo Prefecture.', '書類 means papers, documents. Amagasaki is where the Japanese woman\'s family register is kept.'],
+            ['でも、市[し]は　この　書類[しょるい]を　受[う]け取[と]りませんでした。', 'But the city did not accept the papers.'],
+            ['12月[がつ]一日[ついたち]、神戸[こうべ]の　家庭[かてい]裁判所[さいばんしょ]は、二人[ふたり]の　結婚[けっこん]は　日本[にほん]でも　有効[ゆうこう]だと　言[い]いました。', 'On December 1st, the family court in Kobe said the two women\'s marriage is valid in Japan too.', '家庭裁判所 is a family court. 有効 means valid. The decision became known on the 4th.'],
+            ['そして、市[し]に　書類[しょるい]を　受[う]け取[と]るように　言[い]いました。', 'And it told the city to accept the papers.'],
+            ['弁護士[べんごし]は、こんな　判断[はんだん]は　日本[にほん]で　初[はじ]めてだと　言[い]って　います。', 'The lawyers say this is the first decision like this in Japan.', '弁護士 is a lawyer. 判断 is a judgement, a decision.'],
+            ['尼崎市[あまがさきし]は、これから　どう　するか　考[かんが]えて　います。', 'Amagasaki city is thinking about what to do next.'],
+          ],
+        },
+        N4: {
+          title: '海外[かいがい]の同性婚[どうせいこん]「日本[にほん]でも有効[ゆうこう]」　家庭[かてい]裁判所[さいばんしょ]が初[はじ]めて判断[はんだん]',
+          lines: [
+            ['日本人[にほんじん]の女性[じょせい]とフランス人[じん]の女性[じょせい]のカップルは、2018年[ねん]にフランスで結婚[けっこん]しました。', 'A couple, a Japanese woman and a French woman, got married in France in 2018.', '同性婚 in the title means same-sex marriage.'],
+            ['2023年[ねん]、二人[ふたり]は日本人[にほんじん]の女性[じょせい]の本籍[ほんせき]がある兵庫県[ひょうごけん]尼崎市[あまがさきし]に、結婚[けっこん]の書類[しょるい]を出[だ]しました。', 'In 2023 the two handed in their marriage papers to Amagasaki city in Hyogo Prefecture, where the Japanese woman\'s registered home is.', '本籍 is the place where a Japanese person\'s family register (koseki) is kept.'],
+            ['しかし、日本[にほん]の法律[ほうりつ]には同性[どうせい]どうしの結婚[けっこん]がないため、市[し]は受[う]け付[つ]けませんでした。', 'But because Japan\'s law has no marriage between people of the same sex, the city did not accept them.', '同性どうし means "(two people) of the same sex".'],
+            ['神戸[こうべ]家庭[かてい]裁判所[さいばんしょ]の尼崎[あまがさき]支部[しぶ]は12月[がつ]一日[ついたち]、二人[ふたり]の結婚[けっこん]はフランスで有効[ゆうこう]に成立[せいりつ]していると判断[はんだん]しました。', 'On December 1st, the Amagasaki branch of the Kobe Family Court decided that the two women\'s marriage had been validly made in France.', '支部 is a branch. 成立する means "to come into being, to be made (legally)".'],
+            ['そして、市長[しちょう]に書類[しょるい]を受[う]け付[つ]けるように命[めい]じました。', 'And it ordered the mayor to accept the papers.'],
+            ['弁護士[べんごし]によると、海外[かいがい]での同性婚[どうせいこん]を日本[にほん]で有効[ゆうこう]と認[みと]めたのは、初[はじ]めてだということです。', 'According to the lawyers, it is the first time a same-sex marriage made abroad has been recognised as valid in Japan.'],
+            ['法務[ほうむ]大臣[だいじん]は四日[よっか]、今[いま]の決[き]まりに従[したが]って対応[たいおう]すると話[はな]し、尼崎市[あまがさきし]はこれからどうするか相談[そうだん]しています。', 'On the 4th the Justice Minister said the government will act under the present rules, and Amagasaki city is discussing what to do next.'],
+          ],
+        },
+        N3: {
+          title: '海外[かいがい]の同性婚[どうせいこん]、国内[こくない]でも「有効[ゆうこう]」　神戸[こうべ]家裁[かさい]支部[しぶ]が初[はつ]判断[はんだん]',
+          lines: [
+            ['フランスで結婚[けっこん]した日本人[にほんじん]とフランス人[じん]の女性[じょせい]カップルについて、神戸[こうべ]家庭[かてい]裁判所[さいばんしょ]尼崎[あまがさき]支部[しぶ]は12月[がつ]一日[ついたち]付[づ]けで、婚姻[こんいん]は日本[にほん]でも有効[ゆうこう]だとする判断[はんだん]を示[しめ]した。', 'In a decision dated December 1st, the Amagasaki branch of the Kobe Family Court found that the marriage of a Japanese and a French woman who married in France is valid in Japan too.', '婚姻 is the legal word for marriage. 〜付けで means "dated". The decision became known on the 4th.'],
+            ['二人[ふたり]は2018年[ねん]にフランスで結婚[けっこん]し、2023年[ねん]6月[がつ]、日本人[にほんじん]女性[じょせい]の本籍[ほんせき]がある兵庫県[ひょうごけん]尼崎市[あまがさきし]に現地[げんち]の婚姻[こんいん]証書[しょうしょ]を提出[ていしゅつ]した。', 'The two married in France in 2018, and in June 2023 handed in their French marriage certificate to Amagasaki city in Hyogo Prefecture, where the Japanese woman\'s family register is kept.', '婚姻証書 is a marriage certificate. 現地 means "local", here France. 本籍 is where a person\'s family register is kept.'],
+            ['しかし市[し]は、これを受理[じゅり]しなかった。', 'But the city did not accept it.', '受理する means "to accept (a document) officially".'],
+            ['審判[しんぱん]は、民法[みんぽう]や戸籍法[こせきほう]は同性婚[どうせいこん]を想定[そうてい]していないものの、海外[かいがい]で成立[せいりつ]した婚姻[こんいん]は有効[ゆうこう]と判断[はんだん]できるとして、市長[しちょう]に受理[じゅり]を命[めい]じた。', 'The decision said that although the Civil Code and the Family Register Act do not foresee same-sex marriage, a marriage made abroad can be judged valid, and it ordered the mayor to accept the certificate.', '審判 is a family court decision. 民法 is the Civil Code, 戸籍法 the Family Register Act. 想定する means "to foresee, to assume".'],
+            ['弁護団[べんごだん]によると、海外[かいがい]での同性婚[どうせいこん]を国内[こくない]で有効[ゆうこう]と認[みと]めた判断[はんだん]は初[はじ]めてとみられる。', 'According to the lawyers, it appears to be the first decision to recognise a same-sex marriage made abroad as valid in Japan.', '弁護団 is a team of lawyers on one side of a case.'],
+            ['法務[ほうむ]大臣[だいじん]は四日[よっか]、民法[みんぽう]も戸籍法[こせきほう]も同性[どうせい]間[かん]の婚姻[こんいん]を定[さだ]めていないとして、現行[げんこう]の規定[きてい]に沿[そ]って適切[てきせつ]に対応[たいおう]する考[かんが]えを示[しめ]した。', 'On the 4th the Justice Minister noted that neither the Civil Code nor the Family Register Act provides for marriage between people of the same sex, and said the government will act properly under the present rules.', '現行の規定 means "the rules now in force".'],
+            ['尼崎市[あまがさきし]は関係[かんけい]機関[きかん]と協議[きょうぎ]して今後[こんご]の対応[たいおう]を決[き]めるとしており、不服[ふふく]を申[もう]し立[た]てれば大阪[おおさか]高裁[こうさい]で審理[しんり]されることになる。', 'Amagasaki city says it will decide what to do after talks with the bodies concerned, and if it appeals, the case will be heard by the Osaka High Court.', '不服を申し立てる means "to appeal against a decision". 高裁 is short for 高等裁判所, a high court.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-05-car-of-the-year-elgrand',
+      date: '2026-12-05',
+      emoji: '🚗',
+      titleEn: 'Nissan\'s new Elgrand minivan is the 2026–2027 Car of the Year Japan, and the BMW iX3 wins three prizes',
+      sources: [
+        { name: 'Car of the Year Japan (results)', url: 'https://www.jcoty.org/result/' },
+        { name: 'Nissan (press release)', url: 'https://global.nissannews.com/ja-JP/releases/261203-01-j' },
+        { name: 'Car Watch', url: 'https://car.watch.impress.co.jp/docs/news/2161473.html' },
+        { name: 'WEB CARTOP', url: 'https://www.webcartop.jp/2026/12/1901272/' },
+      ],
+      quiz: [
+        ['Which car was chosen as Car of the Year?', 'The Nissan Elgrand', 'The Mazda CX-5', 'The Toyota RAV4', 'The BMW iX3'],
+        ['What kind of car is the Elgrand?', 'A big minivan', 'A small sports car', 'A pickup truck', 'A motorbike'],
+        ['How many people gave points?', '58', '10', '100', '1,135'],
+      ],
+      levels: {
+        N5: {
+          title: '今年[ことし]の　車[くるま]は　日産[にっさん]の　「エルグランド」',
+          lines: [
+            ['三日[みっか]、今年[ことし]の　一番[いちばん]　いい　車[くるま]が　決[き]まりました。', 'On the 3rd, this year\'s best car was decided.', 'The prize is called Car of the Year Japan (日本カー・オブ・ザ・イヤー).'],
+            ['一番[いちばん]は　日産[にっさん]の　「エルグランド」でした。', 'First place went to Nissan\'s Elgrand.'],
+            ['エルグランドは　大[おお]きい　ミニバンで、7月[がつ]に　売[う]り出[だ]されました。', 'The Elgrand is a big minivan, and it went on sale in July.', 'ミニバン is a minivan, a tall car with seats for many people. 売り出す means "to put on sale".'],
+            ['エンジンで　電気[でんき]を　作[つく]って、モーターで　走[はし]ります。', 'Its engine makes electricity, and it runs on an electric motor.'],
+            ['58人[にん]が　点[てん]を　つけて、エルグランドは　1135点[てん]でした。', '58 people gave points, and the Elgrand got 1,135 points.', '点をつける means "to give points, to score".'],
+            ['2番[ばん]は　マツダの　「CX-5」で、781点[てん]でした。', 'Second was the Mazda CX-5, with 781 points.'],
+            ['日産[にっさん]の　車[くるま]が　一番[いちばん]に　なったのは、2022年[ねん]の　「サクラ」から　4年[ねん]ぶりです。', 'It is the first time in four years that a Nissan car came first, after the Sakura in 2022.', '〜ぶり means "for the first time in (a time)". The Sakura is a small electric car.'],
+          ],
+        },
+        N4: {
+          title: '日本[にほん]カー・オブ・ザ・イヤーに日産[にっさん]の「エルグランド」',
+          lines: [
+            ['今年[ことし]一番[いちばん]の車[くるま]を選[えら]ぶ「日本[にほん]カー・オブ・ザ・イヤー」が三日[みっか]、発表[はっぴょう]されました。', 'Car of the Year Japan, which chooses the best car of the year, was announced on the 3rd.'],
+            ['選[えら]ばれたのは、日産[にっさん]が7月[がつ]に売[う]り出[だ]した大型[おおがた]ミニバン「エルグランド」です。', 'The car chosen is the Elgrand, a large minivan Nissan put on sale in July.', '大型 means "large (size)". ミニバン is a minivan.'],
+            ['エンジンは電気[でんき]を作[つく]ることだけに使[つか]って、タイヤはモーターで回[まわ]す仕組[しく]みです。', 'The engine is used only to make electricity, and the wheels are turned by an electric motor.', '仕組み means "system, how something works". Nissan calls this e-POWER.'],
+            ['58人[にん]の選考[せんこう]委員[いいん]が点[てん]をつけて、エルグランドは1135点[てん]を集[あつ]めました。', '58 judges gave points, and the Elgrand collected 1,135 points.', '選考委員 are the members of a selection panel.'],
+            ['2位[い]はマツダの「CX-5」、3位[い]はトヨタの「RAV4」でした。', 'Second was the Mazda CX-5, and third the Toyota RAV4.'],
+            ['外国[がいこく]の車[くるま]の部門[ぶもん]では、ドイツのBMWの電気[でんき]自動車[じどうしゃ]「iX3」が選[えら]ばれました。', 'In the category for foreign cars, the iX3, an electric car from Germany\'s BMW, was chosen.', '部門 is a category, a section.'],
+            ['日産[にっさん]の車[くるま]が選[えら]ばれたのは2022年[ねん]の「サクラ」以来[いらい]で、全部[ぜんぶ]で7回目[かいめ]です。', 'It is the first Nissan to be chosen since the Sakura in 2022, and the seventh in all.', '以来 means "since". The Sakura is a small electric car.'],
+          ],
+        },
+        N3: {
+          title: '今年[ことし]の車[くるま]に日産[にっさん]「エルグランド」　輸入車[ゆにゅうしゃ]はBMW「iX3」が史上[しじょう]初[はつ]の3冠[かん]',
+          lines: [
+            ['日本[にほん]カー・オブ・ザ・イヤーの最終[さいしゅう]選考会[せんこうかい]が三日[みっか]開[ひら]かれ、日産[にっさん]自動車[じどうしゃ]の大型[おおがた]ミニバン「エルグランド」が大賞[たいしょう]に選[えら]ばれた。', 'The final judging of Car of the Year Japan was held on the 3rd, and Nissan Motor\'s large minivan, the Elgrand, was chosen for the top prize.', '選考会 is a selection meeting. 大賞 is the grand prize.'],
+            ['58人[にん]の選考[せんこう]委員[いいん]による投票[とうひょう]で1135点[てん]を獲得[かくとく]し、2位[い]のマツダ「CX-5」（781点[てん]）に354点[てん]の大差[たいさ]をつけた。', 'It won 1,135 points in the vote by 58 judges, a big lead of 354 points over the second-placed Mazda CX-5 (781 points).', '獲得する means "to win, to get". 大差をつける means "to win by a wide margin".'],
+            ['四代目[よんだいめ]となるエルグランドは7月[がつ]に発売[はつばい]され、エンジンを発電[はつでん]だけに使[つか]ってモーターで走[はし]る仕組[しく]みの第[だい]3世代[せだい]を採用[さいよう]している。', 'The Elgrand, now in its fourth generation, went on sale in July and uses the third generation of a system that uses the engine only to make electricity and runs on a motor.', '四代目 means "fourth generation". 発電 is generating electricity. 採用する means "to adopt, to use". Nissan calls the system e-POWER.'],
+            ['日産[にっさん]車[しゃ]の受賞[じゅしょう]は、2022年[ねん]の軽[けい]自動車[じどうしゃ]「サクラ」以来[いらい]で、通算[つうさん]7回目[かいめ]となる。', 'It is the first win for a Nissan since the Sakura kei car in 2022, and its seventh in total.', '軽自動車 is a kei car, the smallest class of car in Japan. 通算 means "in total, all together".'],
+            ['最終[さいしゅう]選考[せんこう]に残[のこ]った10台[だい]の中[なか]では、6台[だい]が電気[でんき]自動車[じどうしゃ]だった。', 'Of the ten cars left in the final round, six were electric cars.'],
+            ['輸入車[ゆにゅうしゃ]部門[ぶもん]ではBMWの電気[でんき]自動車[じどうしゃ]「iX3」が選[えら]ばれ、デザイン部門[ぶもん]と技術[ぎじゅつ]部門[ぶもん]でも選[えら]ばれて3冠[かん]を達成[たっせい]した。', 'In the imported car category, BMW\'s electric iX3 was chosen, and it was also chosen in the design and technology categories, winning three titles.', '輸入車 is an imported car. 3冠 means "three titles (crowns)".'],
+            ['1台[だい]の車[くるま]が3冠[かん]に輝[かがや]くのは、46年[ねん]の賞[しょう]の歴史[れきし]で初[はじ]めてだという。', 'It is said to be the first time in the prize\'s 46-year history that one car has won three titles.', '〜に輝く means "to win (a prize)", literally "to shine with".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-05-koshien-seven-innings',
+      date: '2026-12-05',
+      emoji: '⚾',
+      titleEn: 'High school baseball puts off a decision on seven-inning games, as about 70% of schools are against',
+      sources: [
+        { name: 'Tokyo Shimbun (Kyodo)', url: 'https://www.tokyo-np.co.jp/article/532750' },
+        { name: 'Sports Hochi (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/39dbf7a689a21fc0cc71a516ee1f5e0fdeb241b7' },
+        { name: 'Nikkan Sports (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/4e806d7ffab598278fb943058736f41f1c581dad' },
+        { name: 'San\'in Chuo Shimpo (Kyodo)', url: 'https://www.sanin-chuo.co.jp/articles/-/1128669' },
+      ],
+      quiz: [
+        ['How many innings does a high school baseball game have now?', '9', '7', '5', '12'],
+        ['How many schools were against seven-inning games in the survey?', 'About 70%', 'About 10%', 'About 30%', 'All of them'],
+        ['What was decided at the meeting on the 4th?', 'Nothing yet; the talks will go on', 'Seven innings from next spring', 'Seven innings only in summer', 'Games will stay at nine innings for good'],
+      ],
+      levels: {
+        N5: {
+          title: '高校[こうこう]野球[やきゅう]の　「7回[かい]まで」は　まだ　決[き]まりません',
+          lines: [
+            ['高校[こうこう]野球[やきゅう]の　試合[しあい]は　今[いま]、9回[かい]まで　あります。', 'High school baseball games now go up to the ninth inning.', '回 here means an inning.'],
+            ['高校[こうこう]野球[やきゅう]の　連盟[れんめい]は、試合[しあい]を　7回[かい]までに　する　ことを　考[かんが]えて　います。', 'The high school baseball federation is thinking about making games go up to the seventh inning.', '連盟 is a federation, a league. The Japan High School Baseball Federation runs the Koshien tournaments.'],
+            ['試合[しあい]が　短[みじか]く　なると、夏[なつ]の　暑[あつ]さや　けがから　選手[せんしゅ]を　守[まも]る　ことが　できます。', 'If games become shorter, players can be protected from the summer heat and from injuries.', 'けが is an injury.'],
+            ['去年[きょねん]、話[はな]し合[あ]いの　会議[かいぎ]は、2028年[ねん]から　7回[かい]までに　した　ほうが　いいと　言[い]いました。', 'Last year a panel said it would be better to make games seven innings from 2028.'],
+            ['でも、高校[こうこう]に　聞[き]くと、70％ぐらいが　反対[はんたい]でした。', 'But when the schools were asked, about 70% were against it.', '反対 means "against, opposed".'],
+            ['四日[よっか]、大阪[おおさか]で　会議[かいぎ]が　ありましたが、まだ　決[き]まりませんでした。', 'There was a meeting in Osaka on the 4th, but it has not been decided yet.'],
+            ['これからも　話[はな]し合[あ]いを　続[つづ]けます。', 'The talks will go on.'],
+          ],
+        },
+        N4: {
+          title: '高校[こうこう]野球[やきゅう]の7イニング制[せい]　結論[けつろん]が出[で]ず話[はな]し合[あ]いを続[つづ]ける',
+          lines: [
+            ['日本[にほん]高野連[こうやれん]は四日[よっか]、大阪市[おおさかし]で理事会[りじかい]を開[ひら]きました。', 'The Japan High School Baseball Federation held a board meeting in Osaka on the 4th.', '高野連 is short for the Japan High School Baseball Federation. 理事会 is a board meeting.'],
+            ['試合[しあい]を9回[かい]から7回[かい]に短[みじか]くする「7イニング制[せい]」について話[はな]し合[あ]いましたが、結論[けつろん]は出[で]ませんでした。', 'They talked about a "seven-inning system" that would shorten games from nine innings to seven, but no conclusion was reached.', '〜制 means "system". 結論 is a conclusion.'],
+            ['試合[しあい]の時間[じかん]が短[みじか]くなると、暑[あつ]さ対策[たいさく]やけがを防[ふせ]ぐことに役[やく]に立[た]つと考[かんが]えられています。', 'Shorter games are thought to help against the heat and to prevent injuries.', '対策 means "measures (against something)". 防ぐ means "to prevent".'],
+            ['指導者[しどうしゃ]が長[なが]い時間[じかん]働[はたら]く問題[もんだい]も、少[すく]なくなると期待[きたい]されています。', 'It is also hoped that the problem of coaches working long hours will become smaller.', '指導者 is a coach, a leader. 期待する means "to hope for, to expect".'],
+            ['高野連[こうやれん]の検討[けんとう]会議[かいぎ]は去年[きょねん]12月[がつ]、春[はる]の大会[たいかい]が100回目[かいめ]になる2028年[ねん]から、全部[ぜんぶ]の公式戦[こうしきせん]で7イニング制[せい]にするのがいいと報告[ほうこく]しました。', 'Last December the federation\'s study panel reported that it would be good to use seven innings in all official games from 2028, when the spring tournament holds its 100th edition.', '検討会議 is a study panel. 公式戦 are official games. The spring tournament is the Senbatsu at Koshien.'],
+            ['しかし、去年[きょねん]の夏[なつ]の調査[ちょうさ]では、加盟校[かめいこう]の約[やく]7割[わり]が反対[はんたい]と答[こた]えました。', 'But in a survey last summer, about 70% of member schools answered that they were against it.', '加盟校 are member schools. 7割 means 70%.'],
+            ['高野連[こうやれん]は、報告[ほうこく]の内容[ないよう]を大切[たいせつ]にしながら、話[はな]し合[あ]いを続[つづ]けると言[い]っています。', 'The federation says it will keep talking while respecting what the report says.'],
+          ],
+        },
+        N3: {
+          title: '高校[こうこう]野球[やきゅう]の7イニング制[せい]、導入[どうにゅう]は継続[けいぞく]審議[しんぎ]に　加盟校[かめいこう]の7割[わり]が反対[はんたい]',
+          lines: [
+            ['日本[にほん]高野連[こうやれん]は四日[よっか]、大阪市[おおさかし]で理事会[りじかい]を開[ひら]き、7イニング制[せい]の導入[どうにゅう]について結論[けつろん]を出[だ]さず、継続[けいぞく]して議論[ぎろん]すると発表[はっぴょう]した。', 'The Japan High School Baseball Federation held a board meeting in Osaka on the 4th and announced that it would not reach a conclusion on bringing in seven-inning games but would keep discussing it.', '導入 means "introduction (of a system)". 継続審議 means "continued deliberation".'],
+            ['高野連[こうやれん]の検討[けんとう]会議[かいぎ]は昨年[さくねん]12月[がつ]の最終[さいしゅう]報告書[ほうこくしょ]で、選抜[せんばつ]大会[たいかい]が第[だい]100回[かい]を迎[むか]える2028年[ねん]から、全[すべ]ての公式戦[こうしきせん]で7イニング制[せい]を導入[どうにゅう]するよう提言[ていげん]していた。', 'In its final report last December, the federation\'s study panel proposed bringing in seven innings in all official games from 2028, when the Senbatsu tournament reaches its 100th edition.', '選抜大会 is the spring high school tournament at Koshien. 提言する means "to propose, to recommend".'],
+            ['夏[なつ]の全国[ぜんこく]選手権[せんしゅけん]大会[たいかい]についても、できるだけ早[はや]く導入[どうにゅう]するのが望[のぞ]ましいと書[か]いていた。', 'For the national championship in summer, too, it wrote that it would be best to bring it in as soon as possible.'],
+            ['試合[しあい]時間[じかん]の短縮[たんしゅく]により、暑[あつ]さ対策[たいさく]や故障[こしょう]の予防[よぼう]、指導者[しどうしゃ]の長時間[ちょうじかん]労働[ろうどう]の解消[かいしょう]などの効果[こうか]が期待[きたい]されている。', 'Shorter games are expected to help against the heat, to prevent injuries and to end long working hours for coaches.', '短縮 means "shortening". 故障 here means a sports injury. 解消 means "getting rid of (a problem)".'],
+            ['一方[いっぽう]で、昨夏[さっか]に加盟校[かめいこう]を対象[たいしょう]に実施[じっし]したアンケートでは約[やく]7割[わり]が反対[はんたい]だと答[こた]えており、判断[はんだん]を難[むずか]しくしている。', 'On the other hand, in a survey of member schools last summer about 70% answered that they were against it, which makes the decision difficult.', '昨夏 means "last summer". 〜を対象に means "aimed at, for".'],
+            ['過去[かこ]の大会[たいかい]と記録[きろく]を比[くら]べるのが難[むずか]しくなるという課題[かだい]も指摘[してき]されている。', 'Another problem that has been pointed out is that it will become hard to compare records with past tournaments.', '課題 is an issue, a problem to solve. 指摘する means "to point out".'],
+            ['導入[どうにゅう]の時期[じき]は決[き]まっておらず、事務[じむ]局長[きょくちょう]はぎりぎりまで考[かんが]え、議論[ぎろん]を続[つづ]けたいとの姿勢[しせい]を示[しめ]した。', 'When it might start has not been decided, and the secretary-general said they want to keep thinking and discussing it until the last moment.', '事務局長 is a secretary-general. ぎりぎりまで means "until the last possible moment". 姿勢 means "attitude, stance".'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-04-nikkei-openai-fall',
       date: '2026-12-04',
       emoji: '📉',
