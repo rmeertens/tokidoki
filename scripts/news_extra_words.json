@@ -19003,5 +19003,325 @@
     "よんだいめ",
     "fourth generation",
     "noun"
+  ],
+  "核兵器": [
+    "かくへいき",
+    "nuclear weapon",
+    "noun"
+  ],
+  "条約": [
+    "じょうやく",
+    "treaty",
+    "noun"
+  ],
+  "ニューヨーク": [
+    "ニューヨーク",
+    "New York",
+    "place name"
+  ],
+  "国連": [
+    "こくれん",
+    "the United Nations (UN)",
+    "organization"
+  ],
+  "長崎": [
+    "ながさき",
+    "Nagasaki",
+    "place name"
+  ],
+  "1945年": [
+    "せんきゅうひゃくよんじゅうごねん",
+    "(the year) 1945",
+    "noun"
+  ],
+  "原爆": [
+    "げんばく",
+    "atomic bomb",
+    "noun"
+  ],
+  "採択": [
+    "さいたく",
+    "adoption (of a text, by vote)",
+    "noun"
+  ],
+  "抑止": [
+    "よくし",
+    "deterrence",
+    "noun"
+  ],
+  "対話": [
+    "たいわ",
+    "dialogue, talks",
+    "noun"
+  ],
+  "オブザーバー": [
+    "オブザーバー",
+    "observer",
+    "noun"
+  ],
+  "立ち向かう": [
+    "たちむかう",
+    "to face, to stand up to",
+    "verb"
+  ],
+  "揺るぎない": [
+    "ゆるぎない",
+    "unshakeable, firm",
+    "i-adjective"
+  ],
+  "決意": [
+    "けつい",
+    "determination, resolve",
+    "noun"
+  ],
+  "思いとどまる": [
+    "おもいとどまる",
+    "to give up (a plan), to think better of",
+    "verb"
+  ],
+  "考え方": [
+    "かんがえかた",
+    "way of thinking",
+    "noun"
+  ],
+  "唱える": [
+    "となえる",
+    "to advocate; (異議を〜) to raise an objection",
+    "verb"
+  ],
+  "そのうえで": [
+    "そのうえで",
+    "on top of that, and then",
+    "expression"
+  ],
+  "廃絶": [
+    "はいぜつ",
+    "abolition, total elimination",
+    "noun"
+  ],
+  "核保有": [
+    "かくほゆう",
+    "possessing nuclear weapons",
+    "noun"
+  ],
+  "体系": [
+    "たいけい",
+    "system",
+    "noun"
+  ],
+  "46か国": [
+    "よんじゅうろっかこく",
+    "46 countries",
+    "noun"
+  ],
+  "まずは": [
+    "まずは",
+    "first of all, to begin with",
+    "adverb"
+  ],
+  "えんび": [
+    "えんび",
+    "swallowtail (えんび服: tailcoat)",
+    "noun"
+  ],
+  "補習": [
+    "ほしゅう",
+    "supplementary lessons (補習校: part-time school)",
+    "noun"
+  ],
+  "栄誉": [
+    "えいよ",
+    "honour (栄誉教授: honorary professor)",
+    "noun"
+  ],
+  "着用": [
+    "ちゃくよう",
+    "wearing (clothes)",
+    "noun"
+  ],
+  "老舗": [
+    "しにせ",
+    "long-established shop",
+    "noun"
+  ],
+  "衣装": [
+    "いしょう",
+    "clothes, costume",
+    "noun"
+  ],
+  "ハンス": [
+    "ハンス",
+    "Hans (Hans Allde, a Stockholm clothes shop)",
+    "organization"
+  ],
+  "アルデ": [
+    "アルデ",
+    "Allde (Hans Allde, a Stockholm clothes shop)",
+    "organization"
+  ],
+  "終始": [
+    "しゅうし",
+    "from start to finish, throughout",
+    "adverb"
+  ],
+  "晩餐": [
+    "ばんさん",
+    "dinner (晩餐会: banquet)",
+    "noun"
+  ],
+  "市庁舎": [
+    "しちょうしゃ",
+    "city hall",
+    "noun"
+  ],
+  "125年": [
+    "ひゃくにじゅうごねん",
+    "125 years",
+    "noun"
+  ],
+  "映し出す": [
+    "うつしだす",
+    "to project, to show (on a screen or wall)",
+    "verb"
+  ],
+  "勝俣": [
+    "かつまた",
+    "Katsumata (family name)",
+    "name"
+  ],
+  "賞金": [
+    "しょうきん",
+    "prize money",
+    "noun"
+  ],
+  "4000万円": [
+    "よんせんまんえん",
+    "40 million yen",
+    "noun"
+  ],
+  "23歳": [
+    "にじゅうさんさい",
+    "23 years old",
+    "noun"
+  ],
+  "2打差": [
+    "にださ",
+    "a two-stroke gap (golf)",
+    "noun"
+  ],
+  "スタート": [
+    "スタート",
+    "start",
+    "noun"
+  ],
+  "65": [
+    "ろくじゅうご",
+    "sixty-five",
+    "number"
+  ],
+  "4日間": [
+    "よっかかん",
+    "four days",
+    "noun"
+  ],
+  "14アンダー": [
+    "じゅうよんアンダー",
+    "14 under par",
+    "noun"
+  ],
+  "ツアー": [
+    "ツアー",
+    "tour (of tournaments)",
+    "noun"
+  ],
+  "2勝目": [
+    "にしょうめ",
+    "second win",
+    "noun"
+  ],
+  "稲城": [
+    "いなぎ",
+    "Inagi (a city in Tokyo)",
+    "place name"
+  ],
+  "よみうり": [
+    "よみうり",
+    "Yomiuri (in Tokyo Yomiuri Country Club)",
+    "organization"
+  ],
+  "カントリークラブ": [
+    "カントリークラブ",
+    "country club (golf course)",
+    "noun"
+  ],
+  "ラウンド": [
+    "ラウンド",
+    "round (of golf)",
+    "noun"
+  ],
+  "バーディー": [
+    "バーディー",
+    "birdie (one under par on a hole)",
+    "noun"
+  ],
+  "ボギー": [
+    "ボギー",
+    "bogey (one over par on a hole)",
+    "noun"
+  ],
+  "17位": [
+    "じゅうなない",
+    "17th place",
+    "noun"
+  ],
+  "9番": [
+    "きゅうばん",
+    "number 9, the 9th (hole)",
+    "noun"
+  ],
+  "逃げ切る": [
+    "にげきる",
+    "to hold on to a lead to the end",
+    "verb"
+  ],
+  "前週": [
+    "ぜんしゅう",
+    "the previous week",
+    "noun"
+  ],
+  "69": [
+    "ろくじゅうきゅう",
+    "sixty-nine",
+    "number"
+  ],
+  "池田": [
+    "いけだ",
+    "Ikeda (family name)",
+    "name"
+  ],
+  "勇太": [
+    "ゆうた",
+    "Yūta (given name)",
+    "name"
+  ],
+  "非常に": [
+    "ひじょうに",
+    "very, extremely",
+    "adverb"
+  ],
+  "陵": [
+    "りょう",
+    "Ryō (given name)",
+    "name"
+  ],
+  "勇策": [
+    "ゆうさく",
+    "Yūsaku (given name)",
+    "name"
+  ],
+  "四日間": [
+    "よっかかん",
+    "four days",
+    "noun"
   ]
 }

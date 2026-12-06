@@ -27,6 +27,168 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-06-tpnw-review-conference',
+      date: '2026-12-06',
+      emoji: '☮️',
+      titleEn: 'The first review meeting of the nuclear weapons ban treaty calls nuclear deterrence wrong; Japan stayed away',
+      sources: [
+        { name: 'Chunichi Shimbun (Kyodo)', url: 'https://www.chunichi.co.jp/article/1349181' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261205de86755' },
+        { name: 'ICAN', url: 'https://www.icanw.org/first_review_conference_overview' },
+      ],
+      quiz: [
+        ['Where was the meeting held?', 'At the United Nations in New York', 'In Hiroshima', 'In Tokyo', 'In Geneva'],
+        ['What does the declaration say about protecting a country with nuclear weapons?', 'That the idea is wrong', 'That it keeps the peace', 'That only big countries may do it', 'Nothing at all'],
+        ['What did Japan do?', 'It did not go to the meeting', 'It led the meeting', 'It signed the treaty', 'It hosted the next meeting'],
+      ],
+      levels: {
+        N5: {
+          title: '核兵器[かくへいき]を　禁止[きんし]する　条約[じょうやく]の　会議[かいぎ]が　終[お]わりました',
+          lines: [
+            ['アメリカの　ニューヨークの　国連[こくれん]で、核兵器[かくへいき]を　禁止[きんし]する　条約[じょうやく]の　会議[かいぎ]が　ありました。', 'At the United Nations in New York, there was a meeting about the treaty that bans nuclear weapons.', '核兵器 means nuclear weapons. 禁止する means to ban. 条約 is a treaty, an agreement between countries. 国連 is the United Nations.'],
+            ['会議[かいぎ]は　11月[がつ]30日[にち]から　12月[がつ]四日[よっか]まで　ありました。', 'The meeting was from November 30th to December 4th.', 'It was the first meeting of its kind since the treaty came into force in 2021.'],
+            ['最後[さいご]の　日[ひ]に、国[くに]は　みんなで　宣言[せんげん]を　出[だ]しました。', 'On the last day, the countries put out a declaration together.', '宣言 is a declaration. All the countries at the meeting agreed to it.'],
+            ['宣言[せんげん]は、核兵器[かくへいき]で　国[くに]を　守[まも]る　考[かんが]えは　まちがいだと　言[い]って　います。', 'The declaration says that the idea of protecting a country with nuclear weapons is wrong.', 'This idea is called 核抑止, nuclear deterrence: having nuclear weapons so that other countries will not attack.'],
+            ['日本[にほん]は　この　会議[かいぎ]に　行[い]きませんでした。', 'Japan did not go to this meeting.', 'Japan has not joined the treaty. It relies on the United States and its nuclear weapons for protection.'],
+            ['会議[かいぎ]の　議長[ぎちょう]は、日本[にほん]にも　来[き]て　ほしいと　言[い]いました。', 'The chair of the meeting said they would like Japan to come too.', '議長 is the chair of a meeting. The chair asked Japan to take part, at least as an observer.'],
+            ['広島[ひろしま]と　長崎[ながさき]には、1945年[ねん]に　原爆[げんばく]が　落[お]ちました。', 'In 1945, atomic bombs fell on Hiroshima and Nagasaki.', '原爆 is short for 原子爆弾, atomic bomb. Many people there want Japan to join the treaty.'],
+          ],
+        },
+        N4: {
+          title: '核兵器[かくへいき]禁止[きんし]条約[じょうやく]の会議[かいぎ]が終[お]わる　日本[にほん]は参加[さんか]せず',
+          lines: [
+            ['核兵器[かくへいき]禁止[きんし]条約[じょうやく]の初[はじ]めての再検討[さいけんとう]会議[かいぎ]が、12月[がつ]四日[よっか]、ニューヨークにある国連[こくれん]本部[ほんぶ]で終[お]わりました。', 'The first review conference of the Treaty on the Prohibition of Nuclear Weapons ended on December 4th at United Nations headquarters in New York.', '再検討会議 is a review conference, where member countries look at how a treaty is working. 本部 means headquarters.'],
+            ['この条約[じょうやく]は、核兵器[かくへいき]を作[つく]ることも、持[も]つことも、使[つか]うことも禁止[きんし]していて、2021年[ねん]に始[はじ]まりました。', 'This treaty bans making, having and using nuclear weapons, and it came into force in 2021.'],
+            ['会議[かいぎ]の最後[さいご]に、参加[さんか]した国[くに]は全会[ぜんかい]一致[いっち]で政治[せいじ]宣言[せんげん]を採択[さいたく]しました。', 'At the end of the conference, the countries taking part unanimously adopted a political declaration.', '全会一致 means unanimous. 採択する means to adopt (a text) by decision.'],
+            ['宣言[せんげん]は、核兵器[かくへいき]を持[も]つことで攻撃[こうげき]を防[ふせ]ぐという「核[かく]抑止[よくし]」の考[かんが]えは誤[あやま]りだとしています。', 'The declaration says that "nuclear deterrence", the idea of preventing attacks by having nuclear weapons, is wrong.', '抑止 means deterrence. 誤り is a mistake.'],
+            ['また、核兵器[かくへいき]を持[も]つ国[くに]や、核兵器[かくへいき]に頼[たよ]る国[くに]との対話[たいわ]を強[つよ]めることも決[き]めました。', 'It also decided to strengthen dialogue with countries that have nuclear weapons or rely on them.', '対話 means dialogue, talks.'],
+            ['アメリカの「核[かく]の傘[かさ]」に守[まも]られている日本[にほん]は、オブザーバーとしても参加[さんか]しませんでした。', 'Japan, which is protected by the American "nuclear umbrella", did not take part, not even as an observer.', 'The nuclear umbrella is the US promise to defend its allies with its nuclear weapons. An observer watches a meeting without being a member; 46 countries came as observers.'],
+            ['議長[ぎちょう]は会議[かいぎ]のあと、日本[にほん]に、まずオブザーバーとして参加[さんか]するよう呼[よ]びかけました。', 'After the conference, the chair called on Japan to take part, as an observer to begin with.', '呼びかける means to call on, to appeal to.'],
+          ],
+        },
+        N3: {
+          title: '核兵器[かくへいき]禁止[きんし]条約[じょうやく]、初[はつ]の再検討[さいけんとう]会議[かいぎ]が閉幕[へいまく]　「核[かく]抑止[よくし]は誤[あやま]り」',
+          lines: [
+            ['核兵器[かくへいき]禁止[きんし]条約[じょうやく]の第[だい]1回[かい]再検討[さいけんとう]会議[かいぎ]が12月[がつ]四日[よっか]、ニューヨークの国連[こくれん]本部[ほんぶ]で閉幕[へいまく]した。', 'The first review conference of the Treaty on the Prohibition of Nuclear Weapons closed at UN headquarters in New York on December 4th.', '閉幕する means (a meeting) closes. 第1回 means the first.'],
+            ['会議[かいぎ]は11月[がつ]30日[にち]に始[はじ]まり、最終日[さいしゅうび]に、高[たか]まる核[かく]の危険[きけん]に立[た]ち向[む]かう「揺[ゆ]るぎない決意[けつい]」を確認[かくにん]する政治[せいじ]宣言[せんげん]を全会[ぜんかい]一致[いっち]で採択[さいたく]した。', 'The conference began on November 30th, and on its last day it unanimously adopted a political declaration confirming an "unshakeable determination" to face the growing nuclear danger.', '揺るぎない means unshakeable, 決意 determination. 立ち向かう means to face, to stand up to.'],
+            ['宣言[せんげん]は、核兵器[かくへいき]を持[も]つことで攻撃[こうげき]を思[おも]いとどまらせる「核[かく]抑止[よくし]」論[ろん]について、誤[あやま]った考[かんが]え方[かた]だと異議[いぎ]を唱[とな]えた。', 'The declaration challenged the theory of "nuclear deterrence", which holds that having nuclear weapons makes others give up on attacking, calling it a mistaken way of thinking.', '思いとどまらせる means to make someone give up (a plan). 異議を唱える means to object, to challenge.'],
+            ['そのうえで、核兵器[かくへいき]の完全[かんぜん]な廃絶[はいぜつ]こそが、核[かく]が使[つか]われないための唯一[ゆいいつ]の保証[ほしょう]だと強調[きょうちょう]した。', 'It then stressed that only the complete elimination of nuclear weapons is a sure guarantee that they will not be used.', '廃絶 means abolition, total elimination. 〜こそ stresses the word before it. 唯一 means the only.'],
+            ['一方[いっぽう]、核[かく]保有国[ほゆうこく]や核[かく]に頼[たよ]る国々[くにぐに]との「体系的[たいけいてき]で建設的[けんせつてき]な対話[たいわ]」を強化[きょうか]する方針[ほうしん]も盛[も]り込[こ]んだ。', 'At the same time, it also included a plan to strengthen "systematic and constructive dialogue" with nuclear-armed states and countries that rely on nuclear weapons.', '保有国 are countries that possess (nuclear weapons). 盛り込む means to include (in a document).'],
+            ['米国[べいこく]の「核[かく]の傘[かさ]」の下[した]にある日本[にほん]政府[せいふ]は、46か国[こく]がオブザーバーとして参加[さんか]した今回[こんかい]の会議[かいぎ]にも参加[さんか]しなかった。', 'The Japanese government, which is under the American "nuclear umbrella", did not take part in this conference, where 46 countries took part as observers.', 'The nuclear umbrella is the protection the US gives its allies with its nuclear weapons.'],
+            ['議長[ぎちょう]は閉幕後[へいまくご]、日本[にほん]に対[たい]し、まずはオブザーバーとしてでも参加[さんか]するよう呼[よ]びかけた。', 'After the close, the chair called on Japan to take part, even just as an observer to begin with.', 'Japan is the only country to have suffered atomic bombings, in Hiroshima and Nagasaki. 〜としてでも means "even (just) as".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-06-soai-tailcoat',
+      date: '2026-12-06',
+      emoji: '🎩',
+      titleEn: 'Nobel chemistry winner Kensō Soai tries on his tailcoat in Stockholm',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026120600190&g=soc' },
+        { name: 'Niigata Nippo (Kyodo)', url: 'https://www.niigata-nippo.co.jp/articles/-/955802' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261206de86915' },
+      ],
+      quiz: [
+        ['What did Mr Soai try on?', 'The tailcoat for the ceremony', 'A kimono', 'His Nobel medal', 'A lab coat'],
+        ['Where did he go after that?', 'A school for Japanese children', 'The royal palace', 'A university laboratory', 'The airport'],
+        ['When is the prize ceremony?', 'On December 10th', 'On December 5th', 'On December 25th', 'On January 1st'],
+      ],
+      levels: {
+        N5: {
+          title: '硤合[そあい]さん、ノーベル賞[しょう]の　式[しき]の　服[ふく]を　着[き]て　みました',
+          lines: [
+            ['ノーベル化学賞[かがくしょう]を　もらう　硤合[そあい]憲三[けんそう]さんは、今[いま]　スウェーデンの　ストックホルムに　います。', 'Kensō Soai, who will receive the Nobel Prize in Chemistry, is now in Stockholm, Sweden.', 'Mr Soai, 76, is a professor at Tokyo University of Science.'],
+            ['12月[がつ]十日[とおか]に、ストックホルムで　賞[しょう]を　もらう　式[しき]が　あります。', 'On December 10th there is a ceremony in Stockholm where he gets the prize.', '式 is a ceremony. In Japan it will be early in the morning of the 11th.'],
+            ['五日[いつか]、硤合[そあい]さんは　古[ふる]い　店[みせ]で、式[しき]で　着[き]る　えんび服[ふく]を　着[き]て　みました。', 'On the 5th, Mr Soai tried on the tailcoat he will wear at the ceremony, at an old shop.', 'えんび服 (燕尾服) is a tailcoat, a formal black jacket with long tails like a swallow\'s. Many past winners have used this shop.'],
+            ['硤合[そあい]さんは　ずっと　笑[わら]って　いました。', 'Mr Soai was smiling the whole time.'],
+            ['服[ふく]は　ぴったりだと　話[はな]しました。', 'He said the clothes fit perfectly.', 'ぴったり means (fits) exactly.'],
+            ['そのあと、日本人[にほんじん]の　子[こ]どもが　勉強[べんきょう]する　学校[がっこう]へ　行[い]きました。', 'After that, he went to a school where Japanese children study.', 'It is a part-time school where Japanese children living in Stockholm study in Japanese.'],
+            ['硤合[そあい]さんは、子[こ]どもたちに　自分[じぶん]の　研究[けんきゅう]を　話[はな]しました。', 'Mr Soai told the children about his research.', 'He used a handshake as an example to explain it.'],
+          ],
+        },
+        N4: {
+          title: '硤合[そあい]憲三[けんそう]さん、授賞式[じゅしょうしき]で着[き]るえんび服[ふく]を試着[しちゃく]',
+          lines: [
+            ['ノーベル化学賞[かがくしょう]を受賞[じゅしょう]する東京[とうきょう]理科[りか]大学[だいがく]の硤合[そあい]憲三[けんそう]さんは、スウェーデンのストックホルムに来[き]ています。', 'Kensō Soai of Tokyo University of Science, who will receive the Nobel Prize in Chemistry, is in Stockholm, Sweden.', '受賞する means to receive a prize.'],
+            ['授賞式[じゅしょうしき]は12月[がつ]十日[とおか]で、日本[にほん]の時間[じかん]では十一日[じゅういちにち]の朝[あさ]早[はや]くです。', 'The award ceremony is on December 10th, which is early in the morning of the 11th in Japan time.', '授賞式 is an award ceremony.'],
+            ['五日[いつか]、硤合[そあい]さんは、これまでの受賞者[じゅしょうしゃ]も利用[りよう]した古[ふる]い店[みせ]で、授賞式[じゅしょうしき]で着[き]るえんび服[ふく]を試着[しちゃく]しました。', 'On the 5th, Mr Soai tried on the tailcoat for the ceremony at an old shop that past winners have also used.', '試着する means to try on (clothes). The shop is called Hans Allde.'],
+            ['鏡[かがみ]の前[まえ]で黒[くろ]い上着[うわぎ]を着[き]た硤合[そあい]さんは、ずっと笑顔[えがお]でした。', 'Mr Soai, who put on the black jacket in front of the mirror, was smiling all the time.'],
+            ['店[みせ]を出[で]るときには、「非常[ひじょう]にぴったりしていると思[おも]います」と話[はな]しました。', 'When he left the shop, he said, "I think it fits very well."', '非常に means very, extremely.'],
+            ['そのあと、ストックホルムの日本人[にほんじん]補習校[ほしゅうこう]を訪[たず]ねて、子[こ]どもたちと交流[こうりゅう]しました。', 'After that, he visited the Japanese supplementary school in Stockholm and spent time with the children.', '補習校 is a part-time school where Japanese children living abroad study in Japanese. 交流する means to mix, to interact.'],
+            ['硤合[そあい]さんは、握手[あくしゅ]を例[れい]にして、自分[じぶん]の研究[けんきゅう]を子[こ]どもたちに説明[せつめい]しました。', 'Mr Soai explained his research to the children using a handshake as an example.', 'His research is about molecules that come in left-handed and right-handed forms, like our two hands.'],
+          ],
+        },
+        N3: {
+          title: '硤合[そあい]氏[し]、授賞式[じゅしょうしき]のえんび服[ふく]を試着[しちゃく]　補習校[ほしゅうこう]で児童[じどう]と交流[こうりゅう]も',
+          lines: [
+            ['ノーベル化学賞[かがくしょう]の授賞式[じゅしょうしき]に出席[しゅっせき]するためストックホルム入[い]りした東京[とうきょう]理科[りか]大学[だいがく]の硤合[そあい]憲三[けんそう]栄誉[えいよ]教授[きょうじゅ]は五日[いつか]、授賞式[じゅしょうしき]で着用[ちゃくよう]するえんび服[ふく]を試着[しちゃく]した。', 'Kensō Soai, honorary professor at Tokyo University of Science, who has come to Stockholm to attend the Nobel Prize award ceremony, tried on the tailcoat he will wear there on the 5th.', '〜入りする means to arrive in (a city) for an event. 着用する is a formal word for "to wear". 栄誉教授 is an honorary professor.'],
+            ['訪[おとず]れたのは、歴代[れきだい]の受賞者[じゅしょうしゃ]も利用[りよう]してきた老舗[しにせ]の貸衣装店[かしいしょうてん]「ハンス・アルデ」だ。', 'The place he visited was Hans Allde, a long-established formalwear rental shop that past winners have also used.', '歴代 means all the past (winners) one after another. 老舗 is a long-established shop. 貸衣装店 is a shop that rents out clothes.'],
+            ['硤合[そあい]氏[し]は鏡[かがみ]の前[まえ]で黒[くろ]い上着[うわぎ]に袖[そで]を通[とお]し、終始[しゅうし]笑顔[えがお]を見[み]せていた。', 'Soai put on the black jacket in front of the mirror and smiled throughout.', '袖を通す means to put on (a garment), literally "to pass one\'s arms through the sleeves". 終始 means from start to finish.'],
+            ['店[みせ]を出[で]る際[さい]には「非常[ひじょう]にぴったりしていると思[おも]います」と語[かた]った。', 'As he left the shop he said, "I think it fits very well."', '〜際には means "when, at the time of".'],
+            ['試着[しちゃく]の後[あと]には現地[げんち]の日本人[にほんじん]補習校[ほしゅうこう]を訪問[ほうもん]し、自身[じしん]の研究[けんきゅう]について握手[あくしゅ]を例[れい]に挙[あ]げて児童[じどう]らに説明[せつめい]した。', 'After the fitting he visited the local Japanese supplementary school and explained his research to the children, using a handshake as an example.', '補習校 is a part-time school for Japanese children abroad. 児童 means schoolchildren. His research is on molecules that come in left- and right-handed forms, like hands.'],
+            ['授賞式[じゅしょうしき]は日本[にほん]時間[じかん]の十一日[じゅういちにち]未明[みめい]に開[ひら]かれる予定[よてい]だ。', 'The award ceremony is to be held in the small hours of the 11th, Japan time.', '未明 means the early hours before dawn.'],
+            ['また、授賞式後[じゅしょうしきご]の晩餐会[ばんさんかい]の会場[かいじょう]となるストックホルム市庁舎[しちょうしゃ]には四日[よっか]、ノーベル賞[しょう]創設[そうせつ]125年[ねん]を記念[きねん]する光[ひかり]の作品[さくひん]が映[うつ]し出[だ]された。', 'And on the 4th, a work of light marking 125 years since the Nobel Prize was founded was projected onto Stockholm City Hall, where the banquet after the ceremony is held.', '晩餐会 is a formal dinner, a banquet. 創設 means founding. 映し出す means to project (onto something).'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-06-katsumata-jt-cup',
+      date: '2026-12-06',
+      emoji: '⛳',
+      titleEn: 'Ryō Katsumata comes from behind to win golf\'s season-ending Japan Series',
+      sources: [
+        { name: 'Daily Sports (Kyodo)', url: 'https://www.daily.co.jp/golf/2026/12/06/0021109501.shtml' },
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026120600203&g=spo' },
+        { name: 'ALBA Net (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/aecd2b0fe7dc84d03b93ffb65c599d4ad6dda77a' },
+      ],
+      quiz: [
+        ['Who won the tournament?', 'Ryō Katsumata', 'Yūsaku Hosono', 'Yūta Ikeda', 'Hideki Matsuyama'],
+        ['How old is the winner?', '30', '23', '41', '19'],
+        ['How much prize money did he win?', '40 million yen', '4 million yen', '400 million yen', '400,000 yen'],
+      ],
+      levels: {
+        N5: {
+          title: 'ゴルフの　最後[さいご]の　大会[たいかい]で　勝俣[かつまた]選手[せんしゅ]が　優勝[ゆうしょう]',
+          lines: [
+            ['六日[むいか]、東京[とうきょう]で、今年[ことし]　最後[さいご]の　男子[だんし]ゴルフの　大会[たいかい]が　終[お]わりました。', 'On the 6th, the last men\'s golf tournament of the year finished in Tokyo.', 'The tournament is the Japan Series JT Cup, played at Tokyo Yomiuri Country Club in Inagi, Tokyo.'],
+            ['優勝[ゆうしょう]したのは　30歳[さい]の　勝俣[かつまた]陵[りょう]選手[せんしゅ]です。', 'The winner was 30-year-old Ryō Katsumata.', '優勝する means to win (a tournament).'],
+            ['勝俣[かつまた]選手[せんしゅ]は、最後[さいご]の　日[ひ]の　前[まえ]は　3位[い]でした。', 'Before the last day, Katsumata was in third place.', '3位 means third place. He was two strokes behind the leader.'],
+            ['でも、最後[さいご]の　日[ひ]に　とても　いい　ゴルフを　しました。', 'But on the last day he played very good golf.', 'He went round in 65, five under par, with six birdies and one bogey.'],
+            ['勝俣[かつまた]選手[せんしゅ]が　大[おお]きい　大会[たいかい]で　勝[か]ったのは　2回目[かいめ]です。', 'It is the second time Katsumata has won a big tournament.', 'He has been a professional for ten years.'],
+            ['賞金[しょうきん]は　4000万円[まんえん]です。', 'The prize money is 40 million yen.', '賞金 is prize money.'],
+            ['2位[い]は　23歳[さい]の　細野[ほその]勇策[ゆうさく]選手[せんしゅ]でした。', 'In second place was 23-year-old Yūsaku Hosono.', 'Hosono had already become the season\'s champion of the Japan tour the week before.'],
+          ],
+        },
+        N4: {
+          title: '男子[だんし]ゴルフ最終戦[さいしゅうせん]　勝俣[かつまた]陵[りょう]選手[せんしゅ]が逆転[ぎゃくてん]優勝[ゆうしょう]',
+          lines: [
+            ['男子[だんし]ゴルフの今年[ことし]最後[さいご]の大会[たいかい]、日本[にっぽん]シリーズJTカップの最終日[さいしゅうび]が六日[むいか]、東京[とうきょう]で行[おこな]われました。', 'The final day of the Japan Series JT Cup, the last men\'s golf tournament of the year, was played in Tokyo on the 6th.', 'It is one of the Japan tour\'s biggest tournaments, its "majors".'],
+            ['2打[だ]差[さ]の3位[い]からスタートした30歳[さい]の勝俣[かつまた]陵[りょう]選手[せんしゅ]が、65で回[まわ]って逆転[ぎゃくてん]で優勝[ゆうしょう]しました。', '30-year-old Ryō Katsumata, who started the day in third place two strokes behind, went round in 65 and came from behind to win.', '2打差 means a two-stroke gap. 逆転 means turning the result around, coming from behind.'],
+            ['四日間[よっかかん]の成績[せいせき]は、通算[つうさん]14アンダーでした。', 'His score for the four days was 14 under par in total.', 'アンダー means under par.'],
+            ['勝俣[かつまた]選手[せんしゅ]はプロになって10年目[ねんめ]で、ツアーでの優勝[ゆうしょう]は2回目[かいめ]です。', 'Katsumata is in his tenth year as a professional, and this is his second win on the tour.'],
+            ['今年[ことし]はまだ一度[いちど]も勝[か]っていませんでしたが、最後[さいご]の大会[たいかい]で初[はじ]めての日本[にほん]タイトルを取[と]りました。', 'He had not won once this year, but at the last tournament he took his first Japan title.', 'Japan titles are the big tournaments with "Japan" in their name, like the Japan Open and this Japan Series.'],
+            ['同[おな]じ組[くみ]で回[まわ]った23歳[さい]の細野[ほその]勇策[ゆうさく]選手[せんしゅ]は、2打[だ]差[さ]の2位[い]でした。', 'Yūsaku Hosono, 23, who played in the same group, finished second, two strokes behind.', '組 here is a group of players who go round the course together.'],
+            ['細野[ほその]選手[せんしゅ]は先週[せんしゅう]、今年[ことし]の年間[ねんかん]王者[おうじゃ]に決[き]まっていましたが、日本[にほん]タイトルを三[みっ]つ取[と]ることはできませんでした。', 'Hosono had become this year\'s season champion the week before, but he could not take a third Japan title.', '年間王者 is the champion of the whole season.'],
+          ],
+        },
+        N3: {
+          title: '勝俣[かつまた]が逆転[ぎゃくてん]で通算[つうさん]2勝目[しょうめ]、初[はつ]の日本[にほん]タイトル　ゴルフ日本[にっぽん]シリーズ',
+          lines: [
+            ['男子[だんし]ゴルフの今季[こんき]最終戦[さいしゅうせん]、日本[にっぽん]シリーズJTカップは六日[むいか]、東京[とうきょう]都[と]稲城市[いなぎし]の東京[とうきょう]よみうりカントリークラブで最終[さいしゅう]ラウンドが行[おこな]われた。', 'The final round of the Japan Series JT Cup, the last men\'s golf tournament of the season, was played on the 6th at Tokyo Yomiuri Country Club in Inagi, Tokyo.', '今季 means this season. 最終戦 means the last event of a season.'],
+            ['2打[だ]差[さ]の3位[い]から出[で]た30歳[さい]の勝俣[かつまた]陵[りょう]が6バーディー、1ボギーの65をマークし、通算[つうさん]14アンダーで逆転[ぎゃくてん]優勝[ゆうしょう]を果[は]たした。', '30-year-old Ryō Katsumata, who started third, two strokes back, posted a 65 with six birdies and one bogey and came from behind to win at 14 under in total.', 'マークする means to record (a score). 果たす means to achieve.'],
+            ['勝俣[かつまた]はプロ10年目[ねんめ]で、ツアー通算[つうさん]2勝目[しょうめ]となり、日本[にほん]タイトルの獲得[かくとく]は初[はじ]めてだ。', 'Katsumata is in his tenth year as a pro; it is his second career tour win and his first Japan title.', '通算 means in total, over a career. 獲得 means winning, gaining.'],
+            ['今季[こんき]は未勝利[みしょうり]のまま、ポイントランキング17位[い]で最終戦[さいしゅうせん]を迎[むか]えていた。', 'He had come to the final event without a win this season, 17th in the points ranking.', '未勝利 means without a win. 〜まま means "still, as it was".'],
+            ['最終日[さいしゅうび]は首位[しゅい]から出[で]た細野[ほその]勇策[ゆうさく]と同[おな]じ組[くみ]で回[まわ]り、9番[ばん]で単独[たんどく]トップに立[た]つと、そのまま逃[に]げ切[き]った。', 'On the last day he played in the same group as Yūsaku Hosono, who started in the lead; he took the outright lead at the 9th hole and held on to the end.', '単独トップ means sole leader. 逃げ切る means to hold on to a lead until the end.'],
+            ['前週[ぜんしゅう]に年間[ねんかん]王者[おうじゃ]を決[き]めていた23歳[さい]の細野[ほその]は69と伸[の]び悩[なや]み、2打[だ]差[さ]の2位[い]で日本[にほん]タイトル3冠[かん]を逃[のが]した。', 'Hosono, 23, who had sealed the season title the week before, struggled to a 69 and finished second, two strokes back, missing out on three Japan titles in one year.', '伸び悩む means to fail to improve as hoped. 3冠 is a "triple crown". 逃す means to miss (a chance).'],
+            ['3位[い]には池田[いけだ]勇太[ゆうた]が入[はい]り、優勝[ゆうしょう]した勝俣[かつまた]は賞金[しょうきん]4000万円[まんえん]を獲得[かくとく]した。', 'Yūta Ikeda came third, and the winner Katsumata took home 40 million yen in prize money.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-05-overseas-same-sex-marriage',
       date: '2026-12-05',
       emoji: '⚖️',
