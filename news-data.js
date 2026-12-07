@@ -27,6 +27,168 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-07-kyushu-december-rain',
+      date: '2026-12-07',
+      emoji: '🌧️',
+      titleEn: 'Record December rain in northern Kyushu; the Fukuoka International Marathon is called off for the first time',
+      sources: [
+        { name: 'Yomiuri Shimbun', url: 'https://news.infoseek.co.jp/article/yomiuri_20261206_gyt1t00082/' },
+        { name: 'Olympics.com', url: 'https://www.olympics.com/ja/news/fukuoka-international-marathon-2026-canceled-first-time-severe-weather' },
+        { name: 'tenki.jp', url: 'https://tenki.jp/forecaster/y_nakagawa/2026/12/06/41555.html' },
+      ],
+      quiz: [
+        ['What happened to the Fukuoka International Marathon?', 'It was called off, for the first time ever', 'It was moved to January', 'It was run in the rain as planned', 'It was made shorter'],
+        ['What was unusual about the rain?', 'So much rain had never fallen there in December', 'It fell as snow in the mountains', 'It fell only in Okinawa', 'It stopped after one hour'],
+        ['Until when was the rain expected to go on?', 'Until the 8th', 'Only until the morning of the 6th', 'Until the end of December', 'Until next spring'],
+      ],
+      levels: {
+        N5: {
+          title: '九州[きゅうしゅう]で　12月[がつ]なのに　大雨[おおあめ]　マラソンが　中止[ちゅうし]',
+          lines: [
+            ['九州[きゅうしゅう]の　北[きた]の　ほうで、12月[がつ]なのに　雨[あめ]が　とても　たくさん　降[ふ]って　います。', 'In the north of Kyushu, a great deal of rain has been falling, even though it is December.', 'A weather front stayed over Japan and brought rain like in the rainy season. なのに means "even though".'],
+            ['12月[がつ]に　こんなに　たくさん　雨[あめ]が　降[ふ]った　ことは、今[いま]まで　ありませんでした。', 'So much rain had never fallen in December before.', 'Many places broke their December rain records.'],
+            ['熊本県[くまもとけん]の　南小国町[みなみおぐにまち]で　降[ふ]った　雨[あめ]は、24時間[じかん]で　272ミリでした。', 'In Minamioguni in Kumamoto Prefecture, 272 millimetres of rain fell in 24 hours.', 'ミリ is short for millimetres (ミリメートル).'],
+            ['福岡県[ふくおかけん]の　朝倉市[あさくらし]や　佐賀県[さがけん]の　町[まち]は、「安全[あんぜん]な　所[ところ]へ　逃[に]げて　ください」と　言[い]いました。', 'Asakura in Fukuoka Prefecture and towns in Saga Prefecture told people, "Please escape to a safe place."', 'These were evacuation orders (避難指示), the level-4 warning that tells everyone in danger to leave.'],
+            ['六日[むいか]の　福岡[ふくおか]国際[こくさい]マラソンは、雨[あめ]で　中止[ちゅうし]に　なりました。', 'The Fukuoka International Marathon on the 6th was called off because of the rain.', '国際 means international. 中止 means calling something off.'],
+            ['この　マラソンが　中止[ちゅうし]に　なったのは、初[はじ]めてです。', 'It is the first time this marathon has been called off.', 'Roads on the course were under water.'],
+            ['雨[あめ]は　八日[ようか]まで　続[つづ]きそうです。', 'The rain looks likely to go on until the 8th.', '〜そうです here means "looks likely to".'],
+          ],
+        },
+        N4: {
+          title: '九州[きゅうしゅう]北部[ほくぶ]で12月[がつ]の記録的[きろくてき]な大雨[おおあめ]　福岡[ふくおか]国際[こくさい]マラソンは初[はじ]めて中止[ちゅうし]',
+          lines: [
+            ['12月[がつ]六日[むいか]から七日[なのか]にかけて、九州[きゅうしゅう]北部[ほくぶ]は12月[がつ]としては記録的[きろくてき]な大雨[おおあめ]になりました。', 'From December 6th to 7th, northern Kyushu had record rain for December.', 'A weather front (前線) stayed over Japan and brought rain like in the rainy season. 〜としては means "for (a December)". 記録的 means record-breaking.'],
+            ['福岡県[ふくおかけん]では、20か所[しょ]ある観測[かんそく]地点[ちてん]の中[なか]で17か所[しょ]が、12月[がつ]の記録[きろく]を更新[こうしん]しました。', 'In Fukuoka Prefecture, 17 of the 20 weather stations broke their December records.', '観測地点 are weather stations. 記録を更新する means to break a record.'],
+            ['熊本県[くまもとけん]の南小国町[みなみおぐにまち]で24時間[じかん]に降[ふ]った雨[あめ]は、272ミリになりました。', 'In Minamioguni in Kumamoto Prefecture, 272 millimetres of rain fell in 24 hours.', 'This was also the most ever recorded there in December.'],
+            ['福岡県[ふくおかけん]の朝倉市[あさくらし]や佐賀県[さがけん]のいくつかの市[し]には、避難[ひなん]指示[しじ]が出[で]ました。', 'Evacuation orders were issued in Asakura in Fukuoka Prefecture and in several cities in Saga Prefecture.', '避難指示 is an evacuation order, the level-4 warning. The Saga cities were Saga, Takeo, Ureshino and Kashima.'],
+            ['六日[むいか]に予定[よてい]されていた福岡[ふくおか]国際[こくさい]マラソンは、コースの道[みち]が水[みず]で通[とお]れなくなったため、スタートの約[やく]1時間[じかん]半[はん]前[まえ]に中止[ちゅうし]になりました。', 'The Fukuoka International Marathon, planned for the 6th, was called off about an hour and a half before the start because roads on the course could not be used because of the water.', '通れる means can pass through. 〜ため means because.'],
+            ['大会[たいかい]が中止[ちゅうし]になったのは、これが初[はじ]めてです。', 'This is the first time the race has been called off.', 'The race was also a way for runners to qualify for the selection race for the 2028 Los Angeles Olympics.'],
+            ['雨[あめ]は八日[ようか]まで続[つづ]くおそれがあり、土砂[どしゃ]災害[さいがい]に強[つよ]く注意[ちゅうい]するよう呼[よ]びかけられています。', 'The rain may go on until the 8th, and people are being urged to be very careful of landslides.', '〜おそれがある means "there is a risk that". 土砂災害 are landslides and mudslides.'],
+          ],
+        },
+        N3: {
+          title: '九州[きゅうしゅう]北部[ほくぶ]で12月[がつ]として異例[いれい]の大雨[おおあめ]　福岡[ふくおか]国際[こくさい]マラソン、初[はじ]の中止[ちゅうし]',
+          lines: [
+            ['九州[きゅうしゅう]北部[ほくぶ]は六日[むいか]から七日[なのか]にかけて、停滞[ていたい]する前線[ぜんせん]の影響[えいきょう]で、12月[がつ]としては異例[いれい]の大雨[おおあめ]となった。', 'From the 6th to the 7th, northern Kyushu had unusually heavy rain for December, caused by a weather front that stayed in place.', '停滞する means to stay in one place, stall. 異例 means unusual, without precedent.'],
+            ['民間[みんかん]の気象[きしょう]会社[がいしゃ]によると、六日[むいか]朝[あさ]までに全国[ぜんこく]70以上[いじょう]の地点[ちてん]で、12月[がつ]の1時間[じかん]雨量[うりょう]が観測[かんそく]史上[しじょう]最大[さいだい]となった。', 'According to a private weather company, by the morning of the 6th, more than 70 places around the country had their heaviest hour of December rain since records began.', 'The company is Weathernews. 観測史上最大 means the largest since records began. 雨量 is the amount of rain.'],
+            ['熊本県[くまもとけん]南小国町[みなみおぐにまち]で七日[なのか]未明[みめい]までの24時間[じかん]に272ミリの雨量[うりょう]を観測[かんそく]し、12月[がつ]として観測[かんそく]史上[しじょう]最多[さいた]となった。', 'In Minamioguni, Kumamoto Prefecture, 272 millimetres were measured in the 24 hours to the small hours of the 7th, the most ever recorded there in December.', '未明 means the small hours, before dawn.'],
+            ['福岡県[ふくおかけん]朝倉市[あさくらし]や佐賀県[さがけん]の4市[し]には一時[いちじ]、警戒[けいかい]レベル4の避難[ひなん]指示[しじ]が出[だ]され、佐賀県[さがけん]などでは住宅[じゅうたく]の浸水[しんすい]被害[ひがい]も確認[かくにん]された。', 'Level-4 evacuation orders were issued for a time in Asakura, Fukuoka Prefecture, and four cities in Saga Prefecture, and flooded homes were found in Saga Prefecture and elsewhere.', 'The four cities were Saga, Takeo, Ureshino and Kashima. 浸水 means flooding (of buildings).'],
+            ['六日[むいか]に予定[よてい]されていた福岡[ふくおか]国際[こくさい]マラソンは、コースや周辺[しゅうへん]の道路[どうろ]が冠水[かんすい]したことなどから、スタートの約[やく]1時間[じかん]半[はん]前[まえ]に中止[ちゅうし]が決[き]まった。', 'The Fukuoka International Marathon, planned for the 6th, was called off about an hour and a half before the start, among other things because the course and nearby roads were flooded.', '冠水する means (a road) is flooded. 〜ことなどから means "because of things such as".'],
+            ['大会[たいかい]の中止[ちゅうし]は前身[ぜんしん]の大会[たいかい]を含[ふく]めて初[はじ]めてで、2028年[ねん]ロサンゼルス五輪[ごりん]の代表[だいひょう]選考[せんこう]にもつながるレースだった。', 'It is the first time the race has been called off, counting the race it grew out of, and it was a race that also led towards selection for the 2028 Los Angeles Olympics.', '前身 is the earlier form of something. 五輪 is the Olympics. 代表選考 is choosing the national team.'],
+            ['前線[ぜんせん]は八日[ようか]にかけて停滞[ていたい]する見込[みこ]みで、引[ひ]き続[つづ]き土砂[どしゃ]災害[さいがい]などへの厳重[げんじゅう]な警戒[けいかい]が呼[よ]びかけられている。', 'The front is expected to stay in place until the 8th, and people are still being urged to stay on close guard against landslides and other disasters.', '見込み means expectation, forecast. 厳重な警戒 means strict watchfulness.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-07-109-cinemas-hack',
+      date: '2026-12-07',
+      emoji: '🎬',
+      titleEn: '109 Cinemas closes all its cinemas until the 9th after a cyberattack; data on 1.7 million members may have leaked',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261207de87546' },
+        { name: 'INTERNET Watch', url: 'https://internet.watch.impress.co.jp/docs/news/2162511.html' },
+        { name: 'FNN', url: 'https://news.yahoo.co.jp/articles/4d41c93346da9817961d418041a6765f1067c0c7' },
+      ],
+      quiz: [
+        ['Why are the cinemas closed?', 'Someone got into the company\'s computer systems without permission', 'A typhoon damaged them', 'There are no new films', 'The staff are on strike'],
+        ['About how many members\' details may have leaked?', 'About 1.7 million', 'About 17,000', 'About 170', 'About 17 million'],
+        ['Which information was NOT among the leaked details, the company says?', 'Credit card information', 'Names', 'Addresses', 'Passwords'],
+      ],
+      levels: {
+        N5: {
+          title: '映画館[えいがかん]の　会社[かいしゃ]に　不正[ふせい]アクセス　映画館[えいがかん]が　休[やす]み',
+          lines: [
+            ['東急[とうきゅう]レクリエーションという　会社[かいしゃ]は、日本[にほん]の　いろいろな　所[ところ]に　映画館[えいがかん]を　持[も]って　います。', 'A company called Tokyu Recreation has cinemas in many places around Japan.', 'Its cinemas are called 109 Cinemas (いちまるきゅうシネマズ).'],
+            ['この　会社[かいしゃ]の　コンピューターに、だれかが　勝手[かって]に　入[はい]りました。', 'Someone got into this company\'s computers without permission.', 'This is called 不正アクセス, unauthorized access. 勝手に means without permission.'],
+            ['会社[かいしゃ]は　インターネットで　チケットを　売[う]る　ことを　やめました。', 'The company stopped selling tickets on the internet.', 'It found the attack on December 1st and stopped all its web services.'],
+            ['会員[かいいん]　170万[まん]人[にん]の　名前[なまえ]や　住所[じゅうしょ]や　パスワードが　外[そと]に　出[で]た　かもしれません。', 'The names, addresses and passwords of 1.7 million members may have got out.', '会員 means member. 〜かもしれません means "may, might".'],
+            ['クレジットカードの　情報[じょうほう]は　入[はい]って　いないと　言[い]って　います。', 'The company says credit card information was not included.', '情報 means information.'],
+            ['映画館[えいがかん]は、七日[なのか]から　九日[ここのか]まで　全部[ぜんぶ]　休[やす]みです。', 'All the cinemas are closed from the 7th to the 9th.', 'A few special showings still go ahead.'],
+            ['同[おな]じ　パスワードを　ほかの　サイトでも　使[つか]って　いる　人[ひと]は、変[か]えた　ほうが　いいです。', 'People who use the same password on other websites too should change it.', '〜たほうがいい means "had better, should".'],
+          ],
+        },
+        N4: {
+          title: '映画館[えいがかん]チェーンに不正[ふせい]アクセス　全国[ぜんこく]の劇場[げきじょう]が九日[ここのか]まで休館[きゅうかん]',
+          lines: [
+            ['全国[ぜんこく]で映画館[えいがかん]を経営[けいえい]している東急[とうきゅう]レクリエーションが、不正[ふせい]アクセスを受[う]けました。', 'Tokyu Recreation, which runs cinemas around the country, has been hit by unauthorized access to its systems.', 'Its cinemas are called 109 Cinemas (いちまるきゅうシネマズ). 経営する means to run (a business). 不正アクセス is getting into a computer system without permission.'],
+            ['会社[かいしゃ]は今月[こんげつ]一日[ついたち]に不正[ふせい]アクセスに気[き]づき、チケットの販売[はんばい]を含[ふく]めて、すべてのウェブサービスを止[と]めました。', 'The company noticed the attack on December 1st and stopped all its web services, ticket sales included.', '気づく means to notice. 〜を含めて means "including".'],
+            ['五日[いつか]の発表[はっぴょう]によると、ポイントカードの会員[かいいん]約[やく]170万[まん]人[にん]分[ぶん]の情報[じょうほう]が漏[も]れた可能性[かのうせい]が高[たか]いということです。', 'According to an announcement on the 5th, it is likely that the details of about 1.7 million point card members have leaked.', '漏れる means to leak. 可能性が高い means "it is likely". 〜分 here means "the amount for".'],
+            ['名前[なまえ]や住所[じゅうしょ]、電話[でんわ]番号[ばんごう]、メールアドレス、パスワードなどが含[ふく]まれていますが、会社[かいしゃ]によると、クレジットカードの情報[じょうほう]は含[ふく]まれていません。', 'They include names, addresses, phone numbers, email addresses and passwords, but according to the company, not credit card information.'],
+            ['全国[ぜんこく]の劇場[げきじょう]は、七日[なのか]から九日[ここのか]まで、一部[いちぶ]の上映[じょうえい]を除[のぞ]いて休館[きゅうかん]しています。', 'Its cinemas around the country are closed from the 7th to the 9th, apart from some showings.', '劇場 here means cinema. 休館する means (a building) is closed. 〜を除いて means "except".'],
+            ['十日[とおか]からどうするかは、まだ決[き]まっていません。', 'What happens from the 10th has not been decided yet.', 'Ticket sales for the 10th and later have also been stopped for now.'],
+            ['同[おな]じパスワードをほかのサービスでも使[つか]っている人[ひと]は、そちらも変[か]えるように注意[ちゅうい]が呼[よ]びかけられています。', 'People who use the same password for other services too are being urged to change it there as well.', '呼びかける means to call on, urge.'],
+          ],
+        },
+        N3: {
+          title: '映画館[えいがかん]チェーンに不正[ふせい]アクセス、会員[かいいん]170万[まん]件[けん]流出[りゅうしゅつ]か　全劇場[ぜんげきじょう]が休館[きゅうかん]',
+          lines: [
+            ['全国[ぜんこく]で映画館[えいがかん]チェーンを展開[てんかい]する東急[とうきゅう]レクリエーションは、不正[ふせい]アクセスを受[う]けた問題[もんだい]で、七日[なのか]から九日[ここのか]まで全国[ぜんこく]の劇場[げきじょう]を休館[きゅうかん]すると発表[はっぴょう]した。', 'Tokyu Recreation, which runs a cinema chain across the country, announced that because of the unauthorized access to its systems, it will close its cinemas nationwide from the 7th to the 9th.', 'The chain is 109 Cinemas (いちまるきゅうシネマズ). 展開する means to run (shops) in many places. 〜問題で means "over the problem of".'],
+            ['同社[どうしゃ]は今月[こんげつ]一日[ついたち]に不正[ふせい]アクセスを検知[けんち]し、チケット販売[はんばい]を含[ふく]むすべてのウェブサービスを停止[ていし]していた。', 'The company detected the unauthorized access on December 1st and had stopped all its web services, including ticket sales.', '同社 means "the company" (the one just named). 検知する means to detect.'],
+            ['五日[いつか]の発表[はっぴょう]では、ポイントカード会員[かいいん]約[やく]170万[まん]件[けん]の情報[じょうほう]が流出[りゅうしゅつ]した可能性[かのうせい]が高[たか]いとしている。', 'In an announcement on the 5th, it said that the information of about 1.7 million point card members has probably leaked.', '流出する means to leak out. 件 counts records. 〜としている means "says, states".'],
+            ['対象[たいしょう]には氏名[しめい]や生年月日[せいねんがっぴ]、住所[じゅうしょ]、電話[でんわ]番号[ばんごう]、メールアドレスのほか、パスワードも含[ふく]まれるという。', 'The data concerned includes names, dates of birth, addresses, phone numbers and email addresses, and passwords as well.', '氏名 is a formal word for name. 〜という means "reportedly".'],
+            ['一方[いっぽう]、クレジットカードなどの決済[けっさい]情報[じょうほう]は含[ふく]まれていないとしている。', 'On the other hand, it says payment details such as credit cards are not included.', '決済 means payment.'],
+            ['休館[きゅうかん]は一部[いちぶ]の上映[じょうえい]を除[のぞ]く措置[そち]で、十日[とおか]以降[いこう]に営業[えいぎょう]するかどうかは、決[き]まったら改[あらた]めて知[し]らせるとしている。', 'The closure leaves out some showings, and the company says it will let people know again once it has decided whether to open from the 10th.', '措置 means a measure, step. 営業する means to be open for business. 改めて means anew, again.'],
+            ['ほかのサービスでも同[おな]じパスワードを使[つか]っている場合[ばあい]は変更[へんこう]し、同社[どうしゃ]を名乗[なの]るメールなどのURLは開[ひら]かないよう注意[ちゅうい]が呼[よ]びかけられている。', 'People are being urged to change the password if they reuse it on other services, and not to open links in emails or the like that claim to come from the company.', '名乗る means to give one\'s name as, to claim to be.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-07-table-tennis-mixed-team',
+      date: '2026-12-07',
+      emoji: '🏓',
+      titleEn: 'Table tennis: Japan lose 8–1 to China in the Mixed Team World Cup final and take silver again',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026120700175&g=spo&m=rss' },
+        { name: 'Tokyo Shimbun', url: 'https://www.tokyo-np.co.jp/article/533222' },
+        { name: 'Rallys', url: 'https://rallys.online/topic/international/261206mixedteamworldcupjapanchina/' },
+      ],
+      quiz: [
+        ['Who won the final?', 'China', 'Japan', 'South Korea', 'Germany'],
+        ['Which team did Japan beat in the semi-final?', 'South Korea', 'China', 'Germany', 'France'],
+        ['What will happen at the 2028 Los Angeles Olympics?', 'Mixed team table tennis will be a new event', 'Table tennis will not be played', 'Japan will host the table tennis', 'Only singles will be played'],
+      ],
+      levels: {
+        N5: {
+          title: '卓球[たっきゅう]の　ワールドカップ　日本[にほん]は　2位[い]',
+          lines: [
+            ['中国[ちゅうごく]で、卓球[たっきゅう]の　ワールドカップが　ありました。', 'There was a table tennis World Cup in China.', '卓球 means table tennis.'],
+            ['男[おとこ]の　選手[せんしゅ]と　女[おんな]の　選手[せんしゅ]が　いっしょに　戦[たたか]う　「混合[こんごう]団体[だんたい]」の　大会[たいかい]です。', 'It is a "mixed team" competition, where men and women play together as one team.', '混合 means mixed, 団体 means team. Each team plays doubles and singles matches.'],
+            ['日本[にほん]は　準決勝[じゅんけっしょう]で　韓国[かんこく]に　勝[か]ちました。', 'Japan beat South Korea in the semi-final.', '準決勝 is the semi-final, 決勝 the final.'],
+            ['六日[むいか]の　決勝[けっしょう]で、日本[にほん]は　中国[ちゅうごく]と　試合[しあい]を　しました。', 'In the final on the 6th, Japan played China.'],
+            ['日本[にほん]は　1対[たい]8で　負[ま]けて、2位[い]に　なりました。', 'Japan lost 1–8 and came second.', 'The score counts games: the first team to win eight games wins.'],
+            ['中国[ちゅうごく]は　この　大会[たいかい]で　4回[かい]　続[つづ]けて　優勝[ゆうしょう]しました。', 'China has now won this competition four times in a row.', '優勝する means to win a competition, to become champion.'],
+            ['混合[こんごう]団体[だんたい]は、2028年[ねん]の　ロサンゼルス・オリンピックで　新[あたら]しい　種目[しゅもく]に　なります。', 'Mixed team will be a new event at the 2028 Los Angeles Olympics.', '種目 is an event in a sports competition.'],
+          ],
+        },
+        N4: {
+          title: '卓球[たっきゅう]混合[こんごう]団体[だんたい]ワールドカップ　日本[にほん]は中国[ちゅうごく]に負[ま]けて2位[い]',
+          lines: [
+            ['卓球[たっきゅう]の混合[こんごう]団体[だんたい]ワールドカップの決勝[けっしょう]が、12月[がつ]六日[むいか]、中国[ちゅうごく]の成都[せいと]で行[おこな]われました。', 'The final of the table tennis Mixed Team World Cup was held in Chengdu, China, on December 6th.', '混合団体 is a mixed team, men and women together. 成都 is Chengdu, read せいと in Japanese.'],
+            ['日本[にほん]は前[まえ]の日[ひ]の準決勝[じゅんけっしょう]で韓国[かんこく]に8対[たい]6で勝[か]って、決勝[けっしょう]に進[すす]みました。', 'Japan beat South Korea 8–6 in the semi-final the day before and went through to the final.', 'The score counts games: the first team to win eight games wins.'],
+            ['決勝[けっしょう]の相手[あいて]は、この大会[たいかい]で3回[かい]続[つづ]けて優勝[ゆうしょう]している中国[ちゅうごく]でした。', 'Their opponent in the final was China, who had won this competition three times in a row.', '相手 means opponent.'],
+            ['最初[さいしょ]の混合[こんごう]ダブルスで負[ま]けたあと、張本[はりもと]智和[ともかず]選手[せんしゅ]が1ゲームを取[と]りましたが、試合[しあい]には勝[か]てませんでした。', 'After losing the first match, the mixed doubles, Tomokazu Harimoto won one game but could not win his match.', 'A match here is up to three games.'],
+            ['妹[いもうと]の張本[はりもと]美和[みわ]選手[せんしゅ]も負[ま]けて、日本[にほん]は1対[たい]8で敗[やぶ]れました。', 'His younger sister Miwa Harimoto lost too, and Japan were beaten 1–8.', '敗れる means to be beaten, a more formal word for 負ける.'],
+            ['日本[にほん]は初[はじ]めての優勝[ゆうしょう]ができず、2大会[たいかい]続[つづ]けて2位[い]になりました。', 'Japan missed out on their first title and came second for the second competition in a row.'],
+            ['混合[こんごう]団体[だんたい]は、2028年[ねん]のロサンゼルス・オリンピックで新[あたら]しく行[おこな]われる種目[しゅもく]です。', 'Mixed team is an event that will be held for the first time at the 2028 Los Angeles Olympics.', '種目 is an event in a sports competition.'],
+          ],
+        },
+        N3: {
+          title: '卓球[たっきゅう]混合[こんごう]団体[だんたい]W杯[はい]、日本[にほん]は中国[ちゅうごく]に敗[やぶ]れ2大会[たいかい]連続[れんぞく]の準優勝[じゅんゆうしょう]',
+          lines: [
+            ['卓球[たっきゅう]の混合[こんごう]団体[だんたい]ワールドカップは六日[むいか]、中国[ちゅうごく]・成都[せいと]で決勝[けっしょう]が行[おこな]われ、日本[にほん]は中国[ちゅうごく]に1対[たい]8で敗[やぶ]れ、初[はつ]優勝[ゆうしょう]を逃[のが]した。', 'The final of the table tennis Mixed Team World Cup was held in Chengdu, China, on the 6th, and Japan lost 1–8 to China, missing out on a first title.', 'W杯 (ダブルはい) is short for World Cup. 逃す means to miss (a chance). The score counts games; the first team to eight wins.'],
+            ['日本[にほん]は2大会[たいかい]連続[れんぞく]の準優勝[じゅんゆうしょう]で、中国[ちゅうごく]は4連覇[れんぱ]を果[は]たした。', 'Japan were runners-up for the second competition in a row, and China won for the fourth time running.', '準優勝 means second place, runner-up. 連覇 means winning titles in a row.'],
+            ['両[りょう]チームとも10連勝[れんしょう]で勝[か]ち上[あ]がり、日本[にほん]は準決勝[じゅんけっしょう]で韓国[かんこく]を8対[たい]6で破[やぶ]っていた。', 'Both teams came through with ten straight wins, and Japan had beaten South Korea 8–6 in the semi-final.', '勝ち上がる means to win one\'s way through (to the next round). 破る means to defeat.'],
+            ['決勝[けっしょう]は第[だい]1試合[しあい]の混合[こんごう]ダブルスで松島[まつしま]輝空[そら]・大藤[おおふじ]沙月[さつき]組[ぐみ]が0対[たい]3で敗[やぶ]れ、苦[くる]しいスタートとなった。', 'In the final, Sora Matsushima and Satsuki Ōfuji lost the first match, the mixed doubles, 0–3, a hard start.', '組 here means a pair.'],
+            ['続[つづ]く男子[だんし]シングルスでは、張本[はりもと]智和[ともかず]がワン・チューチンから1ゲームを奪[うば]ったものの、勝利[しょうり]には届[とど]かなかった。', 'In the men\'s singles that followed, Tomokazu Harimoto took a game from Wang Chuqin but fell short of a win.', 'Wang Chuqin (王楚欽) is one of China\'s top players. 〜ものの means "although". 届かない means to fall short.'],
+            ['女子[じょし]シングルスでは張本[はりもと]美和[みわ]がスン・インシャに0対[たい]3で敗[やぶ]れ、中国[ちゅうごく]の優勝[ゆうしょう]が決[き]まった。', 'In the women\'s singles, Miwa Harimoto lost 0–3 to Sun Yingsha, and China\'s title was settled.', 'Sun Yingsha (孫穎莎) is China\'s top women\'s player. Miwa is Tomokazu Harimoto\'s younger sister.'],
+            ['混合[こんごう]団体[だんたい]は2028年[ねん]ロサンゼルス五輪[ごりん]で新[しん]種目[しゅもく]として実施[じっし]される予定[よてい]だ。', 'Mixed team is due to be held as a new event at the 2028 Los Angeles Olympics.', '五輪 is the Olympics. 実施する means to carry out, hold.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-06-tpnw-review-conference',
       date: '2026-12-06',
       emoji: '☮️',

@@ -19323,5 +19323,255 @@
     "よっかかん",
     "four days",
     "noun"
+  ],
+  "なのに": [
+    "なのに",
+    "even though",
+    "conjunction"
+  ],
+  "熊本県": [
+    "くまもとけん",
+    "Kumamoto Prefecture",
+    "place name"
+  ],
+  "南小国町": [
+    "みなみおぐにまち",
+    "Minamioguni (a town in Kumamoto Prefecture)",
+    "place name"
+  ],
+  "272ミリ": [
+    "にひゃくななじゅうにミリ",
+    "272 millimetres",
+    "number"
+  ],
+  "朝倉市": [
+    "あさくらし",
+    "Asakura (a city in Fukuoka Prefecture)",
+    "place name"
+  ],
+  "佐賀県": [
+    "さがけん",
+    "Saga Prefecture",
+    "place name"
+  ],
+  "20か所": [
+    "にじゅっかしょ",
+    "20 places",
+    "number"
+  ],
+  "17か所": [
+    "じゅうななかしょ",
+    "17 places",
+    "number"
+  ],
+  "地点": [
+    "ちてん",
+    "point, spot; (weather) station",
+    "noun"
+  ],
+  "土砂": [
+    "どしゃ",
+    "earth and sand; (土砂災害) landslide",
+    "noun"
+  ],
+  "停滞": [
+    "ていたい",
+    "staying in one place, stalling",
+    "noun"
+  ],
+  "前線": [
+    "ぜんせん",
+    "(weather) front",
+    "noun"
+  ],
+  "70": [
+    "ななじゅう",
+    "seventy",
+    "number"
+  ],
+  "雨量": [
+    "うりょう",
+    "amount of rain, rainfall",
+    "noun"
+  ],
+  "4市": [
+    "よんし",
+    "four cities",
+    "number"
+  ],
+  "レース": [
+    "レース",
+    "race",
+    "noun"
+  ],
+  "引き続き": [
+    "ひきつづき",
+    "continuing, still",
+    "adverb"
+  ],
+  "東急レクリエーション": [
+    "とうきゅうレクリエーション",
+    "Tokyu Recreation (runs the 109 Cinemas chain)",
+    "organization"
+  ],
+  "チケット": [
+    "チケット",
+    "ticket",
+    "noun"
+  ],
+  "170万人": [
+    "ひゃくななじゅうまんにん",
+    "1.7 million people",
+    "number"
+  ],
+  "約170万人分": [
+    "やくひゃくななじゅうまんにんぶん",
+    "(the data) of about 1.7 million people",
+    "number"
+  ],
+  "休館": [
+    "きゅうかん",
+    "closing (a cinema, museum etc.)",
+    "noun"
+  ],
+  "上映": [
+    "じょうえい",
+    "showing (of a film)",
+    "noun"
+  ],
+  "170万件": [
+    "ひゃくななじゅうまんけん",
+    "1.7 million (records)",
+    "number"
+  ],
+  "約170万件": [
+    "やくひゃくななじゅうまんけん",
+    "about 1.7 million (records)",
+    "number"
+  ],
+  "決済": [
+    "けっさい",
+    "payment, settlement",
+    "noun"
+  ],
+  "名乗る": [
+    "なのる",
+    "to give one's name as, to claim to be",
+    "verb"
+  ],
+  "URL": [
+    "ユーアールエル",
+    "URL, web link",
+    "noun"
+  ],
+  "卓球": [
+    "たっきゅう",
+    "table tennis",
+    "noun"
+  ],
+  "成都": [
+    "せいと",
+    "Chengdu (a city in China)",
+    "place name"
+  ],
+  "張本智和": [
+    "はりもとともかず",
+    "Tomokazu Harimoto (table tennis player)",
+    "name"
+  ],
+  "張本美和": [
+    "はりもとみわ",
+    "Miwa Harimoto (table tennis player)",
+    "name"
+  ],
+  "勝てる": [
+    "かてる",
+    "can win",
+    "verb"
+  ],
+  "松島輝空": [
+    "まつしまそら",
+    "Sora Matsushima (table tennis player)",
+    "name"
+  ],
+  "大藤沙月": [
+    "おおふじさつき",
+    "Satsuki Ōfuji (table tennis player)",
+    "name"
+  ],
+  "ワン・チューチン": [
+    "ワン・チューチン",
+    "Wang Chuqin (Chinese table tennis player)",
+    "name"
+  ],
+  "スン・インシャ": [
+    "スン・インシャ",
+    "Sun Yingsha (Chinese table tennis player)",
+    "name"
+  ],
+  "記録的": [
+    "きろくてき",
+    "record(-breaking)",
+    "na-adjective"
+  ],
+  "1時間半前": [
+    "いちじかんはんまえ",
+    "an hour and a half before",
+    "number + counter"
+  ],
+  "約1時間半前": [
+    "やくいちじかんはんまえ",
+    "about an hour and a half before",
+    "number + counter"
+  ],
+  "準優勝": [
+    "じゅんゆうしょう",
+    "second place, runner-up",
+    "noun"
+  ],
+  "両チーム": [
+    "りょうチーム",
+    "both teams",
+    "noun"
+  ],
+  "勝ち上がり": [
+    "かちあがり",
+    "winning one's way through (to the next round)",
+    "verb"
+  ],
+  "第1試合": [
+    "だいいちしあい",
+    "the first match",
+    "number + counter"
+  ],
+  "1対8": [
+    "いちたいはち",
+    "1 to 8 (score)",
+    "number"
+  ],
+  "8対6": [
+    "はちたいろく",
+    "8 to 6 (score)",
+    "number"
+  ],
+  "0対3": [
+    "れいたいさん",
+    "0 to 3 (score)",
+    "number"
+  ],
+  "全劇場": [
+    "ぜんげきじょう",
+    "all (its) cinemas",
+    "noun"
+  ],
+  "混合団体": [
+    "こんごうだんたい",
+    "mixed team (men and women together)",
+    "noun"
+  ],
+  "今月一日": [
+    "こんげつついたち",
+    "the 1st of this month",
+    "number + counter"
   ]
 }
