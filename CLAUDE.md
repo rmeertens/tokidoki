@@ -199,6 +199,14 @@
   then `render_sheets_pdfs.mjs <build>/kanji kanji-sheets` and
   `<build>/vocab vocab-sheets`, then `stamp_sheet_belts.mjs`.
   `test_vocab_questions.js` covers all of it.
+- The Words by Kanji page has a reading quiz (`words-by-kanji-quiz.js`):
+  the same kanji-reading questions from `vocab-kanji-data.js` (sound-alikes,
+  or other words' readings where there are none; hiragana choices only),
+  loaded only once the page is up. It quizzes the words with a kanji shown
+  in the grid (none harder than the hardest level ticked), or one kanji's
+  words from its list; it follows app.js's grid and list through
+  MutationObservers, so app.js doesn't know about it. No SRS grading.
+  `test_words_by_kanji_quiz.js` covers it.
 
 - The tricky-spellings guide, `vocab-sheets/tokidoki-tricky-spellings-n5-n4.pdf`
   (linked from `kanji.html`): rules for small ゃゅょ, long vowels (おう / えい

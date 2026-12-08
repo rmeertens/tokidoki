@@ -2389,6 +2389,33 @@ a.pq-mode:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px;
   color: var(--text-dim);
 }
 
+/* Reading quiz (words-by-kanji-quiz.js) */
+.wbk-quiz-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 14px 0 6px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  background: var(--bg-card);
+}
+.wbk-quiz-box-text { flex: 1; min-width: 0; font-size: 0.92rem; color: var(--text-dim); }
+.wbk-quiz-box-title { font-size: 1.05rem; color: var(--text); margin: 0 0 4px; }
+.wbk-quiz-box button { flex-shrink: 0; }
+.wbk-quiz-count { margin-top: 4px; font-size: 0.85rem; color: var(--text-muted); }
+@media (max-width: 560px) {
+  .wbk-quiz-box { flex-direction: column; align-items: stretch; }
+}
+.wbk-overlay-quiz:empty { display: none; }
+.wbk-overlay-quiz { margin: -4px 0 14px; }
+.wbk-quiz-kanji-btn span { font-family: var(--font-jp); }
+.wbk-quiz-kanji { font-family: var(--font-jp); font-size: 1.15em; }
+.wbk-quiz-scope { font-size: 0.8em; font-weight: 400; color: var(--text-muted); margin-left: 6px; }
+.wbk-quiz-level { margin-left: auto; }
+body.wbk-quiz-no-furigana #screen-wbk-quiz .vq-q:not(.vq-q-answered) rt { visibility: hidden; }
+
 .wbk-word-list {
   display: flex;
   flex-direction: column;
