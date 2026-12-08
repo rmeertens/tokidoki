@@ -27,6 +27,169 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-08-sns-age-check',
+      date: '2026-12-08',
+      emoji: '📱',
+      titleEn: 'No age limit for children on social media, but companies must check ages properly, a government panel says',
+      sources: [
+        { name: 'The Japan Times', url: 'https://www.japantimes.co.jp/news/2026/12/07/japan/social-media-panel-outline/' },
+        { name: 'nippon.com (Jiji Press)', url: 'https://www.nippon.com/ja/articles/-/58498' },
+        { name: 'Asahi Shimbun (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/3e404392217338613f9408e7619b170a4f0a00df' },
+      ],
+      quiz: [
+        ['What did the panel decide about an age limit for social media?', 'Not to set one age limit for everyone', 'To ban it for children under 16', 'To ban it for children under 13', 'To ban it at school only'],
+        ['What should social media companies do?', 'Check the age of their users properly', 'Close every account at night', 'Make their apps free', 'Stop showing videos'],
+        ['What happens after a serious violation of the rules?', 'The company pays a fine', 'The app is closed forever', 'The parents pay money', 'Nothing happens'],
+      ],
+      levels: {
+        N5: {
+          title: '子[こ]どもの　SNS、年齢[ねんれい]の　ルールは　作[つく]りません',
+          lines: [
+            ['七日[なのか]、国[くに]の　専門家[せんもんか]の　会議[かいぎ]が、子[こ]どもの　SNSに　ついて　考[かんが]えを　まとめました。', 'On the 7th, a government panel of experts put together its ideas about children and social media.', 'SNS (social networking service) is the Japanese word for social media. The panel belongs to the Children and Families Agency (こども家庭庁).'],
+            ['オーストラリアでは、16歳[さい]より　下[した]の　子[こ]どもは　SNSを　使[つか]う　ことが　できません。', 'In Australia, children under 16 cannot use social media.', '〜より下 means under, younger than.'],
+            ['でも　会議[かいぎ]は、日本[にほん]では　SNSを　使[つか]える　年齢[ねんれい]を　決[き]めませんでした。', 'But the panel did not set an age from which children may use social media in Japan.', '年齢 means age. 決める means to decide, to set.'],
+            ['子[こ]どもが　友[とも]だちと　つながる　場所[ばしょ]が　なくなるかもしれないからです。', 'This is because children might lose a place where they connect with friends.', 'つながる means to be connected, to keep in touch.'],
+            ['そのかわり、SNSの　会社[かいしゃ]は、使[つか]う　人[ひと]の　年齢[ねんれい]を　しっかり　調[しら]べなければ　なりません。', 'Instead, social media companies will have to check the age of their users properly.', 'Today, on most apps users just type in their own age.'],
+            ['大[おお]きな　ルール違反[いはん]が　あったら、会社[かいしゃ]は　お金[かね]を　はらいます。', 'If there is a serious violation of the rules, the company pays money.', 'This money is a fine, 罰金. 違反 means a violation, breaking a rule.'],
+            ['国[くに]は　2027年[ねん]に、法律[ほうりつ]を　変[か]える　案[あん]を　出[だ]す　予定[よてい]です。', 'The government plans to put forward a plan to change the law in 2027.', '法律 means law. 案 is a plan or bill.'],
+          ],
+        },
+        N4: {
+          title: '子[こ]どものSNS、一律[いちりつ]の年齢[ねんれい]制限[せいげん]は見送[みおく]り　年齢[ねんれい]確認[かくにん]を義務[ぎむ]に',
+          lines: [
+            ['子[こ]どものSNSの使[つか]い方[かた]について話[はな]し合[あ]っている、こども家庭庁[かていちょう]の有識者[ゆうしきしゃ]会議[かいぎ]が、七日[なのか]、報告書[ほうこくしょ]の骨子[こっし]をまとめました。', 'A panel of experts at the Children and Families Agency, which is discussing how children use social media, put together the outline of its report on the 7th.', '有識者会議 is a panel of experts. 骨子 is an outline, the main points.'],
+            ['会議[かいぎ]は、SNSを使[つか]える年齢[ねんれい]を一律[いちりつ]に決[き]める制限[せいげん]を見送[みおく]りました。', 'The panel decided against a limit that sets one age from which everyone may use social media.', '一律に means uniformly, the same for everyone. 見送る here means to decide against, to put off.'],
+            ['社会[しゃかい]の理解[りかい]がまだ十分[じゅうぶん]ではなく、子[こ]どもが人[ひと]とつながる場所[ばしょ]を失[うしな]うかもしれないからです。', 'This is because society does not yet fully agree, and children might lose a place to connect with others.', '失う means to lose.'],
+            ['その代[か]わり、SNSの会社[かいしゃ]には、利用者[りようしゃ]の年齢[ねんれい]を正確[せいかく]に確認[かくにん]することなどを義務[ぎむ]づけるとしています。', 'Instead, it says social media companies should be required to check their users\' ages accurately, among other things.', '義務づける means to make (something) a duty, to require by law. 利用者 means user.'],
+            ['今[いま]は、多[おお]くのSNSで、年齢[ねんれい]は利用者[りようしゃ]が自分[じぶん]で入力[にゅうりょく]するだけです。', 'Now, on many social media services, users just type in their age themselves.', '入力する means to input, to type in.'],
+            ['大[おお]きな会社[かいしゃ]は、無限[むげん]スクロールなど、使[つか]いすぎにつながる機能[きのう]を制限[せいげん]することも求[もと]められます。', 'Big companies will also be asked to limit features that lead to using the apps too much, such as endless scrolling.', '無限スクロール is infinite scrolling, where new posts keep coming as you scroll. 〜すぎ means too much.'],
+            ['重大[じゅうだい]な違反[いはん]には罰金[ばっきん]もあり、政府[せいふ]は2027年[ねん]の国会[こっかい]に法律[ほうりつ]の改正案[かいせいあん]を出[だ]す予定[よてい]です。', 'Serious violations would bring a fine, and the government plans to submit a bill to change the law to the Diet in 2027.', '罰金 is a fine. 改正案 is a bill to amend a law. 国会 is the Diet, Japan\'s parliament.'],
+          ],
+        },
+        N3: {
+          title: '子[こ]どものSNS、一律[いちりつ]の年齢[ねんれい]制限[せいげん]見送[みおく]り　事業者[じぎょうしゃ]に年齢[ねんれい]確認[かくにん]義務[ぎむ]づけへ',
+          lines: [
+            ['子[こ]どものSNS利用[りよう]をめぐり、こども家庭庁[かていちょう]の有識者[ゆうしきしゃ]会議[かいぎ]は七日[なのか]、報告書[ほうこくしょ]の骨子[こっし]をまとめた。', 'On the 7th, a panel of experts at the Children and Families Agency put together the outline of its report on children\'s use of social media.', '〜をめぐり means "concerning, over (an issue)".'],
+            ['焦点[しょうてん]となっていた一律[いちりつ]の年齢[ねんれい]制限[せいげん]については、社会的[しゃかいてき]な合意[ごうい]が得[え]られていないとして、導入[どうにゅう]を見送[みおく]った。', 'On a uniform age limit, which had been the focus of attention, it decided against introducing one, saying there was no agreement in society.', '焦点 means focus. 合意 means agreement, consensus. 〜として means "saying that, on the grounds that".'],
+            ['制限[せいげん]によって、子[こ]どもが人[ひと]とつながる場[ば]を失[うしな]うおそれがあるとの懸念[けねん]も出[で]ていた。', 'There had also been concern that a limit could make children lose a place to connect with others.', '〜おそれがある means "there is a risk that". 懸念 means concern, worry.'],
+            ['一方[いっぽう]で、SNS事業者[じぎょうしゃ]には、正確[せいかく]な年齢[ねんれい]確認[かくにん]などの保護[ほご]措置[そち]を義務[ぎむ]づけ、重大[じゅうだい]な違反[いはん]には罰金[ばっきん]を科[か]すとした。', 'At the same time, it said social media operators should be required to take protective measures such as accurate age checks, and that serious violations should be fined.', '事業者 means business operator. 措置 means a measure, a step. 罰金を科す means to impose a fine.'],
+            ['大手[おおて]事業者[じぎょうしゃ]には、サービスのリスクを評価[ひょうか]して公表[こうひょう]し、無限[むげん]スクロールやアプリ内[ない]課金[かきん]などの使[つか]いすぎを防[ふせ]ぐ仕組[しく]みを設[もう]けることも求[もと]める。', 'Large operators will also be asked to assess and publish the risks of their services, and to set up ways to prevent overuse of things like infinite scrolling and in-app purchases.', '大手 means major (company). 公表する means to make public. アプリ内課金 means in-app purchases.'],
+            ['スマートフォンのOSを提供[ていきょう]する企業[きぎょう]には、保護者[ほごしゃ]が子[こ]どもの利用[りよう]を制限[せいげん]できる機能[きのう]の提供[ていきょう]を求[もと]める。', 'Companies that provide smartphone operating systems will be asked to provide features that let parents limit their children\'s use.', 'OS is an operating system, like iOS or Android. 保護者 means parent or guardian.'],
+            ['会議[かいぎ]は年内[ねんない]に報告書[ほうこくしょ]をまとめ、政府[せいふ]は2027年[ねん]の通常[つうじょう]国会[こっかい]に関連[かんれん]法案[ほうあん]を提出[ていしゅつ]する方針[ほうしん]だ。', 'The panel will finish its report within the year, and the government plans to submit related bills to the ordinary Diet session in 2027.', '通常国会 is the regular session of the Diet, which starts in January. 法案 means a bill.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-08-hiroshima-oysters',
+      date: '2026-12-08',
+      emoji: '🦪',
+      titleEn: 'Most of Hiroshima\'s farmed oysters die for a second year; three cities to ask for a rethink of oyster farming',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261207de87887' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261117de77015' },
+        { name: 'TSS TV Shin-Hiroshima (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/59f4475404fecbf82501e13717be8d69242945a8' },
+        { name: 'Hiroshima Prefecture', url: 'https://www.pref.hiroshima.lg.jp/lab/topics/20211108/01/' },
+      ],
+      quiz: [
+        ['Which prefecture is the story about?', 'Hiroshima', 'Hokkaido', 'Okinawa', 'Nagano'],
+        ['In November, how many of the oysters had died in every sea area?', 'More than 80%', 'About 10%', 'About a quarter', 'None'],
+        ['What will three cities ask the prefecture for?', 'Talks about changing the way oysters are farmed', 'A ban on eating oysters', 'A new oyster festival', 'Money to build a new port'],
+      ],
+      levels: {
+        N5: {
+          title: '広島[ひろしま]の　カキが　また　たくさん　死[し]にました',
+          lines: [
+            ['広島県[ひろしまけん]は、日本[にほん]で　いちばん　たくさん　カキを　育[そだ]てて　いる　ところです。', 'Hiroshima Prefecture is the place that raises the most oysters in Japan.', 'カキ (牡蠣) are oysters. They are farmed in the sea, hanging from rafts. Hiroshima produces about 60% of Japan\'s farmed oysters.'],
+            ['でも、去年[きょねん]も　今年[ことし]も、海[うみ]の　カキが　たくさん　死[し]にました。', 'But last year and this year too, many of the oysters in the sea died.'],
+            ['11月[がつ]の　県[けん]の　調査[ちょうさ]では、全部[ぜんぶ]の　海[うみ]で　8割[わり]より　多[おお]い　カキが　死[し]んで　いました。', 'In the prefecture\'s survey in November, more than 80% of the oysters had died in every sea area.', '8割 means 80%. 調査 is a survey, an investigation.'],
+            ['海[うみ]の　水[みず]が　あたたかく　なって、カキの　食[た]べ物[もの]が　少[すく]なく　なったかもしれません。', 'The sea water may have got warmer, and the oysters\' food may have become scarce.', 'The real cause is not known yet.'],
+            ['カキの　イベントも　中止[ちゅうし]に　なりました。', 'Oyster events have also been called off.', '中止 means cancellation. Winter is oyster season in Hiroshima.'],
+            ['広島県[ひろしまけん]の　三[みっ]つの　市[し]は、いっしょに　県[けん]に　お願[ねが]いを　する　予定[よてい]です。', 'Three cities in Hiroshima Prefecture plan to make a request to the prefecture together.'],
+            ['カキの　育[そだ]て方[かた]を　大[おお]きく　変[か]える　ことを　話[はな]し合[あ]って　ほしいと　言[い]う　つもりです。', 'They are going to say they want talks about changing the way oysters are raised in a big way.', '育て方 means the way of raising. 〜てほしい means "want (someone) to do".'],
+          ],
+        },
+        N4: {
+          title: '広島[ひろしま]のカキ、2年[ねん]続[つづ]けて大量[たいりょう]に死[し]ぬ　3つの市[し]が県[けん]に要望[ようぼう]へ',
+          lines: [
+            ['広島県[ひろしまけん]は、日本[にほん]の養殖[ようしょく]のカキの半分[はんぶん]以上[いじょう]を生産[せいさん]しています。', 'Hiroshima Prefecture produces more than half of Japan\'s farmed oysters.', '養殖 means farming fish or shellfish. Hiroshima\'s share is about 60%.'],
+            ['しかし、去年[きょねん]に続[つづ]いて今年[ことし]も、カキがたくさん死[し]んでしまいました。', 'But this year, following last year, many oysters have died.', '〜に続いて means "following, after".'],
+            ['11月[がつ]の県[けん]の調査[ちょうさ]では、県内[けんない]のすべての海域[かいいき]で、8割[わり]以上[いじょう]のカキが死[し]んでいたことがわかりました。', 'The prefecture\'s survey in November found that more than 80% of the oysters had died in every sea area in the prefecture.', '海域 means a sea area.'],
+            ['原因[げんいん]はまだはっきりしていませんが、海[うみ]の水温[すいおん]が高[たか]いことや、えさが少[すく]ないことが考[かんが]えられています。', 'The cause is not clear yet, but high sea temperatures and a lack of food are thought to be possible reasons.', '水温 means water temperature. えさ is food for animals.'],
+            ['今年[ことし]は水揚[みずあ]げが始[はじ]まるのも例年[れいねん]より1か月[げつ]ほど遅[おく]れ、カキのイベントも中止[ちゅうし]になりました。', 'This year the harvest also started about a month later than usual, and oyster events were called off.', '水揚げ means landing a catch, the harvest from the sea. 例年 means an ordinary year.'],
+            ['こうした中[なか]、県内[けんない]の3つの市[し]が合同[ごうどう]で、県[けん]に要望[ようぼう]を出[だ]す準備[じゅんび]をしていることがわかりました。', 'Meanwhile, it has emerged that three cities in the prefecture are preparing to make a joint request to the prefecture.', '要望 means a request. 合同で means jointly.'],
+            ['養殖[ようしょく]の方法[ほうほう]を大[おお]きく見直[みなお]すための話[はな]し合[あ]いを求[もと]める予定[よてい]で、早[はや]ければ今週中[こんしゅうちゅう]に要望[ようぼう]します。', 'They plan to ask for talks on a big rethink of farming methods, and may make the request as early as this week.', '見直す means to review, to rethink. 早ければ means "if (it goes) quickly, as early as".'],
+          ],
+        },
+        N3: {
+          title: '広島[ひろしま]カキ2年[ねん]連続[れんぞく]の大量[たいりょう]死[し]　3市[し]が養殖[ようしょく]の抜本的[ばっぽんてき]見直[みなお]しを要望[ようぼう]へ',
+          lines: [
+            ['広島県[ひろしまけん]で養殖[ようしょく]カキの大量[たいりょう]死[し]が2年[ねん]連続[れんぞく]で起[お]きている問題[もんだい]で、県内[けんない]の3市[し]が合同[ごうどう]で県[けん]に要望[ようぼう]を行[おこな]う方向[ほうこう]で調整[ちょうせい]していることがわかった。', 'Over the problem of farmed oysters dying in large numbers in Hiroshima Prefecture for a second year running, it has emerged that three cities in the prefecture are arranging to make a joint request to the prefecture.', '大量死 means mass die-off. 〜方向で調整している means "are working towards (doing)".'],
+            ['養殖[ようしょく]方法[ほうほう]の抜本的[ばっぽんてき]な見直[みなお]しに向[む]けた議論[ぎろん]などを求[もと]めるもので、要望[ようぼう]は今週中[こんしゅうちゅう]にも行[おこな]われる見通[みとお]しだ。', 'They will ask for discussions towards a fundamental rethink of farming methods, among other things, and the request is expected as early as this week.', '抜本的 means fundamental, from the roots. 〜にも here means "as early as". 見通し means outlook, expectation.'],
+            ['県[けん]の11月[がつ]の調査[ちょうさ]では、これまで生育[せいいく]が順調[じゅんちょう]だった海域[かいいき]を含[ふく]め、県内[けんない]すべての海域[かいいき]で8割[わり]以上[いじょう]のカキが死[し]んでいたことが確認[かくにん]された。', 'The prefecture\'s survey in November confirmed that more than 80% of the oysters had died in every sea area in the prefecture, including areas where they had been growing well until then.', '生育 means growth. 順調 means going smoothly.'],
+            ['原因[げんいん]は特定[とくてい]されていないが、高[たか]い水温[すいおん]やえさ不足[ぶそく]が指摘[してき]されており、専門家[せんもんか]は温暖化[おんだんか]による生態系[せいたいけい]の変化[へんか]を挙[あ]げている。', 'The cause has not been pinned down, but high water temperatures and a lack of food have been pointed out, and experts cite changes in the ecosystem caused by global warming.', '特定する means to identify, pin down. 生態系 means ecosystem. 温暖化 is global warming.'],
+            ['今季[こんき]は猛暑[もうしょ]で生育[せいいく]が遅[おく]れ、水揚[みずあ]げの解禁[かいきん]も例年[れいねん]より1か月[げつ]ほど遅[おく]れたほか、カキのイベントの中止[ちゅうし]も相次[あいつ]いだ。', 'This season the oysters grew slowly in the extreme heat, the start of the harvest came about a month later than usual, and oyster events were cancelled one after another.', '猛暑 means extreme summer heat. 解禁 means the opening of a season. 相次ぐ means to happen one after another.'],
+            ['県議会[けんぎかい]では、生産者[せいさんしゃ]への支援[しえん]を求[もと]める声[こえ]が上[あ]がっている。', 'In the prefectural assembly, voices have been raised calling for support for the farmers.', '声が上がる means voices are raised, people call for something.'],
+            ['広島県[ひろしまけん]は全国[ぜんこく]の養殖[ようしょく]カキの約[やく]6割[わり]を生産[せいさん]する最大[さいだい]の産地[さんち]で、影響[えいきょう]の広[ひろ]がりが懸念[けねん]されている。', 'Hiroshima Prefecture is the biggest producing area, with about 60% of the country\'s farmed oysters, and there are fears that the impact will spread.', '産地 means a producing area. 懸念される means there are fears that.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-08-roman-telescope-first-images',
+      date: '2026-12-08',
+      emoji: '🔭',
+      titleEn: 'NASA shows the first images from its new Roman Space Telescope; a JAXA antenna in Japan receives its data',
+      sources: [
+        { name: 'NASA', url: 'https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/' },
+        { name: 'JAXA ISAS', url: 'https://www.isas.jaxa.jp/topics/004708.html' },
+        { name: 'Tokyo Shimbun (Kyodo)', url: 'https://www.tokyo-np.co.jp/article/533521' },
+      ],
+      quiz: [
+        ['Who showed the first images from the new telescope?', 'NASA', 'JAXA', 'A Japanese university', 'A TV station'],
+        ['About how many stars are in the picture of the middle of the Milky Way?', 'About 300 million', 'About 300', 'About 3,000', 'About 30,000'],
+        ['How does JAXA help the telescope?', 'A big JAXA antenna receives its data', 'JAXA launched it on a Japanese rocket', 'JAXA built its camera', 'A Japanese astronaut repaired it'],
+      ],
+      levels: {
+        N5: {
+          title: '新[あたら]しい　宇宙[うちゅう]望遠鏡[ぼうえんきょう]の　はじめての　写真[しゃしん]',
+          lines: [
+            ['アメリカの　NASAが、新[あたら]しい　宇宙[うちゅう]望遠鏡[ぼうえんきょう]の　はじめての　写真[しゃしん]を　見[み]せました。', 'America\'s NASA showed the first pictures from a new space telescope.', '宇宙 means space, 望遠鏡 telescope. A space telescope looks at the stars from space.'],
+            ['望遠鏡[ぼうえんきょう]の　名前[なまえ]は「ローマン」です。', 'The telescope\'s name is "Roman".', 'It is named after Nancy Grace Roman, NASA\'s first chief astronomer.'],
+            ['ローマンは　8月[がつ]に　ロケットで　宇宙[うちゅう]へ　行[い]きました。', 'Roman went into space on a rocket in August.', 'It was launched on August 30th.'],
+            ['写真[しゃしん]は　7枚[まい]です。', 'There are seven pictures.', '枚 is the counter for flat things like pictures and paper.'],
+            ['天[あま]の川[がわ]の　まん中[なか]の　写真[しゃしん]には、3億[おく]の　星[ほし]が　写[うつ]って　います。', 'In the picture of the middle of the Milky Way, 300 million stars can be seen.', '天の川 is the Milky Way. 億 is a hundred million, so 3億 is 300 million. 写る means to appear in a picture.'],
+            ['ローマンは、とても　広[ひろ]い　ところを　一度[いちど]に　見[み]る　ことが　できます。', 'Roman can look at a very wide area at once.', '一度に means at one time.'],
+            ['日本[にほん]の　JAXAの　大[おお]きな　アンテナも、ローマンの　データを　受[う]け取[と]って　います。', 'A big antenna of Japan\'s JAXA is also receiving Roman\'s data.', 'JAXA is Japan\'s space agency. 受け取る means to receive.'],
+          ],
+        },
+        N4: {
+          title: 'NASAの新[あたら]しい宇宙[うちゅう]望遠鏡[ぼうえんきょう]「ローマン」、初[はじ]めての画像[がぞう]を公開[こうかい]',
+          lines: [
+            ['アメリカのNASAは七日[なのか]、新[あたら]しい宇宙[うちゅう]望遠鏡[ぼうえんきょう]「ローマン」が撮影[さつえい]した初[はじ]めての画像[がぞう]を公開[こうかい]しました。', 'On the 7th, America\'s NASA released the first images taken by its new space telescope, Roman.', 'That was December 8th in Japan time. 公開する means to make public. 画像 means image.'],
+            ['画像[がぞう]は、サンフランシスコで開[ひら]かれた学会[がっかい]で発表[はっぴょう]されました。', 'The images were presented at a scientific meeting held in San Francisco.', '学会 is a meeting of scientists. This one was the AGU, a large meeting of earth and space scientists.'],
+            ['ローマンは8月[がつ]30日[にち]に打[う]ち上[あ]げられ、今[いま]は本格的[ほんかくてき]な観測[かんそく]の準備[じゅんび]をしています。', 'Roman was launched on August 30th and is now getting ready for full observations.', '打ち上げる means to launch. 観測 means observation. 本格的 means full-scale, proper.'],
+            ['公開[こうかい]された7枚[まい]の中[なか]には、天[あま]の川[がわ]銀河[ぎんが]の中心[ちゅうしん]の画像[がぞう]があり、およそ3億[おく]の星[ほし]が写[うつ]っています。', 'Among the seven released images is one of the centre of the Milky Way galaxy, with about 300 million stars in it.', '銀河 means galaxy. 3億 is 300 million.'],
+            ['ローマンは、ハッブル宇宙[うちゅう]望遠鏡[ぼうえんきょう]の最大[さいだい]200倍[ばい]の広[ひろ]さを一度[いちど]に見[み]ることができます。', 'Roman can see an area up to 200 times as large as the Hubble Space Telescope can, all at once.', '〜倍 means times (as much). The Hubble Space Telescope has been in space since 1990.'],
+            ['日本[にほん]のJAXAは、長野県[ながのけん]にある直径[ちょっけい]54メートルのアンテナで、ローマンのデータを受信[じゅしん]しています。', 'Japan\'s JAXA is receiving Roman\'s data with an antenna 54 metres across in Nagano Prefecture.', '直径 means diameter. 受信する means to receive (a signal).'],
+            ['本格的[ほんかくてき]な観測[かんそく]は、2027年[ねん]1月[がつ]に始[はじ]まる予定[よてい]です。', 'Full observations are scheduled to begin in January 2027.'],
+          ],
+        },
+        N3: {
+          title: 'NASAのローマン宇宙[うちゅう]望遠鏡[ぼうえんきょう]、初[はつ]画像[がぞう]を公開[こうかい]　データ受信[じゅしん]にJAXAも協力[きょうりょく]',
+          lines: [
+            ['NASAは七日[なのか]、新[あたら]しい宇宙[うちゅう]望遠鏡[ぼうえんきょう]「ローマン」が捉[とら]えた初[はつ]画像[がぞう]を、サンフランシスコで開[ひら]かれた学会[がっかい]で公開[こうかい]した。', 'On the 7th, NASA released the first images captured by its new space telescope, Roman, at a scientific meeting held in San Francisco.', '捉える means to capture (in an image). 初画像 means first image. The meeting was the AGU annual meeting.'],
+            ['ローマンは8月[がつ]30日[にち]に打[う]ち上[あ]げられた赤外線[せきがいせん]望遠鏡[ぼうえんきょう]で、現在[げんざい]は本格[ほんかく]運用[うんよう]に向[む]けた試運転[しうんてん]の段階[だんかい]にある。', 'Roman is an infrared telescope launched on August 30th, and it is now at the test stage before full operation.', '赤外線 means infrared. 運用 means operation, running. 試運転 is a test run.'],
+            ['公開[こうかい]されたのは7枚[まい]で、天[あま]の川[がわ]銀河[ぎんが]の中心部[ちゅうしんぶ]を写[うつ]した画像[がぞう]には約[やく]3億[おく]個[こ]の星[ほし]が写[うつ]っているという。', 'Seven images were released, and the one of the central part of the Milky Way galaxy reportedly shows about 300 million stars.', '〜という at the end of a sentence means "it is said, reportedly".'],
+            ['りゅうこつ座[ざ]星雲[せいうん]を約[やく]10億[おく]画素[がそ]という高[たか]い解像度[かいぞうど]で捉[とら]えた画像[がぞう]も含[ふく]まれている。', 'They also include an image of the Carina Nebula captured at a high resolution of about a billion pixels.', 'りゅうこつ座星雲 is the Carina Nebula, a cloud of gas where stars are born. 画素 means pixel, 解像度 resolution.'],
+            ['ローマンの視野[しや]はハッブル宇宙[うちゅう]望遠鏡[ぼうえんきょう]の最大[さいだい]200倍[ばい]で、広[ひろ]い範囲[はんい]を一度[いちど]に観測[かんそく]できるのが特徴[とくちょう]だ。', 'Roman\'s field of view is up to 200 times that of the Hubble Space Telescope, and its special feature is that it can observe a wide area at once.', '視野 means field of view. 範囲 means range, area. 特徴 means characteristic, feature.'],
+            ['JAXAが長野県[ながのけん]佐久市[さくし]に持[も]つ直径[ちょっけい]54メートルのアンテナも、9月[がつ]からローマンのデータの受信[じゅしん]を担[にな]っている。', 'An antenna 54 metres across that JAXA has in Saku, Nagano Prefecture, has also been receiving Roman\'s data since September.', '担う means to take on (a role). The antenna belongs to JAXA\'s Misasa deep space station.'],
+            ['本格的[ほんかくてき]な科学[かがく]観測[かんそく]は2027年[ねん]1月[がつ]に始[はじ]まる予定[よてい]で、暗黒[あんこく]エネルギーの謎[なぞ]の解明[かいめい]や、太陽系[たいようけい]の外[そと]の惑星[わくせい]探[さが]しが期待[きたい]されている。', 'Full science observations are to begin in January 2027, and it is hoped the telescope will help solve the mystery of dark energy and find planets outside the solar system.', '暗黒エネルギー is dark energy, which makes the universe expand faster. 謎 means mystery, 解明 solving. 惑星 means planet.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-06-tpnw-review-conference',
       date: '2026-12-06',
       emoji: '☮️',

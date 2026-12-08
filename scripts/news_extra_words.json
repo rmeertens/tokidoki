@@ -19323,5 +19323,345 @@
     "よっかかん",
     "four days",
     "noun"
+  ],
+  "16歳": [
+    "じゅうろくさい",
+    "16 years old",
+    "number + counter"
+  ],
+  "骨子": [
+    "こっし",
+    "outline, main points",
+    "noun"
+  ],
+  "義務づける": [
+    "ぎむづける",
+    "to make obligatory, to require",
+    "verb"
+  ],
+  "入力": [
+    "にゅうりょく",
+    "input, typing in",
+    "noun"
+  ],
+  "無限スクロール": [
+    "むげんスクロール",
+    "infinite scrolling",
+    "noun"
+  ],
+  "無限": [
+    "むげん",
+    "infinite, endless",
+    "noun"
+  ],
+  "スクロール": [
+    "スクロール",
+    "scrolling",
+    "noun"
+  ],
+  "使いすぎ": [
+    "つかいすぎ",
+    "using too much, overuse",
+    "noun"
+  ],
+  "罰金": [
+    "ばっきん",
+    "fine (penalty)",
+    "noun"
+  ],
+  "科す": [
+    "かす",
+    "to impose (a fine, a penalty)",
+    "verb"
+  ],
+  "課金": [
+    "かきん",
+    "charging, payment (in apps)",
+    "noun"
+  ],
+  "アプリ内課金": [
+    "アプリないかきん",
+    "in-app purchases",
+    "noun"
+  ],
+  "OS": [
+    "オーエス",
+    "operating system",
+    "noun"
+  ],
+  "こども家庭庁": [
+    "こどもかていちょう",
+    "Children and Families Agency",
+    "organization"
+  ],
+  "カキ": [
+    "カキ",
+    "oyster",
+    "noun"
+  ],
+  "8割": [
+    "はちわり",
+    "80 percent",
+    "noun"
+  ],
+  "約6割": [
+    "やくろくわり",
+    "about 60 percent",
+    "noun"
+  ],
+  "大量": [
+    "たいりょう",
+    "large quantity, mass",
+    "noun"
+  ],
+  "要望": [
+    "ようぼう",
+    "request, demand",
+    "noun"
+  ],
+  "養殖": [
+    "ようしょく",
+    "aquaculture, farming (fish, shellfish)",
+    "noun"
+  ],
+  "県内": [
+    "けんない",
+    "within the prefecture",
+    "noun"
+  ],
+  "3市": [
+    "さんし",
+    "three cities",
+    "number + counter"
+  ],
+  "抜本的": [
+    "ばっぽんてき",
+    "fundamental, drastic",
+    "na-adjective"
+  ],
+  "抜本": [
+    "ばっぽん",
+    "root, fundamental",
+    "noun"
+  ],
+  "生育": [
+    "せいいく",
+    "growth",
+    "noun"
+  ],
+  "生態系": [
+    "せいたいけい",
+    "ecosystem",
+    "noun"
+  ],
+  "猛暑": [
+    "もうしょ",
+    "extreme heat",
+    "noun"
+  ],
+  "解禁": [
+    "かいきん",
+    "lifting of a ban, opening of a season",
+    "noun"
+  ],
+  "県議会": [
+    "けんぎかい",
+    "prefectural assembly",
+    "noun"
+  ],
+  "産地": [
+    "さんち",
+    "producing area",
+    "noun"
+  ],
+  "広がり": [
+    "ひろがり",
+    "spread, extent",
+    "noun"
+  ],
+  "望遠鏡": [
+    "ぼうえんきょう",
+    "telescope",
+    "noun"
+  ],
+  "宇宙望遠鏡": [
+    "うちゅうぼうえんきょう",
+    "space telescope",
+    "noun"
+  ],
+  "NASA": [
+    "ナサ",
+    "NASA (the US space agency)",
+    "organization"
+  ],
+  "ローマン": [
+    "ローマン",
+    "Roman (the Nancy Grace Roman Space Telescope)",
+    "noun"
+  ],
+  "7枚": [
+    "ななまい",
+    "seven (flat things)",
+    "number + counter"
+  ],
+  "天の川": [
+    "あまのがわ",
+    "the Milky Way",
+    "noun"
+  ],
+  "まん中": [
+    "まんなか",
+    "middle, centre",
+    "noun"
+  ],
+  "3億": [
+    "さんおく",
+    "300 million",
+    "number"
+  ],
+  "約3億個": [
+    "やくさんおくこ",
+    "about 300 million (items)",
+    "number + counter"
+  ],
+  "約10億": [
+    "やくじゅうおく",
+    "about one billion",
+    "number"
+  ],
+  "アンテナ": [
+    "アンテナ",
+    "antenna",
+    "noun"
+  ],
+  "撮影": [
+    "さつえい",
+    "photographing, shooting (a picture)",
+    "noun"
+  ],
+  "サンフランシスコ": [
+    "サンフランシスコ",
+    "San Francisco",
+    "place name"
+  ],
+  "銀河": [
+    "ぎんが",
+    "galaxy",
+    "noun"
+  ],
+  "ハッブル": [
+    "ハッブル",
+    "Hubble (the space telescope)",
+    "noun"
+  ],
+  "200倍": [
+    "にひゃくばい",
+    "200 times",
+    "number + counter"
+  ],
+  "54メートル": [
+    "ごじゅうよんメートル",
+    "54 meters",
+    "number + counter"
+  ],
+  "受信": [
+    "じゅしん",
+    "reception (of a signal, data)",
+    "noun"
+  ],
+  "捉える": [
+    "とらえる",
+    "to catch, to capture",
+    "verb"
+  ],
+  "赤外線": [
+    "せきがいせん",
+    "infrared",
+    "noun"
+  ],
+  "試運転": [
+    "しうんてん",
+    "test run",
+    "noun"
+  ],
+  "りゅうこつ座": [
+    "りゅうこつざ",
+    "Carina (a constellation)",
+    "noun"
+  ],
+  "星雲": [
+    "せいうん",
+    "nebula",
+    "noun"
+  ],
+  "画素": [
+    "がそ",
+    "pixel",
+    "noun"
+  ],
+  "解像度": [
+    "かいぞうど",
+    "resolution (of an image)",
+    "noun"
+  ],
+  "視野": [
+    "しや",
+    "field of view",
+    "noun"
+  ],
+  "長野県": [
+    "ながのけん",
+    "Nagano Prefecture",
+    "place name"
+  ],
+  "佐久市": [
+    "さくし",
+    "Saku (a city in Nagano)",
+    "place name"
+  ],
+  "暗黒エネルギー": [
+    "あんこくエネルギー",
+    "dark energy",
+    "noun"
+  ],
+  "暗黒": [
+    "あんこく",
+    "darkness",
+    "noun"
+  ],
+  "解明": [
+    "かいめい",
+    "clarification, solving (a mystery)",
+    "noun"
+  ],
+  "太陽系": [
+    "たいようけい",
+    "solar system",
+    "noun"
+  ],
+  "惑星": [
+    "わくせい",
+    "planet",
+    "noun"
+  ],
+  "見送る": [
+    "みおくる",
+    "to see off; to pass up, to put off (a plan)",
+    "verb"
+  ],
+  "見送り": [
+    "みおくり",
+    "seeing off; passing up, putting off (a plan)",
+    "noun"
+  ],
+  "広さ": [
+    "ひろさ",
+    "size, area, width",
+    "noun"
+  ],
+  "温暖化": [
+    "おんだんか",
+    "(global) warming",
+    "noun"
   ]
 }
