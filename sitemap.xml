@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-week-2026-12-07.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -224,6 +224,21 @@
     <loc>https://tokidoki.meertens.dev/news-week-2026-10-05.html</loc>
     <lastmod>2026-10-11</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-09-elderly-age-review.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-09-jr-east-driverless.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-09-empress-masako-63.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-2026-12-08-sns-age-check.html</loc>

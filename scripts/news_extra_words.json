@@ -19663,5 +19663,260 @@
     "おんだんか",
     "(global) warming",
     "noun"
+  ],
+  "何歳": [
+    "なんさい",
+    "how old, what age",
+    "noun"
+  ],
+  "65歳": [
+    "ろくじゅうごさい",
+    "65 years old",
+    "number + counter"
+  ],
+  "70歳": [
+    "ななじゅっさい",
+    "70 years old",
+    "number + counter"
+  ],
+  "75歳": [
+    "ななじゅうごさい",
+    "75 years old",
+    "number + counter"
+  ],
+  "63歳": [
+    "ろくじゅうさんさい",
+    "63 years old",
+    "number + counter"
+  ],
+  "15年": [
+    "じゅうごねん",
+    "15 years",
+    "number + counter"
+  ],
+  "25年": [
+    "にじゅうごねん",
+    "25 years",
+    "number + counter"
+  ],
+  "2035年ごろ": [
+    "にせんさんじゅうごねんごろ",
+    "around 2035",
+    "number + counter"
+  ],
+  "35年ごろ": [
+    "さんじゅうごねんごろ",
+    "around (20)35",
+    "number + counter"
+  ],
+  "プロジェクト": [
+    "プロジェクト",
+    "project",
+    "noun"
+  ],
+  "プロジェクトチーム": [
+    "プロジェクトチーム",
+    "project team",
+    "noun"
+  ],
+  "書き方": [
+    "かきかた",
+    "way of writing, wording",
+    "noun"
+  ],
+  "年度": [
+    "ねんど",
+    "fiscal year, business year (April to March)",
+    "noun"
+  ],
+  "年度末": [
+    "ねんどまつ",
+    "end of the fiscal year (end of March)",
+    "noun"
+  ],
+  "工程": [
+    "こうてい",
+    "process, step",
+    "noun"
+  ],
+  "工程表": [
+    "こうていひょう",
+    "roadmap, schedule of steps",
+    "noun"
+  ],
+  "PT": [
+    "ピーティー",
+    "project team",
+    "noun"
+  ],
+  "雇用": [
+    "こよう",
+    "employment",
+    "noun / suru verb"
+  ],
+  "点検": [
+    "てんけん",
+    "inspection, check",
+    "noun / suru verb"
+  ],
+  "部局": [
+    "ぶきょく",
+    "bureau, department (of a ministry)",
+    "noun"
+  ],
+  "山手線": [
+    "やまのてせん",
+    "Yamanote Line (loop line around central Tokyo)",
+    "place name"
+  ],
+  "上越新幹線": [
+    "じょうえつしんかんせん",
+    "Joetsu Shinkansen (Tokyo to Niigata)",
+    "place name"
+  ],
+  "JR東日本": [
+    "ジェイアールひがしにほん",
+    "JR East (East Japan Railway Company)",
+    "organization"
+  ],
+  "係員": [
+    "かかりいん",
+    "staff member in charge, attendant",
+    "noun"
+  ],
+  "新潟": [
+    "にいがた",
+    "Niigata (city and prefecture)",
+    "place name"
+  ],
+  "働き手": [
+    "はたらきて",
+    "worker",
+    "noun"
+  ],
+  "乗務": [
+    "じょうむ",
+    "working on board (a train, plane)",
+    "noun / suru verb"
+  ],
+  "停車": [
+    "ていしゃ",
+    "stopping (of a train or car)",
+    "noun / suru verb"
+  ],
+  "引き続き": [
+    "ひきつづき",
+    "continuing, still, as before",
+    "adverb"
+  ],
+  "着手": [
+    "ちゃくしゅ",
+    "starting (work)",
+    "noun / suru verb"
+  ],
+  "雅子": [
+    "まさこ",
+    "Masako (Empress Masako)",
+    "name"
+  ],
+  "熊本": [
+    "くまもと",
+    "Kumamoto (city and prefecture in Kyushu)",
+    "place name"
+  ],
+  "大震災": [
+    "だいしんさい",
+    "great earthquake (disaster)",
+    "noun"
+  ],
+  "東日本大震災": [
+    "ひがしにほんだいしんさい",
+    "the Great East Japan Earthquake (March 11, 2011)",
+    "noun"
+  ],
+  "つづる": [
+    "つづる",
+    "to write (one's thoughts), to spell out",
+    "verb"
+  ],
+  "体調": [
+    "たいちょう",
+    "physical condition, health",
+    "noun"
+  ],
+  "永い": [
+    "ながい",
+    "long (in time; formal)",
+    "adjective"
+  ],
+  "豪雨": [
+    "ごうう",
+    "torrential rain",
+    "noun"
+  ],
+  "心から": [
+    "こころから",
+    "from the heart, heartfelt",
+    "adverb"
+  ],
+  "傾ける": [
+    "かたむける",
+    "to tilt, to lend (an ear)",
+    "verb"
+  ],
+  "聞ける": [
+    "きける",
+    "can hear, can listen",
+    "verb"
+  ],
+  "四半世紀": [
+    "しはんせいき",
+    "quarter of a century (25 years)",
+    "noun"
+  ],
+  "感慨": [
+    "かんがい",
+    "deep feeling (when looking back)",
+    "noun"
+  ],
+  "記す": [
+    "しるす",
+    "to write down",
+    "verb"
+  ],
+  "もたらす": [
+    "もたらす",
+    "to bring about, to bring",
+    "verb"
+  ],
+  "依然として": [
+    "いぜんとして",
+    "still, as before",
+    "adverb"
+  ],
+  "保護犬": [
+    "ほごけん",
+    "rescue dog",
+    "noun"
+  ],
+  "医師団": [
+    "いしだん",
+    "team of doctors",
+    "noun"
+  ],
+  "一般的": [
+    "いっぱんてき",
+    "general, ordinary",
+    "na-adjective"
+  ],
+  "自動化": [
+    "じどうか",
+    "automation",
+    "noun / suru verb"
+  ],
+  "心を寄せる": [
+    "こころをよせる",
+    "to keep (someone) in one's thoughts, to feel for",
+    "expression"
   ]
 }

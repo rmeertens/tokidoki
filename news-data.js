@@ -27,6 +27,170 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-09-elderly-age-review',
+      date: '2026-12-09',
+      emoji: '👵',
+      titleEn: 'Is 65 still "elderly"? The health ministry starts looking at the age again',
+      sources: [
+        { name: 'nippon.com (Jiji Press)', url: 'https://www.nippon.com/ja/articles/-/58601' },
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026120403983&g=eco' },
+        { name: 'TV Asahi / ANN (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/8aefea80f4213bd98e7d78ae21c0d4c65e265858' },
+      ],
+      quiz: [
+        ['From what age are people now often called "elderly" in Japan?', '65', '60', '70', '75'],
+        ['What did the ministry\'s team do on the 8th?', 'It held its first meeting', 'It changed the law', 'It raised the pension age', 'It asked people to vote'],
+        ['Has the age for "elderly" been changed?', 'No, nothing has been decided yet', 'Yes, it is now 70', 'Yes, it is now 75', 'Yes, it is now 60'],
+      ],
+      levels: {
+        N5: {
+          title: '「高齢者[こうれいしゃ]」は　何歳[なんさい]から？　国[くに]が　話[はな]し合[あ]いを　始[はじ]めました',
+          lines: [
+            ['厚生労働省[こうせいろうどうしょう]が、「高齢者[こうれいしゃ]」の　年齢[ねんれい]に　ついて　話[はな]し合[あ]いを　始[はじ]めました。', 'The Ministry of Health, Labour and Welfare has started talks about the age of "elderly people".', '高齢者 means elderly people, senior citizens. 年齢 means age.'],
+            ['日本[にほん]では、今[いま]　65歳[さい]から　「高齢者[こうれいしゃ]」と　言[い]う　ことが　多[おお]いです。', 'In Japan, people are now often called "elderly" from the age of 65.'],
+            ['でも、法律[ほうりつ]に　この　年齢[ねんれい]は　書[か]いて　ありません。', 'But this age is not written in any law.', '法律 means law.'],
+            ['今[いま]は、元気[げんき]な　お年寄[としよ]りや、65歳[さい]を　過[す]ぎても　働[はたら]く　人[ひと]が　増[ふ]えて　います。', 'Now there are more healthy older people, and more people who keep working after 65.', 'お年寄り is a polite word for old people. 過ぎる means to pass, to go beyond.'],
+            ['八日[ようか]、厚生労働省[こうせいろうどうしょう]の　チームが　初[はじ]めての　会議[かいぎ]を　しました。', 'On the 8th, a team at the ministry held its first meeting.'],
+            ['チームは　来年[らいねん]の　3月[がつ]までに、これからの　計画[けいかく]を　作[つく]ります。', 'By March next year, the team will make a plan for what comes next.', 'In Japan the business year (年度) ends at the end of March.'],
+            ['年齢[ねんれい]を　変[か]えるか　どうかは、まだ　決[き]まって　いません。', 'Whether the age will be changed has not been decided yet.', '〜かどうか means "whether or not".'],
+          ],
+        },
+        N4: {
+          title: '「65歳[さい]以上[いじょう]は高齢者[こうれいしゃ]」を見直[みなお]すか　厚生労働省[こうせいろうどうしょう]がチーム',
+          lines: [
+            ['厚生労働省[こうせいろうどうしょう]は八日[ようか]、「高齢者[こうれいしゃ]」の年齢[ねんれい]の区分[くぶん]について考[かんが]えるプロジェクトチームの初[はじ]めての会合[かいごう]を開[ひら]きました。', 'On the 8th, the Ministry of Health, Labour and Welfare held the first meeting of a project team that will think about the age category of "elderly".', '区分 means a division, a category. 会合 is a meeting.'],
+            ['医療[いりょう]や介護[かいご]、仕事[しごと]の制度[せいど]では、65歳[さい]以上[いじょう]を高齢者[こうれいしゃ]とすることが多[おお]いですが、法律[ほうりつ]で決[き]まっているわけではありません。', 'In the medical care, nursing care and work systems, people 65 and over are often treated as elderly, but this is not set by law.', '介護 means nursing care. 〜わけではない means "it is not the case that".'],
+            ['元気[げんき]に生活[せいかつ]できる「健康[けんこう]寿命[じゅみょう]」が延[の]びて、65歳[さい]を過[す]ぎても働[はたら]く人[ひと]も増[ふ]えています。', '"Healthy life expectancy", the years people can live in good health, has grown longer, and more people keep working after 65.', '健康寿命 is healthy life expectancy. 延びる means to get longer.'],
+            ['会合[かいごう]では、それぞれの制度[せいど]で年齢[ねんれい]の区分[くぶん]がどう使[つか]われているか、調[しら]べるよう求[もと]めました。', 'At the meeting, the ministry asked for a check of how the age category is used in each system.', '〜よう求める means to ask (someone) to do something.'],
+            ['統計[とうけい]でも、65歳[さい]以上[いじょう]をみんな「高齢者[こうれいしゃ]」と呼[よ]ぶ書[か]き方[かた]を避[さ]けるよう求[もと]めたということです。', 'It also reportedly asked that statistics avoid calling everyone 65 and over "elderly".', '統計 means statistics. 避ける means to avoid. 〜ということです means "it is reported that".'],
+            ['チームは年度末[ねんどまつ]までに、年齢[ねんれい]を上[あ]げるかどうかを話[はな]し合[あ]うための工程表[こうていひょう]を作[つく]る予定[よてい]です。', 'By the end of the fiscal year, the team plans to draw up a roadmap for discussing whether to raise the age.', '年度末 is the end of the fiscal year, at the end of March. 工程表 is a roadmap, a list of steps and when to take them.'],
+            ['自民党[じみんとう]も十一月[じゅういちがつ]、高齢者[こうれいしゃ]の年齢[ねんれい]を70歳[さい]や75歳[さい]に上[あ]げることを考[かんが]えるべきだという案[あん]を出[だ]していました。', 'In November the Liberal Democratic Party had also put forward a proposal saying that raising the age of the elderly to 70 or 75 should be considered.', '自民党 is the Liberal Democratic Party, the main governing party. 〜べきだ means "should".'],
+          ],
+        },
+        N3: {
+          title: '高齢者[こうれいしゃ]の年齢[ねんれい]区分[くぶん]「65歳[さい]以上[いじょう]」見直[みなお]し議論[ぎろん]　厚労省[こうろうしょう]がPT初会合[はつかいごう]',
+          lines: [
+            ['厚生労働省[こうせいろうどうしょう]は八日[ようか]、社会[しゃかい]保障[ほしょう]や労働[ろうどう]の制度[せいど]で使[つか]われている「65歳[さい]以上[いじょう]」という高齢者[こうれいしゃ]の年齢[ねんれい]区分[くぶん]について検討[けんとう]するプロジェクトチームの初会合[はつかいごう]を開[ひら]いた。', 'On the 8th, the Ministry of Health, Labour and Welfare held the first meeting of a project team that will study the "65 and over" age category for the elderly used in the social security and labour systems.', '社会保障 is social security (pensions, health insurance, nursing care). 厚労省 in the headline is short for 厚生労働省, and PT for project team.'],
+            ['高齢者[こうれいしゃ]を65歳[さい]以上[いじょう]とする区分[くぶん]は広[ひろ]く使[つか]われているが、法令[ほうれい]上[じょう]の根拠[こんきょ]はない。', 'The category that treats people 65 and over as elderly is widely used, but it has no basis in law.', '法令 means laws and regulations. 根拠 means basis, grounds.'],
+            ['健康[けんこう]寿命[じゅみょう]が延[の]びていることや、高齢者[こうれいしゃ]の就業率[しゅうぎょうりつ]が上昇[じょうしょう]していることが、見直[みなお]し論[ろん]の背景[はいけい]にある。', 'Behind the calls for a review are longer healthy life expectancy and a rising share of older people in work.', '就業率 is the employment rate. 見直し論 means arguments for a review.'],
+            ['初会合[はつかいごう]では、医療[いりょう]や介護[かいご]、雇用[こよう]などの制度[せいど]ごとに年齢[ねんれい]区分[くぶん]を点検[てんけん]するよう各[かく]部局[ぶきょく]に求[もと]めたほか、統計[とうけい]で65歳[さい]以上[いじょう]を一律[いちりつ]に高齢者[こうれいしゃ]とする表現[ひょうげん]を避[さ]けることなども求[もと]めたという。', 'At the first meeting, it reportedly asked each bureau to check the age category in each system, such as medical care, nursing care and employment, and also asked that statistics avoid wording that treats everyone 65 and over as elderly.', '部局 means a bureau, a department of a ministry. 点検する means to inspect, to check. 一律に means uniformly.'],
+            ['チームは年度末[ねんどまつ]までに、各[かく]制度[せいど]で年齢[ねんれい]区分[くぶん]を引[ひ]き上[あ]げるべきかどうかを検討[けんとう]するための工程表[こうていひょう]をまとめる方針[ほうしん]だ。', 'By the end of the fiscal year, the team intends to put together a roadmap for studying whether the age category in each system should be raised.', '〜べきかどうか means "whether (one) should". 方針 means policy, plan.'],
+            ['自民党[じみんとう]の人口[じんこう]戦略[せんりゃく]本部[ほんぶ]も十一月[じゅういちがつ]、高齢者[こうれいしゃ]の定義[ていぎ]を70歳[さい]や75歳[さい]に引[ひ]き上[あ]げることを検討[けんとう]すべきだとする提言[ていげん]案[あん]をまとめていた。', 'In November, the Liberal Democratic Party\'s population strategy headquarters had also drawn up draft proposals saying raising the definition of elderly to 70 or 75 should be considered.', '定義 means definition. 提言案 is a draft proposal.'],
+            ['ただ、実際[じっさい]に区分[くぶん]を変[か]えるかどうかや、その時期[じき]はまだ決[き]まっていない。', 'However, whether the category will actually be changed, and when, has not yet been decided.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-09-jr-east-driverless',
+      date: '2026-12-09',
+      emoji: '🚆',
+      titleEn: 'JR East plans trains with no driver on the Yamanote Line and Joetsu Shinkansen around 2035',
+      sources: [
+        { name: 'nippon.com (Jiji Press)', url: 'https://www.nippon.com/ja/articles/-/58591' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261209de88724' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUC085IL0Y6A201C2000000/' },
+        { name: 'Mynavi News', url: 'https://news.mynavi.jp/article/20261208-5513556/' },
+      ],
+      quiz: [
+        ['On which two lines will trains run without a driver?', 'The Yamanote Line and the Joetsu Shinkansen', 'The Tokaido Shinkansen and the Chuo Line', 'The Osaka Loop Line and the Sanyo Shinkansen', 'The Ginza Line and the Tohoku Shinkansen'],
+        ['Around when does JR East plan to start?', '2035', '2026', '2045', '2050'],
+        ['Who will still ride on the trains?', 'A staff member', 'A driver', 'A robot', 'Nobody at all'],
+      ],
+      levels: {
+        N5: {
+          title: '山手線[やまのてせん]と　新幹線[しんかんせん]、運転士[うんてんし]が　いない　電車[でんしゃ]に',
+          lines: [
+            ['JR東日本[ひがしにほん]は　八日[ようか]、山手線[やまのてせん]と　上越[じょうえつ]新幹線[しんかんせん]で、運転士[うんてんし]が　いない　電車[でんしゃ]を　走[はし]らせると　発表[はっぴょう]しました。', 'On the 8th, JR East announced that it will run trains with no driver on the Yamanote Line and the Joetsu Shinkansen.', '運転士 is a train driver. JR East (JR東日本) runs trains in Tokyo and eastern Japan. The Yamanote Line goes around central Tokyo.'],
+            ['2035年[ねん]ごろに　始[はじ]める　予定[よてい]です。', 'It plans to start around 2035.', '〜ごろ means "around, about" (a time).'],
+            ['電車[でんしゃ]は、駅[えき]を　出[で]てから　止[と]まるまで、自動[じどう]で　走[はし]ります。', 'The trains will run automatically, from leaving the station until they stop.', '自動で means automatically.'],
+            ['でも、電車[でんしゃ]には　係員[かかりいん]が　乗[の]ります。', 'But a staff member will ride on the trains.', '係員 is a staff member in charge of something.'],
+            ['係員[かかりいん]は、お客[きゃく]さんに　案内[あんない]を　したり、何[なに]か　あった　ときに　対応[たいおう]したり　します。', 'The staff member will make announcements to passengers and deal with anything that happens.', '案内 means guidance, information. 対応する means to deal with, to handle.'],
+            ['日本[にほん]は　人[ひと]が　少[すく]なく　なって、働[はたら]く　人[ひと]が　足[た]りなく　なって　います。', 'Japan\'s population is getting smaller, and there are not enough workers.', '足りない means not enough.'],
+            ['JR東日本[ひがしにほん]は、町[まち]の　ふつうの　電車[でんしゃ]や　新幹線[しんかんせん]で　運転士[うんてんし]が　いないのは　世界[せかい]で　初[はじ]めてだと　言[い]って　います。', 'JR East says it will be the first time in the world that ordinary city trains or a Shinkansen run without a driver.'],
+          ],
+        },
+        N4: {
+          title: 'JR東日本[ひがしにほん]、山手線[やまのてせん]と上越[じょうえつ]新幹線[しんかんせん]で運転士[うんてんし]なしの自動[じどう]運転[うんてん]へ',
+          lines: [
+            ['JR東日本[ひがしにほん]は八日[ようか]、山手線[やまのてせん]と上越[じょうえつ]新幹線[しんかんせん]で、運転士[うんてんし]が乗[の]らない自動[じどう]運転[うんてん]を2035年[ねん]ごろに始[はじ]める計画[けいかく]を発表[はっぴょう]しました。', 'On the 8th, JR East announced a plan to start automatic operation with no driver on board on the Yamanote Line and the Joetsu Shinkansen around 2035.', 'The Yamanote Line is the loop line around central Tokyo.'],
+            ['上越[じょうえつ]新幹線[しんかんせん]の自動[じどう]運転[うんてん]は、東京[とうきょう]と新潟[にいがた]の間[あいだ]で行[おこな]う予定[よてい]です。', 'On the Joetsu Shinkansen, the automatic operation is to run between Tokyo and Niigata.', 'Niigata is a city on the Sea of Japan coast, the end of the Joetsu Shinkansen.'],
+            ['電車[でんしゃ]は駅[えき]を出[で]てから止[と]まるまで自動[じどう]で動[うご]きますが、係員[かかりいん]は乗[の]り続[つづ]けます。', 'The trains will move automatically from leaving a station until they stop, but a staff member will still be on board.', '〜続ける means to keep doing.'],
+            ['係員[かかりいん]は、車内[しゃない]の放送[ほうそう]や、何[なに]か問題[もんだい]が起[お]きたときの対応[たいおう]をします。', 'The staff member will make announcements on the train and deal with any problems that happen.', '車内 means inside the train. 放送 here is an announcement over the speakers.'],
+            ['2027年[ねん]から、線路[せんろ]や電車[でんしゃ]の設備[せつび]の工事[こうじ]を始[はじ]めます。', 'From 2027, work will begin on the equipment on the tracks and on the trains.', '設備 means equipment, facilities. 工事 means construction work.'],
+            ['人口[じんこう]が減[へ]って、運転士[うんてんし]などの働[はたら]き手[て]が足[た]りなくなることに備[そな]えるためです。', 'This is to prepare for a shortage of drivers and other workers as the population falls.', '働き手 means a worker. 備える means to prepare for.'],
+            ['JR東日本[ひがしにほん]によると、都市[とし]の一般的[いっぱんてき]な路線[ろせん]や新幹線[しんかんせん]で運転士[うんてんし]が乗[の]らない運転[うんてん]は、世界[せかい]で初[はじ]めてだということです。', 'According to JR East, running ordinary city lines or a Shinkansen without a driver on board will be a world first.', '一般的 means ordinary, general. 路線 is a (railway) line.'],
+          ],
+        },
+        N3: {
+          title: '山手線[やまのてせん]と上越[じょうえつ]新幹線[しんかんせん]、35年[ねん]ごろ運転士[うんてんし]なしに　JR東日本[ひがしにほん]',
+          lines: [
+            ['JR東日本[ひがしにほん]は八日[ようか]、山手線[やまのてせん]と、上越[じょうえつ]新幹線[しんかんせん]の東京[とうきょう]と新潟[にいがた]の間[あいだ]で、運転士[うんてんし]が乗務[じょうむ]しない自動[じどう]運転[うんてん]を2035年[ねん]ごろに導入[どうにゅう]する計画[けいかく]を発表[はっぴょう]した。', 'On the 8th, JR East announced a plan to introduce automatic operation without a driver on board around 2035 on the Yamanote Line and on the Joetsu Shinkansen between Tokyo and Niigata.', '乗務する means to work on board (a train or plane). 導入する means to introduce.'],
+            ['発車[はっしゃ]から停車[ていしゃ]までを自動化[じどうか]するが、車内[しゃない]には引[ひ]き続[つづ]き係員[かかりいん]が乗務[じょうむ]し、案内[あんない]放送[ほうそう]や異常[いじょう]時[じ]の対応[たいおう]を行[おこな]う。', 'Everything from departure to stopping will be automated, but a staff member will still work on board, making announcements and dealing with any trouble.', '自動化 means automation. 異常時 means when something goes wrong.'],
+            ['この係員[かかりいん]には、運転士[うんてんし]の免許[めんきょ]は必要[ひつよう]ないという。', 'This staff member reportedly will not need a driver\'s licence.', '免許 is a licence. 〜という at the end means "it is said, reportedly".'],
+            ['2027年[ねん]から地上[ちじょう]と車両[しゃりょう]の設備[せつび]の工事[こうじ]に着手[ちゃくしゅ]し、山手線[やまのてせん]には2028年[ねん]ごろに自動[じどう]列車[れっしゃ]運転[うんてん]装置[そうち]を導入[どうにゅう]する予定[よてい]だ。', 'Work on the trackside and on-train equipment will begin in 2027, and an automatic train operation system is to be introduced on the Yamanote Line around 2028.', '着手する means to start (work). 自動列車運転装置 is automatic train operation, ATO.'],
+            ['同社[どうしゃ]によると、都市部[としぶ]の一般的[いっぱんてき]な路線[ろせん]や新幹線[しんかんせん]で運転士[うんてんし]が乗務[じょうむ]しない運転[うんてん]を導入[どうにゅう]するのは世界[せかい]初[はつ]だという。', 'According to the company, it will be the world\'s first introduction of operation without a driver on ordinary urban lines or a Shinkansen.', '同社 means "the same company", here JR East. 世界初 means a world first.'],
+            ['背景[はいけい]には、人口[じんこう]減少[げんしょう]による人手[ひとで]不足[ぶそく]がある。', 'Behind this is the labour shortage caused by the falling population.', '人手不足 means a shortage of workers.'],
+            ['同社[どうしゃ]は将来[しょうらい]、係員[かかりいん]も乗[の]らない完全[かんぜん]無人[むじん]運転[うんてん]の実現[じつげん]も目指[めざ]している。', 'In the future, the company is also aiming for fully unmanned operation, with no staff on board at all.', '無人 means with nobody (on board). 目指す means to aim for.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-09-empress-masako-63',
+      date: '2026-12-09',
+      emoji: '🎂',
+      titleEn: 'Empress Masako turns 63 and thinks of people hit by disasters',
+      sources: [
+        { name: 'TV Asahi / ANN', url: 'https://news.ksb.co.jp/ann/article/17116656' },
+        { name: 'TV Asahi / ANN (Yahoo! News, full text)', url: 'https://news.yahoo.co.jp/articles/d9c609f8c923bcc863cdc3d23f7a83c0e504b666' },
+        { name: 'Sankei Shimbun (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/a33d8d73feed2c62bc52c6eee7681001b6f274ad' },
+        { name: 'Mainichi Shimbun (X)', url: 'https://x.com/mainichi/status/2130324020491096477' },
+      ],
+      quiz: [
+        ['How old did Empress Masako turn?', '63', '53', '60', '65'],
+        ['Where did she go in April with the Emperor and Princess Aiko?', 'Fukushima Prefecture', 'Kumamoto Prefecture', 'Osaka', 'Hokkaido'],
+        ['What new member joined the family?', 'A dog', 'A cat', 'A bird', 'A horse'],
+      ],
+      levels: {
+        N5: {
+          title: '皇后[こうごう]雅子[まさこ]さま、63歳[さい]の　誕生日[たんじょうび]',
+          lines: [
+            ['皇后[こうごう]雅子[まさこ]さまは　九日[ここのか]、63歳[さい]の　誕生日[たんじょうび]を　迎[むか]えました。', 'Empress Masako turned 63 on the 9th.', '皇后 is the Empress. 誕生日を迎える means to have one\'s birthday.'],
+            ['雅子[まさこ]さまは、誕生日[たんじょうび]に　今[いま]の　気持[きも]ちを　文[ぶん]に　書[か]きました。', 'For her birthday, Empress Masako wrote down how she feels now.', 'Every year on her birthday the Empress gives her thoughts in writing.'],
+            ['七月[しちがつ]の　熊本[くまもと]の　地震[じしん]や、八月[はちがつ]からの　台風[たいふう]や　大雨[おおあめ]で、たいへんだった　人[ひと]たちを　心配[しんぱい]して　います。', 'She is thinking of the people who had a hard time because of the earthquake in Kumamoto in July and the typhoons and heavy rain from August.', '台風 is a typhoon. 大雨 is heavy rain.'],
+            ['四月[しがつ]には、天皇[てんのう]陛下[へいか]と　愛子[あいこ]さまと　いっしょに　福島県[ふくしまけん]へ　行[い]きました。', 'In April she went to Fukushima Prefecture with the Emperor and Princess Aiko.', '天皇陛下 is His Majesty the Emperor. Princess Aiko is their daughter.'],
+            ['今年[ことし]は、東日本[ひがしにほん]大震災[だいしんさい]から　15年[ねん]です。', 'This year it is 15 years since the Great East Japan Earthquake.', '東日本大震災 is the great earthquake and tsunami of March 11, 2011.'],
+            ['愛子[あいこ]さまが　生[う]まれてから　25年[ねん]に　なった　ことも　書[か]きました。', 'She also wrote about it being 25 years since Princess Aiko was born.', 'Princess Aiko turned 25 on December 1.'],
+            ['家族[かぞく]に　新[あたら]しい　犬[いぬ]が　来[き]て、毎日[まいにち]が　楽[たの]しく　なったそうです。', 'A new dog has joined the family, and every day has become more fun, she says.', 'The dog is a rescue dog (保護犬). 〜そうです means "I hear that, they say that".'],
+          ],
+        },
+        N4: {
+          title: '皇后[こうごう]雅子[まさこ]さま63歳[さい]に　被災地[ひさいち]への思[おも]いをつづられる',
+          lines: [
+            ['皇后[こうごう]雅子[まさこ]さまは九日[ここのか]、63歳[さい]の誕生日[たんじょうび]を迎[むか]え、宮内庁[くないちょう]を通[つう]じて文書[ぶんしょ]で感想[かんそう]を発表[はっぴょう]されました。', 'Empress Masako turned 63 on the 9th and gave her thoughts in a written statement through the Imperial Household Agency.', '宮内庁 is the Imperial Household Agency. 〜される is the respectful form used for the imperial family.'],
+            ['雅子[まさこ]さまは、七月[しちがつ]の熊本[くまもと]地震[じしん]や、八月[はちがつ]から相次[あいつ]いだ台風[たいふう]や大雨[おおあめ]で被害[ひがい]を受[う]けた人[ひと]たちに、お見舞[みま]いの気持[きも]ちを伝[つた]えられました。', 'The Empress sent her sympathy to the people hit by the Kumamoto earthquake in July and by the typhoons and heavy rain that came one after another from August.', '相次ぐ means to happen one after another. 被害を受ける means to suffer damage. お見舞い is sympathy for someone hurt or ill.'],
+            ['四月[しがつ]には天皇[てんのう]陛下[へいか]、愛子[あいこ]さまと福島県[ふくしまけん]を訪[おとず]れ、被災者[ひさいしゃ]の話[はなし]を聞[き]かれました。', 'In April she visited Fukushima Prefecture with the Emperor and Princess Aiko and listened to people affected by the disaster.', '被災者 means a disaster victim.'],
+            ['今年[ことし]は東日本[ひがしにほん]大震災[だいしんさい]から15年[ねん]で、これからも被災地[ひさいち]の人[ひと]たちに長[なが]く心[こころ]を寄[よ]せたいと書[か]かれています。', 'This year marks 15 years since the Great East Japan Earthquake, and she writes that she wants to keep the people of the disaster areas in her heart for a long time.', '被災地 means a disaster-hit area. 心を寄せる means to keep (someone) in one\'s thoughts.'],
+            ['愛子[あいこ]さまが生[う]まれてから25年[ねん]が経[た]ったことについても、思[おも]いをつづられました。', 'She also wrote of her feelings about 25 years having passed since Princess Aiko was born.', 'つづる means to write (one\'s thoughts). Princess Aiko turned 25 on December 1.'],
+            ['また、保護犬[ほごけん]を新[あたら]しく家族[かぞく]に迎[むか]え、生活[せいかつ]に新[あたら]しい楽[たの]しみが加[くわ]わったということです。', 'Also, the family has welcomed a rescue dog, which has added a new joy to their life.', '保護犬 is a rescue dog. 加わる means to be added.'],
+            ['医師団[いしだん]は、雅子[まさこ]さまは回復[かいふく]の途中[とちゅう]で、体調[たいちょう]にはまだ波[なみ]があるという見方[みかた]を示[しめ]しました。', 'Her doctors said the Empress is still recovering and her health still has ups and downs.', 'The Empress has been recovering from a stress-related illness for many years. 体調に波がある means one\'s health goes up and down.'],
+          ],
+        },
+        N3: {
+          title: '皇后[こうごう]さま63歳[さい]　被災地[ひさいち]に「永[なが]く心[こころ]を寄[よ]せたい」',
+          lines: [
+            ['皇后[こうごう]雅子[まさこ]さまは九日[ここのか]、63歳[さい]の誕生日[たんじょうび]を迎[むか]え、宮内庁[くないちょう]を通[つう]じて文書[ぶんしょ]で感想[かんそう]を公表[こうひょう]された。', 'Empress Masako turned 63 on the 9th and released her thoughts in a written statement through the Imperial Household Agency.', '公表する means to make public. 〜された is the respectful form used for the imperial family.'],
+            ['七月[しちがつ]の熊本[くまもと]地震[じしん]や、八月[はちがつ]以降[いこう]相次[あいつ]いだ台風[たいふう]や豪雨[ごうう]による災害[さいがい]の被災者[ひさいしゃ]に対[たい]し、心[こころ]からのお見舞[みま]いを伝[つた]えられた。', 'She expressed heartfelt sympathy to the victims of the Kumamoto earthquake in July and of the typhoon and torrential rain disasters that followed one after another from August.', '豪雨 is torrential rain. 〜に対し means "towards, to".'],
+            ['発生[はっせい]から15年[ねん]となった東日本[ひがしにほん]大震災[だいしんさい]をめぐっては、四月[しがつ]に天皇[てんのう]陛下[へいか]や長女[ちょうじょ]の愛子[あいこ]さまと福島県[ふくしまけん]を訪問[ほうもん]し、被災者[ひさいしゃ]の話[はなし]に耳[みみ]を傾[かたむ]けられた。', 'As for the Great East Japan Earthquake, 15 years on, she visited Fukushima Prefecture in April with the Emperor and their eldest daughter Princess Aiko and listened to people affected by the disaster.', '〜をめぐっては means "regarding, as for". 耳を傾ける means to listen carefully.'],
+            ['愛子[あいこ]さまと共[とも]に被災地[ひさいち]を訪[おとず]れ、直接[ちょくせつ]話[はなし]を聞[き]けたことは貴重[きちょう]な経験[けいけん]になったとし、今後[こんご]も被災地[ひさいち]の人々[ひとびと]に永[なが]く心[こころ]を寄[よ]せていきたいとつづられた。', 'She wrote that visiting the disaster area with Princess Aiko and hearing from people directly had been a valuable experience, and that she wants to keep the people of the disaster areas in her heart for a long time to come.', '貴重 means valuable, precious. 永く is a formal way of writing 長く, "for a long time".'],
+            ['愛子[あいこ]さまの誕生[たんじょう]から四半世紀[しはんせいき]が経[た]つことへの感慨[かんがい]も記[しる]された。', 'She also wrote of her deep feelings at a quarter of a century having passed since Princess Aiko was born.', '四半世紀 is a quarter of a century, 25 years. 感慨 is a deep feeling when looking back. 記す means to write down.'],
+            ['新[あら]たに迎[むか]えた保護犬[ほごけん]が、生活[せいかつ]に新[あら]たな楽[たの]しみをもたらしているという。', 'A rescue dog newly welcomed into the family is said to have brought a new joy to their life.', '保護犬 is a rescue dog. もたらす means to bring about.'],
+            ['一方[いっぽう]、医師団[いしだん]は、皇后[こうごう]さまは回復[かいふく]の途上[とじょう]にあり、依然[いぜん]として体調[たいちょう]に波[なみ]があるとの見解[けんかい]を示[しめ]した。', 'Meanwhile, her doctors gave their view that the Empress is still on the way to recovery and that her health still has ups and downs.', 'The Empress has been recovering from a stress-related illness for many years. 途上 means on the way. 依然として means still, as before. 見解 is a view, an opinion.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-08-sns-age-check',
       date: '2026-12-08',
       emoji: '📱',
