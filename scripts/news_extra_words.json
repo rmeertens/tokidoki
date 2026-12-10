@@ -19918,5 +19918,445 @@
     "こころをよせる",
     "to keep (someone) in one's thoughts, to feel for",
     "expression"
+  ],
+  "日本航空": [
+    "にほんこうくう",
+    "Japan Airlines (JAL)",
+    "organization"
+  ],
+  "全日空": [
+    "ぜんにっくう",
+    "All Nippon Airways (ANA)",
+    "organization"
+  ],
+  "日航": [
+    "にっこう",
+    "JAL (short for 日本航空)",
+    "organization"
+  ],
+  "アマデウス": [
+    "アマデウス",
+    "Amadeus (a company that runs airline booking systems)",
+    "organization"
+  ],
+  "アマデウス社": [
+    "アマデウスしゃ",
+    "Amadeus (the company)",
+    "organization"
+  ],
+  "チェックイン": [
+    "チェックイン",
+    "check-in",
+    "noun / suru verb"
+  ],
+  "国内線": [
+    "こくないせん",
+    "domestic flight(s)",
+    "noun"
+  ],
+  "116便": [
+    "ひゃくじゅうろくびん",
+    "116 flights",
+    "number + counter"
+  ],
+  "2便": [
+    "にびん",
+    "two flights",
+    "number + counter"
+  ],
+  "1万4000人": [
+    "いちまんよんせんにん",
+    "14,000 people",
+    "number + counter"
+  ],
+  "約1万4000人": [
+    "やくいちまんよんせんにん",
+    "about 14,000 people",
+    "number + counter"
+  ],
+  "550人": [
+    "ごひゃくごじゅうにん",
+    "550 people",
+    "number + counter"
+  ],
+  "5社": [
+    "ごしゃ",
+    "five companies",
+    "number + counter"
+  ],
+  "0時半ごろ": [
+    "れいじはんごろ",
+    "around half past twelve",
+    "noun"
+  ],
+  "保安": [
+    "ほあん",
+    "security, safety",
+    "noun"
+  ],
+  "保安検査": [
+    "ほあんけんさ",
+    "security check (at an airport)",
+    "noun"
+  ],
+  "保安検査場": [
+    "ほあんけんさじょう",
+    "security checkpoint",
+    "noun"
+  ],
+  "搭乗": [
+    "とうじょう",
+    "boarding (a plane)",
+    "noun / suru verb"
+  ],
+  "搭乗口": [
+    "とうじょうぐち",
+    "boarding gate",
+    "noun"
+  ],
+  "羽田": [
+    "はねだ",
+    "Haneda (Tokyo airport)",
+    "place name"
+  ],
+  "伊丹": [
+    "いたみ",
+    "Itami (Osaka airport)",
+    "place name"
+  ],
+  "新千歳": [
+    "しんちとせ",
+    "New Chitose (Sapporo airport)",
+    "place name"
+  ],
+  "不具合": [
+    "ふぐあい",
+    "fault, malfunction",
+    "noun"
+  ],
+  "発着": [
+    "はっちゃく",
+    "departures and arrivals",
+    "noun / suru verb"
+  ],
+  "手荷物": [
+    "てにもつ",
+    "hand luggage, baggage",
+    "noun"
+  ],
+  "預け入れ": [
+    "あずけいれ",
+    "checking in (baggage), depositing",
+    "noun"
+  ],
+  "スペイン": [
+    "スペイン",
+    "Spain",
+    "place name"
+  ],
+  "インフラ": [
+    "インフラ",
+    "infrastructure",
+    "noun"
+  ],
+  "流れ星": [
+    "ながれぼし",
+    "shooting star",
+    "noun"
+  ],
+  "天文台": [
+    "てんもんだい",
+    "observatory",
+    "noun"
+  ],
+  "ライブ配信": [
+    "ライブはいしん",
+    "live stream",
+    "noun"
+  ],
+  "流星": [
+    "りゅうせい",
+    "meteor",
+    "noun"
+  ],
+  "流星クラスター": [
+    "りゅうせいクラスター",
+    "meteor cluster",
+    "noun"
+  ],
+  "十数回": [
+    "じゅうすうかい",
+    "ten-odd times, a dozen or so times",
+    "number + counter"
+  ],
+  "十数例": [
+    "じゅうすうれい",
+    "ten-odd cases",
+    "number + counter"
+  ],
+  "十数件": [
+    "じゅうすうけん",
+    "ten-odd cases",
+    "number + counter"
+  ],
+  "小学4年生": [
+    "しょうがくよねんせい",
+    "fourth-grade primary school pupil",
+    "noun"
+  ],
+  "小学": [
+    "しょうがく",
+    "primary school (short)",
+    "noun"
+  ],
+  "国立市": [
+    "くにたちし",
+    "Kunitachi (a city in Tokyo)",
+    "place name"
+  ],
+  "木曽観測所": [
+    "きそかんそくじょ",
+    "Kiso Observatory",
+    "organization"
+  ],
+  "東京大学木曽観測所": [
+    "とうきょうだいがくきそかんそくじょ",
+    "the University of Tokyo's Kiso Observatory",
+    "organization"
+  ],
+  "28分すぎ": [
+    "にじゅうはっぷんすぎ",
+    "just after 28 minutes past",
+    "noun"
+  ],
+  "28分過ぎ": [
+    "にじゅうはっぷんすぎ",
+    "just after 28 minutes past",
+    "noun"
+  ],
+  "阿部新助": [
+    "あべしんすけ",
+    "Shinsuke Abe (a professor)",
+    "name"
+  ],
+  "阿部": [
+    "あべ",
+    "Abe (a family name)",
+    "name"
+  ],
+  "2か所": [
+    "にかしょ",
+    "two places",
+    "number + counter"
+  ],
+  "今夏": [
+    "こんか",
+    "this summer",
+    "noun"
+  ],
+  "一斉": [
+    "いっせい",
+    "all at once, simultaneous",
+    "noun"
+  ],
+  "一斉に": [
+    "いっせいに",
+    "all at once",
+    "adverb"
+  ],
+  "とらえる": [
+    "とらえる",
+    "to catch, to capture",
+    "verb"
+  ],
+  "タブレット": [
+    "タブレット",
+    "tablet (computer)",
+    "noun"
+  ],
+  "見返す": [
+    "みかえす",
+    "to look at again",
+    "verb"
+  ],
+  "切れ間": [
+    "きれま",
+    "gap, break (in clouds)",
+    "noun"
+  ],
+  "数秒": [
+    "すうびょう",
+    "a few seconds",
+    "noun"
+  ],
+  "10秒": [
+    "じゅうびょう",
+    "ten seconds",
+    "number + counter"
+  ],
+  "理工学部": [
+    "りこうがくぶ",
+    "faculty of science and engineering",
+    "noun"
+  ],
+  "2地点": [
+    "にちてん",
+    "two points, two places",
+    "number + counter"
+  ],
+  "地点": [
+    "ちてん",
+    "point, spot",
+    "noun"
+  ],
+  "上空": [
+    "じょうくう",
+    "the sky above",
+    "noun"
+  ],
+  "突き止める": [
+    "つきとめる",
+    "to pin down, to find out",
+    "verb"
+  ],
+  "未知": [
+    "みち",
+    "unknown",
+    "noun / no-adjective"
+  ],
+  "上田綺世": [
+    "うえだあやせ",
+    "Ayase Ueda (a footballer)",
+    "name"
+  ],
+  "上田": [
+    "うえだ",
+    "Ueda (a family name)",
+    "name"
+  ],
+  "リール": [
+    "リール",
+    "Lille (a French football club)",
+    "organization"
+  ],
+  "シュトゥットガルト": [
+    "シュトゥットガルト",
+    "Stuttgart (a German football club)",
+    "organization"
+  ],
+  "チャンピオンズリーグ": [
+    "チャンピオンズリーグ",
+    "Champions League",
+    "noun"
+  ],
+  "ヨーロッパ・チャンピオンズリーグ": [
+    "ヨーロッパ・チャンピオンズリーグ",
+    "European Champions League",
+    "noun"
+  ],
+  "左足": [
+    "ひだりあし",
+    "left foot",
+    "noun"
+  ],
+  "UEFA": [
+    "ユーファ",
+    "UEFA (European football)",
+    "organization"
+  ],
+  "最優秀": [
+    "さいゆうしゅう",
+    "most outstanding, best",
+    "noun"
+  ],
+  "最優秀選手": [
+    "さいゆうしゅうせんしゅ",
+    "most valuable player, player of the match",
+    "noun"
+  ],
+  "CL": [
+    "シーエル",
+    "CL, the Champions League",
+    "noun"
+  ],
+  "リーグフェーズ": [
+    "リーグフェーズ",
+    "league phase",
+    "noun"
+  ],
+  "第6節": [
+    "だいろくせつ",
+    "the sixth round (of matches)",
+    "number + counter"
+  ],
+  "FW": [
+    "エフダブリュー",
+    "forward (football position)",
+    "noun"
+  ],
+  "DF": [
+    "ディーエフ",
+    "defender (football position)",
+    "noun"
+  ],
+  "こぼれ球": [
+    "こぼれだま",
+    "loose ball",
+    "noun"
+  ],
+  "シュートフェイント": [
+    "シュートフェイント",
+    "dummy shot, shooting feint",
+    "noun"
+  ],
+  "流し込む": [
+    "ながしこむ",
+    "to slot in, to pour in",
+    "verb"
+  ],
+  "キャリア": [
+    "キャリア",
+    "career",
+    "noun"
+  ],
+  "36チーム": [
+    "さんじゅうろくチーム",
+    "36 teams",
+    "number + counter"
+  ],
+  "27位": [
+    "にじゅうなない",
+    "27th place",
+    "number + counter"
+  ],
+  "決勝トーナメント": [
+    "けっしょうトーナメント",
+    "knockout stage",
+    "noun"
+  ],
+  "トーナメント": [
+    "トーナメント",
+    "tournament",
+    "noun"
+  ],
+  "クラスター": [
+    "クラスター",
+    "cluster",
+    "noun"
+  ],
+  "決勝弾": [
+    "けっしょうだん",
+    "winning goal",
+    "noun"
+  ],
+  "勝ち点": [
+    "かちてん",
+    "points (in a league table)",
+    "noun"
+  ],
+  "4年生": [
+    "よねんせい",
+    "fourth-year pupil, fourth-grader",
+    "number + counter"
   ]
 }

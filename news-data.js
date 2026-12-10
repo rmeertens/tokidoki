@@ -27,6 +27,170 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-10-airline-system-outage',
+      date: '2026-12-10',
+      emoji: '✈️',
+      titleEn: 'A system failure cancels 116 JAL flights and hits ANA and three other airlines',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261209de89172' },
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026120900843&g=soc&m=rss' },
+        { name: 'Aviation Wire', url: 'https://www.aviationwire.jp/archives/356109' },
+        { name: 'Quartz', url: 'https://qz.com/amadeus-outage-japan-airlines-flights-canceled-asia-airports-120926' },
+      ],
+      quiz: [
+        ['How many Japan Airlines flights were cancelled?', '116', '16', '1,160', '6'],
+        ['What stopped working properly at the airports?', 'The machines for check-in and getting on planes', 'The lights on the runways', 'The trains to the airports', 'The planes\' engines'],
+        ['Was it a cyberattack?', 'No, the system company says it was not', 'Yes, the police say so', 'Yes, the airlines say so', 'Nobody has said anything about it'],
+      ],
+      levels: {
+        N5: {
+          title: '飛行機[ひこうき]の　システムに　問題[もんだい]　たくさんの　便[びん]が　欠航[けっこう]',
+          lines: [
+            ['九日[ここのか]の　昼[ひる]、日本航空[にほんこうくう]や　全日空[ぜんにっくう]などの　システムに　問題[もんだい]が　出[で]ました。', 'At midday on the 9th, a problem hit the systems of Japan Airlines, All Nippon Airways and other airlines.', '日本航空 is Japan Airlines (JAL) and 全日空 is All Nippon Airways (ANA). システム means a (computer) system.'],
+            ['空港[くうこう]で、チェックインや　飛行機[ひこうき]に　乗[の]る　ときに　使[つか]う　機械[きかい]が　うまく　動[うご]きませんでした。', 'At airports, the machines for check-in and for getting on planes did not work properly.', '機械 means machine. うまく動かない means "doesn\'t work properly".'],
+            ['問題[もんだい]が　出[で]たのは　5つの　航空[こうくう]会社[がいしゃ]です。', 'Five airlines had the problem.', '航空会社 means airline.'],
+            ['日本航空[にほんこうくう]は、国内線[こくないせん]の　116便[びん]が　欠航[けっこう]に　なりました。', 'Japan Airlines had 116 domestic flights cancelled.', '国内線 means domestic flights. 便 is a flight. 欠航 means a flight is cancelled.'],
+            ['およそ　1万[まん]4000人[にん]が　困[こま]りました。', 'About 14,000 people were affected.', '困る means to be in trouble, to be put out.'],
+            ['システムは　夕方[ゆうがた]までに　直[なお]りました。', 'The systems were working again by the evening.'],
+            ['システムの　会社[かいしゃ]は、「サイバー攻撃[こうげき]では　ありません」と　言[い]って　います。', 'The company behind the system says, "It was not a cyberattack."', 'サイバー攻撃 means a cyberattack.'],
+          ],
+        },
+        N4: {
+          title: '日本航空[にほんこうくう]などでシステム障害[しょうがい]　116便[びん]が欠航[けっこう]',
+          lines: [
+            ['九日[ここのか]の昼[ひる]ごろ、日本航空[にほんこうくう]や全日空[ぜんにっくう]など5つの航空[こうくう]会社[がいしゃ]で、システムの障害[しょうがい]が起[お]きました。', 'Around midday on the 9th, a system failure hit five airlines, including Japan Airlines and All Nippon Airways.', '障害 here means a failure, a breakdown.'],
+            ['空港[くうこう]では、チェックインや保安[ほあん]検査[けんさ]、搭乗[とうじょう]のための機械[きかい]がうまく使[つか]えなくなりました。', 'At airports, the machines for check-in, security checks and boarding could not be used properly.', '保安検査 is the security check. 搭乗 means boarding a plane.'],
+            ['日本航空[にほんこうくう]は、羽田[はねだ]や伊丹[いたみ]、新千歳[しんちとせ]などを出発[しゅっぱつ]したり到着[とうちゃく]したりする国内線[こくないせん]116便[びん]を欠航[けっこう]にしました。', 'Japan Airlines cancelled 116 domestic flights to and from Haneda, Itami, New Chitose and other airports.', 'Haneda is in Tokyo, Itami near Osaka and New Chitose near Sapporo.'],
+            ['これで、およそ1万[まん]4000人[にん]に影響[えいきょう]が出[で]ました。', 'This affected about 14,000 people.', '影響が出る means "to be affected".'],
+            ['全日空[ぜんにっくう]も2便[びん]が欠航[けっこう]になり、およそ550人[にん]に影響[えいきょう]が出[で]ました。', 'ANA also had two flights cancelled, affecting about 550 people.'],
+            ['5つの会社[かいしゃ]は、アマデウスという会社[かいしゃ]の同[おな]じシステムを使[つか]っていました。', 'The five airlines were using the same system from a company called Amadeus.', 'Amadeus provides booking and check-in systems to airlines around the world.'],
+            ['アマデウスは、システムの設定[せってい]を変[か]えたことによる問題[もんだい]で、サイバー攻撃[こうげき]ではないと説明[せつめい]しています。', 'Amadeus explains that the problem came from a change to the system\'s set-up and was not a cyberattack.', '設定 means settings, set-up. 〜による means "caused by".'],
+          ],
+        },
+        N3: {
+          title: '日航[にっこう]・全日空[ぜんにっくう]などでシステム障害[しょうがい]　国内線[こくないせん]116便[びん]欠航[けっこう]',
+          lines: [
+            ['九日[ここのか]昼[ひる]ごろ、日本航空[にほんこうくう]や全日空[ぜんにっくう]など航空[こうくう]5社[しゃ]でチェックインや搭乗[とうじょう]手続[てつづ]きのシステムに障害[しょうがい]が発生[はっせい]し、各地[かくち]の空港[くうこう]で欠航[けっこう]や遅[おく]れが相次[あいつ]いだ。', 'Around midday on the 9th, the check-in and boarding systems of five airlines, including Japan Airlines and All Nippon Airways, failed, and airports around the country saw a string of cancellations and delays.', '日航 in the headline is short for 日本航空. 相次ぐ means to happen one after another.'],
+            ['日本航空[にほんこうくう]によると、午後[ごご]0時[じ]半[はん]ごろから保安[ほあん]検査場[けんさじょう]や搭乗[とうじょう]のシステムなどで不具合[ふぐあい]が起[お]きた。', 'According to Japan Airlines, faults appeared from about 12:30 p.m. in systems such as those at the security checkpoints and for boarding.', '不具合 means a fault, a malfunction.'],
+            ['同社[どうしゃ]は羽田[はねだ]、伊丹[いたみ]、新千歳[しんちとせ]、福岡[ふくおか]などを発着[はっちゃく]する国内線[こくないせん]116便[びん]の欠航[けっこう]を決[き]め、約[やく]1万[まん]4000人[にん]に影響[えいきょう]が出[で]た。', 'The airline decided to cancel 116 domestic flights to and from Haneda, Itami, New Chitose, Fukuoka and other airports, affecting about 14,000 people.', '同社 means "the same company", here Japan Airlines. 発着 means departures and arrivals.'],
+            ['全日空[ぜんにっくう]も、手荷物[てにもつ]の預[あず]け入[い]れや搭乗口[とうじょうぐち]の改札機[かいさつき]に不具合[ふぐあい]が生[しょう]じ、2便[びん]が欠航[けっこう]した。', 'At ANA, too, faults hit baggage check-in and the ticket gates at the boarding gates, and two flights were cancelled.', '手荷物の預け入れ is checking in baggage. 改札機 is a ticket gate machine.'],
+            ['システムは夕方[ゆうがた]までに復旧[ふっきゅう]したが、運航[うんこう]への影響[えいきょう]はその後[ご]も残[のこ]った。', 'The systems were back by the evening, but the effect on flights lasted after that.', '復旧 means to be restored. 運航 means the running of flights.'],
+            ['5社[しゃ]はいずれも、スペインのアマデウス社[しゃ]が提供[ていきょう]する予約[よやく]や搭乗[とうじょう]のシステムを使[つか]っていたとみられる。', 'All five airlines are believed to have been using booking and boarding systems provided by the Spanish company Amadeus.', '提供する means to provide. いずれも means "all of them".'],
+            ['アマデウス社[しゃ]は、インフラの構成[こうせい]変更[へんこう]に関連[かんれん]した不具合[ふぐあい]だと説明[せつめい]し、サイバー攻撃[こうげき]や情報[じょうほう]の流出[りゅうしゅつ]ではないとしている。', 'Amadeus explained that it was a fault linked to a change in how its infrastructure was set up, and says it was not a cyberattack or a data leak.', '構成変更 means a change of configuration. 流出 means a leak. Check-in at Hong Kong\'s airport was also disrupted.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-10-meteor-cluster-fourth-grader',
+      date: '2026-12-10',
+      emoji: '🌠',
+      titleEn: 'A fourth-grader\'s summer homework turns up a rare "meteor cluster", which may come from an unknown asteroid',
+      sources: [
+        { name: 'Asahi Shimbun (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/cd67c290a626459cf8aed5dc75d4e3e7f6d83bb4' },
+        { name: 'mediadogs', url: 'https://mediadogs.jp/2026/12/07/meteor-cluster-asteroid-kiso/' },
+        { name: 'japan.co.jp', url: 'https://japan.co.jp/e/news-2026-12-09.html' },
+      ],
+      quiz: [
+        ['What was the girl watching when she found the meteors?', 'A recording of a live stream from an observatory', 'A TV news programme', 'A film about space', 'The sky from her own window'],
+        ['How many shooting stars flew together?', 'About six', 'One', 'About sixty', 'About six hundred'],
+        ['Where might the shooting stars have come from?', 'An asteroid that is not yet known', 'The Moon', 'An old satellite', 'A plane'],
+      ],
+      levels: {
+        N5: {
+          title: '小学生[しょうがくせい]が　珍[めずら]しい　流[なが]れ星[ぼし]を　見[み]つけました',
+          lines: [
+            ['東京[とうきょう]の　小学校[しょうがっこう]　4年生[ねんせい]の　女[おんな]の子[こ]が、珍[めずら]しい　流[なが]れ星[ぼし]を　見[み]つけました。', 'A fourth-grade girl at a primary school in Tokyo has found some rare shooting stars.', '流れ星 means a shooting star, a meteor. 珍しい means rare.'],
+            ['夏休[なつやす]みの　宿題[しゅくだい]で、流[なが]れ星[ぼし]を　数[かぞ]えて　いました。', 'She was counting shooting stars for her summer holiday homework.', 'Many Japanese schoolchildren do a free research project (自由研究) over the summer holidays.'],
+            ['長野県[ながのけん]の　天文台[てんもんだい]の　ライブ配信[はいしん]の　録画[ろくが]を　見[み]て　いました。', 'She was watching a recording of a live stream from an observatory in Nagano Prefecture.', '天文台 is an observatory. The stream was from the University of Tokyo\'s Kiso Observatory. 録画 means a recording.'],
+            ['朝[あさ]の　3時[じ]半[はん]ごろ、6つぐらいの　流[なが]れ星[ぼし]が　いっしょに　飛[と]びました。', 'At around half past three in the morning, about six shooting stars flew together.'],
+            ['これは　「流星[りゅうせい]クラスター」と　いって、今[いま]まで　十数回[じゅうすうかい]しか　見[み]られて　いません。', 'This is called a "meteor cluster", and it has been seen only a dozen or so times until now.', '〜しか…ない means "only". 十数 means "ten-odd, a dozen or so".'],
+            ['大学[だいがく]の　先生[せんせい]は、まだ　知[し]られて　いない　小惑星[しょうわくせい]から　来[き]たかもしれないと　言[い]って　います。', 'A university professor says they may have come from an asteroid that is not yet known.', '小惑星 means asteroid.'],
+            ['女[おんな]の子[こ]の　名前[なまえ]は、見[み]つけた　人[ひと]として　論文[ろんぶん]に　書[か]かれそうです。', 'The girl\'s name will probably be written in a scientific paper as the person who found it.', '論文 is a (scientific) paper. 〜そうです after a verb stem means "looks likely to".'],
+          ],
+        },
+        N4: {
+          title: '小学[しょうがく]4年生[ねんせい]が自由[じゆう]研究[けんきゅう]で珍[めずら]しい「流星[りゅうせい]クラスター」を発見[はっけん]',
+          lines: [
+            ['東京都[とうきょうと]国立市[くにたちし]の小学[しょうがく]4年生[ねんせい]の女[おんな]の子[こ]（10）が、夏休[なつやす]みの自由[じゆう]研究[けんきゅう]で、とても珍[めずら]しい流[なが]れ星[ぼし]を見[み]つけました。', 'A 10-year-old fourth-grade girl in Kunitachi, Tokyo, found some very rare shooting stars during her summer holiday research project.', 'In the news, a number in brackets after a person is their age. 自由研究 is a research project children do over the summer holidays.'],
+            ['女[おんな]の子[こ]は、長野県[ながのけん]にある東京[とうきょう]大学[だいがく]木曽[きそ]観測所[かんそくじょ]のライブ配信[はいしん]の録画[ろくが]を見[み]て、流[なが]れ星[ぼし]を数[かぞ]えていました。', 'The girl was counting shooting stars while watching recordings of a live stream from the University of Tokyo\'s Kiso Observatory in Nagano Prefecture.', '観測所 is an observatory, a place for observing.'],
+            ['すると、午前[ごぜん]3時[じ]28分[ふん]すぎに、雲[くも]の間[あいだ]で6つほどの流[なが]れ星[ぼし]がいっしょに飛[と]んだのです。', 'Then, just after 3:28 a.m., about six shooting stars flew together in a gap between the clouds.', '〜のです here adds a feeling of surprise. 〜ほど means "about".'],
+            ['短[みじか]い時間[じかん]にたくさんの流[なが]れ星[ぼし]が同[おな]じ方向[ほうこう]に飛[と]ぶ「流星[りゅうせい]クラスター」は、これまで十数例[じゅうすうれい]しか観測[かんそく]されていません。', 'A "meteor cluster", where many shooting stars fly in the same direction in a short time, has been observed only a dozen or so times so far.', '例 means a case, an example. 観測 means observation.'],
+            ['日本[にほん]大学[だいがく]の阿部新助[あべしんすけ]教授[きょうじゅ]が、この録画[ろくが]と、新潟県[にいがたけん]の2か所[しょ]のデータを調[しら]べました。', 'Professor Shinsuke Abe of Nihon University examined this recording and data from two places in Niigata Prefecture.', '教授 means professor. 〜か所 counts places.'],
+            ['その結果[けっか]、流[なが]れ星[ぼし]は宮城県[みやぎけん]の沖[おき]の、太平洋[たいへいよう]の空[そら]を飛[と]んでいたことがわかりました。', 'As a result, it was found that the shooting stars were flying in the sky over the Pacific off Miyagi Prefecture.', '沖 means the sea off a coast.'],
+            ['まだ知[し]られていない小惑星[しょうわくせい]から来[き]た可能性[かのうせい]があり、女[おんな]の子[こ]は発見者[はっけんしゃ]として論文[ろんぶん]に名前[なまえ]が載[の]る見通[みとお]しです。', 'They may have come from an asteroid that is not yet known, and the girl is expected to be named in the paper as the discoverer.', '可能性がある means "there is a possibility". 見通し means an outlook, an expectation.'],
+          ],
+        },
+        N3: {
+          title: '小[しょう]4の自由[じゆう]研究[けんきゅう]で「流星[りゅうせい]クラスター」発見[はっけん]　小惑星[しょうわくせい]由来[ゆらい]なら初[はつ]の観測[かんそく]',
+          lines: [
+            ['東京都[とうきょうと]国立市[くにたちし]の小学[しょうがく]4年生[ねんせい]の女子[じょし]児童[じどう]（10）が今夏[こんか]、自由[じゆう]研究[けんきゅう]で流[なが]れ星[ぼし]を数[かぞ]えていたところ、複数[ふくすう]の流星[りゅうせい]が一斉[いっせい]に現[あらわ]れる珍[めずら]しい現象[げんしょう]「流星[りゅうせい]クラスター」をとらえていたことがわかった。', 'It has emerged that a 10-year-old fourth-grade girl in Kunitachi, Tokyo, caught a rare "meteor cluster", in which several meteors appear at once, while counting shooting stars for a summer research project.', '児童 means a schoolchild. 今夏 means this summer. 一斉に means all at once. 小4 in the headline is short for 小学4年生.'],
+            ['児童[じどう]は、長野県[ながのけん]にある東京[とうきょう]大学[だいがく]木曽[きそ]観測所[かんそくじょ]のライブ配信[はいしん]の録画[ろくが]をタブレットで見返[みかえ]し、流[なが]れ星[ぼし]を数[かぞ]えていた。', 'The child had been going back over recordings of a live stream from the University of Tokyo\'s Kiso Observatory in Nagano Prefecture on a tablet, counting shooting stars.', '見返す means to look at again.'],
+            ['午前[ごぜん]3時[じ]28分[ふん]過[す]ぎ、雲[くも]の切[き]れ間[ま]の低[ひく]い空[そら]に、6つほどの流[なが]れ星[ぼし]が一斉[いっせい]に飛[と]んだという。', 'Just after 3:28 a.m., about six meteors reportedly flew all at once, low in the sky in a gap in the clouds.', '切れ間 means a gap, a break.'],
+            ['流星[りゅうせい]クラスターは数秒[すうびょう]から10秒[びょう]ほどの間[あいだ]に複数[ふくすう]の流星[りゅうせい]が同[おな]じ方向[ほうこう]に飛[と]ぶ現象[げんしょう]で、これまでの観測[かんそく]例[れい]は十数件[じゅうすうけん]しかない。', 'A meteor cluster is when several meteors fly in the same direction within a few seconds to about ten seconds, and there have been only a dozen or so recorded cases.', '現象 means a phenomenon. 観測例 means recorded observations.'],
+            ['日本[にほん]大学[だいがく]理工学部[りこうがくぶ]の阿部新助[あべしんすけ]教授[きょうじゅ]が、観測所[かんそくじょ]の録画[ろくが]と新潟県[にいがたけん]の2地点[ちてん]のデータを分析[ぶんせき]した結果[けっか]、流星[りゅうせい]は宮城県[みやぎけん]沖[おき]の太平洋[たいへいよう]上空[じょうくう]を飛[と]んでいたことを突[つ]き止[と]めた。', 'Professor Shinsuke Abe of Nihon University\'s College of Science and Technology analysed the observatory\'s recording and data from two points in Niigata Prefecture, and pinned down that the meteors were flying over the Pacific off Miyagi Prefecture.', '上空 means the sky above. 突き止める means to pin down, to find out.'],
+            ['阿部[あべ]教授[きょうじゅ]は、地球[ちきゅう]と逆向[ぎゃくむ]きに太陽[たいよう]を回[まわ]る未知[みち]の小惑星[しょうわくせい]から生[しょう]じた可能性[かのうせい]があると分析[ぶんせき]しており、小惑星[しょうわくせい]由来[ゆらい]とみられるクラスターの観測[かんそく]は初[はじ]めてだという。', 'Professor Abe believes they may have come from an unknown asteroid going around the sun in the opposite direction to Earth, and this is reportedly the first observed cluster thought to come from an asteroid.', '未知 means unknown. 由来 means origin; 〜由来 means "coming from".'],
+            ['詳[くわ]しい論文[ろんぶん]は準備中[じゅんびちゅう]で、児童[じどう]は発見者[はっけんしゃ]として名前[なまえ]が載[の]る見通[みとお]しだ。', 'A detailed paper is being prepared, and the child is expected to be named in it as the discoverer.', '準備中 means "in preparation".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-10-ueda-lille-champions-league',
+      date: '2026-12-10',
+      emoji: '⚽',
+      titleEn: 'Football: Ayase Ueda scores in the third minute to give Lille a 1–0 Champions League win at Stuttgart',
+      sources: [
+        { name: 'Football Channel', url: 'https://www.footballchannel.jp/2026/12/10/post1061858/' },
+        { name: 'Soccer King', url: 'https://www.soccer-king.jp/news/world/cl/20261210/2236513.html' },
+        { name: 'Sporting News Japan (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/da402d1ed21fbe7fe7f138f9c18b05cfb78fe517' },
+        { name: 'Get French Football News', url: 'https://www.getfootballnewsfrance.com/2026/player-ratings-stuttgart-0-1-lille-les-dogues-back-in-the-running-to-qualify-for-champions-league-knockout-phase/' },
+      ],
+      quiz: [
+        ['Which team does Ueda play for?', 'Lille', 'Stuttgart', 'Kashima Antlers', 'Real Madrid'],
+        ['When did Ueda score?', 'Three minutes after the match started', 'In the last minute', 'In extra time', 'In a penalty shoot-out'],
+        ['What was the final score?', 'Lille won 1–0', 'Stuttgart won 1–0', 'It was 2–2', 'Lille won 3–1'],
+      ],
+      levels: {
+        N5: {
+          title: '上田[うえだ]選手[せんしゅ]が　ゴール　チームが　勝[か]ちました',
+          lines: [
+            ['サッカーの　上田綺世[うえだあやせ]選手[せんしゅ]は、フランスの　リールと　いう　チームで　プレーして　います。', 'Footballer Ayase Ueda plays for a French team called Lille.'],
+            ['九日[ここのか]、リールは　ドイツの　シュトゥットガルトと　試合[しあい]を　しました。', 'On the 9th, Lille played a match against Stuttgart of Germany.', 'In Japan it was already the 10th.'],
+            ['ヨーロッパの　強[つよ]い　チームが　戦[たたか]う　チャンピオンズリーグの　試合[しあい]です。', 'It was a Champions League match, where strong European teams play.', '戦う means to fight, to play against.'],
+            ['上田[うえだ]選手[せんしゅ]は、試合[しあい]が　始[はじ]まって　3分[ぷん]で　ゴールを　決[き]めました。', 'Ueda scored three minutes after the match started.', 'ゴールを決める means to score a goal.'],
+            ['リールは　1対[たい]0で　勝[か]ちました。', 'Lille won 1–0.', '1対0 is read いちたいゼロ.'],
+            ['上田[うえだ]選手[せんしゅ]は　これで　4試合[しあい]　続[つづ]けて　ゴールを　決[き]めました。', 'Ueda has now scored in four matches in a row.', 'This counts all his official matches.'],
+            ['この　試合[しあい]で　いちばん　いい　選手[せんしゅ]にも　選[えら]ばれました。', 'He was also chosen as the best player of the match.'],
+          ],
+        },
+        N4: {
+          title: '上田綺世[うえだあやせ]が決勝[けっしょう]ゴール　リールがチャンピオンズリーグで勝[か]つ',
+          lines: [
+            ['サッカーのヨーロッパ・チャンピオンズリーグで九日[ここのか]、フランスのリールがドイツのシュトゥットガルトと戦[たたか]いました。', 'In football\'s European Champions League on the 9th, Lille of France played Stuttgart of Germany.', 'It was already the 10th in Japan. The match was played in Stuttgart.'],
+            ['リールの日本[にほん]代表[だいひょう]、上田綺世[うえだあやせ]選手[せんしゅ]が、試合[しあい]が始[はじ]まってすぐの前半[ぜんはん]3分[ぷん]にゴールを決[き]めました。', 'Lille\'s Japan international Ayase Ueda scored in the third minute of the first half, right after the match began.', '日本代表 means a member of Japan\'s national team. 前半 is the first half.'],
+            ['味方[みかた]のパスが止[と]められてこぼれたボールを取[と]り、シュートのふりをして二人[ふたり]を抜[ぬ]いて、左足[ひだりあし]で決[き]めました。', 'He got the ball that came loose after a teammate\'s pass was blocked, got past two players by pretending to shoot, and scored with his left foot.', '味方 means a teammate. こぼれる means to spill; here the ball came loose. 〜ふりをする means to pretend to do something. 抜く here means to get past (a player).'],
+            ['このゴールが決勝[けっしょう]点[てん]になり、リールは1対[たい]0で勝[か]ちました。', 'This goal was the winner, and Lille won 1–0.', '決勝点 is the winning goal.'],
+            ['上田[うえだ]選手[せんしゅ]は公式[こうしき]戦[せん]で4試合[しあい]続[つづ]けてゴールを決[き]めていて、チャンピオンズリーグで2試合[しあい]続[つづ]けての得点[とくてん]です。', 'Ueda has now scored in four official matches in a row, and in two Champions League matches in a row.', '公式戦 are official (competitive) matches. 得点 means a goal, a point scored.'],
+            ['UEFAは、上田[うえだ]選手[せんしゅ]をこの試合[しあい]の最優秀[さいゆうしゅう]選手[せんしゅ]に選[えら]びました。', 'UEFA named Ueda the best player of the match.', 'UEFA runs European football. 最優秀選手 means the most outstanding player.'],
+            ['リールは残[のこ]りの2試合[しあい]で、次[つぎ]のラウンドに進[すす]むことを目指[めざ]します。', 'With two games left, Lille are aiming to go through to the next round.', '目指す means to aim for.'],
+          ],
+        },
+        N3: {
+          title: '上田綺世[うえだあやせ]、開始[かいし]3分[ぷん]の決勝[けっしょう]弾[だん]　リールが欧州[おうしゅう]CLで勝利[しょうり]',
+          lines: [
+            ['サッカーの欧州[おうしゅう]チャンピオンズリーグ（CL）は九日[ここのか]（日本[にほん]時間[じかん]十日[とおか]）、リーグフェーズ第[だい]6節[せつ]が行[おこな]われ、日本[にほん]代表[だいひょう]FW上田綺世[うえだあやせ]が所属[しょぞく]するリール（フランス）は敵地[てきち]でシュトゥットガルト（ドイツ）に1対[たい]0で勝[か]った。', 'In football\'s European Champions League (CL) on the 9th (the 10th Japan time), the sixth round of the league phase was played, and Lille (France), the team of Japan forward Ayase Ueda, won 1–0 away at Stuttgart (Germany).', 'リーグフェーズ is the league phase, the first stage of the competition. 第6節 is the sixth round of matches. 敵地 means the other team\'s ground. FW is a forward.'],
+            ['上田[うえだ]は前半[ぜんはん]3分[ぷん]、味方[みかた]のパスが相手[あいて]にブロックされたこぼれ球[だま]に反応[はんのう]し、シュートフェイントでDF二人[ふたり]を抜[ぬ]き、左足[ひだりあし]でゴールに流[なが]し込[こ]んだ。', 'In the third minute, Ueda reacted to a loose ball after a teammate\'s pass was blocked, beat two defenders with a dummy shot and slotted it into the goal with his left foot.', 'こぼれ球 is a loose ball. DF is a defender. 抜く here means to get past (a player). 流し込む here means to slot (the ball) in.'],
+            ['この1点[てん]が決勝[けっしょう]点[てん]となり、上田[うえだ]はUEFAが選[えら]ぶこの試合[しあい]の最優秀[さいゆうしゅう]選手[せんしゅ]に選[えら]ばれた。', 'That one goal was the winner, and Ueda was named UEFA\'s player of the match.', '決勝弾 in the headline also means the winning goal.'],
+            ['上田[うえだ]のゴールは公式[こうしき]戦[せん]4試合[しあい]連続[れんぞく]、CLで2試合[しあい]連続[れんぞく]で、今季[こんき]のCL3点目[てんめ]となった。', 'It was Ueda\'s fourth official match in a row with a goal, his second in a row in the CL, and his third CL goal this season.', '連続 means in a row. 今季 means this season.'],
+            ['フランスの新聞[しんぶん]は「キャリア最高[さいこう]の状態[じょうたい]」と伝[つた]え、リールの監督[かんとく]も「特別[とくべつ]なものを持[も]っている」とたたえた。', 'A French newspaper said he is "in the best form of his career", and Lille\'s coach also praised him, saying he "has something special".', 'たたえる means to praise.'],
+            ['リールはこの勝利[しょうり]で勝[か]ち点[てん]を7に伸[の]ばし、36チーム中[ちゅう]27位[い]に上[あ]がった。', 'With this win Lille moved up to 7 points and rose to 27th of the 36 teams.', '勝ち点 are points in a league table.'],
+            ['リーグフェーズは残[のこ]り2試合[しあい]で、リールは決勝[けっしょう]トーナメント進出[しんしゅつ]への望[のぞ]みをつないだ。', 'With two games left in the league phase, Lille have kept alive their hopes of reaching the knockout stage.', 'The top 24 teams go through to the knockout stage. 望みをつなぐ means to keep hope alive.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-09-elderly-age-review',
       date: '2026-12-09',
       emoji: '👵',
