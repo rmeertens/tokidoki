@@ -27,6 +27,167 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-11-civil-servants-winter-bonus',
+      date: '2026-12-11',
+      emoji: '💴',
+      titleEn: 'Government workers get a bigger winter bonus for the fifth year in a row',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261210de89377' },
+        { name: 'ANN (KSB)', url: 'https://news.ksb.co.jp/ann/article/17120802' },
+        { name: 'ABEMA Times', url: 'https://times.abema.tv/articles/-/10296297' },
+      ],
+      quiz: [
+        ['About how much was the average winter bonus?', 'About 783,600 yen', 'About 37,500 yen', 'About 3.19 million yen', 'About 78,000 yen'],
+        ['How many years in a row has the bonus gone up?', 'Five', 'Two', 'Ten', 'This is the first time'],
+        ['Who got about 3.19 million yen?', 'Prime Minister Takaichi', 'The average government worker', 'Every company president', 'New government workers'],
+      ],
+      levels: {
+        N5: {
+          title: '国[くに]の　公務員[こうむいん]の　冬[ふゆ]の　ボーナス　5年[ねん]　続[つづ]けて　増[ふ]えました',
+          lines: [
+            ['十日[とおか]、国[くに]で　働[はたら]く　公務員[こうむいん]に　冬[ふゆ]の　ボーナスが　出[で]ました。', 'On the 10th, civil servants working for the national government were paid their winter bonus.', '公務員 is a civil servant, someone who works for the government. In Japan, bonuses are usually paid in summer and in winter.'],
+            ['ボーナスは　平均[へいきん]で　およそ　78万[まん]3600円[えん]でした。', 'The average bonus was about 783,600 yen.', '平均 means average. This is the average for staff who are not managers.'],
+            ['去年[きょねん]より　およそ　3万[まん]7500円[えん]　多[おお]いです。', 'That is about 37,500 yen more than last year.'],
+            ['ボーナスは　5年[ねん]　続[つづ]けて　増[ふ]えました。', 'The bonus has gone up five years in a row.', '〜年続けて means "for ~ years in a row".'],
+            ['会社[かいしゃ]で　働[はたら]く　人[ひと]の　給料[きゅうりょう]と　同[おな]じぐらいに　するためです。', 'It is to bring it to about the same level as the pay of people who work at companies.', 'Every year an official body, the National Personnel Authority, compares government pay with company pay and recommends changes.'],
+            ['高市[たかいち]総理[そうり]大臣[だいじん]の　ボーナスは　およそ　319万[まん]円[えん]でした。', 'Prime Minister Takaichi\'s bonus was about 3.19 million yen.'],
+            ['これは　ほかの　国会[こっかい]議員[ぎいん]と　同[おな]じ　金額[きんがく]です。', 'This is the same amount as other members of the Diet.', '国会議員 is a member of the Diet (parliament). 金額 means an amount of money. Takaichi\'s cabinet chose not to take more than ordinary Diet members.'],
+          ],
+        },
+        N4: {
+          title: '国家[こっか]公務員[こうむいん]の冬[ふゆ]のボーナス　平均[へいきん]78万[まん]円[えん]で5年[ねん]続[つづ]けて増加[ぞうか]',
+          lines: [
+            ['十日[とおか]、国[くに]の公務員[こうむいん]に冬[ふゆ]のボーナスが支給[しきゅう]されました。', 'On the 10th, the national government\'s civil servants were paid their winter bonus.', '支給する means to pay out (wages, a bonus).'],
+            ['管理職[かんりしょく]以外[いがい]の職員[しょくいん]の平均[へいきん]は、およそ78万[まん]3600円[えん]でした。', 'The average for staff who are not managers was about 783,600 yen.', '管理職 means a managerial post. 職員 means staff.'],
+            ['去年[きょねん]の冬[ふゆ]より、およそ3万[まん]7500円[えん]増[ふ]えて、5年[ねん]続[つづ]けての増加[ぞうか]になりました。', 'It went up by about 37,500 yen from last winter, the fifth increase in a row.', '増加 means an increase.'],
+            ['民間[みんかん]の会社[かいしゃ]との給料[きゅうりょう]の差[さ]をなくすため、人事院[じんじいん]がボーナスを上[あ]げるように勧告[かんこく]していました。', 'To close the pay gap with private companies, the National Personnel Authority had recommended raising the bonus.', '民間 means the private sector. 人事院 is the National Personnel Authority. 勧告する means to recommend (officially).'],
+            ['一方[いっぽう]、高市[たかいち]総理[そうり]大臣[だいじん]や大臣[だいじん]たちのボーナスは、およそ319万[まん]円[えん]でした。', 'Meanwhile, the bonus for Prime Minister Takaichi and the ministers was about 3.19 million yen.', '一方 means "on the other hand, meanwhile".'],
+            ['これは、ほかの国会[こっかい]議員[ぎいん]と同[おな]じ金額[きんがく]です。', 'This is the same amount as other members of the Diet.', '国会議員 is a member of the Diet (parliament).'],
+            ['高市[たかいち]内閣[ないかく]が「身[み]を切[き]る改革[かいかく]」を進[すす]めているためです。', 'This is because the Takaichi cabinet is pushing ahead with "reform that cuts into its own flesh".', '身を切る改革 is a political slogan: politicians cutting their own pay and privileges first. 内閣 is the cabinet.'],
+          ],
+        },
+        N3: {
+          title: '国家[こっか]公務員[こうむいん]に冬[ふゆ]のボーナス　平均[へいきん]約[やく]78万[まん]円[えん]、5年[ねん]連続[れんぞく]増額[ぞうがく]',
+          lines: [
+            ['国家[こっか]公務員[こうむいん]に十日[とおか]、冬[ふゆ]のボーナスが支給[しきゅう]された。', 'Winter bonuses were paid to national civil servants on the 10th.', 'The official name of the bonus is 期末・勤勉手当 (end-of-term and diligence allowance).'],
+            ['管理職[かんりしょく]を除[のぞ]く職員[しょくいん]の平均[へいきん]支給額[しきゅうがく]は約[やく]78万[まん]3600円[えん]で、前年[ぜんねん]より約[やく]3万[まん]7500円[えん]増[ふ]え、5年[ねん]連続[れんぞく]の増額[ぞうがく]となった。', 'The average paid to staff other than managers was about 783,600 yen, up about 37,500 yen from the year before, the fifth rise in a row.', '〜を除く means "excluding". 支給額 is the amount paid. 増額 means an increase in an amount.'],
+            ['民間[みんかん]企業[きぎょう]との給与[きゅうよ]の格差[かくさ]を解消[かいしょう]するため、人事院[じんじいん]が勧告[かんこく]したボーナスの引[ひ]き上[あ]げを反映[はんえい]したものだ。', 'It reflects the bonus increase recommended by the National Personnel Authority to close the pay gap with private companies.', '格差 means a gap, a disparity. 解消する means to resolve, to get rid of. 反映する means to reflect.'],
+            ['11月[がつ]に成立[せいりつ]した改正[かいせい]給与法[きゅうよほう]に基[もと]づく支給[しきゅう]で、増加率[ぞうかりつ]は約[やく]5%に上[のぼ]る。', 'The payment is based on the revised salary law passed in November, and the rise comes to about 5%.', '成立する means (a law) to be passed. 〜に基づく means "based on". 〜に上る means "to reach, amount to".'],
+            ['一方[いっぽう]、高市[たかいち]総理[そうり]大臣[だいじん]や閣僚[かくりょう]には、内閣[ないかく]が掲[かか]げる「身[み]を切[き]る改革[かいかく]」により、ほかの国会[こっかい]議員[ぎいん]と同額[どうがく]の約[やく]319万[まん]円[えん]が支給[しきゅう]された。', 'Meanwhile, because of the "reform that cuts into its own flesh" the cabinet has adopted, Prime Minister Takaichi and the ministers were paid about 3.19 million yen, the same as other Diet members.', '閣僚 means cabinet ministers. 掲げる means to hold up (a goal, a slogan). 身を切る改革 means politicians cutting their own pay and privileges first.'],
+            ['また、衆参[しゅうさん]両院[りょういん]の議長[ぎちょう]には約[やく]535万[まん]円[えん]、最高裁判所[さいこうさいばんしょ]長官[ちょうかん]には約[やく]656万[まん]円[えん]が支給[しきゅう]された。', 'The speakers of both houses of the Diet were paid about 5.35 million yen, and the Chief Justice of the Supreme Court about 6.56 million yen.', '衆参両院 means both houses, the House of Representatives (衆議院) and the House of Councillors (参議院). 議長 is the speaker. 長官 here is the Chief Justice.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-11-soai-nobel-medal',
+      date: '2026-12-11',
+      emoji: '🏅',
+      titleEn: 'Kensō Soai receives his Nobel Prize medal from the King of Sweden',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026121000841&g=soc' },
+        { name: 'ANN (KSB)', url: 'https://news.ksb.co.jp/ann/article/17123685' },
+        { name: 'TBS (Infoseek)', url: 'https://news.infoseek.co.jp/article/tbs_3149717/' },
+        { name: 'AFPBB News', url: 'https://www.afpbb.com/articles/-/3666844' },
+      ],
+      quiz: [
+        ['Who handed Mr Soai his medal?', 'The King of Sweden', 'The Prime Minister of Japan', 'One of his students', 'The other prize winner'],
+        ['Which Nobel Prize did he receive?', 'Chemistry', 'Physics', 'Medicine', 'Peace'],
+        ['How many Japanese people have now won the Nobel Prize in Chemistry?', 'Ten', 'Three', 'Twenty-five', 'He is the first'],
+      ],
+      levels: {
+        N5: {
+          title: '硤合[そあい]さん、ノーベル賞[しょう]の　メダルを　もらいました',
+          lines: [
+            ['スウェーデンの　ストックホルムで、ノーベル賞[しょう]の　式[しき]が　ありました。', 'The Nobel Prize ceremony took place in Stockholm, Sweden.', '式 is a ceremony.'],
+            ['日本[にほん]の　時間[じかん]では　十一日[じゅういちにち]の　夜中[よなか]でした。', 'In Japan time, it was in the middle of the night on the 11th.', '夜中 means the middle of the night. In Stockholm it was the evening of the 10th.'],
+            ['化学賞[かがくしょう]の　硤合[そあい]憲三[けんそう]さんは、黒[くろ]い　えんび服[ふく]を　着[き]て　式[しき]に　出[で]ました。', 'Kensō Soai, winner of the chemistry prize, attended the ceremony in a black tailcoat.', '化学賞 is the prize for chemistry. えんび服 is a tailcoat. Mr Soai is a professor at Tokyo University of Science.'],
+            ['スウェーデンの　王様[おうさま]が　硤合[そあい]さんに　メダルを　渡[わた]しました。', 'The King of Sweden handed Mr Soai his medal.', '渡す means to hand over. He also received a diploma.'],
+            ['会場[かいじょう]の　たくさんの　人[ひと]が　拍手[はくしゅ]を　しました。', 'Many people in the hall clapped.', '会場 is the hall, the venue. 拍手 means clapping. About 1,500 people were there.'],
+            ['硤合[そあい]さんは「非常[ひじょう]に　感激[かんげき]して　います」と　話[はな]しました。', 'Mr Soai said, "I am deeply moved."', '非常に means very. 感激する means to be deeply moved.'],
+            ['日本人[にほんじん]が　ノーベル化学賞[かがくしょう]を　もらうのは　10人目[にんめ]です。', 'He is the tenth Japanese person to receive the Nobel Prize in Chemistry.', '〜人目 means "the ~th person".'],
+          ],
+        },
+        N4: {
+          title: 'ノーベル賞[しょう]の授賞式[じゅしょうしき]　硤合[そあい]憲三[けんそう]さんにメダル',
+          lines: [
+            ['ノーベル賞[しょう]の授賞式[じゅしょうしき]が、日本[にほん]の時間[じかん]で十一日[じゅういちにち]の未明[みめい]、ストックホルムのコンサートホールで開[ひら]かれました。', 'The Nobel Prize award ceremony was held at the concert hall in Stockholm in the early hours of the 11th, Japan time.', '授賞式 is an award ceremony. 未明 means the early hours before dawn.'],
+            ['化学賞[かがくしょう]を受賞[じゅしょう]した東京[とうきょう]理科[りか]大学[だいがく]の硤合[そあい]憲三[けんそう]さんは、えんび服[ふく]を着[き]て式[しき]に出席[しゅっせき]しました。', 'Kensō Soai of Tokyo University of Science, who won the chemistry prize, attended the ceremony in a tailcoat.', '受賞する means to receive a prize. えんび服 is a tailcoat.'],
+            ['およそ1500人[にん]が見[み]る中[なか]、硤合[そあい]さんはスウェーデンの国王[こくおう]からメダルと賞状[しょうじょう]を受[う]け取[と]りました。', 'With about 1,500 people watching, Mr Soai received his medal and diploma from the King of Sweden.', '〜中 here means "while, in the middle of". 国王 is a king. 賞状 is a certificate, a diploma.'],
+            ['国王[こくおう]としっかり握手[あくしゅ]をすると、会場[かいじょう]は大[おお]きな拍手[はくしゅ]に包[つつ]まれました。', 'When he shook hands firmly with the King, the hall was filled with loud applause.', '握手 is a handshake. 拍手に包まれる means "to be wrapped in applause".'],
+            ['式[しき]が終[お]わってから、硤合[そあい]さんは「メダルを直接[ちょくせつ]いただき非常[ひじょう]に感激[かんげき]しています」と笑顔[えがお]で話[はな]しました。', 'After the ceremony, Mr Soai said with a smile, "Receiving the medal directly, I am deeply moved."', '直接 means directly, in person. いただく is the humble word for "to receive".'],
+            ['日本人[にほんじん]の化学賞[かがくしょう]は10人目[にんめ]で、去年[きょねん]の北川[きたがわ]進[すすむ]さんに続[つづ]いて2年[ねん]続[つづ]けてです。', 'He is the tenth Japanese chemistry winner, and it is the second year in a row, after Susumu Kitagawa last year.', 'Susumu Kitagawa of Kyoto University won the Nobel Prize in Chemistry in 2025.'],
+            ['その後[ご]、硤合[そあい]さんはおよそ1300人[にん]が集[あつ]まる晩餐会[ばんさんかい]に出席[しゅっせき]しました。', 'After that, Mr Soai attended the banquet, where about 1,300 people gathered.', '晩餐会 is a formal dinner, a banquet.'],
+          ],
+        },
+        N3: {
+          title: 'ノーベル賞[しょう]授賞式[じゅしょうしき]　硤合[そあい]氏[し]にメダル　「非常[ひじょう]に感激[かんげき]」',
+          lines: [
+            ['ノーベル賞[しょう]の授賞式[じゅしょうしき]が現地[げんち]時間[じかん]の十日[とおか]夕方[ゆうがた]（日本[にほん]時間[じかん]十一日[じゅういちにち]未明[みめい]）、ストックホルムのコンサートホールで開[ひら]かれた。', 'The Nobel Prize award ceremony was held at the concert hall in Stockholm on the evening of the 10th, local time (the early hours of the 11th, Japan time).', '現地時間 means local time. 未明 means the early hours before dawn.'],
+            ['化学賞[かがくしょう]を受賞[じゅしょう]した東京[とうきょう]理科[りか]大学[だいがく]の硤合[そあい]憲三[けんそう]栄誉[えいよ]教授[きょうじゅ]はえんび服[ふく]姿[すがた]で臨[のぞ]み、約[やく]1500人[にん]が見守[みまも]る中[なか]、スウェーデン国王[こくおう]からメダルと賞状[しょうじょう]を受[う]け取[と]った。', 'Kensō Soai, honorary professor at Tokyo University of Science and winner of the chemistry prize, attended in a tailcoat and, with about 1,500 people looking on, received his medal and diploma from the King of Sweden.', '〜姿で means "dressed in". 臨む means to attend, to face (an occasion). 見守る means to watch over, to look on.'],
+            ['国王[こくおう]としっかりと握手[あくしゅ]を交[か]わすと、会場[かいじょう]は拍手[はくしゅ]に包[つつ]まれた。', 'When he shook hands firmly with the King, the hall was filled with applause.', '握手を交わす means to shake hands with each other.'],
+            ['式[しき]の直前[ちょくぜん]には「非常[ひじょう]に緊張[きんちょう]しております」と話[はな]していたが、終了後[しゅうりょうご]は「メダルを直接[ちょくせつ]いただき非常[ひじょう]に感激[かんげき]しています」と笑顔[えがお]で語[かた]った。', 'Just before the ceremony he had said, "I am very nervous," but afterwards he said with a smile, "Receiving the medal directly, I am deeply moved."', '直前 means just before. 〜ております is the humble form of 〜ています.'],
+            ['硤合[そあい]氏[し]はフランスのアンリ・カガン氏[し]との共同[きょうどう]受賞[じゅしょう]で、生命[せいめい]の起源[きげん]の謎[なぞ]に迫[せま]る研究[けんきゅう]が評価[ひょうか]された。', 'Soai shares the prize with Henri Kagan of France, and was honoured for research that gets close to the mystery of the origin of life.', '共同受賞 means sharing a prize. 迫る means to close in on. His work explains how molecules that come in left- and right-handed forms can end up all one hand.'],
+            ['日本人[にほんじん]の化学賞[かがくしょう]受賞[じゅしょう]は10人目[にんめ]で、昨年[さくねん]の北川[きたがわ]進[すすむ]・京都[きょうと]大学[だいがく]特別[とくべつ]教授[きょうじゅ]に続[つづ]き2年[ねん]連続[れんぞく]となる。', 'He is the tenth Japanese winner of the chemistry prize, the second year in a row after Kyoto University distinguished professor Susumu Kitagawa last year.', '昨年 is a formal word for last year. 特別教授 is a distinguished professor.'],
+            ['硤合[そあい]氏[し]はその後[ご]、王室[おうしつ]のメンバーら約[やく]1300人[にん]が出席[しゅっせき]する晩餐会[ばんさんかい]に参加[さんか]した。', 'Soai then took part in the banquet, attended by about 1,300 people including members of the royal family.', '王室 is the royal family. 晩餐会 is a banquet.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-11-new-year-shinkansen-peak',
+      date: '2026-12-11',
+      emoji: '🚄',
+      titleEn: 'New Year Shinkansen bookings: the busiest days will be December 29 and January 3',
+      sources: [
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUC1050C0Q6A211C2000000/' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261210de89431' },
+        { name: 'Chukyo TV (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/b3e8979d87d62d212720df74ad05d88fcd7c068a' },
+      ],
+      quiz: [
+        ['On which day will the most people leave Tokyo by Shinkansen?', 'December 29', 'December 25', 'December 31', 'January 3'],
+        ['On which day will trains coming back to Tokyo be busiest?', 'January 3', 'January 1', 'January 5', 'December 30'],
+        ['How do this year\'s bookings compare with last year\'s?', 'About 2% more', 'About 20% more', 'About 2% fewer', 'Exactly the same'],
+      ],
+      levels: {
+        N5: {
+          title: '年末[ねんまつ]年始[ねんし]の　新幹線[しんかんせん]　いちばん　込[こ]む　日[ひ]は？',
+          lines: [
+            ['年末[ねんまつ]年始[ねんし]は、たくさんの　人[ひと]が　新幹線[しんかんせん]で　ふるさとに　帰[かえ]ります。', 'Over the year-end and New Year holidays, many people go back to their hometowns by Shinkansen.', '年末年始 is the period around the end of the year and New Year. ふるさと means hometown.'],
+            ['十日[とおか]、JRの　会社[かいしゃ]が　新幹線[しんかんせん]などの　予約[よやく]を　発表[はっぴょう]しました。', 'On the 10th, the JR companies announced the bookings for the Shinkansen and other trains.', 'It is the six JR passenger railway companies, for reserved seats from December 25 to January 5.'],
+            ['予約[よやく]は　去年[きょねん]より　2%　多[おお]いです。', 'Bookings are 2% higher than last year.'],
+            ['東京[とうきょう]から　出[で]る　新幹線[しんかんせん]が　いちばん　込[こ]むのは、12月[がつ]二十九日[にじゅうくにち]です。', 'The Shinkansen leaving Tokyo will be busiest on December 29.', '込む means to be crowded. In railway terms these are 下り, trains heading away from Tokyo.'],
+            ['東京[とうきょう]に　帰[かえ]る　新幹線[しんかんせん]は、1月[がつ]三日[みっか]が　いちばん　込[こ]みます。', 'The Shinkansen coming back to Tokyo will be busiest on January 3.', 'Trains heading towards Tokyo are 上り.'],
+            ['1月[がつ]三日[みっか]、東海道[とうかいどう]新幹線[しんかんせん]は　486本[ほん]　走[はし]ります。', 'On January 3, 486 Tokaido Shinkansen trains will run.', 'The Tokaido Shinkansen runs between Tokyo, Nagoya and Osaka. 486 is the most ever for the New Year period. 本 counts trains.'],
+            ['JRは、込[こ]む　日[ひ]を　避[さ]けて　ほしいと　言[い]って　います。', 'JR says it would like people to avoid the busy days.', '避ける means to avoid. 〜てほしい means "want (someone) to ~".'],
+          ],
+        },
+        N4: {
+          title: '年末[ねんまつ]年始[ねんし]の新幹線[しんかんせん]　予約[よやく]のピークは下[くだ]り二十九日[にじゅうくにち]・上[のぼ]り三日[みっか]',
+          lines: [
+            ['JRの6つの会社[かいしゃ]は十日[とおか]、年末[ねんまつ]年始[ねんし]の新幹線[しんかんせん]や特急[とっきゅう]の指定席[していせき]の予約[よやく]について発表[はっぴょう]しました。', 'On the 10th, the six JR companies announced the reserved-seat bookings for the Shinkansen and limited express trains over the year-end and New Year holidays.', '特急 is a limited express train. 指定席 is a reserved seat.'],
+            ['12月[がつ]二十五日[にじゅうごにち]から1月[がつ]五日[いつか]までの予約[よやく]は、九日[ここのか]の時点[じてん]で去年[きょねん]より2%増[ふ]えています。', 'As of the 9th, bookings for December 25 to January 5 were up 2% on last year.', '〜の時点で means "as of (a point in time)".'],
+            ['予約[よやく]がいちばん多[おお]いのは、下[くだ]りが12月[がつ]二十九日[にじゅうくにち]、上[のぼ]りが1月[がつ]三日[みっか]です。', 'The busiest days for bookings are December 29 for trains going out and January 3 for trains coming back.', '下り are trains heading away from Tokyo, 上り trains heading towards Tokyo.'],
+            ['東京[とうきょう]から新大阪[しんおおさか]や博多[はかた]へ行[い]く下[くだ]りは、二十六日[にじゅうろくにち]、二十九日[にじゅうくにち]、三十日[さんじゅうにち]の午前[ごぜん]が込[こ]んでいます。', 'Trains from Tokyo to Shin-Osaka and Hakata are crowded on the mornings of the 26th, 29th and 30th.', 'Shin-Osaka is the Shinkansen station for Osaka. Hakata is the main station in Fukuoka.'],
+            ['東海道[とうかいどう]新幹線[しんかんせん]は1月[がつ]三日[みっか]に、年末[ねんまつ]年始[ねんし]としてはいちばん多[おお]い486本[ほん]を走[はし]らせます。', 'On January 3 the Tokaido Shinkansen will run 486 trains, the most ever over the New Year holidays.', 'The Tokaido Shinkansen runs between Tokyo, Nagoya and Osaka.'],
+            ['JRは、込[こ]む日[ひ]を避[さ]けたり、席[せき]が空[あ]いている夜[よる]の電車[でんしゃ]を使[つか]ったりするように呼[よ]びかけています。', 'JR is asking people to avoid the busy days or to use evening trains, which have free seats.', '呼びかける means to call on, to appeal to (people).'],
+          ],
+        },
+        N3: {
+          title: '年末[ねんまつ]年始[ねんし]のJR指定席[していせき]予約[よやく]2%増[ぞう]　ピークは下[くだ]り二十九日[にじゅうくにち]、上[のぼ]り三日[みっか]',
+          lines: [
+            ['JR旅客[りょかく]6社[しゃ]は十日[とおか]、年末[ねんまつ]年始[ねんし]（12月[がつ]二十五日[にじゅうごにち]～1月[がつ]五日[いつか]）の新幹線[しんかんせん]や在来線[ざいらいせん]特急[とっきゅう]などの指定席[していせき]予約[よやく]状況[じょうきょう]を発表[はっぴょう]した。', 'On the 10th, the six JR passenger railway companies announced the state of reserved-seat bookings for the Shinkansen, conventional-line limited expresses and other trains over the year-end and New Year period (December 25 to January 5).', '旅客 means passengers. 在来線 are the ordinary (non-Shinkansen) lines. 状況 means situation, state.'],
+            ['九日[ここのか]時点[じてん]の予約[よやく]は約[やく]502万[まん]席[せき]で、前年[ぜんねん]同期[どうき]より2%増[ふ]えた。', 'Bookings as of the 9th came to about 5.02 million seats, up 2% from the same time last year.', '前年同期 means the same period of the previous year.'],
+            ['混雑[こんざつ]のピークは下[くだ]りが12月[がつ]二十九日[にじゅうくにち]、上[のぼ]りが1月[がつ]三日[みっか]になる見通[みとお]しだ。', 'The peaks of the crowds are expected on December 29 for outbound trains and January 3 for trains heading back.', '混雑 means crowding. 見通し means outlook, expectation. 下り head away from Tokyo, 上り towards it.'],
+            ['東海道[とうかいどう]新幹線[しんかんせん]では、予約[よやく]できる599万[まん]席[せき]のうち、すでに240万[まん]席[せき]が埋[う]まっている。', 'On the Tokaido Shinkansen, 2.4 million of the 5.99 million seats that can be booked are already taken.', '埋まる means (seats) to be filled.'],
+            ['1月[がつ]三日[みっか]には、年末[ねんまつ]年始[ねんし]として過去[かこ]最多[さいた]となる486本[ほん]を運転[うんてん]する予定[よてい]だ。', 'On January 3 it plans to run 486 trains, the most ever for the New Year period.', '過去最多 means the most ever.'],
+            ['東京[とうきょう]駅[えき]から新大阪[しんおおさか]駅[えき]や博多[はかた]駅[えき]へ向[む]かう下[くだ]りは、二十六日[にじゅうろくにち]と二十九日[にじゅうくにち]、三十日[さんじゅうにち]の午前[ごぜん]を中心[ちゅうしん]に混雑[こんざつ]している。', 'Outbound trains from Tokyo Station to Shin-Osaka and Hakata are crowded, mainly on the mornings of the 26th, 29th and 30th.', '〜を中心に means "centring on, mainly".'],
+            ['各社[かくしゃ]は、ピークを避[さ]けた予約[よやく]や、比較的[ひかくてき]空席[くうせき]のある夜間[やかん]の列車[れっしゃ]の利用[りよう]を呼[よ]びかけている。', 'The companies are asking people to book away from the peaks and to use evening trains, which have relatively many empty seats.', '比較的 means relatively. 空席 means an empty seat. 夜間 means night-time, evening.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-10-airline-system-outage',
       date: '2026-12-10',
       emoji: '✈️',

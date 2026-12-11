@@ -20358,5 +20358,260 @@
     "よねんせい",
     "fourth-year pupil, fourth-grader",
     "number + counter"
+  ],
+  "ボーナス": [
+    "ボーナス",
+    "bonus",
+    "noun"
+  ],
+  "78万3600円": [
+    "ななじゅうはちまんさんぜんろっぴゃくえん",
+    "783,600 yen",
+    "number + counter"
+  ],
+  "約78万3600円": [
+    "やくななじゅうはちまんさんぜんろっぴゃくえん",
+    "about 783,600 yen",
+    "number + counter"
+  ],
+  "78万円": [
+    "ななじゅうはちまんえん",
+    "780,000 yen",
+    "number + counter"
+  ],
+  "約78万円": [
+    "やくななじゅうはちまんえん",
+    "about 780,000 yen",
+    "number + counter"
+  ],
+  "3万7500円": [
+    "さんまんななせんごひゃくえん",
+    "37,500 yen",
+    "number + counter"
+  ],
+  "約3万7500円": [
+    "やくさんまんななせんごひゃくえん",
+    "about 37,500 yen",
+    "number + counter"
+  ],
+  "319万円": [
+    "さんびゃくじゅうきゅうまんえん",
+    "3.19 million yen",
+    "number + counter"
+  ],
+  "約319万円": [
+    "やくさんびゃくじゅうきゅうまんえん",
+    "about 3.19 million yen",
+    "number + counter"
+  ],
+  "約535万円": [
+    "やくごひゃくさんじゅうごまんえん",
+    "about 5.35 million yen",
+    "number + counter"
+  ],
+  "約656万円": [
+    "やくろっぴゃくごじゅうろくまんえん",
+    "about 6.56 million yen",
+    "number + counter"
+  ],
+  "約5%": [
+    "やくごパーセント",
+    "about 5%",
+    "number"
+  ],
+  "同額": [
+    "どうがく",
+    "the same amount",
+    "noun"
+  ],
+  "衆参": [
+    "しゅうさん",
+    "both houses of the Diet (House of Representatives and House of Councillors)",
+    "noun"
+  ],
+  "衆参両院": [
+    "しゅうさんりょういん",
+    "both houses of the Diet",
+    "noun"
+  ],
+  "身を切る改革": [
+    "みをきるかいかく",
+    "\"reform that cuts into one's own flesh\" (politicians cutting their own pay first)",
+    "expression"
+  ],
+  "感激": [
+    "かんげき",
+    "being deeply moved",
+    "noun"
+  ],
+  "コンサートホール": [
+    "コンサートホール",
+    "concert hall",
+    "noun"
+  ],
+  "1500人": [
+    "せんごひゃくにん",
+    "1,500 people",
+    "number + counter"
+  ],
+  "約1500人": [
+    "やくせんごひゃくにん",
+    "about 1,500 people",
+    "number + counter"
+  ],
+  "1300人": [
+    "せんさんびゃくにん",
+    "1,300 people",
+    "number + counter"
+  ],
+  "約1300人": [
+    "やくせんさんびゃくにん",
+    "about 1,300 people",
+    "number + counter"
+  ],
+  "いただく": [
+    "いただく",
+    "to receive (humble)",
+    "verb"
+  ],
+  "見守る": [
+    "みまもる",
+    "to watch over, to look on",
+    "verb"
+  ],
+  "北川進": [
+    "きたがわすすむ",
+    "Susumu Kitagawa (2025 Nobel chemistry winner)",
+    "name"
+  ],
+  "硤合憲三": [
+    "そあいけんそう",
+    "Kensō Soai (2026 Nobel chemistry winner)",
+    "name"
+  ],
+  "年末年始": [
+    "ねんまつねんし",
+    "the year-end and New Year holidays",
+    "noun"
+  ],
+  "ふるさと": [
+    "ふるさと",
+    "hometown",
+    "noun"
+  ],
+  "2%": [
+    "にパーセント",
+    "2%",
+    "number"
+  ],
+  "486本": [
+    "よんひゃくはちじゅうろっぽん",
+    "486 (trains)",
+    "number + counter"
+  ],
+  "上り": [
+    "のぼり",
+    "up (train), heading towards Tokyo",
+    "noun"
+  ],
+  "下り": [
+    "くだり",
+    "down (train), heading away from Tokyo",
+    "noun"
+  ],
+  "新大阪": [
+    "しんおおさか",
+    "Shin-Osaka (station)",
+    "place name"
+  ],
+  "博多": [
+    "はかた",
+    "Hakata (Fukuoka)",
+    "place name"
+  ],
+  "東海道新幹線": [
+    "とうかいどうしんかんせん",
+    "Tokaido Shinkansen",
+    "place name"
+  ],
+  "旅客": [
+    "りょかく",
+    "passengers",
+    "noun"
+  ],
+  "JR旅客6社": [
+    "ジェイアールりょかくろくしゃ",
+    "the six JR passenger railway companies",
+    "organization"
+  ],
+  "6社": [
+    "ろくしゃ",
+    "six companies",
+    "number + counter"
+  ],
+  "在来線": [
+    "ざいらいせん",
+    "conventional (non-Shinkansen) lines",
+    "noun"
+  ],
+  "約502万席": [
+    "やくごひゃくにまんせき",
+    "about 5.02 million seats",
+    "number + counter"
+  ],
+  "599万席": [
+    "ごひゃくきゅうじゅうきゅうまんせき",
+    "5.99 million seats",
+    "number + counter"
+  ],
+  "240万席": [
+    "にひゃくよんじゅうまんせき",
+    "2.4 million seats",
+    "number + counter"
+  ],
+  "比較的": [
+    "ひかくてき",
+    "relatively",
+    "adverb"
+  ],
+  "夜間": [
+    "やかん",
+    "night-time, evening",
+    "noun"
+  ],
+  "いただき": [
+    "いただき",
+    "receiving (humble; stem of いただく)",
+    "verb"
+  ],
+  "二十五日": [
+    "にじゅうごにち",
+    "the 25th (of the month)",
+    "noun"
+  ],
+  "二十六日": [
+    "にじゅうろくにち",
+    "the 26th (of the month)",
+    "noun"
+  ],
+  "東海道": [
+    "とうかいどう",
+    "Tokaido (the old Tokyo–Kyoto road; the line along it)",
+    "place name"
+  ],
+  "管理職": [
+    "かんりしょく",
+    "managerial post; managers",
+    "noun"
+  ],
+  "指定席": [
+    "していせき",
+    "reserved seat",
+    "noun"
+  ],
+  "授賞式": [
+    "じゅしょうしき",
+    "award ceremony",
+    "noun"
   ]
 }
