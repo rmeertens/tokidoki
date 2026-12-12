@@ -20613,5 +20613,350 @@
     "じゅしょうしき",
     "award ceremony",
     "noun"
+  ],
+  "66兆円": [
+    "ろくじゅうろくちょうえん",
+    "66 trillion yen",
+    "number + counter"
+  ],
+  "66兆3000億円": [
+    "ろくじゅうろくちょうさんぜんおくえん",
+    "66.3 trillion yen",
+    "number + counter"
+  ],
+  "66兆3000億円程度": [
+    "ろくじゅうろくちょうさんぜんおくえんていど",
+    "about 66.3 trillion yen",
+    "number + counter"
+  ],
+  "66.3兆円": [
+    "ろくじゅうろくてんさんちょうえん",
+    "66.3 trillion yen",
+    "number + counter"
+  ],
+  "43兆円": [
+    "よんじゅうさんちょうえん",
+    "43 trillion yen",
+    "number + counter"
+  ],
+  "約43兆円": [
+    "やくよんじゅうさんちょうえん",
+    "about 43 trillion yen",
+    "number + counter"
+  ],
+  "20兆円": [
+    "にじゅっちょうえん",
+    "20 trillion yen",
+    "number + counter"
+  ],
+  "1.5倍": [
+    "いってんごばい",
+    "1.5 times",
+    "number + counter"
+  ],
+  "約1.5倍": [
+    "やくいってんごばい",
+    "about 1.5 times",
+    "number + counter"
+  ],
+  "2031年度": [
+    "にせんさんじゅういちねんど",
+    "fiscal 2031",
+    "number + counter"
+  ],
+  "9000億円": [
+    "きゅうせんおくえん",
+    "900 billion yen",
+    "number + counter"
+  ],
+  "およそ9000億円": [
+    "およそきゅうせんおくえん",
+    "about 900 billion yen",
+    "number + counter"
+  ],
+  "約9000億円": [
+    "やくきゅうせんおくえん",
+    "about 900 billion yen",
+    "number + counter"
+  ],
+  "500億円": [
+    "ごひゃくおくえん",
+    "50 billion yen",
+    "number + counter"
+  ],
+  "約500億円": [
+    "やくごひゃくおくえん",
+    "about 50 billion yen",
+    "number + counter"
+  ],
+  "76分": [
+    "ななじゅうろっぷん",
+    "76 minutes",
+    "number + counter"
+  ],
+  "8強": [
+    "はちきょう",
+    "the last eight (quarter-finalists)",
+    "noun"
+  ],
+  "整備": [
+    "せいび",
+    "maintenance; building up, improvement",
+    "noun"
+  ],
+  "書き込む": [
+    "かきこむ",
+    "to write in, to fill in",
+    "verb"
+  ],
+  "税収": [
+    "ぜいしゅう",
+    "tax revenue",
+    "noun"
+  ],
+  "まかなう": [
+    "まかなう",
+    "to cover (costs), to pay for",
+    "verb"
+  ],
+  "課税": [
+    "かぜい",
+    "taxation",
+    "noun"
+  ],
+  "法人課税": [
+    "ほうじんかぜい",
+    "corporate taxation",
+    "noun"
+  ],
+  "税制": [
+    "ぜいせい",
+    "tax system",
+    "noun"
+  ],
+  "税制措置": [
+    "ぜいせいそち",
+    "tax measures",
+    "noun"
+  ],
+  "防衛力整備計画": [
+    "ぼうえいりょくせいびけいかく",
+    "Defense Buildup Program",
+    "noun"
+  ],
+  "卓越": [
+    "たくえつ",
+    "excellence",
+    "noun"
+  ],
+  "国際卓越研究大学": [
+    "こくさいたくえつけんきゅうだいがく",
+    "university of international research excellence (government status)",
+    "noun"
+  ],
+  "助成": [
+    "じょせい",
+    "grant, subsidy",
+    "noun"
+  ],
+  "助成金": [
+    "じょせいきん",
+    "grant, subsidy",
+    "noun"
+  ],
+  "東大": [
+    "とうだい",
+    "University of Tokyo (short)",
+    "organization"
+  ],
+  "わいろ": [
+    "わいろ",
+    "bribe",
+    "noun"
+  ],
+  "落選": [
+    "らくせん",
+    "not being chosen; losing an election",
+    "noun"
+  ],
+  "実効": [
+    "じっこう",
+    "actual effect",
+    "noun"
+  ],
+  "実効的": [
+    "じっこうてき",
+    "effective",
+    "na-adjective"
+  ],
+  "整う": [
+    "ととのう",
+    "to be ready, to be in place",
+    "verb"
+  ],
+  "汚職": [
+    "おしょく",
+    "corruption",
+    "noun"
+  ],
+  "ガバナンス": [
+    "がばなんす",
+    "governance",
+    "noun"
+  ],
+  "歩み": [
+    "あゆみ",
+    "step, progress",
+    "noun"
+  ],
+  "取り組む": [
+    "とりくむ",
+    "to work on, to tackle",
+    "verb"
+  ],
+  "卓球": [
+    "たっきゅう",
+    "table tennis",
+    "noun"
+  ],
+  "早田ひな": [
+    "はやたひな",
+    "Hayata Hina (table tennis player)",
+    "name"
+  ],
+  "早田": [
+    "はやた",
+    "Hayata (table tennis player)",
+    "name"
+  ],
+  "香港": [
+    "ほんこん",
+    "Hong Kong",
+    "place name"
+  ],
+  "WTTファイナルズ": [
+    "だぶりゅーてぃーてぃーふぁいなるず",
+    "WTT Finals (table tennis tournament)",
+    "noun"
+  ],
+  "ゲームカウント": [
+    "げーむかうんと",
+    "score in games",
+    "noun"
+  ],
+  "張本美和": [
+    "はりもとみわ",
+    "Harimoto Miwa (table tennis player)",
+    "name"
+  ],
+  "橋本帆乃香": [
+    "はしもとほのか",
+    "Hashimoto Honoka (table tennis player)",
+    "name"
+  ],
+  "王曼昱": [
+    "おうまんいく",
+    "Wang Manyu (Chinese table tennis player)",
+    "name"
+  ],
+  "勝てる": [
+    "かてる",
+    "to be able to win",
+    "verb"
+  ],
+  "奪い返す": [
+    "うばいかえす",
+    "to take back, to win back",
+    "verb"
+  ],
+  "激闘": [
+    "げきとう",
+    "fierce fight",
+    "noun"
+  ],
+  "勝ち切る": [
+    "かちきる",
+    "to see a win through",
+    "verb"
+  ],
+  "2連覇": [
+    "にれんぱ",
+    "two titles in a row",
+    "number + counter"
+  ],
+  "初勝利": [
+    "はつしょうり",
+    "first win",
+    "noun"
+  ],
+  "防衛費": [
+    "ぼうえいひ",
+    "defence spending",
+    "noun"
+  ],
+  "関連費": [
+    "かんれんひ",
+    "related costs",
+    "noun"
+  ],
+  "安全保障関連費": [
+    "あんぜんほしょうかんれんひ",
+    "security-related spending",
+    "noun"
+  ],
+  "上振れ": [
+    "うわぶれ",
+    "coming out higher than forecast",
+    "noun"
+  ],
+  "上振れ分": [
+    "うわぶれぶん",
+    "the amount above forecast",
+    "noun"
+  ],
+  "税外収入": [
+    "ぜいがいしゅうにゅう",
+    "non-tax revenue",
+    "noun"
+  ],
+  "来年末": [
+    "らいねんまつ",
+    "the end of next year",
+    "noun"
+  ],
+  "具体的": [
+    "ぐたいてき",
+    "concrete, specific",
+    "na-adjective"
+  ],
+  "長期的": [
+    "ちょうきてき",
+    "long-term",
+    "na-adjective"
+  ],
+  "運用益": [
+    "うんようえき",
+    "investment returns",
+    "noun"
+  ],
+  "準々決勝": [
+    "じゅんじゅんけっしょう",
+    "quarter-final",
+    "noun"
+  ],
+  "1回戦": [
+    "いっかいせん",
+    "first round",
+    "number + counter"
+  ],
+  "勝ち上がる": [
+    "かちあがる",
+    "to advance (by winning)",
+    "verb"
+  ],
+  "王選手": [
+    "おうせんしゅ",
+    "Wang (Wang Manyu, the player)",
+    "name"
   ]
 }

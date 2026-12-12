@@ -27,6 +27,169 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-12-defense-budget-66-trillion',
+      date: '2026-12-12',
+      emoji: '🛡️',
+      titleEn: 'Takaichi says Japan will spend about ¥66.3 trillion on defence over five years, 1.5 times the current plan',
+      sources: [
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUA1110Y0R11C26A2000000/' },
+        { name: 'Bloomberg', url: 'https://www.bloomberg.com/jp/news/articles/2026-12-11/TPPIAGT96OSG00' },
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026121101483&g=pol&m=rss' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261211de90193' },
+      ],
+      quiz: [
+        ['How much will Japan spend on defence over the five years?', 'About 66.3 trillion yen', 'About 43 trillion yen', 'About 6.6 trillion yen', 'About 90 billion yen'],
+        ['How does that compare with the current five-year plan?', 'About 1.5 times as much', 'About the same', 'About three times as much', 'About half as much'],
+        ['What tax will the government think about raising?', 'Taxes on companies', 'A tax on foreign tourists', 'Taxes on students', 'A tax on rice'],
+      ],
+      levels: {
+        N5: {
+          title: '国[くに]を　守[まも]る　お金[かね]　5年間[ねんかん]で　66兆[ちょう]円[えん]に',
+          lines: [
+            ['十一日[じゅういちにち]、高市[たかいち]総理[そうり]大臣[だいじん]が　国[くに]を　守[まも]る　お金[かね]に　ついて　話[はな]しました。', 'On the 11th, Prime Minister Takaichi talked about the money for defending the country.'],
+            ['来年[らいねん]の　4月[がつ]から　5年間[ねんかん]の　防衛費[ぼうえいひ]は　およそ　66兆[ちょう]3000億[おく]円[えん]に　なります。', 'Defence spending for the five years from next April will be about 66.3 trillion yen.', '防衛費 means defence spending. 兆 is a trillion and 億 a hundred million. Japan\'s budget year starts in April.'],
+            ['今[いま]の　計画[けいかく]の　43兆[ちょう]円[えん]の　1.5倍[ばい]ぐらいです。', 'That is about 1.5 times the current plan\'s 43 trillion yen.', '〜倍 means "~ times (as much)".'],
+            ['2031年[ねん]には、国[くに]を　守[まも]る　お金[かね]などを　GDPの　3%ぐらいに　します。', 'By 2031, the money for defending the country and so on will be about 3% of GDP.', 'GDP is the value of everything a country produces in a year. This 3% also counts spending such as roads, ports and cyber security.'],
+            ['足[た]りない　お金[かね]の　一部[いちぶ]は、会社[かいしゃ]の　税金[ぜいきん]なども　考[かんが]えます。', 'For part of the money that is missing, they will also think about taxes on companies and so on.', 'The government will decide by the end of next year whether to raise taxes, including corporate tax.'],
+            ['政府[せいふ]は　これから、国[くに]を　守[まも]る　ための　大切[たいせつ]な　文書[ぶんしょ]を　新[あたら]しく　します。', 'The government is now going to rewrite its important documents on defending the country.', 'These are Japan\'s three security documents, including the National Security Strategy, last revised in 2022.'],
+          ],
+        },
+        N4: {
+          title: '防衛費[ぼうえいひ]　来年度[らいねんど]から5年間[ねんかん]で66兆[ちょう]3000億[おく]円[えん]に',
+          lines: [
+            ['高市[たかいち]総理[そうり]大臣[だいじん]は十一日[じゅういちにち]、来年度[らいねんど]から5年間[ねんかん]の防衛費[ぼうえいひ]を、およそ66兆[ちょう]3000億[おく]円[えん]にすると発表[はっぴょう]しました。', 'On the 11th, Prime Minister Takaichi announced that defence spending for the five years from next fiscal year will be about 66.3 trillion yen.', '来年度 means the next fiscal year, which starts in April. 防衛費 means defence spending.'],
+            ['今[いま]の計画[けいかく]の43兆[ちょう]円[えん]より20兆[ちょう]円[えん]以上[いじょう]多[おお]く、およそ1.5倍[ばい]になります。', 'That is more than 20 trillion yen more than the current plan\'s 43 trillion yen, about 1.5 times as much.'],
+            ['インフラやサイバー対策[たいさく]など、関係[かんけい]する費用[ひよう]も合[あ]わせると、2031年度[ねんど]にはGDPのおよそ3%になる予定[よてい]です。', 'Together with related costs such as infrastructure and cyber security, it is planned to reach about 3% of GDP in fiscal 2031.', 'インフラ is infrastructure (roads, ports, airports). 対策 means measures against something.'],
+            ['必要[ひつよう]なお金[かね]は、しばらくは支出[ししゅつ]を見直[みなお]したり、予想[よそう]より多[おお]かった税金[ぜいきん]を使[つか]ったりして集[あつ]めます。', 'For now, the money needed will be found by reviewing spending and using taxes that came in higher than expected.', '支出 means spending. 見直す means to review, to look at again.'],
+            ['それでも足[た]りないおよそ9000億[おく]円[えん]は、会社[かいしゃ]の税金[ぜいきん]も含[ふく]めて、来年[らいねん]の終[お]わりまでに検討[けんとう]します。', 'For the roughly 900 billion yen still missing, the government will consider options, including taxes on companies, by the end of next year.', '検討する means to consider, to look into.'],
+            ['政府[せいふ]と与党[よとう]は、安全[あんぜん]保障[ほしょう]の三[みっ]つの文書[ぶんしょ]を変[か]える準備[じゅんび]を急[いそ]いでいます。', 'The government and the ruling parties are hurrying to prepare changes to the three security documents.', '与党 means the ruling party or parties. 安全保障 means (national) security.'],
+          ],
+        },
+        N3: {
+          title: '防衛費[ぼうえいひ]、5年間[ねんかん]で66.3兆[ちょう]円[えん]　現行[げんこう]計画[けいかく]の1.5倍[ばい]に　首相[しゅしょう]が表明[ひょうめい]',
+          lines: [
+            ['高市[たかいち]首相[しゅしょう]は十一日[じゅういちにち]、2027年度[ねんど]から5年間[ねんかん]の防衛費[ぼうえいひ]の総額[そうがく]を66兆[ちょう]3000億[おく]円[えん]程度[ていど]とする方針[ほうしん]を表明[ひょうめい]した。', 'On the 11th, Prime Minister Takaichi announced a plan to make the total defence spending for the five years from fiscal 2027 about 66.3 trillion yen.', '総額 means the total amount. 方針 means a policy, a plan. 表明する means to state, to announce (a position).'],
+            ['現行[げんこう]の計画[けいかく]の約[やく]43兆[ちょう]円[えん]から20兆[ちょう]円[えん]以上[いじょう]の増額[ぞうがく]で、約[やく]1.5倍[ばい]となる。', 'It is an increase of more than 20 trillion yen from the current plan\'s roughly 43 trillion yen, about 1.5 times as much.', '現行 means current, in force. 増額 means an increase in an amount.'],
+            ['安全[あんぜん]保障[ほしょう]関連[かんれん]3文書[ぶんしょ]の改定[かいてい]に合[あ]わせたもので、総額[そうがく]は今後[こんご]、防衛力[ぼうえいりょく]整備[せいび]計画[けいかく]に書[か]き込[こ]まれる見通[みとお]しだ。', 'It comes with the revision of the three security documents, and the total is expected to be written into the Defense Buildup Program.', '改定 means revision. 防衛力整備計画 (Defense Buildup Program) is one of the three documents. 見通し means an outlook, what is expected.'],
+            ['インフラ整備[せいび]やサイバー防衛[ぼうえい]、宇宙[うちゅう]開発[かいはつ]などの関連[かんれん]経費[けいひ]を合[あ]わせた安全[あんぜん]保障[ほしょう]関連[かんれん]費[ひ]は、2031年度[ねんど]に国内[こくない]総生産[そうせいさん]（GDP）比[ひ]で約[やく]3%に達[たっ]する。', 'Security-related spending, including related costs such as infrastructure, cyber defence and space development, will reach about 3% of gross domestic product (GDP) in fiscal 2031.', '経費 means costs, expenses. 国内総生産 is gross domestic product. 〜比 means "as a ratio of". 達する means to reach.'],
+            ['財源[ざいげん]は当面[とうめん]、歳出[さいしゅつ]改革[かいかく]や税収[ぜいしゅう]の上振[うわぶ]れ分[ぶん]、税外[ぜいがい]収入[しゅうにゅう]でまかなう方針[ほうしん]だ。', 'For the time being, the money is to be covered by spending reform, tax revenue above forecasts and non-tax revenue.', '財源 means a source of funds. 当面 means for the time being. 上振れ means coming out higher than forecast. まかなう means to cover (costs).'],
+            ['一方[いっぽう]、2031年度[ねんど]に新[あら]たに必要[ひつよう]となる約[やく]9000億[おく]円[えん]について、首相[しゅしょう]は「法人[ほうじん]課税[かぜい]も含[ふく]め、税制[ぜいせい]措置[そち]について来年末[らいねんまつ]に向[む]けて検討[けんとう]を行[おこな]う」と述[の]べた。', 'Meanwhile, on the roughly 900 billion yen newly needed in fiscal 2031, the prime minister said, "We will consider tax measures, including corporate taxation, toward the end of next year."', '法人課税 means taxation of companies. 税制措置 means tax measures. 来年末 means the end of next year.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-12-utokyo-not-certified',
+      date: '2026-12-12',
+      emoji: '🎓',
+      titleEn: 'The University of Tokyo misses out on the government\'s top research university status for the second time',
+      sources: [
+        { name: 'Ministry of Education (MEXT)', url: 'https://www.mext.go.jp/b_menu/houdou/mext_01714.html' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261211de90236' },
+        { name: 'ANN (KSB)', url: 'https://news.ksb.co.jp/ann/article/17126274' },
+        { name: 'Todai Shimbun', url: 'https://www.todaishimbun.org/excellence_20261211/' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUD104YB0Q6A211C2000000/' },
+      ],
+      quiz: [
+        ['About how much money a year would the University of Tokyo have received?', 'About 50 billion yen', 'About 5 million yen', 'About 500 million yen', 'About 5 trillion yen'],
+        ['How many times has the University of Tokyo not been chosen?', 'Twice', 'Once', 'Three times', 'Five times'],
+        ['Who announced the result?', 'The Ministry of Education', 'The University of Tokyo', 'The Prime Minister', 'The students\' union'],
+      ],
+      levels: {
+        N5: {
+          title: '東京[とうきょう]大学[だいがく]　国[くに]の　特別[とくべつ]な　大学[だいがく]に　選[えら]ばれませんでした',
+          lines: [
+            ['十一日[じゅういちにち]、文部科学省[もんぶかがくしょう]が　大学[だいがく]の　審査[しんさ]の　結果[けっか]を　発表[はっぴょう]しました。', 'On the 11th, the Ministry of Education announced the results of its review of universities.', '文部科学省 is the Ministry of Education, Culture, Sports, Science and Technology. 審査 means an examination, a review.'],
+            ['国[くに]は　世界[せかい]で　トップの　研究[けんきゅう]を　目指[めざ]す　大学[だいがく]を　選[えら]んで、お金[かね]を　出[だ]します。', 'The government chooses universities aiming for world-leading research and gives them money.', 'They are called 国際卓越研究大学, "universities of international research excellence". 目指す means to aim for.'],
+            ['東京[とうきょう]大学[だいがく]は　選[えら]ばれませんでした。', 'The University of Tokyo was not chosen.'],
+            ['選[えら]ばれたら、1年[ねん]に　およそ　500億[おく]円[えん]を　もらう　予定[よてい]でした。', 'If it had been chosen, it was going to receive about 50 billion yen a year.', '億 is a hundred million, so 500億 is 50 billion.'],
+            ['東京[とうきょう]大学[だいがく]の　計画[けいかく]は　まだ　十分[じゅうぶん]では　ないと　言[い]われました。', 'The university was told that its plan was not yet good enough.', 'The experts said, for example, that it had not shown clear rules for sharing out the money.'],
+            ['東京[とうきょう]大学[だいがく]の　先生[せんせい]が　お金[かね]を　もらった　事件[じけん]なども　ありました。', 'There had also been problems such as a case of University of Tokyo professors taking money.', 'Professors at the medical school were involved in a bribery case.'],
+            ['東京[とうきょう]大学[だいがく]が　選[えら]ばれなかったのは　2回目[かいめ]です。', 'This is the second time the University of Tokyo has not been chosen.'],
+          ],
+        },
+        N4: {
+          title: '東京[とうきょう]大学[だいがく]　「国際[こくさい]卓越[たくえつ]研究[けんきゅう]大学[だいがく]」に選[えら]ばれず',
+          lines: [
+            ['文部科学省[もんぶかがくしょう]は十一日[じゅういちにち]、東京[とうきょう]大学[だいがく]を「国際[こくさい]卓越[たくえつ]研究[けんきゅう]大学[だいがく]」に選[えら]ばないと発表[はっぴょう]しました。', 'On the 11th, the Ministry of Education announced that it will not choose the University of Tokyo as a "university of international research excellence".', '卓越 means excellence. 〜ず at the end of a headline means "not ~".'],
+            ['国際[こくさい]卓越[たくえつ]研究[けんきゅう]大学[だいがく]は、世界[せかい]のトップレベルの研究[けんきゅう]を目指[めざ]す大学[だいがく]を、国[くに]が特別[とくべつ]に支援[しえん]する制度[せいど]です。', 'It is a system in which the government gives special support to universities aiming for world-class research.', '支援する means to support. 制度 means a system.'],
+            ['選[えら]ばれると、1年[ねん]におよそ500億[おく]円[えん]の助成金[じょせいきん]がもらえる予定[よてい]でした。', 'If chosen, it was going to get a grant of about 50 billion yen a year.', '助成金 means a grant, a subsidy.'],
+            ['専門家[せんもんか]の会議[かいぎ]は、研究[けんきゅう]のお金[かね]をどう分[わ]けるかなど、東大[とうだい]の計画[けいかく]がまだ具体的[ぐたいてき]ではないと判断[はんだん]しました。', 'A panel of experts judged that the university\'s plan, such as how to share out research money, was not yet concrete.', '東大 is the short name of 東京大学. 具体的 means concrete, specific. 判断する means to judge.'],
+            ['東大[とうだい]の医学部[いがくぶ]の教授[きょうじゅ]がわいろを受[う]け取[と]った事件[じけん]など、問題[もんだい]が続[つづ]いていました。', 'There had been a string of problems, such as a case of the university\'s medical school professors taking bribes.', 'わいろ (賄賂) means a bribe. 医学部 is a medical school.'],
+            ['東大[とうだい]が選[えら]ばれなかったのは、2回目[かいめ]です。', 'This is the second time the university has not been chosen.'],
+            ['これまでに、東北[とうほく]大学[だいがく]などが選[えら]ばれています。', 'So far, universities such as Tohoku University have been chosen.', 'Tohoku University in Sendai was the first, chosen in 2024.'],
+          ],
+        },
+        N3: {
+          title: '東大[とうだい]、国際[こくさい]卓越[たくえつ]研究[けんきゅう]大学[だいがく]に認定[にんてい]されず　2度目[どめ]の落選[らくせん]',
+          lines: [
+            ['文部科学省[もんぶかがくしょう]は十一日[じゅういちにち]、東京[とうきょう]大学[だいがく]を「国際[こくさい]卓越[たくえつ]研究[けんきゅう]大学[だいがく]」に認定[にんてい]しないとする有識者[ゆうしきしゃ]会議[かいぎ]の審査[しんさ]結果[けっか]を公表[こうひょう]した。', 'On the 11th, the Ministry of Education published the result of an expert panel\'s review, which said the University of Tokyo should not be certified as a "university of international research excellence".', '認定する means to certify, to recognise officially. 有識者会議 is a panel of experts. 公表する means to make public.'],
+            ['国際[こくさい]卓越[たくえつ]研究[けんきゅう]大学[だいがく]は、世界[せかい]トップレベルの研究[けんきゅう]を目指[めざ]す大学[だいがく]を国[くに]が選[えら]び、大学[だいがく]ファンドの運用益[うんようえき]で長期的[ちょうきてき]に支援[しえん]する制度[せいど]だ。', 'It is a system in which the government picks universities aiming for world-class research and supports them over the long term with the returns of a university fund.', 'The university fund is a large government fund invested on the markets. 運用益 means investment returns.'],
+            ['認定[にんてい]されれば年間[ねんかん]約[やく]500億[おく]円[えん]規模[きぼ]の助成[じょせい]が見込[みこ]まれていたが、見送[みおく]られることになった。', 'If certified, it was expected to receive grants on the scale of about 50 billion yen a year, but that support has now been put off.', '規模 means scale. 見込む means to expect. 見送る here means to pass on, to put off.'],
+            ['東大[とうだい]は前回[ぜんかい]の公募[こうぼ]に続[つづ]く2度目[どめ]の落選[らくせん]で、1年間[ねんかん]にわたって審査[しんさ]が続[つづ]けられていた。', 'It is the university\'s second failure after the previous round, and its review had been continued for a year.', '公募 means an open call for applications. 落選 means not being chosen. 〜にわたって means "over (a period)".'],
+            ['会議[かいぎ]は、予算[よさん]やポストを配分[はいぶん]する実効的[じっこうてき]な基準[きじゅん]や仕組[しく]みが整[ととの]ったとは判断[はんだん]できないとした。', 'The panel said it could not conclude that effective rules and systems for sharing out budgets and posts were in place.', '配分する means to allocate. 実効的 means effective. 整う means to be in place, to be ready.'],
+            ['東大[とうだい]の医学部[いがくぶ]教授[きょうじゅ]らによる汚職[おしょく]事件[じけん]など不祥事[ふしょうじ]が相次[あいつ]ぎ、東大[とうだい]はガバナンスの改善[かいぜん]も求[もと]められていた。', 'There had been a series of scandals, such as a corruption case involving the university\'s medical school professors, and the university had also been asked to improve its governance.', '汚職 means corruption. 不祥事 means a scandal. 相次ぐ means to happen one after another.'],
+            ['東大[とうだい]は「改革[かいかく]の歩[あゆ]みを止[と]めることのないよう今後[こんご]も取[と]り組[く]んでまいります」とコメントした。', 'The university commented, "We will keep working so that the progress of our reforms does not stop."', '歩み means a step, progress. 〜てまいります is a humble form of 〜ていきます.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-12-hayata-beats-world-number-one',
+      date: '2026-12-12',
+      emoji: '🏓',
+      titleEn: 'Table tennis: Hina Hayata beats world No. 1 Wang Manyu for the first time at the WTT Finals in Hong Kong',
+      sources: [
+        { name: 'Nikkan Sports (Infoseek)', url: 'https://news.infoseek.co.jp/article/nikkansports_202612110001085/' },
+        { name: 'Daily Sports', url: 'https://www.daily.co.jp/general/2026/12/11/0021126387.shtml' },
+        { name: 'TV Tokyo Sports', url: 'https://www.tv-tokyo.co.jp/sports/articles/2026/12/044476.html' },
+        { name: 'NTV (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/1b3bfdae409fddc78f3d561abc127076c99be4ed' },
+      ],
+      quiz: [
+        ['Who did Hina Hayata beat?', 'The world No. 1, Wang Manyu', 'Her teammate Miwa Harimoto', 'A player from Germany', 'The world No. 6'],
+        ['What was the score in games?', '4–3', '4–0', '3–2', '4–1'],
+        ['How long did the match take?', '76 minutes', '30 minutes', '2 hours', '45 minutes'],
+      ],
+      levels: {
+        N5: {
+          title: '卓球[たっきゅう]　早田[はやた]ひな選手[せんしゅ]が　世界[せかい]1位[い]に　初[はじ]めて　勝[か]ちました',
+          lines: [
+            ['香港[ほんこん]で　卓球[たっきゅう]の　大会[たいかい]「WTTファイナルズ」が　あります。', 'The table tennis tournament "WTT Finals" is taking place in Hong Kong.', 'The WTT Finals is the season-ending event for the world\'s top players. It runs from the 9th to the 13th.'],
+            ['日本[にほん]の　早田[はやた]ひな選手[せんしゅ]が、世界[せかい]1位[い]の　中国[ちゅうごく]の　王曼昱[おうまんいく]選手[せんしゅ]に　勝[か]ちました。', 'Japan\'s Hina Hayata beat China\'s Wang Manyu, the world No. 1.', 'Japanese reads Chinese names in Japanese style: 王曼昱 (Wang Manyu) is おう・まんいく.'],
+            ['早田[はやた]選手[せんしゅ]は　世界[せかい]6位[い]です。', 'Hayata is ranked sixth in the world.'],
+            ['早田[はやた]選手[せんしゅ]が　王[おう]選手[せんしゅ]に　勝[か]ったのは　初[はじ]めてです。', 'It is the first time Hayata has beaten Wang.'],
+            ['試合[しあい]は　4対[たい]3で、76分[ぷん]　かかりました。', 'The match finished 4–3 and took 76 minutes.', 'The players play up to seven games; the first to win four wins the match.'],
+            ['王[おう]選手[せんしゅ]は　この　大会[たいかい]で　2回[かい]　続[つづ]けて　優勝[ゆうしょう]して　いました。', 'Wang had won this tournament two times in a row.'],
+            ['早田[はやた]選手[せんしゅ]は　十二日[じゅうににち]、また　中国[ちゅうごく]の　選手[せんしゅ]と　試合[しあい]を　します。', 'On the 12th, Hayata plays another Chinese player.', 'This is the quarter-final.'],
+          ],
+        },
+        N4: {
+          title: '卓球[たっきゅう]　早田[はやた]ひな選手[せんしゅ]　世界[せかい]1位[い]の王曼昱[おうまんいく]選手[せんしゅ]に初[はじ]めて勝利[しょうり]',
+          lines: [
+            ['香港[ほんこん]で行[おこな]われている卓球[たっきゅう]の「WTTファイナルズ」で、早田[はやた]ひな選手[せんしゅ]が世界[せかい]1位[い]の王曼昱[おうまんいく]選手[せんしゅ]に勝[か]ちました。', 'At the "WTT Finals" table tennis tournament being held in Hong Kong, Hina Hayata beat the world No. 1, Wang Manyu.', 'The WTT Finals is the season-ending event for the world\'s top players. 王曼昱 (Wang Manyu) is from China.'],
+            ['世界[せかい]ランキング6位[い]の早田[はやた]選手[せんしゅ]にとって、王[おう]選手[せんしゅ]からの初[はじ]めての勝利[しょうり]です。', 'For Hayata, ranked sixth in the world, it is her first win against Wang.', '勝利 means a victory.'],
+            ['早田[はやた]選手[せんしゅ]は、ゲームカウント2対[たい]3で負[ま]けそうになりましたが、そこから逆転[ぎゃくてん]しました。', 'Hayata was close to losing at 2–3 in games, but came back from there.', '逆転する means to turn a game around, to come from behind.'],
+            ['最後[さいご]の第[だい]7ゲームは11対[たい]5で取[と]り、76分[ぷん]の試合[しあい]に勝[か]ちました。', 'She took the seventh and last game 11–5 and won the 76-minute match.', '第〜 makes ordinal numbers: 第7 is "the seventh".'],
+            ['王[おう]選手[せんしゅ]はこの大会[たいかい]で2回[かい]続[つづ]けて優勝[ゆうしょう]していたので、中国[ちゅうごく]のメディアも驚[おどろ]いて伝[つた]えました。', 'Wang had won this tournament two times in a row, so the Chinese media also reported it with surprise.'],
+            ['女子[じょし]の準々決勝[じゅんじゅんけっしょう]には、日本[にほん]から張本[はりもと]美和[みわ]選手[せんしゅ]と橋本[はしもと]帆乃香[ほのか]選手[せんしゅ]も進[すす]みました。', 'Miwa Harimoto and Honoka Hashimoto from Japan also went through to the women\'s quarter-finals.', '準々決勝 means the quarter-finals.'],
+            ['準々決勝[じゅんじゅんけっしょう]に残[のこ]ったのは、日本[にほん]と中国[ちゅうごく]の選手[せんしゅ]だけです。', 'The only players left in the quarter-finals are from Japan and China.'],
+          ],
+        },
+        N3: {
+          title: '卓球[たっきゅう]WTTファイナルズ　早田[はやた]ひな、世界[せかい]1位[い]の王曼昱[おうまんいく]を破[やぶ]る　初[はつ]勝利[しょうり]',
+          lines: [
+            ['卓球[たっきゅう]のWTTファイナルズが香港[ほんこん]で開[ひら]かれており、女子[じょし]シングルス1回戦[かいせん]で世界[せかい]ランキング6位[い]の早田[はやた]ひなが、世界[せかい]1位[い]の王曼昱[おうまんいく]（中国[ちゅうごく]）を4対[たい]3で破[やぶ]った。', 'The WTT Finals in table tennis are being held in Hong Kong, and in the first round of the women\'s singles, world No. 6 Hina Hayata beat world No. 1 Wang Manyu of China 4–3.', '破る here means to defeat. Newspapers usually leave out 選手 after athletes\' names.'],
+            ['早田[はやた]にとって、これまで一度[いちど]も勝[か]てなかった王曼昱[おうまんいく]からの初[はつ]勝利[しょうり]となった。', 'It was Hayata\'s first win against Wang, whom she had never been able to beat before.', '初勝利 means a first win.'],
+            ['ゲームカウント2対[たい]3で迎[むか]えた第[だい]6ゲームは、9対[たい]10とゲームポイントを握[にぎ]られながら、3連続[れんぞく]得点[とくてん]で奪[うば]い返[かえ]した。', 'In the sixth game, which she started 2–3 down in games, she was facing game point at 9–10 but won it back with three points in a row.', '〜ながら here means "although". 握られる means to have (a game point) held against you. 奪い返す means to take back.'],
+            ['最終[さいしゅう]第[だい]7ゲームも11対[たい]5で制[せい]し、76分[ぷん]に及[およ]ぶ激闘[げきとう]に勝利[しょうり]した。', 'She also took the final, seventh game 11–5, winning a fierce battle that lasted 76 minutes.', '制する means to win, to take. 〜に及ぶ means "to reach, to last as long as". 激闘 means a fierce fight.'],
+            ['王曼昱[おうまんいく]は大会[たいかい]2連覇[れんぱ]中[ちゅう]で、優勝[ゆうしょう]候補[こうほ]の初戦[しょせん]敗退[はいたい]を中国[ちゅうごく]メディアも驚[おどろ]きをもって伝[つた]えた。', 'Wang had won the tournament two years running, and the Chinese media also reported with surprise that the favourite had lost in her first match.', '2連覇 means winning a title twice in a row. 初戦敗退 means losing in the first match. 驚きをもって means "with surprise".'],
+            ['女子[じょし]シングルスでは張本[はりもと]美和[みわ]と橋本[はしもと]帆乃香[ほのか]も準々決勝[じゅんじゅんけっしょう]に進[すす]み、8強[きょう]は日本[にほん]と中国[ちゅうごく]の選手[せんしゅ]だけとなった。', 'In the women\'s singles, Miwa Harimoto and Honoka Hashimoto also went through, leaving only Japanese and Chinese players in the last eight.', '8強 means the last eight, the quarter-finalists.'],
+            ['早田[はやた]は十二日[じゅうににち]の準々決勝[じゅんじゅんけっしょう]で、同[おな]じ中国[ちゅうごく]の選手[せんしゅ]と対戦[たいせん]する。', 'In the quarter-final on the 12th, Hayata faces another Chinese player.', '対戦する means to play against.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-11-civil-servants-winter-bonus',
       date: '2026-12-11',
       emoji: '💴',
