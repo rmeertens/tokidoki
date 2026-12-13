@@ -27,6 +27,167 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-13-shimada-gp-final',
+      date: '2026-12-13',
+      emoji: '⛸️',
+      titleEn: 'Mao Shimada wins the Grand Prix Final with a Japanese record score as Japan\'s women sweep the podium for the first time',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261212de90698' },
+        { name: 'TV Tokyo Sports via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/1d575cb2d8c9a91574ea7261153bb903aac7c526' },
+        { name: 'THE ANSWER', url: 'https://the-ans.jp/news/762401/' },
+        { name: 'Tokyo Sports', url: 'https://www.tokyo-sports.co.jp/articles/-/285291' },
+      ],
+      quiz: [
+        ['Where was the Grand Prix Final held?', 'In China', 'In Finland', 'In Japan', 'In Canada'],
+        ['What was special about Shimada\'s score?', 'It was the highest ever by a Japanese skater', 'It was the lowest of the six skaters', 'It was exactly the same as last year', 'It was a new world record for men and women'],
+        ['Who came second and third?', 'Two other Japanese skaters, Ami Nakai and Mone Chiba', 'Two skaters from the United States', 'Skaters from China and South Korea', 'Nobody, because only Shimada finished'],
+      ],
+      levels: {
+        N5: {
+          title: '島田[しまだ]麻央[まお]選手[せんしゅ]が　グランプリファイナルで　優勝[ゆうしょう]',
+          lines: [
+            ['中国[ちゅうごく]で　フィギュアスケートの　グランプリファイナルが　ありました。', 'The figure skating Grand Prix Final was held in China.', 'The Final brings together the six best skaters of the Grand Prix Series. It was held in Chongqing from December 10 to 12.'],
+            ['十二日[じゅうににち]、女子[じょし]は　島田[しまだ]麻央[まお]選手[せんしゅ]が　優勝[ゆうしょう]しました。', 'On the 12th, Mao Shimada won the women\'s event.', '優勝 means winning a competition.'],
+            ['島田[しまだ]選手[せんしゅ]は　18歳[さい]で、今年[ことし]から　大人[おとな]の　大会[たいかい]に　出[で]て　います。', 'Shimada is 18 and has been skating in adult (senior) events since this year.'],
+            ['ショートも　フリーも　1位[い]でした。', 'She was first in both the short program and the free skate.', 'ショート is the short program and フリー the free skate; the scores of the two are added together.'],
+            ['247.42点[てん]で、日本[にほん]の　選手[せんしゅ]の　いちばん　高[たか]い　点[てん]に　なりました。', 'With 247.42 points, it became the highest score by a Japanese skater.'],
+            ['2位[い]は　中井[なかい]亜美[あみ]選手[せんしゅ]、3位[い]は　千葉[ちば]百音[もね]選手[せんしゅ]でした。', 'Second was Ami Nakai and third was Mone Chiba.'],
+            ['グランプリファイナルで　日本[にほん]の　女子[じょし]が　1位[い]、2位[い]、3位[い]に　なったのは　はじめてです。', 'It is the first time Japanese women have taken first to third place at the Grand Prix Final.'],
+          ],
+        },
+        N4: {
+          title: '島田[しまだ]麻央[まお]がGPファイナル優勝[ゆうしょう]　日本[にほん]女子[じょし]が表彰台[ひょうしょうだい]を独占[どくせん]',
+          lines: [
+            ['フィギュアスケートのグランプリファイナルが、中国[ちゅうごく]の重慶[じゅうけい]で行[おこな]われました。', 'The figure skating Grand Prix Final was held in Chongqing, China.', 'The Final brings together the six best skaters of the Grand Prix Series.'],
+            ['十二日[じゅうににち]の女子[じょし]フリーで、ショートプログラム1位[い]の島田[しまだ]麻央[まお]選手[せんしゅ]（18）がフリーでも1位[い]になり、優勝[ゆうしょう]しました。', 'In the women\'s free skate on the 12th, Mao Shimada, 18, who was first after the short program, was first in the free skate too and won.', 'The number in brackets is her age.'],
+            ['合計[ごうけい]は247.42点[てん]で、日本[にほん]の選手[せんしゅ]が今[いま]までに出[だ]した中[なか]でいちばん高[たか]い点[てん]になりました。', 'Her total was 247.42 points, the highest score a Japanese skater has ever made.', '合計 means total.'],
+            ['2位[い]は中井[なかい]亜美[あみ]選手[せんしゅ]、3位[い]は千葉[ちば]百音[もね]選手[せんしゅ]で、日本[にほん]の女子[じょし]が表彰台[ひょうしょうだい]を独占[どくせん]しました。', 'Second was Ami Nakai and third Mone Chiba, so Japanese women took the whole podium.', '表彰台 is the podium; 独占 means taking all of something for oneself.'],
+            ['グランプリファイナルで日本[にほん]の女子[じょし]が表彰台[ひょうしょうだい]を独占[どくせん]したのは、初[はじ]めてです。', 'It is the first time Japanese women have taken the whole podium at the Grand Prix Final.'],
+            ['島田[しまだ]選手[せんしゅ]はシニア1年目[ねんめ]で、今季[こんき]はグランプリシリーズの2つの大会[たいかい]とファイナルで、3回[かい]続[つづ]けて優勝[ゆうしょう]しました。', 'In her first senior season, Shimada has won three times in a row this season: two Grand Prix Series events and the Final.', 'She won Skate Canada and the Finland event in November. 今季 means this season.'],
+          ],
+        },
+        N3: {
+          title: '島田[しまだ]麻央[まお]、GPファイナル初[はつ]優勝[ゆうしょう]　日本[にほん]歴代[れきだい]最高[さいこう]点[てん]で日本[にほん]女子[じょし]表彰台[ひょうしょうだい]独占[どくせん]',
+          lines: [
+            ['フィギュアスケートのグランプリ（GP）ファイナルは十二日[じゅうににち]、中国[ちゅうごく]・重慶[じゅうけい]で女子[じょし]フリーが行[おこな]われ、ショートプログラム首位[しゅい]の島田[しまだ]麻央[まお]（18）が優勝[ゆうしょう]した。', 'At the figure skating Grand Prix (GP) Final, the women\'s free skate was held in Chongqing, China, on the 12th, and Mao Shimada, 18, who led after the short program, won.', '首位 means first place. Sports reports often leave out 選手 after an athlete\'s name.'],
+            ['島田[しまだ]はフリーでも1位[い]となる162.31点[てん]をマークし、合計[ごうけい]247.42点[てん]は日本[にほん]選手[せんしゅ]の歴代[れきだい]最高[さいこう]得点[とくてん]となった。', 'Shimada scored 162.31 in the free skate, also the best, and her total of 247.42 became the highest score ever by a Japanese skater.', 'マークする means to record (a score or time). 歴代最高 means the best ever.'],
+            ['ショート、フリーともに1位[い]の完全[かんぜん]優勝[ゆうしょう]で、シニアのGPファイナルには初出場[はつしゅつじょう]での初[はつ]優勝[ゆうしょう]だった。', 'It was a complete win, first in both the short and the free skate, and her first win at her first senior GP Final.', '〜ともに means "both". 完全優勝 is winning every part of a competition.'],
+            ['2位[い]には中井[なかい]亜美[あみ]、3位[い]には千葉[ちば]百音[もね]が入[はい]り、日本[にほん]女子[じょし]がGPファイナルで初[はじ]めて表彰台[ひょうしょうだい]を独占[どくせん]した。', 'Ami Nakai came second and Mone Chiba third, and Japanese women took the whole podium at the GP Final for the first time.', '表彰台 is the podium; 独占する means to take all of something.'],
+            ['シニア1年目[ねんめ]の島田[しまだ]は、今季[こんき]のGPシリーズで出場[しゅつじょう]した2大会[たいかい]に続[つづ]いてファイナルも制[せい]し、3大会[たいかい]連続[れんぞく]の優勝[ゆうしょう]を飾[かざ]った。', 'Shimada, in her first senior season, won the Final after the two GP Series events she skated this season, for three wins in a row.', '制する means to win (a competition). 優勝を飾る means to mark (something) with a win.'],
+            ['男子[だんし]はイリア・マリニン（米国[べいこく]）が優勝[ゆうしょう]し、三浦[みうら]佳生[かお]は5位[い]だった。', 'In the men\'s event Ilia Malinin (USA) won, and Kao Miura was fifth.', '米国 is a written word for the United States.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-13-mio-separates-at-mercury',
+      date: '2026-12-13',
+      emoji: '🛰️',
+      titleEn: 'Japan\'s probe Mio separates from Europe\'s MPO in orbit around Mercury, and both are working normally',
+      sources: [
+        { name: 'AstroArts', url: 'https://www.astroarts.co.jp/article/hl/a/14814_mio' },
+        { name: 'sorae', url: 'https://sorae.info/space/20261211-bepicolombo-mmo.html' },
+        { name: 'Kyodo via Kumamoto Nichinichi', url: 'https://kumanichi.com/articles/2067063' },
+        { name: 'Zaikei', url: 'https://www.zaikei.co.jp/article/20261124/878803.html' },
+      ],
+      quiz: [
+        ['What did Mio do?', 'It separated from the European probe', 'It landed on Mercury', 'It came back to Earth', 'It crashed into the Sun'],
+        ['What did the signals after the separation show?', 'That both probes had no problems', 'That Mio had stopped working', 'That there is water on Mercury', 'That the European probe was lost'],
+        ['When will Mio start studying Mercury in detail?', 'In April 2027', 'Tomorrow', 'In December 2026', 'In 2030'],
+      ],
+      levels: {
+        N5: {
+          title: '「みお」が　水星[すいせい]で　ヨーロッパの　探査機[たんさき]から　はなれました',
+          lines: [
+            ['日本[にっぽん]の　探査機[たんさき]「みお」が、水星[すいせい]の　まわりで　ヨーロッパの　探査機[たんさき]から　はなれました。', 'Japan\'s space probe Mio separated from a European probe around Mercury.', '探査機 is a space probe; 水星 is the planet Mercury. The European probe is called MPO; together the two are BepiColombo.'],
+            ['JAXAが　十日[とおか]に　発表[はっぴょう]しました。', 'JAXA announced it on the 10th.', 'JAXA is Japan\'s space agency. The separation was on the morning of the 10th, Japan time (December 9 in UTC).'],
+            ['二[ふた]つの　探査機[たんさき]は、2018年[ねん]から　いっしょに　宇宙[うちゅう]を　飛[と]んで　きました。', 'The two probes had flown through space together since 2018.'],
+            ['そして　先月[せんげつ]、水星[すいせい]の　まわりを　回[まわ]り始[はじ]めました。', 'Then last month they started going around Mercury.'],
+            ['はなれた　あと、二[ふた]つとも　問題[もんだい]が　ない　ことが　わかりました。', 'After they separated, it was found that neither of them had any problems.', 'Signals from both probes reached Earth after the separation.'],
+            ['「みお」は　これから　アンテナなどを　のばします。', 'Mio will now extend its antennas and other parts.', 'This work is planned to take until about the middle of January.'],
+            ['2027年[ねん]の　四月[しがつ]から、水星[すいせい]を　くわしく　調[しら]べる　予定[よてい]です。', 'It is planned to study Mercury in detail from April 2027.'],
+          ],
+        },
+        N4: {
+          title: '水星[すいせい]探査機[たんさき]「みお」、ヨーロッパの探査機[たんさき]から分離[ぶんり]',
+          lines: [
+            ['JAXAは十日[とおか]、水星[すいせい]探査機[たんさき]「みお」が、ヨーロッパ宇宙[うちゅう]機関[きかん]（ESA）の探査機[たんさき]「MPO」から分離[ぶんり]したと発表[はっぴょう]しました。', 'On the 10th, JAXA announced that the Mercury probe Mio had separated from the European Space Agency\'s (ESA) probe MPO.', '分離 means separation.'],
+            ['2機[き]は日本[にっぽん]とヨーロッパの計画[けいかく]「ベピコロンボ」の探査機[たんさき]で、2018年[ねん]に一緒[いっしょ]に打[う]ち上[あ]げられました。', 'The two are the probes of BepiColombo, a Japanese-European project, and were launched together in 2018.', '機 counts aircraft and spacecraft.'],
+            ['約[やく]8年[ねん]の旅[たび]のあと、先月[せんげつ]、つながったまま水星[すいせい]を回[まわ]る軌道[きどう]に入[はい]りました。', 'After a journey of about eight years, last month they entered an orbit around Mercury while still joined.', '軌道 is an orbit. 〜たまま means "while still ~".'],
+            ['分離[ぶんり]のあと、長野県[ながのけん]にあるJAXAの施設[しせつ]が「みお」からの電波[でんぱ]を受[う]け取[と]り、2機[き]とも正常[せいじょう]に動[うご]いていることがわかりました。', 'After the separation, a JAXA facility in Nagano Prefecture received radio signals from Mio, and it was found that both probes are working normally.', '電波 means radio waves. The facility is the Usuda Deep Space Center. 正常 means normal.'],
+            ['「みお」はこれから、観測[かんそく]に使[つか]うアンテナなどを少[すこ]しずつ伸[の]ばします。', 'Mio will now extend, little by little, the antennas and other parts it uses for observations.'],
+            ['「みお」は水星[すいせい]の磁場[じば]などを、MPOは表面[ひょうめん]などを調[しら]べます。', 'Mio will study things like Mercury\'s magnetic field, and MPO things like its surface.', '磁場 is a magnetic field.'],
+            ['本格的[ほんかくてき]な観測[かんそく]は、2027年[ねん]四月[しがつ]に始[はじ]まる予定[よてい]です。', 'Full-scale observations are due to begin in April 2027.', '本格的 means full-scale, proper.'],
+          ],
+        },
+        N3: {
+          title: '水星[すいせい]探査機[たんさき]「みお」、周回[しゅうかい]軌道[きどう]上[じょう]でMPOから分離[ぶんり]成功[せいこう]',
+          lines: [
+            ['JAXAは十日[とおか]、日欧[にちおう]共同[きょうどう]の水星[すいせい]探査[たんさ]計画[けいかく]「ベピコロンボ」で、水星[すいせい]磁気圏[じきけん]探査機[たんさき]「みお」が欧州[おうしゅう]宇宙[うちゅう]機関[きかん]（ESA）の「MPO」から分離[ぶんり]したと発表[はっぴょう]した。', 'On the 10th, JAXA announced that in BepiColombo, the joint Japanese-European Mercury exploration project, the Mercury magnetosphere orbiter Mio had separated from the European Space Agency\'s (ESA) MPO.', '日欧 means Japan and Europe. 磁気圏 is a magnetosphere.'],
+            ['2機[き]は2018年[ねん]十月[じゅうがつ]に結合[けつごう]した状態[じょうたい]で打[う]ち上[あ]げられ、約[やく]8年[ねん]かけて先月[せんげつ]、水星[すいせい]を回[まわ]る軌道[きどう]に入[はい]っていた。', 'The two were launched joined together in October 2018 and, after about eight years, entered an orbit around Mercury last month.', '結合 means joining together.'],
+            ['分離[ぶんり]は水星[すいせい]を周回[しゅうかい]する軌道[きどう]上[じょう]で行[おこな]われ、その後[ご]、長野県[ながのけん]の臼田[うすだ]宇宙[うちゅう]空間[くうかん]観測所[かんそくじょ]で「みお」からの電波[でんぱ]が受信[じゅしん]された。', 'The separation took place in orbit around Mercury, and afterwards radio signals from Mio were received at the Usuda Deep Space Center in Nagano Prefecture.', '周回する means to go around. 受信 means receiving (a signal).'],
+            ['2機[き]とも正常[せいじょう]に機能[きのう]していることが確認[かくにん]され、分離[ぶんり]は計画[けいかく]通[どお]り成功[せいこう]したという。', 'It was confirmed that both probes are working normally, and the separation is said to have succeeded as planned.', '〜通り means "as ~". 〜という at the end reports what was said.'],
+            ['「みお」は今後[こんご]、観測[かんそく]用[よう]のアンテナなどを順次[じゅんじ]伸[の]ばし、来年[らいねん]一月[いちがつ]中旬[ちゅうじゅん]までに展開[てんかい]作業[さぎょう]を終[お]える計画[けいかく]だ。', 'Mio will now extend its observation antennas and other parts one after another, and plans to finish this deployment work by mid-January next year.', '順次 means one after another. 中旬 is the middle ten days of a month. 展開 here means unfolding, deploying.'],
+            ['「みお」は水星[すいせい]の磁場[じば]や太陽風[たいようふう]の影響[えいきょう]を、MPOは表面[ひょうめん]や内部[ないぶ]を調[しら]べ、水星[すいせい]を2機[き]で同時[どうじ]に観測[かんそく]するのは初[はじ]めてとなる。', 'Mio will study Mercury\'s magnetic field and the effects of the solar wind, and MPO its surface and interior; it will be the first time Mercury is observed by two probes at once.', '太陽風 is the solar wind, a stream of particles from the Sun.'],
+            ['本格的[ほんかくてき]な科学[かがく]観測[かんそく]は2027年[ねん]四月[しがつ]に始[はじ]まる予定[よてい]だ。', 'Full-scale scientific observations are due to begin in April 2027.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-13-food-tax-bill-rejected-committee',
+      date: '2026-12-13',
+      emoji: '🏛️',
+      titleEn: 'The bill cutting the consumption tax on food is voted down in an Upper House committee; the ruling parties aim to pass it on the 14th',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261211de90443' },
+        { name: 'Mainichi Shimbun via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/7ebd7097ba820a863c1eef3f1e66d4d4d20984b6' },
+        { name: 'Tokyo Shimbun', url: 'https://www.tokyo-np.co.jp/article/534396' },
+        { name: 'NHK (session extended)', url: 'https://news.web.nhk/newsweb/na/nd-20261211de90477' },
+        { name: 'Kyodo via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/eac39ad151c7cf3f21fe8fcd48b69bf5fd76b1dd' },
+      ],
+      quiz: [
+        ['What happened to the bill in the Upper House committee on the 11th?', 'It was voted down', 'It was passed unanimously', 'It was not discussed at all', 'The government took it back'],
+        ['When do the ruling parties want to vote on it again?', 'On the 14th', 'On the 23rd', 'Next April', 'In two years'],
+        ['Until when will the Diet now meet?', 'Until the 23rd', 'Until the 12th', 'Until the 31st', 'Until March'],
+      ],
+      levels: {
+        N5: {
+          title: '食[た]べ物[もの]の　消費税[しょうひぜい]を　へらす　法案[ほうあん]　参議院[さんぎいん]の　委員会[いいんかい]で　反対[はんたい]が　多[おお]く',
+          lines: [
+            ['食[た]べ物[もの]の　消費税[しょうひぜい]を　8%から　1%に　する　法案[ほうあん]が　あります。', 'There is a bill to make the consumption tax on food 1% instead of 8%.', '法案 is a bill, a draft law. The cut would be for two years.'],
+            ['十一日[じゅういちにち]、参議院[さんぎいん]の　委員会[いいんかい]で　この　法案[ほうあん]の　投票[とうひょう]が　ありました。', 'On the 11th, there was a vote on this bill in an Upper House committee.', '委員会 is a committee. 参議院 is the Upper House of the Diet.'],
+            ['「いい」と　言[い]った　人[ひと]より、「だめ」と　言[い]った　人[ひと]が　多[おお]かったです。', 'More members said no than said yes.', 'The opposition had one more member on the committee than the ruling parties: 20 to 19.'],
+            ['野党[やとう]は、お金[かね]を　もらえる　人[ひと]などが　まだ　はっきり　しないと　言[い]って　います。', 'The opposition says that things such as who can get money are still not clear.', '野党 are the opposition parties. The bill also gives "support money" to working people with low and middle incomes.'],
+            ['与党[よとう]は、十四日[じゅうよっか]に　参議院[さんぎいん]の　全部[ぜんぶ]の　議員[ぎいん]で　もう　一度[いちど]　投票[とうひょう]を　したいです。', 'The ruling parties want another vote by all the members of the Upper House on the 14th.', '与党 are the ruling parties. A bill voted down in committee rarely goes on; passing it in the full house would be the first time in 47 years.'],
+            ['国会[こっかい]は　十二日[じゅうににち]までの　予定[よてい]でしたが、二十三日[にじゅうさんにち]まで　のびました。', 'The Diet was due to meet until the 12th, but this has been extended to the 23rd.'],
+          ],
+        },
+        N4: {
+          title: '食料品[しょくりょうひん]の消費減税[しょうひげんぜい]法案[ほうあん]、参議院[さんぎいん]の委員会[いいんかい]で否決[ひけつ]',
+          lines: [
+            ['飲食料品[いんしょくりょうひん]の消費税[しょうひぜい]を8%から1%に下[さ]げる法案[ほうあん]が、十一日[じゅういちにち]、参議院[さんぎいん]の特別[とくべつ]委員会[いいんかい]で否決[ひけつ]されました。', 'On the 11th, the bill to lower the consumption tax on food and drink from 8% to 1% was voted down in a special committee of the Upper House.', '否決 means a bill is rejected by a vote, the opposite of 可決.'],
+            ['委員会[いいんかい]では野党[やとう]の議員[ぎいん]が与党[よとう]より一人[ひとり]多[おお]く、反対[はんたい]が賛成[さんせい]を上回[うわまわ]りました。', 'In the committee the opposition had one member more than the ruling parties, and the votes against outnumbered those for.', '上回る means to be more than. Not counting the chair, it was 20 opposition members to 19.'],
+            ['法案[ほうあん]には、減税[げんぜい]のほかに、働[はたら]いている収入[しゅうにゅう]の少[すく]ない人[ひと]などにお金[かね]を配[くば]る「支援金[しえんきん]」も入[はい]っています。', 'Besides the tax cut, the bill also includes "support money" handed out to working people with lower incomes and others.', '減税 means a tax cut. 支援金 is money given as support.'],
+            ['野党[やとう]は、支援金[しえんきん]を誰[だれ]がもらえるかなど、制度[せいど]の全体[ぜんたい]がまだはっきりしないと反対[はんたい]しました。', 'The opposition voted against it, saying the whole system, such as who can get the support money, is still not clear.', '制度 means a system, a scheme.'],
+            ['衆議院[しゅうぎいん]は十一日[じゅういちにち]の夜[よる]、十二日[じゅうににち]までだった国会[こっかい]を二十三日[にじゅうさんにち]まで延長[えんちょう]することを決[き]めました。', 'On the night of the 11th, the Lower House decided to extend the Diet session, which was to end on the 12th, until the 23rd.', '延長 means extension. On this, the Lower House\'s decision is enough.'],
+            ['与党[よとう]は十四日[じゅうよっか]の参議院[さんぎいん]の本会議[ほんかいぎ]で可決[かけつ]させたいと考[かんが]えていますが、賛成[さんせい]が過半数[かはんすう]になるかはまだわかりません。', 'The ruling parties want to pass it at the Upper House plenary session on the 14th, but it is not yet known whether a majority will vote for it.', '本会議 is the plenary session where all members vote. 過半数 is a majority.'],
+          ],
+        },
+        N3: {
+          title: '消費減税[しょうひげんぜい]法案[ほうあん]、参院[さんいん]特別[とくべつ]委[い]で否決[ひけつ]　与党[よとう]は本会議[ほんかいぎ]で「逆転[ぎゃくてん]可決[かけつ]」目指[めざ]す',
+          lines: [
+            ['飲食料品[いんしょくりょうひん]の消費税率[しょうひぜいりつ]を2年間[ねんかん]、8%から1%に引[ひ]き下[さ]げる関連[かんれん]法案[ほうあん]は十一日[じゅういちにち]、参院[さんいん]特別[とくべつ]委員会[いいんかい]で採決[さいけつ]され、野党[やとう]の反対[はんたい]多数[たすう]で否決[ひけつ]された。', 'On the 11th, the related bill to cut the consumption tax rate on food and drink from 8% to 1% for two years was put to a vote in an Upper House special committee and voted down by the opposition majority.', '採決 means taking a vote. 否決 means rejection by vote.'],
+            ['特別[とくべつ]委員会[いいんかい]は、採決[さいけつ]に加[くわ]わらない委員長[いいんちょう]を除[のぞ]くと与党[よとう]19人[にん]、野党[やとう]20人[にん]で、野党[やとう]が多数[たすう]を占[し]めていた。', 'Not counting the chair, who does not take part in votes, the special committee had 19 ruling-party and 20 opposition members, so the opposition held the majority.', '〜を除く means "excluding ~". 多数を占める means to hold the majority.'],
+            ['野党[やとう]側[がわ]は、中低[ちゅうてい]所得者[しょとくしゃ]に配[くば]る支援金[しえんきん]の対象[たいしょう]など、制度[せいど]の全体像[ぜんたいぞう]が不明確[ふめいかく]だとして反対[はんたい]した。', 'The opposition side voted against it, saying that the overall picture of the scheme, such as who gets the support money for low and middle earners, is unclear.', '中低所得者 means people on low and middle incomes. 全体像 is the overall picture.'],
+            ['委員会[いいんかい]で否決[ひけつ]された法案[ほうあん]は通常[つうじょう]、本会議[ほんかいぎ]には上[あ]がらないが、与党[よとう]は十四日[じゅうよっか]の本会議[ほんかいぎ]に緊急[きんきゅう]上程[じょうてい]し、47年[ねん]ぶりとなる「逆転[ぎゃくてん]可決[かけつ]」を目指[めざ]す方針[ほうしん]だ。', 'A bill voted down in committee usually does not go to the plenary session, but the ruling parties plan to bring it urgently before the plenary on the 14th and aim for a "reversal passage", the first in 47 years.', '上程する means to put a bill before a session. 逆転可決 is passing a bill in the full house after it was voted down in committee.'],
+            ['これに先立[さきだ]ち、衆院[しゅういん]は十一日[じゅういちにち]夜[よる]の本会議[ほんかいぎ]で、十二日[じゅうににち]までだった会期[かいき]を二十三日[にじゅうさんにち]まで11日間[にちかん]延長[えんちょう]することを議決[ぎけつ]した。', 'Before this, at its plenary session on the night of the 11th, the Lower House voted to extend the session, which was to end on the 12th, by 11 days to the 23rd.', '先立つ means to come before. 会期 is the Diet session. The Upper House did not vote on it, and under the Diet Law the Lower House\'s decision counts.'],
+            ['参院[さんいん]では与党[よとう]が過半数[かはんすう]に届[とど]いておらず、日本保守党[にほんほしゅとう]などの賛成[さんせい]を得[え]ても、成立[せいりつ]するかは予断[よだん]を許[ゆる]さない情勢[じょうせい]だ。', 'The ruling parties do not have a majority in the Upper House, and even with the support of the Conservative Party of Japan and others, it is hard to say whether the bill will become law.', '予断を許さない means it is hard to predict. 情勢 is the situation.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-12-defense-budget-66-trillion',
       date: '2026-12-12',
       emoji: '🛡️',
