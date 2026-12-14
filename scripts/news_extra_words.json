@@ -10041,7 +10041,7 @@
   ],
   "7回": [
     "ななかい",
-    "seven innings",
+    "seven times; seven innings",
     "number + counter"
   ],
   "一回": [
@@ -21088,5 +21088,325 @@
     "しょうひぜいりつ",
     "consumption tax rate",
     "noun"
+  ],
+  "清水寺": [
+    "きよみずでら",
+    "Kiyomizu-dera (a temple in Kyoto)",
+    "place name"
+  ],
+  "森清範": [
+    "もりせいはん",
+    "Seihan Mori (head priest of Kiyomizu-dera)",
+    "name"
+  ],
+  "坊さん": [
+    "ぼうさん",
+    "Buddhist priest (usually お坊さん)",
+    "noun"
+  ],
+  "お坊さん": [
+    "おぼうさん",
+    "Buddhist priest",
+    "noun"
+  ],
+  "4万5473票": [
+    "よんまんごせんよんひゃくななじゅうさんびょう",
+    "45,473 votes",
+    "number"
+  ],
+  "21万8570票": [
+    "にじゅういちまんはっせんごひゃくななじっぴょう",
+    "218,570 votes",
+    "number"
+  ],
+  "貫主": [
+    "かんす",
+    "head priest (of a temple)",
+    "noun"
+  ],
+  "和紙": [
+    "わし",
+    "Japanese paper (traditional handmade paper)",
+    "noun"
+  ],
+  "世相": [
+    "せそう",
+    "the state of society; what the times are like",
+    "noun"
+  ],
+  "一字": [
+    "いちじ",
+    "one character (letter)",
+    "noun"
+  ],
+  "東山区": [
+    "ひがしやまく",
+    "Higashiyama Ward (in Kyoto)",
+    "place name"
+  ],
+  "日本漢字能力検定協会": [
+    "にほんかんじのうりょくけんていきょうかい",
+    "Japan Kanji Aptitude Testing Foundation",
+    "organization"
+  ],
+  "検定": [
+    "けんてい",
+    "official test; certification",
+    "noun"
+  ],
+  "募集": [
+    "ぼしゅう",
+    "inviting entries; recruiting",
+    "noun"
+  ],
+  "32回目": [
+    "さんじゅうにかいめ",
+    "the 32nd time",
+    "number"
+  ],
+  "20.80％": [
+    "にじゅってんはちゼロパーセント",
+    "20.80 percent",
+    "number"
+  ],
+  "特大": [
+    "とくだい",
+    "extra-large",
+    "noun"
+  ],
+  "書き上げる": [
+    "かきあげる",
+    "to finish writing; to write out",
+    "verb"
+  ],
+  "26年半": [
+    "にじゅうろくねんはん",
+    "twenty-six and a half years",
+    "number"
+  ],
+  "圧迫": [
+    "あっぱく",
+    "pressure; squeeze",
+    "noun"
+  ],
+  "35年": [
+    "さんじゅうごねん",
+    "35 years",
+    "number"
+  ],
+  "約35年": [
+    "やくさんじゅうごねん",
+    "about 35 years",
+    "number"
+  ],
+  "約35年ぶり": [
+    "やくさんじゅうごねんぶり",
+    "for the first time in about 35 years",
+    "number"
+  ],
+  "35年半": [
+    "さんじゅうごねんはん",
+    "35 and a half years",
+    "number"
+  ],
+  "短観": [
+    "たんかん",
+    "Tankan (the Bank of Japan's quarterly business survey)",
+    "noun"
+  ],
+  "3か月ごと": [
+    "さんかげつごと",
+    "every three months",
+    "number"
+  ],
+  "3か月先": [
+    "さんかげつさき",
+    "three months ahead",
+    "number"
+  ],
+  "1ポイント": [
+    "いちポイント",
+    "one point",
+    "number"
+  ],
+  "3ポイント": [
+    "さんポイント",
+    "three points",
+    "number"
+  ],
+  "4ポイント": [
+    "よんポイント",
+    "four points",
+    "number"
+  ],
+  "36": [
+    "さんじゅうろく",
+    "thirty-six",
+    "number"
+  ],
+  "23": [
+    "にじゅうさん",
+    "twenty-three",
+    "number"
+  ],
+  "7期": [
+    "ななき",
+    "seven periods (quarters)",
+    "number"
+  ],
+  "2期ぶり": [
+    "にきぶり",
+    "for the first time in two periods (quarters)",
+    "number"
+  ],
+  "業況": [
+    "ぎょうきょう",
+    "business conditions",
+    "noun"
+  ],
+  "DI": [
+    "ディーアイ",
+    "DI (diffusion index: share saying \"good\" minus share saying \"bad\")",
+    "noun"
+  ],
+  "1991年": [
+    "せんきゅうひゃくきゅうじゅういちねん",
+    "(the year) 1991",
+    "number"
+  ],
+  "堅調": [
+    "けんちょう",
+    "steady; firm",
+    "na-adjective"
+  ],
+  "転嫁": [
+    "てんか",
+    "passing on (costs to someone else)",
+    "noun"
+  ],
+  "2日間": [
+    "ふつかかん",
+    "two days",
+    "number"
+  ],
+  "ベンヌ": [
+    "ベンヌ",
+    "Bennu (an asteroid)",
+    "place name"
+  ],
+  "ATP": [
+    "エーティーピー",
+    "ATP (the molecule living things use to carry energy)",
+    "noun"
+  ],
+  "にあたる": [
+    "にあたる",
+    "to correspond to; to be equivalent to",
+    "expression"
+  ],
+  "英国": [
+    "えいこく",
+    "Britain; the United Kingdom",
+    "place name"
+  ],
+  "ネイチャー・アストロノミー": [
+    "ネイチャー・アストロノミー",
+    "Nature Astronomy (a science journal)",
+    "organization"
+  ],
+  "7個": [
+    "ななこ",
+    "seven (things)",
+    "number"
+  ],
+  "アデニン": [
+    "アデニン",
+    "adenine (a building block of DNA, RNA and ATP)",
+    "noun"
+  ],
+  "リボース": [
+    "リボース",
+    "ribose (a kind of sugar)",
+    "noun"
+  ],
+  "塩分": [
+    "えんぶん",
+    "salt; salt content",
+    "noun"
+  ],
+  "蒸発": [
+    "じょうはつ",
+    "evaporation",
+    "noun"
+  ],
+  "リン酸": [
+    "りんさん",
+    "phosphate; phosphoric acid",
+    "noun"
+  ],
+  "三リン酸": [
+    "さんりんさん",
+    "triphosphate (three phosphate units in a chain)",
+    "noun"
+  ],
+  "大企業": [
+    "だいきぎょう",
+    "large company; big business",
+    "noun"
+  ],
+  "製造業": [
+    "せいぞうぎょう",
+    "manufacturing (industry)",
+    "noun"
+  ],
+  "非製造業": [
+    "ひせいぞうぎょう",
+    "non-manufacturing industries (shops, services, transport…)",
+    "noun"
+  ],
+  "約35年半ぶり": [
+    "やくさんじゅうごねんはんぶり",
+    "for the first time in about 35 and a half years",
+    "number"
+  ],
+  "プラス27": [
+    "プラスにじゅうなな",
+    "plus 27",
+    "number"
+  ],
+  "プラス36": [
+    "プラスさんじゅうろく",
+    "plus 36",
+    "number"
+  ],
+  "プラス23": [
+    "プラスにじゅうさん",
+    "plus 23",
+    "number"
+  ],
+  "米航空宇宙局": [
+    "べいこうくううちゅうきょく",
+    "NASA (the US National Aeronautics and Space Administration)",
+    "organization"
+  ],
+  "研究者": [
+    "けんきゅうしゃ",
+    "researcher",
+    "noun"
+  ],
+  "エネルギー源": [
+    "エネルギーげん",
+    "energy source",
+    "noun"
+  ],
+  "7つ": [
+    "ななつ",
+    "seven (things)",
+    "number"
+  ],
+  "二日間": [
+    "ふつかかん",
+    "two days",
+    "number"
   ]
 }

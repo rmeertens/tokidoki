@@ -176,6 +176,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tokidoki.meertens.dev/news-week-2026-12-14.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://tokidoki.meertens.dev/news-week-2026-12-07.html</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.5</priority>
@@ -224,6 +229,21 @@
     <loc>https://tokidoki.meertens.dev/news-week-2026-10-05.html</loc>
     <lastmod>2026-10-11</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-14-kanji-of-the-year-arashi.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-14-tankan-manufacturers-27.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-14-bennu-triphosphate.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-2026-12-13-shimada-gp-final.html</loc>

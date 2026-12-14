@@ -27,6 +27,167 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-14-kanji-of-the-year-arashi',
+      date: '2026-12-14',
+      emoji: '🖌️',
+      titleEn: 'The Kanji of the Year for 2026 is 嵐, "storm", for the end of Arashi and a year of typhoons and heavy rain',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261214de91083' },
+        { name: 'Niigata Nippo', url: 'https://www.niigata-nippo.co.jp/articles/-/960983' },
+        { name: 'Oricon via Minami-Nippon Shimbun', url: 'https://373news.com/news/national/oricon/detail/2499523/' },
+        { name: 'Japan Kanji Aptitude Testing Foundation', url: 'https://www.kanken.or.jp/kotoshinokanji/' },
+      ],
+      quiz: [
+        ['Which kanji was chosen as the Kanji of the Year?', 'The kanji for "storm"', 'The kanji for "high"', 'The kanji for "rain"', 'The kanji for "gold"'],
+        ['Where was it announced?', 'At Kiyomizu-dera temple in Kyoto', 'At the Imperial Palace in Tokyo', 'At a TV studio in Osaka', 'At a school in Hokkaido'],
+        ['What is one reason people chose it?', 'The popular group Arashi ended its activities', 'It snowed a lot all year', 'A new kanji was added to the dictionary', 'The temple told people to choose it'],
+      ],
+      levels: {
+        N5: {
+          title: '今年[ことし]の　漢字[かんじ]は　「嵐[あらし]」',
+          lines: [
+            ['十四日[じゅうよっか]、「今年[ことし]の　漢字[かんじ]」が　発表[はっぴょう]されました。', 'On the 14th, the "Kanji of the Year" was announced.', 'The Kanji of the Year is one kanji that shows what the year was like. People across Japan vote for it every December.'],
+            ['今年[ことし]は　「嵐[あらし]」でした。', 'This year it was 嵐 (arashi, "storm").'],
+            ['京都[きょうと]の　清水寺[きよみずでら]で、お坊[ぼう]さんが　大[おお]きい　紙[かみ]に　「嵐[あらし]」と　書[か]きました。', 'At Kiyomizu-dera temple in Kyoto, a Buddhist priest wrote 嵐 on a big sheet of paper.', 'お坊さん is a Buddhist priest. It was written by Seihan Mori, the head priest of the temple.'],
+            ['「嵐[あらし]」は　4万[まん]5473票[びょう]で、いちばん　多[おお]かったです。', '嵐 got 45,473 votes, the most of all.', '票 means vote.'],
+            ['人気[にんき]の　グループ「嵐[あらし]」が　今年[ことし]　活動[かつどう]を　終[お]えました。', 'The popular group Arashi ended its activities this year.', 'Arashi is one of Japan\'s best-known boy bands. It started in 1999.'],
+            ['大[おお]きい　台風[たいふう]や　雨[あめ]の　被害[ひがい]も　ありました。', 'There was also damage from big typhoons and rain.', '被害 means damage.'],
+            ['2位[い]は　「高[こう]」、3位[い]は　「雨[あめ]」でした。', 'Second was 高 ("high") and third was 雨 ("rain").', '高 means high, as in high prices.'],
+          ],
+        },
+        N4: {
+          title: '今年[ことし]の漢字[かんじ]は「嵐[あらし]」　清水寺[きよみずでら]で発表[はっぴょう]',
+          lines: [
+            ['一年[いちねん]を表[あらわ]す「今年[ことし]の漢字[かんじ]」が十四日[じゅうよっか]、京都[きょうと]の清水寺[きよみずでら]で発表[はっぴょう]され、「嵐[あらし]」に決[き]まりました。', 'The "Kanji of the Year", which sums up the year, was announced at Kiyomizu-dera temple in Kyoto on the 14th, and it was 嵐 ("storm").', '表す means to show or express.'],
+            ['清水寺[きよみずでら]の森[もり]清範[せいはん]貫主[かんす]が、大[おお]きな和紙[わし]に筆[ふで]で「嵐[あらし]」と書[か]きました。', 'Seihan Mori, the head priest of Kiyomizu-dera, wrote 嵐 with a brush on a large sheet of Japanese paper.', '貫主 is the title of the head priest of some temples. 和紙 is traditional Japanese paper and 筆 is a writing brush.'],
+            ['今年[ことし]は21万[まん]8570票[ぴょう]の応募[おうぼ]があり、「嵐[あらし]」は4万[まん]5473票[びょう]で1位[い]でした。', 'There were 218,570 votes this year, and 嵐 was first with 45,473.', '応募 means sending in an entry.'],
+            ['「嵐[あらし]」という字[じ]が1位[い]になったのは初[はじ]めてです。', 'It is the first time the character 嵐 has come first.'],
+            ['理由[りゆう]には、人気[にんき]グループの嵐[あらし]が活動[かつどう]を終[お]えたことや、台風[たいふう]や大雨[おおあめ]の被害[ひがい]が多[おお]かったことがあげられました。', 'The reasons given included the popular group Arashi ending its activities and the many typhoons and heavy rains that caused damage.', 'Arashi, one of Japan\'s best-known boy bands, started in 1999. 理由にあげる means to give as a reason.'],
+            ['物価[ぶっか]が上[あ]がって、生活[せいかつ]が苦[くる]しくなったことを「嵐[あらし]」と考[かんが]えた人[ひと]もいました。', 'Some people saw rising prices, which made life harder, as a "storm".', '物価 means prices in general.'],
+            ['2位[い]は「高[こう]」、3位[い]は「雨[あめ]」でした。', 'Second was 高 ("high") and third was 雨 ("rain").'],
+          ],
+        },
+        N3: {
+          title: '今年[ことし]の漢字[かんじ]は「嵐[あらし]」　初[はじ]めての1位[い]　嵐[あらし]の活動[かつどう]終了[しゅうりょう]や豪雨[ごうう]災害[さいがい]',
+          lines: [
+            ['一年[いちねん]の世相[せそう]を漢字[かんじ]一字[いちじ]で表[あらわ]す「今年[ことし]の漢字[かんじ]」が十四日[じゅうよっか]、京都市[きょうとし]東山区[ひがしやまく]の清水寺[きよみずでら]で発表[はっぴょう]され、「嵐[あらし]」が選[えら]ばれた。', 'The "Kanji of the Year", which sums up the mood of the year in one character, was announced at Kiyomizu-dera temple in Higashiyama Ward, Kyoto, on the 14th, and 嵐 ("storm") was chosen.', '世相 means the state of society, what a time was like.'],
+            ['日本[にほん]漢字[かんじ]能力[のうりょく]検定[けんてい]協会[きょうかい]が毎年[まいとし]全国[ぜんこく]から募集[ぼしゅう]しているもので、今年[ことし]で32回目[かいめ]となる。', 'The Japan Kanji Aptitude Testing Foundation collects entries from across the country every year, and this was the 32nd time.', 'The foundation runs the Kanji Kentei, a well-known kanji test.'],
+            ['応募[おうぼ]総数[そうすう]21万[まん]8570票[ぴょう]の中[なか]で、「嵐[あらし]」は4万[まん]5473票[びょう]（20.80％）を集[あつ]め、初[はじ]めて1位[い]となった。', 'Of 218,570 votes in all, 嵐 got 45,473 (20.80%) and came first for the first time.', '〜の中で means "among" or "out of".'],
+            ['清水寺[きよみずでら]の森[もり]清範[せいはん]貫主[かんす]が、特大[とくだい]の筆[ふで]で和紙[わし]に「嵐[あらし]」と書[か]き上[あ]げた。', 'Seihan Mori, the head priest of Kiyomizu-dera, wrote 嵐 on Japanese paper with an extra-large brush.', '貫主 is the title of the head priest. 書き上げる means to finish writing.'],
+            ['選[えら]ばれた理由[りゆう]としては、国民的[こくみんてき]アイドルグループの嵐[あらし]が26年[ねん]半[はん]の活動[かつどう]に幕[まく]を下[お]ろしたことや、各地[かくち]で台風[たいふう]や豪雨[ごうう]による被害[ひがい]が相次[あいつ]いだことが挙[あ]げられた。', 'Reasons given for the choice included the nationally loved idol group Arashi ending 26 and a half years of activities and the typhoons and torrential rains that caused damage one after another around the country.', '幕を下ろす (to bring down the curtain) means to end something. 相次ぐ means to happen one after another.'],
+            ['値上[ねあ]げによる家計[かけい]の圧迫[あっぱく]や、サイバー攻撃[こうげき]による個人[こじん]情報[じょうほう]の流出[りゅうしゅつ]を「嵐[あらし]」と表[あらわ]す声[こえ]もあった。', 'Some also used "storm" for the pressure that price rises put on household budgets and for personal data leaked in cyberattacks.', '声 here means opinions people expressed. 流出 means leaking out.'],
+            ['2位[い]は「高[こう]」、3位[い]は「雨[あめ]」だった。', 'Second was 高 ("high") and third was 雨 ("rain").', '雨 was chosen for the heavy rain in eastern Japan, while parts of western Japan had too little rain.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-14-tankan-manufacturers-27',
+      date: '2026-12-14',
+      emoji: '📈',
+      titleEn: 'Tankan: big manufacturers feel better for the seventh quarter in a row, the best mood in about 35 years',
+      sources: [
+        { name: 'Chunichi Shimbun (Kyodo)', url: 'https://www.chunichi.co.jp/article/1353034' },
+        { name: 'TV Tokyo BIZ', url: 'https://txbiz.tv-tokyo.co.jp/hiru/news/post_354304' },
+        { name: 'OANDA Lab', url: 'https://www.oanda.jp/lab-education/market_news/tankan-dec-2026-review/' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261214de91033' },
+      ],
+      quiz: [
+        ['Who released the survey?', 'The Bank of Japan', 'The prime minister\'s office', 'A big car company', 'The Tokyo Stock Exchange'],
+        ['How many times in a row did big manufacturers say business got better?', 'Seven', 'Two', 'Three', 'Ten'],
+        ['What do many companies expect for three months from now?', 'Business will get a little worse', 'Business will get much better', 'Nothing at all will change', 'All factories will close'],
+      ],
+      levels: {
+        N5: {
+          title: 'ものを　作[つく]る　大[おお]きい　会社[かいしゃ]　7回[かい]　続[つづ]けて　よく　なる',
+          lines: [
+            ['十四日[じゅうよっか]、日本[にっぽん]銀行[ぎんこう]が　会社[かいしゃ]の　調査[ちょうさ]の　結果[けっか]を　発表[はっぴょう]しました。', 'On the 14th, the Bank of Japan announced the results of a survey of companies.', 'The survey is called the Tankan (短観). The Bank of Japan does it every three months.'],
+            ['会社[かいしゃ]に　「今[いま]、仕事[しごと]は　いいですか、悪[わる]いですか」と　聞[き]きました。', 'It asked companies, "Is business good or bad now?"'],
+            ['ものを　作[つく]る　大[おお]きい　会社[かいしゃ]は、9月[がつ]の　調査[ちょうさ]より　よく　なりました。', 'Large companies that make things were doing better than in the September survey.'],
+            ['7回[かい]　続[つづ]けて　よく　なりました。', 'It got better for the seventh time in a row.'],
+            ['35年[ねん]ぐらいで　いちばん　いい　数字[すうじ]です。', 'It is the best figure in about 35 years.'],
+            ['AIの　ための　半導体[はんどうたい]などが　よく　売[う]れて　います。', 'Things like chips for AI are selling well.', '半導体 means semiconductors (computer chips).'],
+            ['でも、これからの　3か月[げつ]で　少[すこ]し　悪[わる]く　なると　考[かんが]えて　いる　会社[かいしゃ]が　多[おお]いです。', 'But many companies think business will get a little worse in the next three months.'],
+          ],
+        },
+        N4: {
+          title: '12月[がつ]の短観[たんかん]　大企業[だいきぎょう]の製造業[せいぞうぎょう]は7回[かい]続[つづ]けて改善[かいぜん]',
+          lines: [
+            ['日本[にっぽん]銀行[ぎんこう]は十四日[じゅうよっか]、12月[がつ]の「短観[たんかん]」を発表[はっぴょう]しました。', 'On the 14th, the Bank of Japan released its December Tankan.'],
+            ['短観[たんかん]は、会社[かいしゃ]に景気[けいき]がいいか悪[わる]いかを聞[き]く調査[ちょうさ]で、3か月[げつ]ごとに行[おこな]われます。', 'The Tankan is a survey that asks companies whether business conditions are good or bad, and it is done every three months.', '〜ごとに means "every".'],
+            ['大企業[だいきぎょう]の製造業[せいぞうぎょう]は、「いい」と答[こた]えた会社[かいしゃ]の割合[わりあい]から「悪[わる]い」と答[こた]えた会社[かいしゃ]の割合[わりあい]を引[ひ]いた数字[すうじ]がプラス27で、前回[ぜんかい]より3ポイント上[あ]がりました。', 'For large manufacturers, the share of companies that said "good" minus the share that said "bad" was plus 27, up 3 points from last time.', '製造業 means manufacturing. 割合 means share or proportion.'],
+            ['これで7回[かい]続[つづ]けてよくなり、約[やく]35年[ねん]ぶりの高[たか]さになりました。', 'This made seven improvements in a row, and the figure reached its highest level in about 35 years.', '〜ぶり means "for the first time in (a period)". The last time it was this high was in 1991.'],
+            ['AIや半導体[はんどうたい]の需要[じゅよう]が強[つよ]く、上[あ]がったコストを値段[ねだん]に入[い]れて利益[りえき]を増[ふ]やした会社[かいしゃ]も多[おお]かったようです。', 'Demand for AI and chips was strong, and many companies seem to have raised their profits by adding higher costs to their prices.', '需要 means demand. 利益 means profit.'],
+            ['大企業[だいきぎょう]の非製造業[ひせいぞうぎょう]もプラス36で、1ポイント上[あ]がりました。', 'Large non-manufacturers were also at plus 36, up 1 point.', '非製造業 are businesses that don\'t make things, like shops, hotels and transport.'],
+            ['日銀[にちぎん]は十七日[じゅうしちにち]と十八日[じゅうはちにち]の会議[かいぎ]で、金利[きんり]を上[あ]げるかどうかを決[き]めます。', 'At a meeting on the 17th and 18th, the Bank of Japan will decide whether to raise interest rates.', '日銀 is the short name of the Bank of Japan. 金利 means interest rates.'],
+          ],
+        },
+        N3: {
+          title: '日銀[にちぎん]短観[たんかん]、大企業[だいきぎょう]製造業[せいぞうぎょう]は7期[き]連続[れんぞく]改善[かいぜん]　約[やく]35年[ねん]半[はん]ぶりの高[たか]い水準[すいじゅん]',
+          lines: [
+            ['日本[にっぽん]銀行[ぎんこう]が十四日[じゅうよっか]発表[はっぴょう]した12月[がつ]の短観[たんかん]で、大企業[だいきぎょう]製造業[せいぞうぎょう]の業況[ぎょうきょう]判断[はんだん]指数[しすう]（DI）はプラス27となり、9月[がつ]の前回[ぜんかい]調査[ちょうさ]から3ポイント改善[かいぜん]した。', 'In the December Tankan released by the Bank of Japan on the 14th, the business conditions index (DI) for large manufacturers was plus 27, an improvement of 3 points from the previous survey in September.', 'The DI is the share of companies saying business is good minus the share saying it is bad.'],
+            ['改善[かいぜん]は7期[き]連続[れんぞく]で、1991年[ねん]5月[がつ]の調査[ちょうさ]以来[いらい]、約[やく]35年[ねん]半[はん]ぶりの高[たか]い水準[すいじゅん]となった。', 'It was the seventh improvement in a row, the highest level in about 35 and a half years, since the May 1991 survey.', '期 is a period, here a quarter (three months). 水準 means level.'],
+            ['AIや半導体[はんどうたい]関連[かんれん]の需要[じゅよう]が堅調[けんちょう]だったほか、コストの上昇[じょうしょう]分[ぶん]を価格[かかく]に転嫁[てんか]する動[うご]きが進[すす]み、収益[しゅうえき]が改善[かいぜん]したとみられる。', 'Besides firm demand related to AI and semiconductors, more companies passed rising costs on to their prices, and earnings appear to have improved.', '転嫁する means to pass (costs) on. 堅調 means steady and firm.'],
+            ['大企業[だいきぎょう]非製造業[ひせいぞうぎょう]も1ポイント上昇[じょうしょう]してプラス36となり、2期[き]ぶりに改善[かいぜん]した。', 'Large non-manufacturers also rose 1 point to plus 36, improving for the first time in two quarters.'],
+            ['一方[いっぽう]、3か月[げつ]先[さき]の見通[みとお]しは大企業[だいきぎょう]製造業[せいぞうぎょう]がプラス23と4ポイント悪化[あっか]し、人件費[じんけんひ]の上昇[じょうしょう]などへの懸念[けねん]がうかがえる。', 'On the other hand, large manufacturers\' outlook for three months ahead was plus 23, 4 points worse, which suggests worries about things like rising labour costs.', '人件費 means labour costs. 〜がうかがえる means "one can see (signs of)".'],
+            ['日銀[にちぎん]は十七日[じゅうしちにち]から二日間[ふつかかん]、金融[きんゆう]政策[せいさく]決定[けってい]会合[かいごう]を開[ひら]く予定[よてい]で、今回[こんかい]の結果[けっか]は利上[りあ]げを後押[あとお]しするとの見方[みかた]が出[で]ている。', 'The Bank of Japan will hold a two-day monetary policy meeting from the 17th, and some see this result as supporting an interest rate rise.', '利上げ means raising interest rates. 後押しする means to back or push forward.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-14-bennu-triphosphate',
+      date: '2026-12-14',
+      emoji: '☄️',
+      titleEn: 'Triphosphate, a key part of ATP, is found in asteroid Bennu\'s sand by a team led from Japan',
+      sources: [
+        { name: 'NASA Science', url: 'https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/' },
+        { name: 'Astrobiology.com', url: 'https://astrobiology.com/2026/12/12/nasas-asteroid-bennu-sample-yields-phosphorous-critical-for-life/' },
+        { name: 'ScienceBlog.com', url: 'https://scienceblog.com/polyphosphates-found-in-samples-from-asteroid-bennu-probably-formed-under-evaporitic-conditions-a-nature-astronomy-study-reports/' },
+      ],
+      quiz: [
+        ['What did NASA bring back to Earth in 2023?', 'Sand from the asteroid Bennu', 'Rocks from the Moon', 'Water from Mars', 'A living creature from space'],
+        ['What was found in the sand?', 'Triphosphate, a part of ATP', 'ATP itself', 'Gold', 'Tiny fossils'],
+        ['Was ATP or anything living found?', 'No, neither was found', 'Yes, both were found', 'ATP was found, but nothing living', 'Living things were found, but no ATP'],
+      ],
+      levels: {
+        N5: {
+          title: '小惑星[しょうわくせい]「ベンヌ」の　砂[すな]に　「三[さん]リン酸[さん]」',
+          lines: [
+            ['アメリカの　NASAは　2023年[ねん]、小惑星[しょうわくせい]「ベンヌ」の　砂[すな]を　地球[ちきゅう]に　持[も]って　帰[かえ]りました。', 'In 2023, America\'s NASA brought sand from the asteroid Bennu back to Earth.', '小惑星 means asteroid. NASA\'s spacecraft OSIRIS-REx collected the sand.'],
+            ['日本[にほん]などの　研究者[けんきゅうしゃ]が　この　砂[すな]を　調[しら]べて、十一日[じゅういちにち]に　発表[はっぴょう]しました。', 'Researchers from Japan and other countries studied this sand and announced their findings on the 11th.', '研究者 means researcher. The team was led by a researcher in Japan.'],
+            ['砂[すな]の　中[なか]に、「三[さん]リン酸[さん]」と　いう　ものが　ありました。', 'There was something called triphosphate in the sand.', '三リン酸 (triphosphate) is a chain of three phosphate units.'],
+            ['三[さん]リン酸[さん]は、体[からだ]が　エネルギーを　使[つか]う　とき　大切[たいせつ]な　「ATP」の　一部[いちぶ]です。', 'Triphosphate is part of ATP, which is important when the body uses energy.', 'ATP is the molecule that living things use to carry energy. 一部 means a part.'],
+            ['ATPの　ほかの　部分[ぶぶん]は、前[まえ]に　ベンヌの　砂[すな]で　見[み]つかって　いました。', 'The other parts of ATP had been found in Bennu\'s sand before.', 'These are adenine and ribose.'],
+            ['これで、ATPの　材料[ざいりょう]が　全部[ぜんぶ]　見[み]つかりました。', 'With this, all the ingredients of ATP have been found.'],
+            ['でも、ATPや　生[い]き物[もの]は　見[み]つかって　いません。', 'But ATP itself and living things have not been found.'],
+          ],
+        },
+        N4: {
+          title: '小惑星[しょうわくせい]ベンヌの砂[すな]から「三[さん]リン酸[さん]」　ATPの材料[ざいりょう]がそろう',
+          lines: [
+            ['NASAの探査機[たんさき]が2023年[ねん]に地球[ちきゅう]に持[も]ち帰[かえ]った小惑星[しょうわくせい]ベンヌの砂[すな]から、「三[さん]リン酸[さん]」が見[み]つかりました。', 'Triphosphate has been found in sand from the asteroid Bennu, which a NASA probe brought back to Earth in 2023.', '探査機 is a space probe. 小惑星 means asteroid.'],
+            ['日本[にほん]の研究者[けんきゅうしゃ]が中心[ちゅうしん]の研究[けんきゅう]チームが、十一日[じゅういちにち]、イギリスの科学[かがく]雑誌[ざっし]に発表[はっぴょう]しました。', 'A research team led by researchers in Japan published the finding in a British science journal on the 11th.', 'The journal is Nature Astronomy.'],
+            ['三[さん]リン酸[さん]は、生[い]き物[もの]がエネルギーを使[つか]うときに必要[ひつよう]な「ATP」という物質[ぶっしつ]の一部[いちぶ]です。', 'Triphosphate is part of a substance called ATP, which living things need when they use energy.', '物質 means substance.'],
+            ['リン酸[さん]が7つまでつながったものも見[み]つかり、宇宙[うちゅう]から来[き]た物[もの]の中[なか]でこうしたものが見[み]つかったのは初[はじ]めてです。', 'Chains of up to seven phosphate units were also found; it is the first time such things have been found in material from space.', 'つながる means to be linked together.'],
+            ['ATPのほかの材料[ざいりょう]も、これまでにベンヌの砂[すな]から見[み]つかっているので、ATPの材料[ざいりょう]がすべてそろいました。', 'The other ingredients of ATP have already been found in Bennu\'s sand, so now all of ATP\'s ingredients have been found.', 'そろう means to be complete, all together.'],
+            ['ただ、NASAは、ベンヌに生[い]き物[もの]がいたという意味[いみ]ではないと説明[せつめい]しています。', 'However, NASA explains that this does not mean there was life on Bennu.'],
+          ],
+        },
+        N3: {
+          title: '小惑星[しょうわくせい]ベンヌの試料[しりょう]から「三[さん]リン酸[さん]」　ATPの構成[こうせい]要素[ようそ]そろう',
+          lines: [
+            ['米航空宇宙局[べいこうくううちゅうきょく]（NASA）の探査機[たんさき]が持[も]ち帰[かえ]った小惑星[しょうわくせい]ベンヌの試料[しりょう]から、生命[せいめい]のエネルギー源[げん]となる物質[ぶっしつ]ATPの中心[ちゅうしん]部分[ぶぶん]にあたる「三[さん]リン酸[さん]」が見[み]つかった。', 'Triphosphate, the central part of ATP, the substance that is the energy source of life, has been found in samples of the asteroid Bennu brought back by a probe of the US National Aeronautics and Space Administration (NASA).', 'The probe OSIRIS-REx brought the samples back to Earth in 2023. 試料 means sample. 〜にあたる means "corresponds to".'],
+            ['日本[にほん]の研究者[けんきゅうしゃ]を中心[ちゅうしん]とする国際[こくさい]研究[けんきゅう]チームが十一日[じゅういちにち]、英国[えいこく]の科学[かがく]誌[し]ネイチャー・アストロノミーに論文[ろんぶん]を発表[はっぴょう]した。', 'An international research team led by researchers in Japan published a paper in the British science journal Nature Astronomy on the 11th.', '〜を中心とする means "centred on" or "led by".'],
+            ['試料[しりょう]からはリン酸[さん]が最大[さいだい]7個[こ]つながった分子[ぶんし]も見[み]つかり、地球[ちきゅう]の外[そと]の物質[ぶっしつ]から確認[かくにん]されたのは初[はじ]めてだという。', 'Molecules with up to seven phosphate units linked together were also found in the samples, and it is said to be the first time these have been confirmed in material from outside the Earth.', '〜という at the end of a sentence means "it is said" or "according to them".'],
+            ['ATPを作[つく]るアデニンとリボースはすでにベンヌの試料[しりょう]から見[み]つかっており、今回[こんかい]の発見[はっけん]で材料[ざいりょう]がすべてそろった形[かたち]だ。', 'Adenine and ribose, which make up ATP, had already been found in Bennu\'s samples, so with this discovery all the ingredients are now there.', '〜形だ means "it amounts to" or "in effect".'],
+            ['研究[けんきゅう]チームは、ベンヌのもとになった天体[てんたい]の中[なか]で、塩分[えんぶん]を含[ふく]む水[みず]が蒸発[じょうはつ]する過程[かてい]で作[つく]られた可能性[かのうせい]が高[たか]いと考[かんが]えている。', 'The team thinks it is likely they formed as salty water evaporated inside the larger body that Bennu came from.', '蒸発する means to evaporate. 過程 means process.'],
+            ['ただし、ATPそのものは見[み]つかっておらず、NASAは生命[せいめい]が存在[そんざい]した証拠[しょうこ]ではないとしている。', 'However, ATP itself has not been found, and NASA says this is not evidence that life existed there.', '〜ておらず is the written form of 〜ていなくて. 証拠 means evidence.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-13-shimada-gp-final',
       date: '2026-12-13',
       emoji: '⛸️',
