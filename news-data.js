@@ -27,6 +27,169 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-15-food-tax-cut-law-passed',
+      date: '2026-12-15',
+      emoji: '🏛️',
+      titleEn: 'The law cutting the consumption tax on food to 1% passes the Upper House, the first such "reversal" in 47 years',
+      sources: [
+        { name: 'Jiji Press via nippon.com', url: 'https://www.nippon.com/ja/articles/-/58876' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261214de91070' },
+        { name: 'Kyodo via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/bee20953a2b2e481c3a3864ce759486f92c10ab6' },
+        { name: 'Nikkan Sports via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/0363976093c4994088d82b60bd4679432187cdec' },
+      ],
+      quiz: [
+        ['What will the consumption tax on food be from next April?', '1%', '0%', '5%', '10%'],
+        ['For how long?', 'For two years', 'For one year', 'For six months', 'For ten years'],
+        ['Has the consumption tax been lowered before?', 'No, this is the first time', 'Yes, it is lowered every year', 'Yes, it was lowered last year', 'Yes, it was lowered in 2019'],
+      ],
+      levels: {
+        N5: {
+          title: '食[た]べ物[もの]の　消費税[しょうひぜい]を　へらす　法律[ほうりつ]が　できました',
+          lines: [
+            ['十四日[じゅうよっか]、食[た]べ物[もの]の　消費税[しょうひぜい]を　へらす　法律[ほうりつ]が　できました。', 'On the 14th, a law cutting the consumption tax on food was made.', '法律 means a law. できる here means to be made, to come into being. It passed in the Upper House (参議院) of the Diet.'],
+            ['来年[らいねん]の　4月[がつ]から　2年間[ねんかん]、消費税[しょうひぜい]は　8%から　1%に　なります。', 'From April next year, for two years, the tax will go from 8% to 1%.'],
+            ['消費税[しょうひぜい]を　下[さ]げるのは　はじめてです。', 'It is the first time the consumption tax has been lowered.', 'Japan\'s consumption tax started in 1989.'],
+            ['十一日[じゅういちにち]、参議院[さんぎいん]の　委員会[いいんかい]では、反対[はんたい]の　人[ひと]が　多[おお]かったです。', 'On the 11th, in an Upper House committee, more members were against it.', '委員会 is a committee.'],
+            ['でも、十四日[じゅうよっか]の　参議院[さんぎいん]の　全部[ぜんぶ]の　議員[ぎいん]の　投票[とうひょう]では、賛成[さんせい]が　126人[にん]、反対[はんたい]が　117人[にん]でした。', 'But in the vote of all the Upper House members on the 14th, 126 were for it and 117 against.', '賛成 means for, 反対 means against.'],
+            ['こう　なったのは　47年[ねん]ぶりです。', 'This has happened for the first time in 47 years.', 'A bill voted down in committee but then passed by the full house. 〜ぶり means "for the first time in ~". The last time was in 1979.'],
+            ['働[はたら]いて　いる　人[ひと]が　お金[かね]を　もらえる　しくみも　できます。', 'A system through which working people can get money is also being made.', 'しくみ means a system, and できる here means to be set up. This "support money" is meant to cover the remaining 1% of tax.'],
+          ],
+        },
+        N4: {
+          title: '食料品[しょくりょうひん]の消費税[しょうひぜい]を1%に下[さ]げる法律[ほうりつ]が成立[せいりつ]',
+          lines: [
+            ['飲食料品[いんしょくりょうひん]の消費税[しょうひぜい]を下[さ]げる法律[ほうりつ]が、十四日[じゅうよっか]、参議院[さんぎいん]の本会議[ほんかいぎ]で可決[かけつ]され、成立[せいりつ]しました。', 'On the 14th, the law lowering the consumption tax on food and drink was passed at the Upper House plenary session and became law.', '可決 means passed by a vote. 成立 means a law comes into being. 本会議 is the plenary session where all members vote.'],
+            ['来年[らいねん]4月[がつ]から2年間[ねんかん]、税率[ぜいりつ]が8%から1%になります。', 'From next April, for two years, the tax rate will go from 8% to 1%.', '税率 means tax rate.'],
+            ['消費税[しょうひぜい]が1989年[ねん]に始[はじ]まってから、税率[ぜいりつ]が下[さ]がるのは初[はじ]めてです。', 'It is the first time the rate has gone down since the consumption tax began in 1989.'],
+            ['この法案[ほうあん]は十一日[じゅういちにち]、参議院[さんぎいん]の特別[とくべつ]委員会[いいんかい]で否決[ひけつ]されていました。', 'The bill had been voted down in a special committee of the Upper House on the 11th.', '否決 means rejected by a vote, the opposite of 可決.'],
+            ['しかし本会議[ほんかいぎ]では、自民党[じみんとう]と維新[いしん]のほかに、日本保守党[にほんほしゅとう]や無所属[むしょぞく]の議員[ぎいん]なども賛成[さんせい]し、126対[たい]117で可決[かけつ]されました。', 'But at the plenary session, besides the LDP and Ishin, the Conservative Party of Japan and independent members also voted for it, and it passed 126 to 117.', '無所属 means not belonging to any party. 〜対〜 is how scores and votes are read: "126 to 117".'],
+            ['委員会[いいんかい]で否決[ひけつ]された法案[ほうあん]が本会議[ほんかいぎ]で可決[かけつ]されたのは、47年[ねん]ぶりです。', 'It is the first time in 47 years that a bill voted down in committee has been passed at the plenary session.'],
+            ['残[のこ]りの1%の負担[ふたん]は、働[はたら]いている人[ひと]に配[くば]る「支援金[しえんきん]」で軽[かる]くする計画[けいかく]です。', 'The plan is to ease the remaining 1% with "support money" handed out to working people.', '負担 means a burden. How much support money people get will depend on their income.'],
+          ],
+        },
+        N3: {
+          title: '消費減税[しょうひげんぜい]法[ほう]が成立[せいりつ]　来年[らいねん]4月[がつ]から食料品[しょくりょうひん]1%　参院[さんいん]47年[ねん]ぶり「逆転[ぎゃくてん]可決[かけつ]」',
+          lines: [
+            ['飲食料品[いんしょくりょうひん]の消費税率[しょうひぜいりつ]を引[ひ]き下[さ]げる関連[かんれん]法[ほう]は十四日[じゅうよっか]、参院[さんいん]本会議[ほんかいぎ]で与党[よとう]などの賛成[さんせい]多数[たすう]により可決[かけつ]、成立[せいりつ]した。', 'On the 14th, the related law cutting the consumption tax rate on food and drink was passed by a majority including the ruling parties at the Upper House plenary session and became law.', '賛成多数 means by a majority vote in favour.'],
+            ['来年[らいねん]4月[がつ]から2年間[ねんかん]、税率[ぜいりつ]を現行[げんこう]の8%から1%に下[さ]げるもので、1989年[ねん]の消費税[しょうひぜい]導入[どうにゅう]以来[いらい]、税率[ぜいりつ]の引[ひ]き下[さ]げは初[はじ]めてとなる。', 'It lowers the rate from the current 8% to 1% for two years from next April, the first cut in the rate since the consumption tax was introduced in 1989.', '現行 means current, now in force. 導入 means introduction.'],
+            ['法案[ほうあん]は十一日[じゅういちにち]の参院[さんいん]特別[とくべつ]委員会[いいんかい]で否決[ひけつ]されていたが、本会議[ほんかいぎ]では賛成[さんせい]126、反対[はんたい]117の9票[ひょう]差[さ]で「逆転[ぎゃくてん]可決[かけつ]」された。', 'The bill had been voted down in the Upper House special committee on the 11th, but at the plenary session it was passed in a "reversal" by 126 votes to 117, a margin of nine.', '逆転可決 is passing a bill in the full house after it was voted down in committee. 票差 is the difference in votes.'],
+            ['委員会[いいんかい]で否決[ひけつ]された政府[せいふ]提出[ていしゅつ]の法案[ほうあん]が本会議[ほんかいぎ]で可決[かけつ]されたのは、1979年[ねん]以来[いらい]47年[ねん]ぶりだという。', 'It is reportedly the first time in 47 years, since 1979, that a government bill voted down in committee has been passed at the plenary session.', '政府提出 means submitted by the government. 〜という at the end means "it is said / reportedly".'],
+            ['自民[じみん]・維新[いしん]の119人[にん]に加[くわ]え、日本保守党[にほんほしゅとう]の二人[ふたり]や無所属[むしょぞく]議員[ぎいん]らが賛成[さんせい]に回[まわ]った。', 'Besides the 119 members of the LDP and Ishin, two members of the Conservative Party of Japan and independent members, among others, voted for it.', '賛成に回る means to come round to voting for something. One member of the Team Mirai group also voted for it.'],
+            ['残[のこ]る1%分[ぶん]は、所得[しょとく]に応[おう]じて働[はたら]く人[ひと]に配[くば]る「就業者[しゅうぎょうしゃ]負担[ふたん]軽減[けいげん]支援金[しえんきん]」で補[おぎな]い、負担[ふたん]を実質[じっしつ]ゼロにすることを目指[めざ]す。', 'The remaining 1% is to be made up with "support money to ease the burden on workers", paid to working people according to their income, aiming to make the burden effectively zero.', '所得に応じて means according to income. 補う means to make up for. 実質 means in effect.'],
+            ['支援金[しえんきん]は、税率[ぜいりつ]が8%に戻[もど]る2029年度[ねんど]に本格的[ほんかくてき]に導入[どうにゅう]される予定[よてい]だ。', 'The support money is due to be fully introduced in fiscal 2029, when the rate goes back to 8%.', '年度 is the fiscal year, which starts in April. 本格的に means fully, properly.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-15-tama-zoo-wolf-escape',
+      date: '2026-12-15',
+      emoji: '🐺',
+      titleEn: 'A wolf gets out of its enclosure at Tama Zoo in Tokyo and is caught inside the zoo about 90 minutes later; no one is hurt',
+      sources: [
+        { name: 'TV Asahi (ANN) via KSB', url: 'https://news.ksb.co.jp/ann/article/17133716' },
+        { name: 'TV Asahi (ANN) via KSB', url: 'https://news.ksb.co.jp/ann/article/17133990' },
+        { name: 'FNN via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/78ad06eedbd54debbe9f4c5e5aefc7c4c9d36a02' },
+        { name: 'Tokyo Zoo Net', url: 'https://www.tokyo-zoo.net/topic/topics_detail?kind=news&inst=&link_num=29559' },
+      ],
+      quiz: [
+        ['Which animal got out?', 'A wolf', 'A bear', 'A monkey', 'A lion'],
+        ['Where was it caught?', 'Inside the zoo', 'In a nearby town', 'At a train station', 'In a school'],
+        ['Was anyone hurt?', 'No, nobody was hurt', 'Yes, one visitor', 'Yes, a zoo worker', 'Yes, several children'],
+      ],
+      levels: {
+        N5: {
+          title: '動物園[どうぶつえん]から　オオカミが　にげました',
+          lines: [
+            ['十五日[じゅうごにち]、東京[とうきょう]の　多摩[たま]動物[どうぶつ]公園[こうえん]で、オオカミが　1頭[とう]　にげました。', 'On the 15th, a wolf got out at Tama Zoo in Tokyo.', '頭 is the counter for large animals. The zoo is in Hino City, in western Tokyo.'],
+            ['午前[ごぜん]11時[じ]半[はん]ごろ、動物園[どうぶつえん]で　働[はたら]く　人[ひと]が　見[み]つけました。', 'Around 11:30 in the morning, someone who works at the zoo found it out.', 'The wolf had left the area where visitors see the wolves.'],
+            ['動物園[どうぶつえん]に　来[き]て　いた　人[ひと]は、みんな　外[そと]に　出[で]ました。', 'Everyone who had come to the zoo went outside.'],
+            ['オオカミは　動物園[どうぶつえん]の　中[なか]に　いました。', 'The wolf stayed inside the zoo.'],
+            ['午後[ごご]1時[じ]ごろ、動物園[どうぶつえん]の　人[ひと]が　オオカミを　つかまえました。', 'Around 1 in the afternoon, zoo staff caught the wolf.'],
+            ['けがを　した　人[ひと]は　いませんでした。', 'Nobody was hurt.'],
+            ['この　動物園[どうぶつえん]では、去年[きょねん]の　12月[がつ]にも　オオカミが　にげました。', 'At this zoo, a wolf also got out last December.'],
+          ],
+        },
+        N4: {
+          title: '多摩[たま]動物[どうぶつ]公園[こうえん]でオオカミが逃[に]げ出[だ]す　園内[えんない]で捕[つか]まる',
+          lines: [
+            ['十五日[じゅうごにち]午前[ごぜん]、東京都[とうきょうと]日野市[ひのし]の多摩[たま]動物[どうぶつ]公園[こうえん]で、タイリクオオカミ1頭[とう]が展示[てんじ]エリアから逃[に]げ出[だ]しました。', 'On the morning of the 15th, a grey wolf got out of its display area at Tama Zoo in Hino City, Tokyo.', 'タイリクオオカミ (大陸 = continent) is the grey wolf. 展示エリア is the area where animals are shown to visitors.'],
+            ['動物園[どうぶつえん]では4頭[とう]のタイリクオオカミを飼[か]っていて、そのうちの1頭[とう]です。', 'The zoo keeps four grey wolves, and it was one of them.', '飼う means to keep an animal.'],
+            ['午前[ごぜん]11時[じ]半[はん]ごろ、職員[しょくいん]が、1頭[とう]が展示[てんじ]エリアの外[そと]に出[で]ているのを見[み]つけました。', 'Around 11:30 a.m., a member of staff found that one had got outside the display area.', '職員 means a member of staff.'],
+            ['動物園[どうぶつえん]は安全[あんぜん]のため、来園者[らいえんしゃ]を園[えん]の外[そと]に避難[ひなん]させ、新[あたら]しく客[きゃく]を入[い]れるのもやめました。', 'To be safe, the zoo moved its visitors out of the zoo and stopped letting new ones in.', '来園者 means visitors to a zoo or park. 避難 means taking shelter, evacuating.'],
+            ['オオカミは園[えん]の外[そと]には出[で]ていませんでした。', 'The wolf had not left the zoo.'],
+            ['午後[ごご]1時[じ]ごろ、オオカミは園[えん]の中[なか]で捕[つか]まえられ、けがをした人[ひと]はいませんでした。', 'Around 1 p.m. the wolf was caught inside the zoo, and nobody was hurt.'],
+            ['多摩[たま]動物[どうぶつ]公園[こうえん]では去年[きょねん]の12月[がつ]にも、オオカミが逃[に]げ出[だ]したことがありました。', 'At Tama Zoo, a wolf also got out last December.'],
+          ],
+        },
+        N3: {
+          title: '多摩[たま]動物[どうぶつ]公園[こうえん]でタイリクオオカミ脱走[だっそう]　来園者[らいえんしゃ]避難[ひなん]、約[やく]1時間[じかん]半[はん]後[ご]に捕獲[ほかく]',
+          lines: [
+            ['十五日[じゅうごにち]午前[ごぜん]、東京都[とうきょうと]日野市[ひのし]の多摩[たま]動物[どうぶつ]公園[こうえん]で、飼育[しいく]されているタイリクオオカミ1頭[とう]が展示[てんじ]エリアから逃[に]げ出[だ]した。', 'On the morning of the 15th, one of the grey wolves kept at Tama Zoo in Hino City, Tokyo, got out of its display area.', '飼育 means keeping and raising animals.'],
+            ['園[えん]によると、午前[ごぜん]11時[じ]半[はん]ごろ、展示[てんじ]している4頭[とう]のうち1頭[とう]がエリアの外[そと]に出[で]ているのを職員[しょくいん]が確認[かくにん]した。', 'According to the zoo, around 11:30 a.m. staff saw that one of the four wolves on display was outside the area.', '園 is short for the zoo. 確認 means to confirm or check.'],
+            ['園[えん]は安全[あんぜん]を確保[かくほ]するため、来園者[らいえんしゃ]を全員[ぜんいん]園外[えんがい]に避難[ひなん]させ、新[あら]たな入園[にゅうえん]の受[う]け付[つ]けも取[と]りやめた。', 'To keep everyone safe, the zoo moved all its visitors outside and stopped admitting new ones.', '確保 means to secure. 取りやめる means to call off.'],
+            ['オオカミは園外[えんがい]には出[で]ておらず、約[やく]1時間[じかん]半[はん]後[ご]の午後[ごご]1時[じ]ごろ、園内[えんない]で職員[しょくいん]に捕獲[ほかく]された。', 'The wolf had not left the grounds, and about an hour and a half later, around 1 p.m., it was caught by staff inside the zoo.', '〜ておらず is the written form of 〜ていなくて. 捕獲 means capture.'],
+            ['これまでのところ、けが人[にん]は確認[かくにん]されていない。', 'So far, no injuries have been reported.', 'これまでのところ means "so far".'],
+            ['同園[どうえん]では昨年[さくねん]12月[がつ]にもオオカミが飼育[しいく]エリアから逃[に]げ出[だ]し、麻酔[ますい]を使[つか]って捕獲[ほかく]される騒[さわ]ぎがあった。', 'At the same zoo last December, a wolf also got out of its enclosure and had to be caught using an anaesthetic.', '同園 means "the same zoo". 麻酔 is an anaesthetic. 騒ぎ means a commotion.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-15-plant-co2-sensor',
+      date: '2026-12-15',
+      emoji: '🌱',
+      titleEn: 'Nagoya University and RIKEN show how plants sense more CO₂ in the air and close the tiny holes in their leaves',
+      sources: [
+        { name: 'RIKEN', url: 'https://www.riken.jp/press/2026/20261211_1/index.html' },
+        { name: 'Medibio (press release)', url: 'https://medibio.tiisys.com/204252/' },
+        { name: 'japan.co.jp', url: 'https://japan.co.jp/e/reports/japan-plant-carbon-dioxide-sensing-stomata-molecular-discovery-nagoya-riken-2026.html' },
+      ],
+      quiz: [
+        ['Where are the tiny holes the story talks about?', 'On the leaves', 'On the roots', 'In the flowers', 'In the seeds'],
+        ['What do plants do when there is more CO₂ in the air?', 'They close the holes', 'They open the holes wider', 'They grow new leaves', 'They make more flowers'],
+        ['Which university is in the research group?', 'Nagoya University', 'Kyoto University', 'Tohoku University', 'Hokkaido University'],
+      ],
+      levels: {
+        N5: {
+          title: '植物[しょくぶつ]は　どうやって　二酸化炭素[にさんかたんそ]を　感[かん]じる？',
+          lines: [
+            ['名古屋[なごや]大学[だいがく]などの　グループが、植物[しょくぶつ]の　新[あたら]しい　研究[けんきゅう]を　発表[はっぴょう]しました。', 'A group including Nagoya University announced new research on plants.', '植物 means plants. The other member of the group is RIKEN, a big research institute.'],
+            ['植物[しょくぶつ]の　葉[は]には、とても　小[ちい]さい　穴[あな]が　たくさん　あります。', 'Plant leaves have lots of very small holes.', 'These holes are called 気孔 (stomata).'],
+            ['植物[しょくぶつ]は　この　穴[あな]から　二酸化炭素[にさんかたんそ]を　入[い]れます。', 'Plants take in carbon dioxide through these holes.', '二酸化炭素 is carbon dioxide, CO₂. Plants use it with light to make their food.'],
+            ['空気[くうき]の　二酸化炭素[にさんかたんそ]が　多[おお]く　なると、植物[しょくぶつ]は　穴[あな]を　しめます。', 'When there is more carbon dioxide in the air, plants close the holes.', 'Water also leaves the plant through these holes, so closing them keeps water in.'],
+            ['グループは、植物[しょくぶつ]が　どうやって　それが　わかるかを　調[しら]べました。', 'The group studied how plants can tell.'],
+            ['二酸化炭素[にさんかたんそ]が　水[みず]に　とけると、二[ふた]つの　たんぱく質[しつ]が　くっつきやすく　なります。', 'When carbon dioxide dissolves in water, two proteins stick together more easily.', 'たんぱく質 means protein. When they stick together, the plant closes its holes.'],
+            ['この　研究[けんきゅう]は、少[すこ]しの　水[みず]で　育[そだ]つ　植物[しょくぶつ]を　作[つく]るのに　役[やく]に　立[た]つかも　しれません。', 'This research may help in making plants that grow with little water.'],
+          ],
+        },
+        N4: {
+          title: '植物[しょくぶつ]が二酸化炭素[にさんかたんそ]を感[かん]じる仕組[しく]み　名古屋[なごや]大学[だいがく]などが明[あき]らかに',
+          lines: [
+            ['名古屋[なごや]大学[だいがく]と理化学[りかがく]研究所[けんきゅうしょ]のグループは十一日[じゅういちにち]、植物[しょくぶつ]が二酸化炭素[にさんかたんそ]が増[ふ]えたことを感[かん]じる仕組[しく]みを明[あき]らかにしたと発表[はっぴょう]しました。', 'On the 11th, a group from Nagoya University and RIKEN announced that it had found out how plants sense that carbon dioxide has increased.', '理化学研究所 is RIKEN. 仕組み means how something works. 明らかにする means to make clear.'],
+            ['植物[しょくぶつ]の葉[は]には「気孔[きこう]」という小[ちい]さな穴[あな]があり、ここから二酸化炭素[にさんかたんそ]を取[と]り入[い]れたり、水[みず]を出[だ]したりしています。', 'Plant leaves have small holes called "stomata", through which they take in carbon dioxide and let out water.', '取り入れる means to take in.'],
+            ['空気[くうき]の中[なか]の二酸化炭素[にさんかたんそ]が増[ふ]えると、植物[しょくぶつ]は気孔[きこう]を閉[と]じて、水[みず]が出[で]ていかないようにします。', 'When carbon dioxide in the air increases, plants close their stomata so that water does not escape.', '〜ないようにする means to make sure something does not happen.'],
+            ['グループは、シロイヌナズナという植物[しょくぶつ]の、二酸化炭素[にさんかたんそ]に反応[はんのう]する二[ふた]つのたんぱく質[しつ]を特別[とくべつ]な顕微鏡[けんびきょう]で調[しら]べました。', 'The group used a special microscope to study two proteins in a plant called thale cress that react to carbon dioxide.', 'シロイヌナズナ (thale cress) is a small plant used in many experiments. The microscope was a cryo-electron microscope.'],
+            ['その結果[けっか]、二酸化炭素[にさんかたんそ]が水[みず]に溶[と]けてできる物質[ぶっしつ]が、二[ふた]つのたんぱく質[しつ]の間[あいだ]に入[はい]って、結[むす]びつきを強[つよ]くすることがわかりました。', 'As a result, they found that a substance formed when carbon dioxide dissolves in water gets in between the two proteins and makes the bond stronger.', 'できる here means to be formed. The substance is the bicarbonate ion, HCO₃⁻. 結びつき means a bond or link.'],
+            ['この部分[ぶぶん]を変[か]えた植物[しょくぶつ]は、二酸化炭素[にさんかたんそ]が増[ふ]えても、気孔[きこう]をうまく閉[と]じられませんでした。', 'Plants in which this part was changed could not close their stomata properly even when carbon dioxide increased.'],
+            ['水[みず]を上手[じょうず]に使[つか]う作物[さくもつ]を作[つく]る研究[けんきゅう]などに役立[やくだ]つと期待[きたい]されています。', 'It is hoped that this will help research such as making crops that use water well.', '作物 means crops. 期待される means "is hoped / expected".'],
+          ],
+        },
+        N3: {
+          title: '植物[しょくぶつ]が二酸化炭素[にさんかたんそ]を感知[かんち]する仕組[しく]み、分子[ぶんし]レベルで解明[かいめい]　名古屋[なごや]大[だい]・理研[りけん]',
+          lines: [
+            ['名古屋[なごや]大学[だいがく]と理化学[りかがく]研究所[けんきゅうしょ]の共同[きょうどう]研究[けんきゅう]グループは十一日[じゅういちにち]、植物[しょくぶつ]が二酸化炭素[にさんかたんそ]濃度[のうど]の上昇[じょうしょう]を感知[かんち]して葉[は]の気孔[きこう]を閉[と]じる仕組[しく]みを、分子[ぶんし]レベルで解明[かいめい]したと発表[はっぴょう]した。', 'On the 11th, a joint research group from Nagoya University and RIKEN announced that it had worked out, at the molecular level, how plants sense a rise in carbon dioxide levels and close the stomata on their leaves.', '濃度 means concentration. 感知 means to sense, detect. 解明 means to clarify, work out.'],
+            ['気孔[きこう]は光合成[こうごうせい]に必要[ひつよう]な二酸化炭素[にさんかたんそ]の入[い]り口[ぐち]であると同時[どうじ]に、水分[すいぶん]が蒸発[じょうはつ]する出口[でぐち]にもなっている。', 'Stomata are the way in for the carbon dioxide needed for photosynthesis, and at the same time the way out for the water that evaporates from the plant.', '光合成 is photosynthesis. 〜であると同時に means "while also being ~".'],
+            ['植物[しょくぶつ]は二酸化炭素[にさんかたんそ]が増[ふ]えると気孔[きこう]を閉[と]じて水[みず]の損失[そんしつ]を抑[おさ]えるが、二酸化炭素[にさんかたんそ]をどのように感[かん]じ取[と]るのかは詳[くわ]しくわかっていなかった。', 'When carbon dioxide increases, plants close their stomata to limit water loss, but exactly how they sense the carbon dioxide was not known in detail.', '損失 means loss. 抑える means to hold down.'],
+            ['グループは、モデル植物[しょくぶつ]のシロイヌナズナで二酸化炭素[にさんかたんそ]への応答[おうとう]にかかわる2種類[しゅるい]のたんぱく質[しつ]の立体[りったい]構造[こうぞう]を、クライオ電子[でんし]顕微鏡[けんびきょう]で解析[かいせき]した。', 'Using a cryo-electron microscope, the group analysed the 3D structure of two kinds of protein involved in the response to carbon dioxide in thale cress, a model plant.', 'The proteins are called HT1 and MPK4. A model plant is one that scientists study a lot. 立体構造 is a 3D structure.'],
+            ['その結果[けっか]、二酸化炭素[にさんかたんそ]が水[みず]に溶[と]けて生[しょう]じる重炭酸[じゅうたんさん]イオンが両[りょう]たんぱく質[しつ]の結合[けつごう]部分[ぶぶん]に入[はい]り込[こ]み、複合体[ふくごうたい]の形成[けいせい]を安定[あんてい]させていることがわかった。', 'They found that bicarbonate ions, formed when carbon dioxide dissolves in water, get into the spot where the two proteins join and keep the complex they form stable.', '生じる means to arise, be formed. 複合体 is a complex (of molecules). 形成 means formation.'],
+            ['重炭酸[じゅうたんさん]イオンの結合[けつごう]にかかわるアミノ酸[さん]を変[か]えた植物[しょくぶつ]では、二酸化炭素[にさんかたんそ]濃度[のうど]が上[あ]がっても気孔[きこう]が正常[せいじょう]に閉[と]じなくなったという。', 'In plants where the amino acids involved in binding the bicarbonate ions were changed, the stomata reportedly no longer closed normally even when carbon dioxide levels rose.', 'アミノ酸 are amino acids, the building blocks of proteins.'],
+            ['グループは、植物[しょくぶつ]の水[みず]の利用[りよう]効率[こうりつ]や大気[たいき]中[ちゅう]の二酸化炭素[にさんかたんそ]の吸収[きゅうしゅう]を高[たか]める技術[ぎじゅつ]の開発[かいはつ]につながる可能性[かのうせい]があるとしている。', 'The group says this could lead to technology that makes plants use water more efficiently and absorb more carbon dioxide from the air.', '効率 means efficiency. 〜につながる means to lead to. 〜としている means "says / takes the view that".'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-14-kanji-of-the-year-arashi',
       date: '2026-12-14',
       emoji: '🖌️',

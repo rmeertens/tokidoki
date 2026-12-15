@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-week-2026-12-14.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -229,6 +229,21 @@
     <loc>https://tokidoki.meertens.dev/news-week-2026-10-05.html</loc>
     <lastmod>2026-10-11</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-15-food-tax-cut-law-passed.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-15-tama-zoo-wolf-escape.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-15-plant-co2-sensor.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-2026-12-14-kanji-of-the-year-arashi.html</loc>

@@ -21408,5 +21408,290 @@
     "ふつかかん",
     "two days",
     "number"
+  ],
+  "126人": [
+    "ひゃくにじゅうろくにん",
+    "126 people",
+    "number"
+  ],
+  "117人": [
+    "ひゃくじゅうななにん",
+    "117 people",
+    "number"
+  ],
+  "126": [
+    "ひゃくにじゅうろく",
+    "126",
+    "number"
+  ],
+  "117": [
+    "ひゃくじゅうなな",
+    "117",
+    "number"
+  ],
+  "9票差": [
+    "きゅうひょうさ",
+    "a margin of nine votes",
+    "number"
+  ],
+  "計119人": [
+    "けいひゃくじゅうきゅうにん",
+    "119 people in all",
+    "number"
+  ],
+  "119人": [
+    "ひゃくじゅうきゅうにん",
+    "119 people",
+    "number"
+  ],
+  "しくみ": [
+    "しくみ",
+    "a system, how something works",
+    "noun"
+  ],
+  "軽減": [
+    "けいげん",
+    "reduction, easing",
+    "noun"
+  ],
+  "補う": [
+    "おぎなう",
+    "to make up for, to supplement",
+    "verb"
+  ],
+  "就業者": [
+    "しゅうぎょうしゃ",
+    "a worker, an employed person",
+    "noun"
+  ],
+  "オオカミ": [
+    "おおかみ",
+    "a wolf",
+    "noun"
+  ],
+  "タイリクオオカミ": [
+    "たいりくおおかみ",
+    "grey wolf",
+    "noun"
+  ],
+  "多摩動物公園": [
+    "たまどうぶつこうえん",
+    "Tama Zoological Park (Tokyo)",
+    "place name"
+  ],
+  "多摩": [
+    "たま",
+    "Tama (area of western Tokyo)",
+    "place name"
+  ],
+  "日野市": [
+    "ひのし",
+    "Hino City (Tokyo)",
+    "place name"
+  ],
+  "日野": [
+    "ひの",
+    "Hino (Tokyo)",
+    "place name"
+  ],
+  "1頭": [
+    "いっとう",
+    "one (large animal)",
+    "number"
+  ],
+  "4頭": [
+    "よんとう",
+    "four (large animals)",
+    "number"
+  ],
+  "逃げ出す": [
+    "にげだす",
+    "to run away, to escape",
+    "verb"
+  ],
+  "園内": [
+    "えんない",
+    "inside the zoo / park",
+    "noun"
+  ],
+  "園外": [
+    "えんがい",
+    "outside the zoo / park",
+    "noun"
+  ],
+  "エリア": [
+    "えりあ",
+    "an area",
+    "noun"
+  ],
+  "脱走": [
+    "だっそう",
+    "escape, running away",
+    "noun"
+  ],
+  "捕獲": [
+    "ほかく",
+    "capture",
+    "noun"
+  ],
+  "入園": [
+    "にゅうえん",
+    "entering a zoo / park",
+    "noun"
+  ],
+  "受け付け": [
+    "うけつけ",
+    "accepting (visitors, entries)",
+    "noun"
+  ],
+  "取りやめる": [
+    "とりやめる",
+    "to call off, to stop",
+    "verb"
+  ],
+  "けが人": [
+    "けがにん",
+    "an injured person",
+    "noun"
+  ],
+  "麻酔": [
+    "ますい",
+    "anaesthetic",
+    "noun"
+  ],
+  "名古屋大学": [
+    "なごやだいがく",
+    "Nagoya University",
+    "organization"
+  ],
+  "名古屋大": [
+    "なごやだい",
+    "Nagoya University (short)",
+    "organization"
+  ],
+  "くっつく": [
+    "くっつく",
+    "to stick together",
+    "verb"
+  ],
+  "気孔": [
+    "きこう",
+    "stoma (tiny hole in a leaf)",
+    "noun"
+  ],
+  "取り入れる": [
+    "とりいれる",
+    "to take in",
+    "verb"
+  ],
+  "シロイヌナズナ": [
+    "しろいぬなずな",
+    "thale cress (a small plant used in research)",
+    "noun"
+  ],
+  "顕微鏡": [
+    "けんびきょう",
+    "a microscope",
+    "noun"
+  ],
+  "結びつき": [
+    "むすびつき",
+    "a bond, a link",
+    "noun"
+  ],
+  "感知": [
+    "かんち",
+    "sensing, detection",
+    "noun"
+  ],
+  "濃度": [
+    "のうど",
+    "concentration (of a substance)",
+    "noun"
+  ],
+  "水分": [
+    "すいぶん",
+    "water, moisture",
+    "noun"
+  ],
+  "感じ取る": [
+    "かんじとる",
+    "to sense, to pick up",
+    "verb"
+  ],
+  "モデル": [
+    "もでる",
+    "a model",
+    "noun"
+  ],
+  "応答": [
+    "おうとう",
+    "a response",
+    "noun"
+  ],
+  "立体": [
+    "りったい",
+    "three-dimensional, solid",
+    "noun"
+  ],
+  "立体構造": [
+    "りったいこうぞう",
+    "3D structure",
+    "noun"
+  ],
+  "クライオ電子顕微鏡": [
+    "くらいおでんしけんびきょう",
+    "cryo-electron microscope",
+    "noun"
+  ],
+  "重炭酸イオン": [
+    "じゅうたんさんいおん",
+    "bicarbonate ion",
+    "noun"
+  ],
+  "複合体": [
+    "ふくごうたい",
+    "a complex (of molecules)",
+    "noun"
+  ],
+  "形成": [
+    "けいせい",
+    "formation",
+    "noun"
+  ],
+  "アミノ酸": [
+    "あみのさん",
+    "amino acid",
+    "noun"
+  ],
+  "支援金": [
+    "しえんきん",
+    "support money, a support payment",
+    "noun"
+  ],
+  "来園者": [
+    "らいえんしゃ",
+    "visitor (to a zoo or park)",
+    "noun"
+  ],
+  "11時半": [
+    "じゅういちじはん",
+    "half past eleven",
+    "number + counter"
+  ],
+  "2029年度": [
+    "にせんにじゅうきゅうねんど",
+    "fiscal 2029 (April 2029 to March 2030)",
+    "number + counter"
+  ],
+  "約1時間半後": [
+    "やくいちじかんはんご",
+    "about an hour and a half later",
+    "number + counter"
+  ],
+  "1時間半後": [
+    "いちじかんはんご",
+    "an hour and a half later",
+    "number + counter"
   ]
 }
