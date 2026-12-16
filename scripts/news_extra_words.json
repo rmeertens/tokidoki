@@ -21693,5 +21693,435 @@
     "いちじかんはんご",
     "an hour and a half later",
     "number + counter"
+  ],
+  "マイアミ": [
+    "まいあみ",
+    "Miami (city in Florida, US)",
+    "place name"
+  ],
+  "フロリダ": [
+    "ふろりだ",
+    "Florida (US state)",
+    "place name"
+  ],
+  "フロリダ州": [
+    "ふろりだしゅう",
+    "the state of Florida",
+    "place name"
+  ],
+  "35分": [
+    "さんじゅうごふん",
+    "35 minutes",
+    "number + counter"
+  ],
+  "約35分間": [
+    "やくさんじゅうごふんかん",
+    "for about 35 minutes",
+    "number + counter"
+  ],
+  "35分間": [
+    "さんじゅうごふんかん",
+    "for 35 minutes",
+    "number + counter"
+  ],
+  "結びつく": [
+    "むすびつく",
+    "to be tied together, linked",
+    "verb"
+  ],
+  "3か月ぶり": [
+    "さんかげつぶり",
+    "for the first time in three months",
+    "number + counter"
+  ],
+  "約3か月ぶり": [
+    "やくさんかげつぶり",
+    "for the first time in about three months",
+    "number + counter"
+  ],
+  "サミット": [
+    "さみっと",
+    "summit (meeting of leaders)",
+    "noun"
+  ],
+  "G20サミット": [
+    "じーにじゅうさみっと",
+    "G20 summit",
+    "noun"
+  ],
+  "同盟": [
+    "どうめい",
+    "alliance",
+    "noun"
+  ],
+  "日米同盟": [
+    "にちべいどうめい",
+    "the Japan-US alliance",
+    "noun"
+  ],
+  "安保": [
+    "あんぽ",
+    "national security (short for 安全保障)",
+    "noun"
+  ],
+  "月内": [
+    "げつない",
+    "within this month",
+    "noun"
+  ],
+  "非核": [
+    "ひかく",
+    "non-nuclear",
+    "noun"
+  ],
+  "非核化": [
+    "ひかくか",
+    "denuclearisation",
+    "noun"
+  ],
+  "関与": [
+    "かんよ",
+    "involvement, commitment",
+    "noun"
+  ],
+  "拉致": [
+    "らち",
+    "abduction",
+    "noun"
+  ],
+  "拉致問題": [
+    "らちもんだい",
+    "the abduction issue (Japanese abducted by North Korea)",
+    "noun"
+  ],
+  "即時": [
+    "そくじ",
+    "immediate",
+    "noun"
+  ],
+  "に対する": [
+    "にたいする",
+    "toward, regarding",
+    "grammar"
+  ],
+  "トキエア": [
+    "ときえあ",
+    "Toki Air (airline based in Niigata)",
+    "organization"
+  ],
+  "飛べる": [
+    "とべる",
+    "can fly",
+    "verb"
+  ],
+  "乗れる": [
+    "のれる",
+    "can ride, can board",
+    "verb"
+  ],
+  "民事": [
+    "みんじ",
+    "civil (law)",
+    "noun"
+  ],
+  "民事再生": [
+    "みんじさいせい",
+    "civil rehabilitation (court-led rebuilding of a company)",
+    "noun"
+  ],
+  "約24億円": [
+    "やくにじゅうよんおくえん",
+    "about 2.4 billion yen",
+    "number + counter"
+  ],
+  "24億円": [
+    "にじゅうよんおくえん",
+    "2.4 billion yen",
+    "number + counter"
+  ],
+  "約29億円": [
+    "やくにじゅうきゅうおくえん",
+    "about 2.9 billion yen",
+    "number + counter"
+  ],
+  "29億円": [
+    "にじゅうきゅうおくえん",
+    "2.9 billion yen",
+    "number + counter"
+  ],
+  "約93億円": [
+    "やくきゅうじゅうさんおくえん",
+    "about 9.3 billion yen",
+    "number + counter"
+  ],
+  "93億円": [
+    "きゅうじゅうさんおくえん",
+    "9.3 billion yen",
+    "number + counter"
+  ],
+  "11億6000万円": [
+    "じゅういちおくろくせんまんえん",
+    "1.16 billion yen",
+    "number + counter"
+  ],
+  "スポンサー": [
+    "すぽんさー",
+    "sponsor, backer",
+    "noun"
+  ],
+  "負債": [
+    "ふさい",
+    "debt, liabilities",
+    "noun"
+  ],
+  "負債総額": [
+    "ふさいそうがく",
+    "total debts",
+    "noun"
+  ],
+  "即日": [
+    "そくじつ",
+    "the same day",
+    "noun"
+  ],
+  "丘珠": [
+    "おかだま",
+    "Okadama (airport in Sapporo)",
+    "place name"
+  ],
+  "人材": [
+    "じんざい",
+    "staff, human resources",
+    "noun"
+  ],
+  "人材不足": [
+    "じんざいぶそく",
+    "shortage of staff",
+    "noun"
+  ],
+  "機材": [
+    "きざい",
+    "equipment; (of an airline) aircraft",
+    "noun"
+  ],
+  "稼働率": [
+    "かどうりつ",
+    "rate of use (how much of the time something is working)",
+    "noun"
+  ],
+  "低迷": [
+    "ていめい",
+    "staying low, slump",
+    "noun"
+  ],
+  "超過": [
+    "ちょうか",
+    "excess",
+    "noun"
+  ],
+  "債務超過": [
+    "さいむちょうか",
+    "having more debts than assets",
+    "noun"
+  ],
+  "陥る": [
+    "おちいる",
+    "to fall into (a bad state)",
+    "verb"
+  ],
+  "自力": [
+    "じりき",
+    "one's own strength, on one's own",
+    "noun"
+  ],
+  "再建": [
+    "さいけん",
+    "rebuilding",
+    "noun"
+  ],
+  "全便": [
+    "ぜんびん",
+    "all flights",
+    "noun"
+  ],
+  "早急": [
+    "そうきゅう",
+    "urgent, as soon as possible",
+    "adjective"
+  ],
+  "融資": [
+    "ゆうし",
+    "loan, financing",
+    "noun"
+  ],
+  "純損失": [
+    "じゅんそんしつ",
+    "net loss",
+    "noun"
+  ],
+  "960万キロ": [
+    "きゅうひゃくろくじゅうまんきろ",
+    "9.6 million kilometres",
+    "number + counter"
+  ],
+  "約960万キロ": [
+    "やくきゅうひゃくろくじゅうまんきろ",
+    "about 9.6 million kilometres",
+    "number + counter"
+  ],
+  "1億7000万キロ": [
+    "いちおくななせんまんきろ",
+    "170 million kilometres",
+    "number + counter"
+  ],
+  "約1億7000万キロ": [
+    "やくいちおくななせんまんきろ",
+    "about 170 million kilometres",
+    "number + counter"
+  ],
+  "木星": [
+    "もくせい",
+    "Jupiter",
+    "noun"
+  ],
+  "天王星": [
+    "てんのうせい",
+    "Uranus",
+    "noun"
+  ],
+  "しし座": [
+    "ししざ",
+    "Leo (constellation)",
+    "noun"
+  ],
+  "おうし座": [
+    "おうしざ",
+    "Taurus (constellation)",
+    "noun"
+  ],
+  "しし": [
+    "しし",
+    "lion (old word)",
+    "noun"
+  ],
+  "レグルス": [
+    "れぐるす",
+    "Regulus (bright star in Leo)",
+    "noun"
+  ],
+  "すばる": [
+    "すばる",
+    "the Pleiades (star cluster)",
+    "noun"
+  ],
+  "スーパーハイビジョンカメラ": [
+    "すーぱーはいびじょんかめら",
+    "Super Hi-Vision (8K / 4K) camera",
+    "noun"
+  ],
+  "側面": [
+    "そくめん",
+    "side",
+    "noun"
+  ],
+  "赤み": [
+    "あかみ",
+    "redness, reddish tinge",
+    "noun"
+  ],
+  "帯びる": [
+    "おびる",
+    "to take on, be tinged with",
+    "verb"
+  ],
+  "1等星": [
+    "いっとうせい",
+    "first-magnitude star (a very bright star)",
+    "noun"
+  ],
+  "写し出す": [
+    "うつしだす",
+    "to capture (in a picture), to show",
+    "verb"
+  ],
+  "機器": [
+    "きき",
+    "equipment, devices",
+    "noun"
+  ],
+  "動作": [
+    "どうさ",
+    "working, operation",
+    "noun"
+  ],
+  "降下": [
+    "こうか",
+    "descent",
+    "noun"
+  ],
+  "映像": [
+    "えいぞう",
+    "video, images",
+    "noun"
+  ],
+  "試し撮り": [
+    "ためしどり",
+    "test shot",
+    "noun"
+  ],
+  "火星圏": [
+    "かせいけん",
+    "the space around Mars",
+    "noun"
+  ],
+  "トランプ": [
+    "とらんぷ",
+    "Trump (Donald Trump, US president)",
+    "name"
+  ],
+  "日米": [
+    "にちべい",
+    "Japan and the US",
+    "noun"
+  ],
+  "日米首脳会談": [
+    "にちべいしゅのうかいだん",
+    "Japan-US summit talks",
+    "noun"
+  ],
+  "米中": [
+    "べいちゅう",
+    "the US and China",
+    "noun"
+  ],
+  "米中首脳会談": [
+    "べいちゅうしゅのうかいだん",
+    "US-China summit talks",
+    "noun"
+  ],
+  "米フロリダ州": [
+    "べいふろりだしゅう",
+    "Florida, in the US",
+    "place name"
+  ],
+  "両首脳": [
+    "りょうしゅのう",
+    "the two leaders",
+    "noun"
+  ],
+  "近いうち": [
+    "ちかいうち",
+    "soon, in the near future (近いうちに)",
+    "expression"
+  ],
+  "東京地裁": [
+    "とうきょうちさい",
+    "Tokyo District Court (short for 東京地方裁判所)",
+    "organization"
+  ],
+  "新潟県": [
+    "にいがたけん",
+    "Niigata Prefecture",
+    "place name"
   ]
 }

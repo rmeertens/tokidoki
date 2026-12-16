@@ -27,6 +27,172 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-16-takaichi-trump-miami',
+      date: '2026-12-16',
+      emoji: '🤝',
+      titleEn: 'Takaichi meets Trump for 35 minutes at the G20 in Miami and tells him a new security strategy is coming soon',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026121600312&g=pol' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUA119X20R11C26A2000000/' },
+        { name: 'Sankei via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/46d6f5ffee4525f8545b97dd802fdb3a27cd9a64' },
+        { name: 'Ministry of Foreign Affairs', url: 'https://www.mofa.go.jp/mofaj/pageit_000001_03405.html' },
+      ],
+      quiz: [
+        ['Where did Takaichi and Trump meet?', 'In Miami', 'In Tokyo', 'In Washington', 'In New York'],
+        ['About how long did they talk?', 'About 35 minutes', 'About 10 minutes', 'About two hours', 'About a whole day'],
+        ['What big meeting was being held there?', 'The G20 summit', 'The G7 summit', 'The Olympics', 'The UN General Assembly'],
+      ],
+      levels: {
+        N5: {
+          title: '高市[たかいち]さんと　トランプさんが　マイアミで　会[あ]いました',
+          lines: [
+            ['高市[たかいち]総理大臣[そうりだいじん]は、アメリカの　マイアミで　トランプ大統領[だいとうりょう]と　会[あ]いました。', 'Prime Minister Takaichi met President Trump in Miami, in the United States.', 'Miami is a city in Florida, in the south-east of the US.'],
+            ['日本[にっぽん]の　時間[じかん]で　十六日[じゅうろくにち]の　朝[あさ]でした。', 'It was the morning of the 16th, Japan time.', 'In Miami it was the afternoon of the 15th.'],
+            ['マイアミでは、G20の　会議[かいぎ]が　ありました。', 'The G20 meeting was being held in Miami.', 'The G20 is a meeting of the leaders of twenty big countries and regions.'],
+            ['二人[ふたり]は　35分[ふん]ぐらい　話[はな]しました。', 'The two talked for about 35 minutes.'],
+            ['日本[にっぽん]と　アメリカは　強[つよ]く　結[むす]びついて　いると、もう　一度[いちど]　話[はな]しました。', 'They said once again that Japan and the US are strongly tied together.', 'Japan and the US are allies (同盟). 結びつく means to be tied, joined.'],
+            ['高市[たかいち]さんは、国[くに]を　守[まも]る　新[あたら]しい　計画[けいかく]を　もうすぐ　出[だ]すと　言[い]いました。', 'Takaichi said Japan will soon put out a new plan for defending the country.', 'This is Japan\'s new National Security Strategy, due out this month.'],
+            ['二人[ふたり]が　会[あ]って　話[はな]すのは、9月[がつ]から　3か月[げつ]ぶりです。', 'It is the first time in three months, since September, that the two have met and talked.', 'They last met in New York in September. 〜ぶり means "for the first time in ~".'],
+          ],
+        },
+        N4: {
+          title: '高市[たかいち]首相[しゅしょう]がトランプ大統領[だいとうりょう]と会談[かいだん]　新[あたら]しい安全[あんぜん]保障[ほしょう]の戦略[せんりゃく]を説明[せつめい]',
+          lines: [
+            ['高市[たかいち]首相[しゅしょう]は十五日[じゅうごにち]（日本[にっぽん]時間[じかん]十六日[じゅうろくにち]）、アメリカのフロリダ州[しゅう]マイアミで、トランプ大統領[だいとうりょう]と会談[かいだん]しました。', 'On the 15th (the 16th Japan time), Prime Minister Takaichi held talks with President Trump in Miami, Florida, in the US.', '会談 means talks between leaders. 州 is a state of the US.'],
+            ['会談[かいだん]はG20サミットの話[はな]し合[あ]いが終[お]わったあとで、35分[ふん]ぐらい行[おこな]われました。', 'The talks were held for about 35 minutes after the G20 summit discussions had finished.', 'A summit (サミット) is a meeting of national leaders.'],
+            ['二人[ふたり]は、日本[にっぽん]とアメリカの同盟[どうめい]は強[つよ]いことを、もう一度[いちど]確[たし]かめました。', 'The two confirmed once again that the alliance between Japan and the US is strong.', '同盟 means an alliance.'],
+            ['高市[たかいち]首相[しゅしょう]は、国[くに]の安全[あんぜん]を守[まも]るための新[あたら]しい戦略[せんりゃく]を、近[ちか]いうちに発表[はっぴょう]すると説明[せつめい]しました。', 'Takaichi explained that a new strategy for protecting the country\'s security will be announced soon.', '戦略 means a strategy. 近いうちに means soon, in the near future.'],
+            ['また、ロシアで捕[つか]まっている北海道新聞[ほっかいどうしんぶん]の記者[きしゃ]が早[はや]く自由[じゆう]になるように、協力[きょうりょく]をお願[ねが]いしました。', 'She also asked for cooperation so that a Hokkaido Shimbun reporter held in Russia can be freed soon.', 'The Hokkaido Shimbun is a newspaper in Hokkaido. The reporter was detained in Russia in October.'],
+            ['トランプ大統領[だいとうりょう]は「しっかり対応[たいおう]する」と答[こた]えました。', 'President Trump answered, "We will deal with it properly."', '対応する means to deal with, respond to.'],
+            ['二人[ふたり]が会[あ]って話[はな]すのは、9月[がつ]のニューヨーク以来[いらい]、3か月[げつ]ぶりです。', 'It is the first time the two have met in three months, since New York in September.'],
+          ],
+        },
+        N3: {
+          title: '日米[にちべい]首脳[しゅのう]、マイアミで35分[ふん]会談[かいだん]　首相[しゅしょう]、安保[あんぽ]戦略[せんりゃく]の改定[かいてい]を説明[せつめい]',
+          lines: [
+            ['高市[たかいち]首相[しゅしょう]は十五日[じゅうごにち]（日本[にっぽん]時間[じかん]十六日[じゅうろくにち]）、G20サミットが開[ひら]かれた米[べい]フロリダ州[しゅう]マイアミで、トランプ大統領[だいとうりょう]と約[やく]35分[ふん]間[かん]会談[かいだん]した。', 'On the 15th (the 16th Japan time), Prime Minister Takaichi held talks with President Trump for about 35 minutes in Miami, Florida, where the G20 summit was held.', '米 is short for America in headlines and news.'],
+            ['両[りょう]首脳[しゅのう]は「揺[ゆ]るぎない日米[にちべい]同盟[どうめい]」を改[あらた]めて確認[かくにん]した。', 'The two leaders confirmed once again the "unshakeable Japan-US alliance".', '首脳 means national leaders. 揺るぎない means unshakeable, firm. 改めて means once again.'],
+            ['首相[しゅしょう]は、月内[げつない]に予定[よてい]する国家[こっか]安全[あんぜん]保障[ほしょう]戦略[せんりゃく]など安保[あんぽ]関連[かんれん]3文書[ぶんしょ]の改定[かいてい]について現状[げんじょう]を説明[せつめい]し、新[あら]たな戦略[せんりゃく]を近[ちか]く発表[はっぴょう]すると伝[つた]えた。', 'The prime minister explained where the revision of the three security documents, including the National Security Strategy, planned for this month, stands, and said the new strategy will be announced soon.', '安保 is short for 安全保障, national security. 月内 means within this month. 改定 means revision.'],
+            ['北朝鮮[きたちょうせん]の完全[かんぜん]な非核化[ひかくか]に向[む]けた関与[かんよ]も確認[かくにん]し、首相[しゅしょう]は拉致[らち]問題[もんだい]の即時[そくじ]解決[かいけつ]への全面的[ぜんめんてき]な支持[しじ]を得[え]たという。', 'They also confirmed their commitment to the complete denuclearisation of North Korea, and the prime minister reportedly won full support for an immediate solution to the abduction issue.', '非核化 means denuclearisation. 拉致問題 is the issue of Japanese citizens abducted by North Korea. 即時 means immediate.'],
+            ['また、ロシアで拘束[こうそく]されている北海道新聞[ほっかいどうしんぶん]の記者[きしゃ]の早期[そうき]解放[かいほう]に向[む]けて協力[きょうりょく]を求[もと]め、トランプ氏[し]は「しっかりと対応[たいおう]する」と応[おう]じた。', 'She also asked for cooperation toward the early release of a Hokkaido Shimbun reporter detained in Russia, and Trump replied, "We will deal with it properly."', '拘束 means detention. 早期解放 means early release.'],
+            ['会談[かいだん]は米中[べいちゅう]首脳[しゅのう]会談[かいだん]を前[まえ]に行[おこな]われ、中国[ちゅうごく]に対[たい]する認識[にんしき]を合[あ]わせたとみられる。', 'The talks were held ahead of a US-China summit, and the two are thought to have aligned their views on China.', '認識 means understanding, view. 合わせる here means to bring into line. 〜とみられる means "is thought to".'],
+            ['対面[たいめん]での日米[にちべい]首脳[しゅのう]会談[かいだん]は、9月[がつ]のニューヨーク以来[いらい]、約[やく]3か月[げつ]ぶりとなった。', 'It was the first face-to-face Japan-US summit in about three months, since New York in September.', '対面 means face to face.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-16-toki-air-rehabilitation',
+      date: '2026-12-16',
+      emoji: '✈️',
+      titleEn: 'Niigata airline Toki Air files for court protection with debts of about ¥9.3 billion, but keeps flying',
+      sources: [
+        { name: 'Travel Voice', url: 'https://www.travelvoice.jp/20261215-161027' },
+        { name: 'BSN via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/a04085868fe572e1c658aa42eb7f28af354fa58f' },
+        { name: 'Aviation Wire via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/99ee6238b838475bdc6f9d4280c3da670b93fd0c' },
+        { name: 'NST via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/bf61a7dd6b2b9739e2ac22422b6532c6cd7d6dd4' },
+      ],
+      quiz: [
+        ['Where is Toki Air based?', 'Niigata', 'Osaka', 'Fukuoka', 'Sendai'],
+        ['How much money does the company owe?', 'About 9.3 billion yen', 'About 93 million yen', 'About 930 billion yen', 'About 9.3 trillion yen'],
+        ['What will happen to its flights now?', 'They will keep flying as usual', 'All flights will stop', 'They will fly only at weekends', 'They will be run by JAL'],
+      ],
+      levels: {
+        N5: {
+          title: '新潟[にいがた]の　飛行機[ひこうき]の　会社[かいしゃ]　トキエアが　裁判所[さいばんしょ]に　助[たす]けを　お願[ねが]い',
+          lines: [
+            ['新潟[にいがた]の　飛行機[ひこうき]の　会社[かいしゃ]「トキエア」が、十五日[じゅうごにち]、裁判所[さいばんしょ]に　助[たす]けを　お願[ねが]いしました。', 'On the 15th, Toki Air, an airline in Niigata, asked a court for help.', 'It applied to the Tokyo District Court for "civil rehabilitation" (民事再生), a way to rebuild a company that cannot pay its debts.'],
+            ['会社[かいしゃ]が　返[かえ]さなければ　ならない　お金[かね]は、93億円[おくえん]ぐらいです。', 'The money the company has to pay back is about 9.3 billion yen.', '億 is a hundred million, so 93億 is 9.3 billion.'],
+            ['トキエアの　飛行機[ひこうき]は、2024年[ねん]に　飛[と]び始[はじ]めました。', 'Toki Air\'s planes started flying in 2024.'],
+            ['新潟[にいがた]から　札幌[さっぽろ]などへ　飛[と]んで　います。', 'It flies from Niigata to Sapporo and other places.'],
+            ['でも、働[はたら]く　人[ひと]が　足[た]りなくて、飛行機[ひこうき]が　あまり　飛[と]べませんでした。', 'But it did not have enough workers, and its planes could not fly very much.'],
+            ['飛行機[ひこうき]は、これからも　いつもと　同[おな]じように　飛[と]びます。', 'The planes will keep flying as usual.'],
+            ['会社[かいしゃ]は、お金[かね]を　出[だ]して　助[たす]けて　くれる　会社[かいしゃ]を　さがします。', 'The company will look for a company that will put in money and help it.', 'Such a backer is called a sponsor (スポンサー).'],
+          ],
+        },
+        N4: {
+          title: '新潟[にいがた]の航空[こうくう]会社[がいしゃ]トキエア　民事[みんじ]再生[さいせい]を申[もう]し立[た]て　飛行機[ひこうき]は飛[と]び続[つづ]ける',
+          lines: [
+            ['新潟[にいがた]空港[くうこう]を拠点[きょてん]にする航空[こうくう]会社[がいしゃ]「トキエア」は十五日[じゅうごにち]、東京[とうきょう]の裁判所[さいばんしょ]に、会社[かいしゃ]を立[た]て直[なお]すための手続[てつづ]きを申[もう]し立[た]てました。', 'On the 15th, Toki Air, an airline based at Niigata Airport, applied to a court in Tokyo for proceedings to rebuild the company.', '拠点 means a base. 立て直す means to rebuild. 申し立てる means to file, apply to a court. The procedure is called 民事再生, civil rehabilitation.'],
+            ['会社[かいしゃ]の借金[しゃっきん]などは、合[あ]わせて約[やく]93億円[おくえん]です。', 'The company\'s debts come to about 9.3 billion yen in total.', 'The figure is as of the end of September.'],
+            ['トキエアは2020年[ねん]にできて、2024年[ねん]から飛行機[ひこうき]が飛[と]んでいます。', 'Toki Air was set up in 2020, and its planes have been flying since 2024.', 'Its first route linked Niigata and Okadama Airport in Sapporo.'],
+            ['しかし、働[はたら]く人[ひと]が足[た]りなくて飛行機[ひこうき]をあまり使[つか]えず、赤字[あかじ]が続[つづ]いていました。', 'But it did not have enough staff, could not use its planes much, and kept losing money.', '赤字 means a loss, being in the red.'],
+            ['今年[ことし]3月[がつ]までの1年間[ねんかん]の赤字[あかじ]は、約[やく]24億円[おくえん]でした。', 'Its loss for the year to March this year was about 2.4 billion yen.'],
+            ['飛行機[ひこうき]はいつもどおり全部[ぜんぶ]飛[と]ぶので、お客[きゃく]さんは予約[よやく]した便[びん]に乗[の]れます。', 'All the planes will fly as usual, so passengers can take the flights they booked.', '便 means a flight.'],
+            ['会社[かいしゃ]は、お金[かね]を出[だ]して助[たす]けてくれるスポンサーを、早[はや]く探[さが]すと話[はな]しています。', 'The company says it will quickly look for a sponsor who will put in money and help it.'],
+          ],
+        },
+        N3: {
+          title: 'トキエアが民事[みんじ]再生[さいせい]申[もう]し立[た]て　負債[ふさい]約[やく]93億円[おくえん]　運航[うんこう]は継続[けいぞく]',
+          lines: [
+            ['新潟[にいがた]空港[くうこう]を拠点[きょてん]とする地域[ちいき]航空[こうくう]会社[がいしゃ]「トキエア」は十五日[じゅうごにち]、東京地裁[とうきょうちさい]に民事[みんじ]再生[さいせい]手続[てつづ]きの開始[かいし]を申[もう]し立[た]て、即日[そくじつ]受理[じゅり]された。', 'On the 15th, Toki Air, a regional airline based at Niigata Airport, filed with the Tokyo District Court to start civil rehabilitation proceedings, and the filing was accepted the same day.', '東京地裁 is short for 東京地方裁判所, the Tokyo District Court. 即日 means the same day. 受理 means accepted.'],
+            ['負債[ふさい]総額[そうがく]は、9月[がつ]末[まつ]時点[じてん]で約[やく]93億円[おくえん]にのぼる。', 'Its total debts reached about 9.3 billion yen as of the end of September.', '負債総額 means total debts. 〜にのぼる means to reach (a large number).'],
+            ['同社[どうしゃ]は2020年[ねん]に設立[せつりつ]され、2024年[ねん]に新潟[にいがた]と札幌[さっぽろ]・丘珠[おかだま]を結[むす]ぶ路線[ろせん]で運航[うんこう]を始[はじ]めた。', 'The company was founded in 2020 and began flying in 2024 on a route linking Niigata and Okadama in Sapporo.', '同社 means "the company" just mentioned. Okadama is a small airport in Sapporo.'],
+            ['しかし、人材[じんざい]不足[ぶそく]による機材[きざい]の稼働率[かどうりつ]の低迷[ていめい]などで赤字[あかじ]が続[つづ]き、2026年[ねん]3月[がつ]期[き]の純損失[じゅんそんしつ]は約[やく]24億円[おくえん]に上[のぼ]った。', 'But losses continued because, among other things, a shortage of staff kept its planes from being used much, and its net loss for the year to March 2026 came to about 2.4 billion yen.', '機材 here means the aircraft. 稼働率 is how much of the time they are in use. 低迷 means staying low. 純損失 means net loss.'],
+            ['同[おな]じ時点[じてん]で約[やく]29億円[おくえん]の債務[さいむ]超過[ちょうか]に陥[おちい]り、自力[じりき]での再建[さいけん]は難[むずか]しいと判断[はんだん]したという。', 'At that point it was about 2.9 billion yen in the red on its balance sheet, and it reportedly judged that it would be hard to recover on its own.', '債務超過 means debts larger than assets. 陥る means to fall into (a bad state). 自力 means on one\'s own.'],
+            ['運航[うんこう]は全便[ぜんびん]通常[つうじょう]どおり続[つづ]け、早急[そうきゅう]にスポンサーを選[えら]んで事業[じぎょう]の再建[さいけん]を目指[めざ]す。', 'All flights will continue as normal, and it aims to rebuild the business by quickly choosing a sponsor.', '早急に means as soon as possible.'],
+            ['新潟県[にいがたけん]は同社[どうしゃ]に11億[おく]6000万円[まんえん]を融資[ゆうし]しており、その扱[あつか]いが焦点[しょうてん]となりそうだ。', 'Niigata Prefecture has lent the company 1.16 billion yen, and what happens to that loan looks set to become the focus.', '融資 means a loan. 焦点 means the focus.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-16-mmx-first-mars-photo',
+      date: '2026-12-16',
+      emoji: '🔴',
+      titleEn: 'Japan\'s MMX probe takes its first photos of Mars, with Jupiter in the same picture, on its way to the red planet',
+      sources: [
+        { name: 'JAXA', url: 'https://www.jaxa.jp/press/2026/12/20261216-1_j.html' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261216de92232' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOSG162390W6A211C2000000/' },
+        { name: 'AV Watch', url: 'https://av.watch.impress.co.jp/docs/news/2165229.html' },
+        { name: 'Techno Edge', url: 'https://www.techno-edge.net/article/2026/12/16/6036.html' },
+      ],
+      quiz: [
+        ['What did MMX take a photo of for the first time?', 'Mars', 'The Moon', 'The Sun', 'Earth'],
+        ['When was the photo taken?', 'On November 26', 'On October 20', 'On December 1', 'In August'],
+        ['What else can be seen in the photo?', 'Jupiter', 'Saturn', 'Venus', 'The Moon'],
+      ],
+      levels: {
+        N5: {
+          title: '探査機[たんさき]「MMX」が　はじめて　火星[かせい]の　写真[しゃしん]を　とりました',
+          lines: [
+            ['火星[かせい]に　向[む]かって　いる　日本[にっぽん]の　探査機[たんさき]「MMX」が、はじめて　火星[かせい]の　写真[しゃしん]を　とりました。', 'MMX, a Japanese space probe heading for Mars, has taken a photo of Mars for the first time.', '探査機 is a space probe, a machine sent to explore.'],
+            ['JAXAと　NHKが　十六日[じゅうろくにち]、この　写真[しゃしん]を　見[み]せました。', 'JAXA and NHK showed this photo on the 16th.', 'JAXA is Japan\'s space agency. The cameras on MMX were made by JAXA and NHK together.'],
+            ['写真[しゃしん]を　とったのは、11月[がつ]二十六日[にじゅうろくにち]です。', 'The photo was taken on November 26th.'],
+            ['その　とき、MMXは　地球[ちきゅう]から　960万[まん]キロ　はなれた　ところに　いました。', 'At that time, MMX was 9.6 million kilometres away from Earth.'],
+            ['火星[かせい]までは、まだ　1億[おく]7000万[まん]キロ　あります。', 'It still has 170 million kilometres to go to Mars.'],
+            ['写真[しゃしん]には、赤[あか]い　火星[かせい]と　木星[もくせい]が　うつって　います。', 'The red Mars and Jupiter can be seen in the photo.', '木星 is Jupiter, the biggest planet in the solar system.'],
+            ['MMXは、2027年[ねん]8月[がつ]ごろに　火星[かせい]の　近[ちか]くに　着[つ]く　予定[よてい]です。', 'MMX is expected to reach the area near Mars around August 2027.'],
+          ],
+        },
+        N4: {
+          title: '探査機[たんさき]MMXが初[はじ]めて火星[かせい]を撮影[さつえい]　木星[もくせい]も写[うつ]る',
+          lines: [
+            ['火星[かせい]の衛星[えいせい]を調[しら]べる日本[にっぽん]の探査機[たんさき]「MMX」が、初[はじ]めて火星[かせい]を撮影[さつえい]しました。', 'MMX, the Japanese probe that will study the moons of Mars, has photographed Mars for the first time.', '衛星 means a moon (a natural satellite). 撮影 means taking photos or film.'],
+            ['JAXAとNHKが一緒[いっしょ]に作[つく]ったMMXの8Kと4Kのカメラの画像[がぞう]が、十六日[じゅうろくにち]に公開[こうかい]されました。', 'Images from MMX\'s 8K and 4K cameras, made by JAXA and NHK together, were released on the 16th.', '公開 means to make public. 8K and 4K are very sharp kinds of video.'],
+            ['撮影[さつえい]したのは11月[がつ]二十六日[にじゅうろくにち]で、MMXは地球[ちきゅう]から約[やく]960万[まん]キロのところを飛[と]んでいました。', 'The photos were taken on November 26th, when MMX was flying about 9.6 million kilometres from Earth.'],
+            ['4Kのカメラには、赤[あか]い火星[かせい]と木星[もくせい]、しし座[ざ]の明[あか]るい星[ほし]レグルスが写[うつ]っていました。', 'The 4K camera caught the red Mars, Jupiter and Regulus, a bright star in Leo.', 'しし座 is the constellation Leo.'],
+            ['8Kのカメラは、すばるや天王星[てんのうせい]などを撮[と]りました。', 'The 8K camera took pictures of the Pleiades and Uranus, among others.', 'すばる is the Pleiades star cluster. 天王星 is Uranus.'],
+            ['これは、カメラがちゃんと動[うご]くかを確[たし]かめるための試[ため]し撮[ど]りです。', 'These were test shots to check that the cameras work properly.', '試し撮り means test shots.'],
+            ['MMXは2027年[ねん]に火星[かせい]の近[ちか]くに着[つ]いて、そのあと衛星[えいせい]フォボスに着陸[ちゃくりく]する計画[けいかく]です。', 'MMX will reach the area near Mars in 2027 and then plans to land on the moon Phobos.', '着陸 means landing.'],
+          ],
+        },
+        N3: {
+          title: '火星[かせい]衛星[えいせい]探査機[たんさき]MMX、初[はじ]めて火星[かせい]をとらえる　木星[もくせい]も撮影[さつえい]',
+          lines: [
+            ['JAXAとNHKは十六日[じゅうろくにち]、火星[かせい]衛星[えいせい]探査機[たんさき]「MMX」に搭載[とうさい]したスーパーハイビジョンカメラが、打[う]ち上[あ]げ後[ご]初[はじ]めて撮影[さつえい]した画像[がぞう]を公開[こうかい]した。', 'On the 16th, JAXA and NHK released the first images taken since launch by the Super Hi-Vision cameras on board the Martian moons probe MMX.', '搭載 means carried on board. スーパーハイビジョン is NHK\'s name for 8K and 4K video.'],
+            ['撮影[さつえい]は日本[にっぽん]時間[じかん]の11月[がつ]二十六日[にじゅうろくにち]、地球[ちきゅう]から約[やく]960万[まん]キロ、火星[かせい]から約[やく]1億[おく]7000万[まん]キロの位置[いち]で行[おこな]われた。', 'The pictures were taken on November 26th, Japan time, from a point about 9.6 million kilometres from Earth and about 170 million kilometres from Mars.'],
+            ['側面[そくめん]方向[ほうこう]を撮[と]る4Kカメラは、赤[あか]みを帯[お]びた火星[かせい]と、太陽系[たいようけい]最大[さいだい]の惑星[わくせい]である木星[もくせい]、しし座[ざ]の1等星[とうせい]レグルスをとらえた。', 'The 4K camera, which looks to the side, caught a reddish Mars, Jupiter, the largest planet in the solar system, and Regulus, a first-magnitude star in Leo.', '赤みを帯びる means to be reddish. 惑星 means a planet. 1等星 is a first-magnitude (very bright) star.'],
+            ['進行[しんこう]方向[ほうこう]を撮[と]る8Kカメラは、おうし座[ざ]の方向[ほうこう]にあるすばるや天王星[てんのうせい]を写[うつ]し出[だ]した。', 'The 8K camera, which looks in the direction of travel, captured the Pleiades and Uranus, in the direction of Taurus.', 'おうし座 is the constellation Taurus.'],
+            ['MMXで火星[かせい]を撮影[さつえい]したのは今回[こんかい]が初[はじ]めてで、本格的[ほんかくてき]な観測[かんそく]を前[まえ]に機器[きき]の動作[どうさ]を確[たし]かめる試験[しけん]撮影[さつえい]だという。', 'This is the first time Mars has been photographed by MMX, and the shots were reportedly a test to check the equipment works before full observations begin.', '本格的な means full-scale. 動作 means working, operation.'],
+            ['MMXは10月[がつ]二十日[はつか]にH3ロケットで種子島[たねがしま]宇宙[うちゅう]センターから打[う]ち上[あ]げられ、2027年[ねん]8月[がつ]ごろ火星[かせい]圏[けん]に到着[とうちゃく]する予定[よてい]だ。', 'MMX was launched on an H3 rocket from the Tanegashima Space Center on October 20th, and is due to reach the Mars region around August 2027.', '火星圏 means the space around Mars.'],
+            ['今後[こんご]は火星[かせい]や衛星[えいせい]のフォボス、ダイモスのほか、フォボスへの降下[こうか]や着陸[ちゃくりく]の様子[ようす]も8K・4K映像[えいぞう]で撮影[さつえい]していく計画[けいかく]だ。', 'From now on, the plan is to film Mars and its moons Phobos and Deimos, as well as the descent to and landing on Phobos, in 8K and 4K.', '降下 means descent.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-15-food-tax-cut-law-passed',
       date: '2026-12-15',
       emoji: '🏛️',
