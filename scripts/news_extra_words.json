@@ -22123,5 +22123,260 @@
     "にいがたけん",
     "Niigata Prefecture",
     "place name"
+  ],
+  "1兆2166億円": [
+    "いっちょうにせんひゃくろくじゅうろくおくえん",
+    "1.2166 trillion yen",
+    "number + counter"
+  ],
+  "7か月": [
+    "ななかげつ",
+    "7 months",
+    "number + counter"
+  ],
+  "84％": [
+    "はちじゅうよんパーセント",
+    "84 percent",
+    "number + counter"
+  ],
+  "84.0％": [
+    "はちじゅうよんてんゼロパーセント",
+    "84.0 percent",
+    "number + counter"
+  ],
+  "27.5％": [
+    "にじゅうななてんごパーセント",
+    "27.5 percent",
+    "number + counter"
+  ],
+  "27.5％増": [
+    "にじゅうななてんごパーセントぞう",
+    "a 27.5 percent rise",
+    "number + counter"
+  ],
+  "69.8％": [
+    "ろくじゅうきゅうてんはちパーセント",
+    "69.8 percent",
+    "number + counter"
+  ],
+  "11.5％": [
+    "じゅういってんごパーセント",
+    "11.5 percent",
+    "number + counter"
+  ],
+  "11.5％増": [
+    "じゅういってんごパーセントぞう",
+    "an 11.5 percent rise",
+    "number + counter"
+  ],
+  "約70％": [
+    "やくななじゅうパーセント",
+    "about 70 percent",
+    "number + counter"
+  ],
+  "12兆462億円": [
+    "じゅうにちょうよんひゃくろくじゅうにおくえん",
+    "12.0462 trillion yen",
+    "number + counter"
+  ],
+  "10兆8296億円": [
+    "じゅっちょうはっせんにひゃくきゅうじゅうろくおくえん",
+    "10.8296 trillion yen",
+    "number + counter"
+  ],
+  "4807億円": [
+    "よんせんはっぴゃくななおくえん",
+    "480.7 billion yen",
+    "number + counter"
+  ],
+  "6021億円": [
+    "ろくせんにじゅういちおくえん",
+    "602.1 billion yen",
+    "number + counter"
+  ],
+  "LNG": [
+    "エルエヌジー",
+    "LNG, liquefied natural gas",
+    "noun"
+  ],
+  "液化": [
+    "えきか",
+    "liquefaction, turning (a gas) into a liquid",
+    "noun"
+  ],
+  "液化天然ガス": [
+    "えきかてんねんガス",
+    "liquefied natural gas, LNG",
+    "noun"
+  ],
+  "部品": [
+    "ぶひん",
+    "part, component",
+    "noun"
+  ],
+  "電子部品": [
+    "でんしぶひん",
+    "electronic parts",
+    "noun"
+  ],
+  "約3900億円": [
+    "やくさんぜんきゅうひゃくおくえん",
+    "about 390 billion yen",
+    "number + counter"
+  ],
+  "3900億円": [
+    "さんぜんきゅうひゃくおくえん",
+    "390 billion yen",
+    "number + counter"
+  ],
+  "約2500億円": [
+    "やくにせんごひゃくおくえん",
+    "about 250 billion yen",
+    "number + counter"
+  ],
+  "2479億円": [
+    "にせんよんひゃくななじゅうきゅうおくえん",
+    "247.9 billion yen",
+    "number + counter"
+  ],
+  "4552億円": [
+    "よんせんごひゃくごじゅうにおくえん",
+    "455.2 billion yen",
+    "number + counter"
+  ],
+  "2倍": [
+    "にばい",
+    "twice as much, double",
+    "number + counter"
+  ],
+  "科研費": [
+    "かけんひ",
+    "KAKENHI, government grants for scientific research (short for 科学研究費)",
+    "noun"
+  ],
+  "競歩": [
+    "きょうほ",
+    "race walking",
+    "noun"
+  ],
+  "勝木隼人": [
+    "かつきはやと",
+    "Hayato Katsuki (race walker)",
+    "name"
+  ],
+  "勝木": [
+    "かつき",
+    "Katsuki (family name)",
+    "name"
+  ],
+  "隼人": [
+    "はやと",
+    "Hayato (given name)",
+    "name"
+  ],
+  "藤井菜々子": [
+    "ふじいななこ",
+    "Nanako Fujii (race walker)",
+    "name"
+  ],
+  "36歳": [
+    "さんじゅうろくさい",
+    "36 years old",
+    "number + counter"
+  ],
+  "5月": [
+    "ごがつ",
+    "May",
+    "noun"
+  ],
+  "7人目": [
+    "ななにんめ",
+    "the seventh person",
+    "number + counter"
+  ],
+  "端っこ": [
+    "はしっこ",
+    "edge, corner (casual)",
+    "noun"
+  ],
+  "2冠": [
+    "にかん",
+    "two titles, a double",
+    "number + counter"
+  ],
+  "アスリート・オブ・ザ・イヤー": [
+    "アスリート・オブ・ザ・イヤー",
+    "Athlete of the Year (award)",
+    "noun"
+  ],
+  "ブラジリア": [
+    "ブラジリア",
+    "Brasília (capital of Brazil)",
+    "place name"
+  ],
+  "日本陸上競技連盟": [
+    "にっぽんりくじょうきょうぎれんめい",
+    "Japan Association of Athletics Federations",
+    "organization"
+  ],
+  "自衛隊体育学校": [
+    "じえいたいたいいくがっこう",
+    "Self-Defense Forces Physical Training School",
+    "organization"
+  ],
+  "世界競歩チーム選手権": [
+    "せかいきょうほチームせんしゅけん",
+    "World Race Walking Team Championships",
+    "noun"
+  ],
+  "マラソン競歩": [
+    "マラソンきょうほ",
+    "marathon race walk (about 42 km)",
+    "noun"
+  ],
+  "壇上": [
+    "だんじょう",
+    "on the stage, on the platform",
+    "noun"
+  ],
+  "順風満帆": [
+    "じゅんぷうまんぱん",
+    "plain sailing, everything going smoothly",
+    "noun"
+  ],
+  "危機": [
+    "きき",
+    "crisis, danger",
+    "noun"
+  ],
+  "乗り越える": [
+    "のりこえる",
+    "to overcome, get past",
+    "verb"
+  ],
+  "日々": [
+    "ひび",
+    "days, every day",
+    "noun"
+  ],
+  "まだまだ": [
+    "まだまだ",
+    "still (much more), not yet",
+    "adverb"
+  ],
+  "さらなる": [
+    "さらなる",
+    "further, even more",
+    "adjective"
+  ],
+  "伸びしろ": [
+    "のびしろ",
+    "room to grow, potential",
+    "noun"
+  ],
+  "年間表彰式": [
+    "ねんかんひょうしょうしき",
+    "annual awards ceremony",
+    "noun"
   ]
 }

@@ -27,6 +27,170 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-17-november-trade-deficit',
+      date: '2026-12-17',
+      emoji: '🛢️',
+      titleEn: 'Japan posts a ¥1.2 trillion trade deficit in November, its seventh in a row, as oil import costs jump',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026121600402&g=eco' },
+        { name: 'Kyodo via Chunichi Shimbun', url: 'https://www.chunichi.co.jp/article/1353923' },
+        { name: 'Kyodo via Niigata Nippo', url: 'https://www.niigata-nippo.co.jp/articles/-/962272' },
+        { name: 'TV Tokyo BIZ', url: 'https://txbiz.tv-tokyo.co.jp/hiru/news/post_354474' },
+      ],
+      quiz: [
+        ['How many months in a row has Japan had a trade deficit?', 'Seven', 'Two', 'Twelve', 'Twenty'],
+        ['Which import cost much more than last year?', 'Oil', 'Rice', 'Cars', 'Clothes'],
+        ['What happened to Japan\'s exports in November?', 'They grew', 'They fell by half', 'They stopped', 'They stayed exactly the same'],
+      ],
+      levels: {
+        N5: {
+          title: '11月[がつ]、日本[にっぽん]は　外国[がいこく]から　たくさん　買[か]いました',
+          lines: [
+            ['財務省[ざいむしょう]は　十六日[じゅうろくにち]、11月[がつ]の　貿易[ぼうえき]の　数字[すうじ]を　出[だ]しました。', 'On the 16th, the Ministry of Finance put out the trade figures for November.', '貿易 means trade: buying from and selling to other countries. The Ministry of Finance (財務省) counts it every month.'],
+            ['日本[にっぽん]は、外国[がいこく]に　売[う]った　お金[かね]より、外国[がいこく]から　買[か]った　お金[かね]の　ほうが　多[おお]かったです。', 'Japan spent more money buying from other countries than it made selling to them.', 'This is called a trade deficit (貿易赤字).'],
+            ['その　差[さ]は　1兆[ちょう]2166億[おく]円[えん]でした。', 'The difference was 1 trillion 216.6 billion yen.', '差 means difference. 1兆 is one trillion.'],
+            ['こう　なるのは、7か月[げつ]　続[つづ]けてです。', 'This is the seventh month in a row that this has happened.', '〜続けて means "in a row".'],
+            ['外国[がいこく]から　買[か]った　石油[せきゆ]が、とても　高[たか]く　なりました。', 'The oil Japan bought from abroad became very expensive.', 'Oil prices are staying high because of the trouble in the Middle East.'],
+            ['石油[せきゆ]に　使[つか]った　お金[かね]は、去年[きょねん]の　11月[がつ]より　84％　多[おお]かったです。', 'The money spent on oil was 84% more than in November last year.'],
+            ['外国[がいこく]に　売[う]った　物[もの]も　増[ふ]えましたが、買[か]った　物[もの]の　ほうが　もっと　増[ふ]えました。', 'Japan\'s sales abroad grew too, but what it bought grew even more.'],
+          ],
+        },
+        N4: {
+          title: '11月[がつ]の貿易[ぼうえき]は1兆[ちょう]2166億[おく]円[えん]の赤字[あかじ]　石油[せきゆ]の輸入[ゆにゅう]が増[ふ]える',
+          lines: [
+            ['財務省[ざいむしょう]が十六日[じゅうろくにち]発表[はっぴょう]した11月[がつ]の貿易[ぼうえき]統計[とうけい]によると、貿易[ぼうえき]は1兆[ちょう]2166億[おく]円[えん]の赤字[あかじ]でした。', 'According to the November trade statistics the Ministry of Finance announced on the 16th, trade was 1 trillion 216.6 billion yen in the red.', '統計 means statistics. 赤字 (red figures) means a deficit, losing money.'],
+            ['輸入[ゆにゅう]が輸出[ゆしゅつ]より多[おお]い「赤字[あかじ]」は、7か月[げつ]続[つづ]いています。', 'A "deficit", where imports are bigger than exports, has now gone on for seven months.', '輸入 means imports, 輸出 means exports.'],
+            ['輸入[ゆにゅう]は去年[きょねん]の11月[がつ]より27.5％増[ふ]えて、12兆[ちょう]462億[おく]円[えん]になりました。', 'Imports rose 27.5% from November last year to 12 trillion 46.2 billion yen.'],
+            ['中東[ちゅうとう]の問題[もんだい]が長[なが]く続[つづ]いて、原油[げんゆ]の値段[ねだん]が高[たか]いままだからです。', 'This is because the trouble in the Middle East has gone on for a long time and the price of crude oil is staying high.', '原油 is crude oil. 〜まま means staying as it is.'],
+            ['原油[げんゆ]の輸入[ゆにゅう]は84％、LNGという天然[てんねん]ガスの輸入[ゆにゅう]は約[やく]70％増[ふ]えました。', 'Imports of crude oil rose 84%, and imports of the natural gas called LNG rose about 70%.', 'LNG is liquefied natural gas, used to make electricity.'],
+            ['輸出[ゆしゅつ]も半導体[はんどうたい]などが増[ふ]えて、11.5％多[おお]い10兆[ちょう]8296億[おく]円[えん]でした。', 'Exports also grew, with semiconductors and other goods, by 11.5% to 10 trillion 829.6 billion yen.', '半導体 means semiconductors, the chips in electronics.'],
+            ['輸出[ゆしゅつ]も輸入[ゆにゅう]も、11月[がつ]としては1979年[ねん]からでいちばん多[おお]くなりました。', 'Both exports and imports were the biggest for a November since 1979.', '1979 is the first year the figures can be compared.'],
+          ],
+        },
+        N3: {
+          title: '11月[がつ]の貿易[ぼうえき]赤字[あかじ]1兆[ちょう]2166億[おく]円[えん]、7か月[げつ]連続[れんぞく]　原油[げんゆ]高[だか]で輸入[ゆにゅう]膨[ふく]らむ',
+          lines: [
+            ['財務省[ざいむしょう]が十六日[じゅうろくにち]発表[はっぴょう]した11月[がつ]の貿易[ぼうえき]統計[とうけい]（速報[そくほう]）によると、輸出[ゆしゅつ]から輸入[ゆにゅう]を差[さ]し引[ひ]いた貿易[ぼうえき]収支[しゅうし]は1兆[ちょう]2166億[おく]円[えん]の赤字[あかじ]だった。', 'According to the preliminary November trade statistics the Ministry of Finance announced on the 16th, the trade balance, exports minus imports, was a deficit of 1 trillion 216.6 billion yen.', '速報 means preliminary figures. 差し引く means to subtract. 貿易収支 is the trade balance.'],
+            ['赤字[あかじ]は7か月[げつ]連続[れんぞく]で、前[まえ]の月[つき]の4807億[おく]円[えん]から大[おお]きく拡大[かくだい]した。', 'It was the seventh straight month of deficit, widening sharply from 480.7 billion yen the month before.', '連続 means in a row. 拡大する means to widen, grow.'],
+            ['民間[みんかん]の予測[よそく]は6021億[おく]円[えん]の赤字[あかじ]で、それを大[おお]きく上回[うわまわ]る結果[けっか]となった。', 'Private-sector forecasts had been for a deficit of 602.1 billion yen, and the result was far above that.', '民間 means the private sector. 上回る means to exceed.'],
+            ['中東[ちゅうとう]情勢[じょうせい]の混乱[こんらん]が長引[ながび]き、原油[げんゆ]価格[かかく]が高止[たかど]まりしていることが響[ひび]いた。', 'The long-running turmoil in the Middle East has kept crude oil prices high, and that took its toll.', '情勢 means situation. 長引く means to drag on. 高止まり means staying at a high level. 響く here means to have an effect.'],
+            ['輸入[ゆにゅう]は前年[ぜんねん]同月[どうげつ]比[ひ]27.5％増[ぞう]の12兆[ちょう]462億[おく]円[えん]で、原油[げんゆ]が84.0％、液化[えきか]天然[てんねん]ガス（LNG）が69.8％増[ふ]えた。', 'Imports were up 27.5% from the same month a year earlier at 12 trillion 46.2 billion yen, with crude oil up 84.0% and liquefied natural gas (LNG) up 69.8%.', '前年同月比 means compared with the same month of the previous year.'],
+            ['輸出[ゆしゅつ]も半導体[はんどうたい]などの電子[でんし]部品[ぶひん]がけん引[いん]し、11.5％増[ぞう]の10兆[ちょう]8296億[おく]円[えん]だった。', 'Exports, led by semiconductors and other electronic parts, also rose 11.5% to 10 trillion 829.6 billion yen.', 'けん引する means to pull, lead.'],
+            ['輸出[ゆしゅつ]、輸入[ゆにゅう]とも、比較[ひかく]できる1979年[ねん]以降[いこう]で11月[がつ]としては最大[さいだい]となった。', 'Both exports and imports were the largest for a November since 1979, when comparable records begin.', '以降 means since, from then on.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-17-kakenhi-record-budget',
+      date: '2026-12-17',
+      emoji: '🔬',
+      titleEn: 'Science ministry plans a record ¥390 billion for KAKENHI research grants in next year\'s budget',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261216de92713' },
+        { name: 'Mainichi via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/ad79a075ce72942a7d010effc3cb8fc5ba870619' },
+        { name: 'NHK (August request)', url: 'https://news.web.nhk/newsweb/na/nd-20260825de46158' },
+      ],
+      quiz: [
+        ['What is KAKENHI money used for?', 'Research by scientists', 'Building roads', 'Paying for school lunches', 'Training the army'],
+        ['About how much is planned for next year?', 'About 390 billion yen', 'About 39 million yen', 'About 3.9 trillion yen', 'About 39 billion yen'],
+        ['How does that amount compare with the past?', 'It is the most ever', 'It is the least ever', 'It is the same as this year', 'It is half of this year'],
+      ],
+      levels: {
+        N5: {
+          title: '研究[けんきゅう]の　お金[かね]が　いちばん　多[おお]く　なりそうです',
+          lines: [
+            ['大学[だいがく]などで　研究[けんきゅう]を　する　人[ひと]に、国[くに]が　お金[かね]を　出[だ]して　います。', 'The government gives money to people who do research at universities and other places.', '研究 means research.'],
+            ['この　お金[かね]は「科研費[かけんひ]」と　言[い]います。', 'This money is called "KAKENHI".', '科研費 is short for 科学研究費, money for scientific research. Researchers write a plan and apply for it.'],
+            ['文部科学省[もんぶかがくしょう]は、来年[らいねん]の　科研費[かけんひ]を　約[やく]3900億[おく]円[えん]に　する　ことを　考[かんが]えて　います。', 'The education and science ministry is thinking of making next year\'s KAKENHI about 390 billion yen.', '約 means about. The plan is not final yet.'],
+            ['今年[ことし]は　約[やく]2500億[おく]円[えん]でした。', 'This year it was about 250 billion yen.'],
+            ['3900億[おく]円[えん]は、今[いま]まででいちばん　多[おお]いです。', '390 billion yen is the most ever.'],
+            ['8月[がつ]には、今年[ことし]の　2倍[ばい]の　お金[かね]が　ほしいと　言[い]って　いました。', 'In August, the ministry said it wanted twice this year\'s money.', '〜倍 means "times": 2倍 is twice as much.'],
+            ['研究[けんきゅう]を　する　人[ひと]が　お金[かね]を　もらいやすく　なりそうです。', 'It looks like it will become easier for researchers to get money.'],
+          ],
+        },
+        N4: {
+          title: '科研費[かけんひ]、来年度[らいねんど]は過去[かこ]最高[さいこう]の約[やく]3900億[おく]円[えん]に',
+          lines: [
+            ['大学[だいがく]などの研究者[けんきゅうしゃ]が使[つか]う国[くに]の研究費[けんきゅうひ]を「科研費[かけんひ]」と言[い]います。', 'The government research money used by researchers at universities and elsewhere is called "KAKENHI".', '研究者 means researcher. Researchers send in a plan, and the best plans get money.'],
+            ['文部科学省[もんぶかがくしょう]は、来年度[らいねんど]の予算[よさん]で、科研費[かけんひ]に約[やく]3900億[おく]円[えん]を出[だ]すことで調整[ちょうせい]しています。', 'The education and science ministry is working to put about 390 billion yen for KAKENHI into next fiscal year\'s budget.', '来年度 is next fiscal year, which starts in April. 調整する means to work out, arrange.'],
+            ['これは今[いま]までで最高[さいこう]の金額[きんがく]になります。', 'This will be the highest amount ever.', '金額 means amount of money.'],
+            ['今年度[こんねんど]の初[はじ]めの予算[よさん]では、科研費[かけんひ]は2479億[おく]円[えん]でした。', 'In this fiscal year\'s initial budget, KAKENHI was 247.9 billion yen.'],
+            ['文部科学省[もんぶかがくしょう]は8月[がつ]に、ほぼ2倍[ばい]の4552億[おく]円[えん]がほしいとお願[ねが]いしていました。', 'In August, the ministry had asked for 455.2 billion yen, almost double.', 'Every summer each ministry tells the government how much money it wants for the next year.'],
+            ['3900億[おく]円[えん]はその金額[きんがく]より少[すく]ないですが、今年度[こんねんど]より大[おお]きく増[ふ]えます。', '390 billion yen is less than that, but it is a big rise from this year.'],
+            ['日本[にっぽん]の研究[けんきゅう]の力[ちから]を強[つよ]くすることが目的[もくてき]です。', 'The aim is to make Japan\'s research stronger.', '目的 means aim, purpose.'],
+          ],
+        },
+        N3: {
+          title: '科研費[かけんひ]、過去[かこ]最高[さいこう]の約[やく]3900億[おく]円[えん]で調整[ちょうせい]　来年度[らいねんど]予算[よさん]案[あん]',
+          lines: [
+            ['文部科学省[もんぶかがくしょう]は、「科研費[かけんひ]」と呼[よ]ばれる国[くに]の公募[こうぼ]型[がた]の研究費[けんきゅうひ]について、来年度[らいねんど]予算[よさん]案[あん]に過去[かこ]最高[さいこう]の約[やく]3900億[おく]円[えん]を計上[けいじょう]する方向[ほうこう]で調整[ちょうせい]している。', 'The education and science ministry is working toward putting a record of about 390 billion yen into next fiscal year\'s draft budget for KAKENHI, the government\'s research funding that researchers apply for.', '公募型 means awarded through open applications. 計上する means to include in a budget. 〜方向で means "with the aim of".'],
+            ['科研費[かけんひ]は、大学[だいがく]などの研究者[けんきゅうしゃ]が出[だ]した計画[けいかく]を審査[しんさ]して配分[はいぶん]するもので、基礎[きそ]研究[けんきゅう]を支[ささ]える柱[はしら]となっている。', 'KAKENHI is handed out after reviewing plans submitted by researchers at universities and elsewhere, and it is a pillar supporting basic research.', '審査 means review, screening. 配分 means distribution. 基礎研究 is basic research. 柱 means pillar.'],
+            ['今年度[こんねんど]の当初[とうしょ]予算[よさん]は2479億[おく]円[えん]で、大幅[おおはば]な増額[ぞうがく]となる。', 'This fiscal year\'s initial budget was 247.9 billion yen, so it will be a big increase.', '当初予算 is the initial budget, before any extra budgets. 増額 means increase in amount.'],
+            ['同省[どうしょう]は8月[がつ]の概算[がいさん]要求[ようきゅう]で、今年度[こんねんど]のほぼ倍[ばい]にあたる4552億[おく]円[えん]を求[もと]めていた。', 'In its budget request in August, the ministry had asked for 455.2 billion yen, nearly double this year\'s.', '同省 means "the same ministry". 概算要求 is the budget request ministries make every summer.'],
+            ['3900億[おく]円[えん]は要求[ようきゅう]額[がく]を下回[したまわ]るものの、これまでの最高[さいこう]額[がく]を大[おお]きく上回[うわまわ]る見通[みとお]しだ。', 'Although 390 billion yen is below the requested amount, it is expected to be far above the highest amount so far.', '〜ものの means "although". 見通し means outlook, expectation.'],
+            ['日本[にっぽん]の論文[ろんぶん]の存在[そんざい]感[かん]が低下[ていか]する中[なか]、研究[けんきゅう]の現場[げんば]では資金[しきん]不足[ぶそく]を訴[うった]える声[こえ]が上[あ]がっていた。', 'As Japanese research papers have become less prominent, researchers had been complaining of a lack of funds.', '存在感 means presence, prominence. 現場 means the place where the work is done. 訴える means to complain, appeal.'],
+            ['予算[よさん]案[あん]は年内[ねんない]に閣議[かくぎ]決定[けってい]される予定[よてい]だ。', 'The draft budget is due to be approved by the cabinet before the end of the year.', '閣議決定 is a decision by the cabinet. 年内 means within this year.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-17-katsuki-athlete-of-year',
+      date: '2026-12-17',
+      emoji: '🚶',
+      titleEn: 'Race walker Hayato Katsuki, 36, is named Japan\'s athlete of the year after two marathon race walk titles',
+      sources: [
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQODH16AOW0W6A211C2000000/' },
+        { name: 'Chunichi Shimbun', url: 'https://www.chunichi.co.jp/article/1354250' },
+        { name: 'Japan Association of Athletics Federations via PR Times', url: 'https://prtimes.jp/main/html/rd/p/000000816.000025141.html' },
+        { name: 'Gekkan Rikujo Kyogi', url: 'https://www.rikujyokyogi.co.jp/archives/225493' },
+      ],
+      quiz: [
+        ['What sport does Katsuki do?', 'Race walking', 'Swimming', 'Marathon running', 'The high jump'],
+        ['How old is Katsuki?', '36', '21', '28', '45'],
+        ['Where did he win a gold medal this autumn?', 'At the Asian Games in Aichi and Nagoya', 'At the Olympics in Paris', 'At the World Cup in Brazil', 'At a race in Beijing'],
+      ],
+      levels: {
+        N5: {
+          title: '競歩[きょうほ]の　勝木[かつき]さんが　今年[ことし]の　いちばんの　選手[せんしゅ]に',
+          lines: [
+            ['陸上[りくじょう]で　今年[ことし]　いちばん　よかった　選手[せんしゅ]が　決[き]まりました。', 'The best athlete of the year in track and field has been chosen.', '陸上 is athletics, track and field.'],
+            ['競歩[きょうほ]の　勝木隼人[かつきはやと]さんです。', 'It is Hayato Katsuki, a race walker.', '競歩 is race walking: one foot must always touch the ground.'],
+            ['勝木[かつき]さんは　36歳[さい]です。', 'Katsuki is 36 years old.'],
+            ['5月[がつ]に　ブラジルの　大会[たいかい]で　1位[い]に　なりました。', 'In May he came first at a competition in Brazil.', 'This was the World Race Walking Team Championships in Brasília.'],
+            ['9月[がつ]には、愛知[あいち]・名古屋[なごや]の　アジア大会[たいかい]で　金[きん]メダルを　取[と]りました。', 'In September he won a gold medal at the Asian Games in Aichi and Nagoya.', 'Both wins were in the marathon race walk, about 42 km.'],
+            ['十六日[じゅうろくにち]、東京[とうきょう]で　賞[しょう]を　もらいました。', 'On the 16th he received the award in Tokyo.', '賞 means prize, award.'],
+            ['勝木[かつき]さんは「まだ　競技[きょうぎ]を　続[つづ]けたい」と　言[い]って　います。', 'Katsuki says, "I want to keep competing."', '競技 means competing in a sport.'],
+          ],
+        },
+        N4: {
+          title: '競歩[きょうほ]の勝木[かつき]選手[せんしゅ]が年間[ねんかん]最優秀[さいゆうしゅう]選手[せんしゅ]に',
+          lines: [
+            ['日本[にっぽん]陸上[りくじょう]競技[きょうぎ]連盟[れんめい]は十六日[じゅうろくにち]、東京[とうきょう]で今年[ことし]の表彰式[ひょうしょうしき]を開[ひら]きました。', 'On the 16th, the Japan Association of Athletics Federations held this year\'s awards ceremony in Tokyo.', '表彰式 means awards ceremony.'],
+            ['いちばん活躍[かつやく]した選手[せんしゅ]には、男子[だんし]競歩[きょうほ]の勝木隼人[かつきはやと]選手[せんしゅ]（36）が選[えら]ばれました。', 'Men\'s race walker Hayato Katsuki (36) was chosen as the athlete who did best.', '活躍する means to do well, shine. A number in brackets after a name is the person\'s age.'],
+            ['勝木[かつき]選手[せんしゅ]は5月[がつ]、ブラジルで行[おこな]われた世界[せかい]大会[たいかい]のマラソン競歩[きょうほ]で優勝[ゆうしょう]しました。', 'In May, Katsuki won the marathon race walk at a world competition in Brazil.', 'The marathon race walk is about 42 km, the same as a marathon.'],
+            ['9月[がつ]の愛知[あいち]・名古屋[なごや]アジア大会[たいかい]でも金[きん]メダルを取[と]りました。', 'He also won a gold medal at the Aichi-Nagoya Asian Games in September.'],
+            ['競歩[きょうほ]の選手[せんしゅ]が選[えら]ばれるのは7人目[にんめ]で、去年[きょねん]の藤井菜々子[ふじいななこ]選手[せんしゅ]に続[つづ]いて2年[ねん]続[つづ]けてです。', 'He is the seventh race walker to be chosen, and it is the second year in a row, after Nanako Fujii last year.', 'Nanako Fujii is a women\'s race walker.'],
+            ['勝木[かつき]選手[せんしゅ]は、競歩[きょうほ]の選手[せんしゅ]として、陸上[りくじょう]の価値[かち]を高[たか]めたいと話[はな]しました。', 'Katsuki said that, as a race walker, he wants to raise the value of athletics.', 'He called race walking an event "out on the edge" of athletics. 価値 means value. 高める means to raise.'],
+            ['来年[らいねん]9月[がつ]の北京[ぺきん]での世界[せかい]選手権[せんしゅけん]に出[で]る条件[じょうけん]も、もう満[み]たしています。', 'He has also already met the conditions to take part in the world championships in Beijing next September.', '条件 means condition. 満たす means to meet, fulfil.'],
+          ],
+        },
+        N3: {
+          title: '年間[ねんかん]最優秀[さいゆうしゅう]選手[せんしゅ]に競歩[きょうほ]・勝木[かつき]　世界[せかい]競歩[きょうほ]とアジア大会[たいかい]で2冠[かん]',
+          lines: [
+            ['日本[にっぽん]陸上[りくじょう]競技[きょうぎ]連盟[れんめい]は十六日[じゅうろくにち]、東京[とうきょう]都内[とない]で年間[ねんかん]表彰式[ひょうしょうしき]を開[ひら]き、男子[だんし]競歩[きょうほ]の勝木隼人[かつきはやと]（36）＝自衛隊[じえいたい]体育[たいいく]学校[がっこう]＝をアスリート・オブ・ザ・イヤーに選[えら]んだ。', 'On the 16th, the Japan Association of Athletics Federations held its annual awards ceremony in Tokyo and named men\'s race walker Hayato Katsuki (36), of the Self-Defense Forces Physical Training School, Athlete of the Year.', 'The Physical Training School trains athletes who are members of the Self-Defense Forces. ＝…＝ marks a person\'s team in news style.'],
+            ['勝木[かつき]は5月[がつ]、ブラジリアで行[おこな]われた世界[せかい]競歩[きょうほ]チーム選手権[せんしゅけん]の男子[だんし]マラソン競歩[きょうほ]を制[せい]し、日本[にっぽん]の団体[だんたい]優勝[ゆうしょう]にも貢献[こうけん]した。', 'In May, Katsuki won the men\'s marathon race walk at the World Race Walking Team Championships in Brasília and helped Japan to the team title.', '制する means to win, conquer. 団体 means team. 貢献する means to contribute.'],
+            ['9月[がつ]の愛知[あいち]・名古屋[なごや]アジア大会[たいかい]でも同[おな]じ種目[しゅもく]で金[きん]メダルを獲得[かくとく]し、主要[しゅよう]な国際[こくさい]大会[たいかい]で2冠[かん]を果[は]たした。', 'At the Aichi-Nagoya Asian Games in September he also won gold in the same event, completing a double at the major international competitions.', '2冠 means two titles, a double. 果たす means to achieve.'],
+            ['競歩[きょうほ]からの受賞[じゅしょう]は史上[しじょう]7人目[にんめ]で、昨年[さくねん]の藤井菜々子[ふじいななこ]に続[つづ]いて2年[ねん]連続[れんぞく]となる。', 'He is only the seventh race walker ever to win, and it is the second year in a row for the event, following Nanako Fujii last year.', '史上 means in history.'],
+            ['壇上[だんじょう]で「順風[じゅんぷう]満帆[まんぱん]な競技[きょうぎ]人生[じんせい]ではなかった」と振[ふ]り返[かえ]り、引退[いんたい]の危機[きき]を乗[の]り越[こ]えてきた日々[ひび]に触[ふ]れた。', 'On stage he looked back, saying "my career in the sport has not been plain sailing", and spoke of the days when he got past the risk of having to retire.', '壇上 means on the stage. 順風満帆 means plain sailing. 引退 means retirement. 乗り越える means to overcome.'],
+            ['36歳[さい]となった今[いま]も「まだまだ伸[の]びしろを感[かん]じている」と話[はな]し、現役[げんえき]を続[つづ]ける考[かんが]えを示[しめ]した。', 'Now 36, he said he "still feels plenty of room to grow" and made clear he intends to keep competing.', '伸びしろ means room to grow. 現役 means still active as an athlete.'],
+            ['すでに来年[らいねん]9月[がつ]の世界[せかい]選手権[せんしゅけん]北京[ぺきん]大会[たいかい]の代表[だいひょう]入[い]りの条件[じょうけん]も満[み]たしており、さらなる活躍[かつやく]が期待[きたい]される。', 'He has already met the conditions to be picked for the world championships in Beijing next September, and more success is expected.', '代表入り means being chosen for the national team. 期待される means is expected, hoped for.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-16-takaichi-trump-miami',
       date: '2026-12-16',
       emoji: '🤝',
