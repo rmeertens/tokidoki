@@ -27,6 +27,171 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-18-boj-rate-hike-1-5',
+      date: '2026-12-18',
+      emoji: '🏦',
+      titleEn: 'Bank of Japan raises its key interest rate to 1.5%, its third hike this year and the first three-hike year since 1989',
+      sources: [
+        { name: 'LIMO', url: 'https://limo.media/articles/-/153909' },
+        { name: 'Minkabu FX', url: 'https://fx.minkabu.jp/news/387564' },
+        { name: 'OANDA Japan', url: 'https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/' },
+        { name: 'ANN via KSB', url: 'https://news.ksb.co.jp/ann/article/17144318' },
+      ],
+      quiz: [
+        ['What did the Bank of Japan decide on the 18th?', 'To raise interest rates', 'To lower interest rates', 'To print new banknotes', 'To close its offices for the New Year'],
+        ['What will the new interest rate be?', 'About 1.5%', 'About 0.1%', 'About 3%', 'About 15%'],
+        ['How many times has the bank raised rates this year?', 'Three times', 'Once', 'Five times', 'Ten times'],
+      ],
+      levels: {
+        N5: {
+          title: '日銀[にちぎん]が　金利[きんり]を　上[あ]げました',
+          lines: [
+            ['日本銀行[にっぽんぎんこう]は　十八日[じゅうはちにち]、金利[きんり]を　上[あ]げる　ことを　決[き]めました。', 'On the 18th, the Bank of Japan decided to raise interest rates.', 'The Bank of Japan (日銀 for short) is Japan\'s central bank. 金利 is the interest rate: the extra money paid when you borrow money.'],
+            ['金利[きんり]は、今[いま]の　1.25％ぐらいから　1.5％ぐらいに　なります。', 'The interest rate will go from about 1.25% now to about 1.5%.'],
+            ['新[あたら]しい　金利[きんり]は　二十一日[にじゅういちにち]から　始[はじ]まります。', 'The new interest rate starts on the 21st.'],
+            ['日銀[にちぎん]が　金利[きんり]を　上[あ]げたのは、今年[ことし]　3回目[かいめ]です。', 'This is the third time this year that the Bank of Japan has raised interest rates.', 'The first two were in June and September.'],
+            ['1年[ねん]に　3回[かい]　上[あ]げるのは、37年[ねん]ぶりです。', 'Raising rates three times in one year is the first time in 37 years.', '〜ぶり means "for the first time in (a length of time)". The last time was in 1989.'],
+            ['物[もの]の　値段[ねだん]が　上[あ]がりすぎないように　するためです。', 'It is to keep prices from going up too much.'],
+            ['会議[かいぎ]では、9人[にん]の　中[なか]で　二人[ふたり]が　反対[はんたい]しました。', 'At the meeting, two of the nine members were against it.', 'The two wanted to wait and see what the earlier rises did first.'],
+          ],
+        },
+        N4: {
+          title: '日銀[にちぎん]が利上[りあ]げ　金利[きんり]は1.5％に　今年[ことし]3回目[かいめ]',
+          lines: [
+            ['日本銀行[にっぽんぎんこう]は十八日[じゅうはちにち]の会議[かいぎ]で、金利[きんり]を0.25％上[あ]げて、1.5％ぐらいにすることを決[き]めました。', 'At its meeting on the 18th, the Bank of Japan decided to raise interest rates by 0.25% to about 1.5%.', '利上げ means raising interest rates.'],
+            ['新[あたら]しい金利[きんり]は、二十一日[にじゅういちにち]から使[つか]われます。', 'The new interest rate will be used from the 21st.'],
+            ['日銀[にちぎん]が金利[きんり]を上[あ]げるのは、6月[がつ]と9月[がつ]に続[つづ]いて今年[ことし]3回目[かいめ]です。', 'After June and September, this is the Bank of Japan\'s third interest rate rise this year.'],
+            ['1年[ねん]に3回[かい]上[あ]げるのは1989年[ねん]以来[いらい]、37年[ねん]ぶりで、金利[きんり]は1995年[ねん]以来[いらい]の高[たか]さになります。', 'Three rises in one year is the first time since 1989, 37 years ago, and the rate will be the highest since 1995.', '〜以来 means "since".'],
+            ['日銀[にちぎん]は、物価[ぶっか]が毎年[まいとし]2％ぐらいずつ上[あ]がる状態[じょうたい]を続[つづ]けたいと考[かんが]えています。', 'The Bank of Japan wants prices to keep rising by about 2% every year.', '物価 means prices in general. 2% is the bank\'s target.'],
+            ['金利[きんり]を上[あ]げて、物価[ぶっか]が上[あ]がりすぎるのを防[ふせ]ぐ考[かんが]えです。', 'Its idea is to raise interest rates to stop prices from rising too much.'],
+            ['会議[かいぎ]では9人[にん]の中[なか]で二人[ふたり]が、今[いま]までの利上[りあ]げの影響[えいきょう]をもっと見[み]たいと反対[はんたい]しました。', 'At the meeting, two of the nine were against it, saying they wanted to see more of the effects of the rises so far.', '影響 means effect, influence.'],
+          ],
+        },
+        N3: {
+          title: '日銀[にちぎん]、政策[せいさく]金利[きんり]を1.5％に引[ひ]き上[あ]げ　年[ねん]3回[かい]の利上[りあ]げは37年[ねん]ぶり',
+          lines: [
+            ['日本銀行[にっぽんぎんこう]は十八日[じゅうはちにち]、金融[きんゆう]政策[せいさく]決定[けってい]会合[かいごう]を開[ひら]き、政策[せいさく]金利[きんり]を1.25％程度[ていど]から1.5％程度[ていど]に引[ひ]き上[あ]げることを決[き]めた。', 'The Bank of Japan held a monetary policy meeting on the 18th and decided to raise its policy interest rate from about 1.25% to about 1.5%.', '金融政策決定会合 is the meeting where the bank sets its monetary policy. 政策金利 is the policy rate, the key rate the bank sets.'],
+            ['新[あら]たな金利[きんり]は二十一日[にじゅういちにち]から適用[てきよう]される。', 'The new rate will apply from the 21st.', '適用する means to apply (a rule or rate).'],
+            ['利上[りあ]げは6月[がつ]、9月[がつ]に続[つづ]き今年[ことし]3回目[かいめ]で、1年[ねん]に3回[かい]の利上[りあ]げはバブル期[き]の1989年[ねん]以来[いらい]37年[ねん]ぶりとなる。', 'Following June and September, this is the third rise this year, and three rises in a year is the first since 1989, in the bubble era, 37 years ago.', 'バブル期 is the "bubble economy" of the late 1980s, when prices of land and shares rose very fast.'],
+            ['政策[せいさく]金利[きんり]の水準[すいじゅん]は1995年[ねん]以来[いらい]の高[たか]さだ。', 'The policy rate is at its highest level since 1995.', '水準 means level.'],
+            ['日銀[にちぎん]は、一時的[いちじてき]な要因[よういん]を除[のぞ]いた物価[ぶっか]の上昇率[じょうしょうりつ]を2％程度[ていど]で定着[ていちゃく]させることを目指[めざ]しており、追加[ついか]の利上[りあ]げで物価[ぶっか]の上振[うわぶ]れを抑[おさ]えたい考[かんが]えだ。', 'The bank aims to settle the rate of price rises, leaving out temporary factors, at about 2%, and wants to hold down prices rising more than expected with this further rate rise.', '要因 means factor, cause. 定着させる means to make something settle, take root. 上振れ means turning out higher than expected.'],
+            ['採決[さいけつ]は賛成[さんせい]7、反対[はんたい]2で、反対[はんたい]した二人[ふたり]の委員[いいん]は、これまでの利上[りあ]げの影響[えいきょう]を見極[みきわ]めるため据[す]え置[お]きを求[もと]めた。', 'The vote was seven for and two against; the two members who opposed wanted to keep the rate unchanged to judge the effects of the rises so far.', '採決 means a vote. 見極める means to judge carefully. 据え置き means leaving something unchanged.'],
+            ['今後[こんご]は、住宅[じゅうたく]ローンなどの金利[きんり]も上[あ]がる可能性[かのうせい]がある。', 'From now on, interest on home loans and other loans may also rise.', '住宅ローン is a home loan, a mortgage.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-18-minamitorishima-rare-earth-2031',
+      date: '2026-12-18',
+      emoji: '🌊',
+      titleEn: 'Japan aims to start commercial production of deep-sea rare-earth mud near Minamitorishima from 2031',
+      sources: [
+        { name: 'Reuters via Yahoo! News Japan', url: 'https://news.yahoo.co.jp/articles/839f1e20e76dd83f3b99c84c70e987745590834d' },
+        { name: 'Yomiuri Shimbun via Yahoo! News Japan', url: 'https://news.yahoo.co.jp/articles/6dae15851ca5205de7d67dfff557454e1f08cf86' },
+        { name: 'ANN via Yahoo! News Japan', url: 'https://news.yahoo.co.jp/articles/4645bb2c2729920fd5a7f81b2aeb4ba9f03c2700' },
+        { name: 'TV Tokyo BIZ', url: 'https://txbiz.tv-tokyo.co.jp/you/news/post_354488' },
+      ],
+      quiz: [
+        ['Where is the rare-earth mud?', 'On the sea floor near Minamitorishima', 'Under Mount Fuji', 'In a mine in Hokkaido', 'Under Tokyo Bay'],
+        ['From what year does the government want the rare earths to be usable?', '2031', '2027', '2040', '2050'],
+        ['About how deep is the sea where the mud is?', 'About 6,000 meters', 'About 60 meters', 'About 600 meters', 'About 60,000 meters'],
+      ],
+      levels: {
+        N5: {
+          title: '海[うみ]の　底[そこ]の　レアアース、2031年[ねん]から　使[つか]いたい',
+          lines: [
+            ['レアアースは、スマートフォンや　電気[でんき]自動車[じどうしゃ]を　作[つく]る　ときに　使[つか]う　大切[たいせつ]な　金属[きんぞく]です。', 'Rare earths are important metals used to make smartphones and electric cars.', 'レアアース (rare earths) are a group of 17 special metals. 金属 means metal.'],
+            ['日本[にっぽん]は　レアアースの　多[おお]くを　外国[がいこく]から　買[か]って　います。', 'Japan buys much of its rare earths from other countries.', 'A large part comes from China.'],
+            ['南鳥島[みなみとりしま]の　近[ちか]くの　海[うみ]の　底[そこ]に、レアアースが　入[はい]った　泥[どろ]が　あります。', 'On the sea floor near Minamitorishima there is mud with rare earths in it.', 'Minamitorishima is Japan\'s easternmost island, far out in the Pacific Ocean. 泥 means mud.'],
+            ['そこは　とても　深[ふか]くて、深[ふか]さは　約[やく]6000メートルです。', 'It is very deep there: about 6,000 meters.'],
+            ['高市[たかいち]総理[そうり]大臣[だいじん]は　十六日[じゅうろくにち]、2031年[ねん]から　この　レアアースを　会社[かいしゃ]が　使[つか]える　ように　したいと　言[い]いました。', 'On the 16th, Prime Minister Takaichi said she wants companies to be able to use these rare earths from 2031.'],
+            ['前[まえ]の　計画[けいかく]より　早[はや]く　なりました。', 'That is earlier than the plan before.', '計画 means plan.'],
+            ['同[おな]じ　日[ひ]、専門家[せんもんか]が　集[あつ]まって、初[はじ]めての　会議[かいぎ]を　しました。', 'On the same day, experts got together for their first meeting.', '専門家 means expert.'],
+          ],
+        },
+        N4: {
+          title: '南鳥島[みなみとりしま]の海[うみ]の底[そこ]のレアアース　2031年[ねん]から使[つか]えるように',
+          lines: [
+            ['高市[たかいち]総理[そうり]大臣[だいじん]は十六日[じゅうろくにち]、南鳥島[みなみとりしま]の近[ちか]くの海[うみ]の底[そこ]にあるレアアースを、2031年[ねん]から会社[かいしゃ]が使[つか]える形[かたち]で生産[せいさん]し始[はじ]めたいとXに書[か]きました。', 'On the 16th, Prime Minister Takaichi wrote on X that she wants to start producing the rare earths on the sea floor near Minamitorishima, in a form companies can use, from 2031.', 'X is the social media service once called Twitter. 生産 means production.'],
+            ['レアアースは、電気[でんき]自動車[じどうしゃ]のモーターなどに必要[ひつよう]な金属[きんぞく]です。', 'Rare earths are metals needed for things like the motors of electric cars.'],
+            ['日本[にっぽん]はレアアースの多[おお]くを輸入[ゆにゅう]していて、特[とく]に中国[ちゅうごく]に頼[たよ]っています。', 'Japan imports much of its rare earths and relies especially on China.', '頼る means to rely on.'],
+            ['南鳥島[みなみとりしま]の近[ちか]くでは、水深[すいしん]約[やく]6000メートルの海[うみ]の底[そこ]に、レアアースを含[ふく]む泥[どろ]があります。', 'Near Minamitorishima, there is mud containing rare earths on the sea floor about 6,000 meters down.', '水深 means the depth of the water. 含む means to contain.'],
+            ['政府[せいふ]は、生産[せいさん]を始[はじ]める計画[けいかく]を前[まえ]より早[はや]めました。', 'The government has moved its plan to start production earlier than before.'],
+            ['同[おな]じ日[ひ]に専門家[せんもんか]の初[はじ]めての会議[かいぎ]が開[ひら]かれて、泥[どろ]を集[あつ]めてからレアアースを取[と]り出[だ]すまでの方法[ほうほう]を話[はな]し合[あ]いました。', 'On the same day, the experts\' first meeting was held, and they discussed how to go from collecting the mud to getting the rare earths out.', '取り出す means to take out, extract.'],
+            ['来週[らいしゅう]の会議[かいぎ]では、泥[どろ]を集[あつ]めるための船[ふね]について話[はな]し合[あ]う予定[よてい]です。', 'At next week\'s meeting, they plan to discuss the ship for collecting the mud.'],
+          ],
+        },
+        N3: {
+          title: '南鳥島[みなみとりしま]沖[おき]のレアアース、2031年[ねん]の商用[しょうよう]生産[せいさん]目指[めざ]す　計画[けいかく]を前倒[まえだお]し',
+          lines: [
+            ['高市[たかいち]首相[しゅしょう]は十六日[じゅうろくにち]、南鳥島[みなみとりしま]沖[おき]の海底[かいてい]にあるレアアースを含[ふく]む泥[どろ]について、計画[けいかく]を前倒[まえだお]しし、2031年[ねん]から商用[しょうよう]利用[りよう]が可能[かのう]な形[かたち]での生産[せいさん]開始[かいし]を目指[めざ]すとXで表明[ひょうめい]した。', 'On the 16th, Prime Minister Takaichi announced on X that, moving the plan forward, Japan will aim to start producing the rare-earth mud on the sea floor off Minamitorishima in a commercially usable form from 2031.', '沖 means off the coast. 前倒しする means to move forward, do earlier than planned. 商用 means commercial use. 表明する means to state, announce.'],
+            ['レアアースはモーターの磁石[じしゃく]などに欠[か]かせない資源[しげん]だが、日本[にっぽん]は輸入[ゆにゅう]の多[おお]くを中国[ちゅうごく]に頼[たよ]っている。', 'Rare earths are a resource essential for things like the magnets in motors, but Japan relies on China for much of its imports.', '欠かせない means indispensable. 資源 means resource.'],
+            ['泥[どろ]は水深[すいしん]約[やく]6000メートルの深海[しんかい]にあり、回収[かいしゅう]には高度[こうど]な技術[ぎじゅつ]と多額[たがく]の費用[ひよう]がかかる。', 'The mud lies in the deep sea about 6,000 meters down, and recovering it takes advanced technology and a great deal of money.', '回収 means recovery, collecting. 多額 means a large amount (of money).'],
+            ['首相[しゅしょう]は、新[あら]たな投資[とうし]の枠[わく]も活用[かつよう]して生産[せいさん]システムを作[つく]り、事業化[じぎょうか]に向[む]けて大幅[おおはば]なコスト削減[さくげん]を図[はか]るとしている。', 'The prime minister says the government will also use a new investment budget to build a production system and seek large cost cuts toward making it a business.', '枠 here means a budget set aside. 事業化 means turning something into a business. 図る means to aim for, attempt.'],
+            ['政府[せいふ]は同日[どうじつ]、初[はじ]めての有識者[ゆうしきしゃ]会議[かいぎ]を開[ひら]き、泥[どろ]を回収[かいしゅう]して精錬[せいれん]するまでの工程[こうてい]について意見[いけん]を交[か]わした。', 'On the same day, the government held the first meeting of an expert panel, which exchanged views on the steps from recovering the mud to refining it.', '有識者会議 is a panel of experts. 精錬 means refining (metal). 工程 means process, steps.'],
+            ['有識者[ゆうしきしゃ]からは「採算性[さいさんせい]だけではなく、経済[けいざい]安全[あんぜん]保障[ほしょう]の観点[かんてん]から開発[かいはつ]を進[すす]めるべきだ」との意見[いけん]が出[で]た。', 'One view from the experts was that "development should go ahead not only for profitability but from the point of view of economic security."', '採算性 means whether something pays. 経済安全保障 means economic security, not depending too much on other countries for important goods.'],
+            ['来週[らいしゅう]の会議[かいぎ]では、採算性[さいさんせい]を高[たか]めるために必要[ひつよう]な専用[せんよう]の船[ふね]の能力[のうりょく]が議論[ぎろん]される見通[みとお]しだ。', 'At next week\'s meeting, the abilities of the dedicated ship needed to make it pay better are expected to be discussed.', '専用 means for one special use. 見通し here means expected.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-18-takuma-sato-indy-500-2027',
+      date: '2026-12-18',
+      emoji: '🏎️',
+      titleEn: 'Takuma Sato, twice an Indy 500 winner, will race in the 2027 Indianapolis 500 with a new team at age 50',
+      sources: [
+        { name: 'motorsport.com Japan via Yahoo! News Japan', url: 'https://news.yahoo.co.jp/articles/76dc3b6f8bf57aa7481e6954d89517166c4d0700' },
+        { name: 'F1-Gate', url: 'https://f1-gate.com/sato/236286.html' },
+        { name: 'GAORA', url: 'https://www.gaora.co.jp/journal/detail/438' },
+        { name: 'TopNews', url: 'https://topnews.jp/2026/12/14/news/f1/drivers/takuma-sato/267113.html' },
+      ],
+      quiz: [
+        ['How many times has Takuma Sato won the Indy 500?', 'Twice', 'Once', 'Never', 'Five times'],
+        ['How old will Sato be in January?', '50', '30', '40', '60'],
+        ['In which country is the Indy 500 held?', 'The United States', 'Japan', 'France', 'Brazil'],
+      ],
+      levels: {
+        N5: {
+          title: '佐藤琢磨[さとうたくま]さんが　また　インディ500に　出[で]ます',
+          lines: [
+            ['車[くるま]の　レーサーの　佐藤琢磨[さとうたくま]さんが、来年[らいねん]の　インディ500に　出[で]ます。', 'Racing driver Takuma Sato will take part in next year\'s Indy 500.', 'The Indy 500, or Indianapolis 500, is a 500-mile car race first held in 1911.'],
+            ['インディ500は、アメリカで　毎年[まいとし]　ある、とても　有名[ゆうめい]な　レースです。', 'The Indy 500 is a very famous race held every year in America.'],
+            ['佐藤[さとう]さんは、2017年[ねん]と　2020年[ねん]に　この　レースで　勝[か]ちました。', 'Sato won this race in 2017 and 2020.', 'In 2017 he was the first Japanese driver to win it.'],
+            ['佐藤[さとう]さんは、アメリカの　チームの　23番[ばん]の　車[くるま]に　乗[の]ります。', 'Sato will drive car number 23 for an American team.', 'The team is Dreyer & Reinbold Racing, and the car has a Honda engine.'],
+            ['佐藤[さとう]さんは　来年[らいねん]の　1月[がつ]に　50歳[さい]に　なります。', 'Sato turns 50 in January next year.'],
+            ['レースに　出[で]ると、18回目[かいめ]の　インディ500です。', 'If he races, it will be his 18th Indy 500.'],
+            ['レースは　来年[らいねん]の　5月[がつ]三十日[さんじゅうにち]です。', 'The race is on May 30 next year.'],
+          ],
+        },
+        N4: {
+          title: '佐藤琢磨[さとうたくま]、2027年[ねん]もインディ500へ　新[あたら]しいチームで3回目[かいめ]の優勝[ゆうしょう]を目指[めざ]す',
+          lines: [
+            ['アメリカのチーム「ドレイヤー・アンド・レインボールド・レーシング」は十四日[じゅうよっか]、佐藤琢磨[さとうたくま]選手[せんしゅ]が来年[らいねん]のインディ500に出[で]ると発表[はっぴょう]しました。', 'On the 14th, the American team Dreyer & Reinbold Racing announced that Takuma Sato will race in next year\'s Indy 500.'],
+            ['佐藤[さとう]選手[せんしゅ]は、ホンダのエンジンの23番[ばん]の車[くるま]を運転[うんてん]します。', 'Sato will drive car number 23, which has a Honda engine.'],
+            ['インディ500はアメリカのインディアナポリスで行[おこな]われる、世界[せかい]で有名[ゆうめい]な自動車[じどうしゃ]レースです。', 'The Indy 500 is a world-famous car race held in Indianapolis, in America.'],
+            ['佐藤[さとう]選手[せんしゅ]は2017年[ねん]に日本人[にほんじん]で初[はじ]めて優勝[ゆうしょう]して、2020年[ねん]にも勝[か]ちました。', 'Sato won in 2017 as the first Japanese driver to do so, and he won again in 2020.', '優勝する means to win (a championship or race).'],
+            ['来年[らいねん]1月[がつ]に50歳[さい]になる佐藤[さとう]選手[せんしゅ]にとって、レースに出[で]れば18回目[かいめ]のインディ500になります。', 'For Sato, who turns 50 next January, it will be his 18th Indy 500 if he races.', '〜にとって means "for (someone)".'],
+            ['今回[こんかい]は、佐藤[さとう]選手[せんしゅ]が自分[じぶん]でチームと話[はな]し合[あ]って、出[で]ることが決[き]まりました。', 'This time, Sato talked with the team himself, and so it was decided that he would race.', '話し合う means to talk something over.'],
+            ['レースは2027年[ねん]5月[がつ]三十日[さんじゅうにち]に行[おこな]われます。', 'The race will be held on May 30, 2027.'],
+          ],
+        },
+        N3: {
+          title: '佐藤琢磨[さとうたくま]、2027年[ねん]インディ500参戦[さんせん]決定[けってい]　50歳[さい]で3勝目[しょうめ]狙[ねら]う',
+          lines: [
+            ['アメリカのインディカー・シリーズのドレイヤー・アンド・レインボールド・レーシング（DRR）は十四日[じゅうよっか]、佐藤琢磨[さとうたくま]が2027年[ねん]のインディ500に同[どう]チームから参戦[さんせん]すると発表[はっぴょう]した。', 'On the 14th, Dreyer & Reinbold Racing (DRR) of the American IndyCar Series announced that Takuma Sato will race for the team in the 2027 Indy 500.', '参戦する means to enter a competition. 同チーム means "the same team".'],
+            ['佐藤[さとう]が運転[うんてん]するのは、ホンダのエンジンを積[つ]んだ23号[ごう]車[しゃ]だ。', 'What Sato will drive is the No. 23 car, fitted with a Honda engine.', '積む here means to carry, be fitted with (an engine). 〜号車 is "car No. ~".'],
+            ['佐藤[さとう]は2017年[ねん]に日本人[にほんじん]として初[はじ]めてインディ500を制[せい]し、2020年[ねん]にも優勝[ゆうしょう]している。', 'In 2017 Sato became the first Japanese driver to win the Indy 500, and he also won in 2020.', '制する here means to win, conquer.'],
+            ['2027年[ねん]1月[がつ]に50歳[さい]を迎[むか]える佐藤[さとう]にとって、決勝[けっしょう]に出走[しゅっそう]すれば18回目[かいめ]の挑戦[ちょうせん]となる。', 'For Sato, who turns 50 in January 2027, it will be his 18th attempt if he starts the final race.', '迎える here means to reach (an age). 出走する means to start a race. 挑戦 means challenge, attempt.'],
+            ['今回[こんかい]の参戦[さんせん]は用意[ようい]された機会[きかい]ではなく、自[みずか]ら交渉[こうしょう]して実現[じつげん]したものだと本人[ほんにん]は説明[せつめい]している。', 'Sato himself explains that this entry was not an opportunity handed to him but one he made happen by negotiating himself.', '自ら means oneself, personally. 交渉 means negotiation.'],
+            ['DRRはコナー・デイリーの24号[ごう]車[しゃ]も出[だ]し、2台[だい]で大会[たいかい]に臨[のぞ]む。', 'DRR will also enter Conor Daly\'s No. 24 car, going into the race with two cars.', 'Conor Daly is an American driver. 臨む means to face, take part in.'],
+            ['第[だい]111回[かい]となる大会[たいかい]の決勝[けっしょう]は、2027年[ねん]5月[がつ]三十日[さんじゅうにち]にインディアナポリス・モーター・スピードウェイで行[おこな]われる予定[よてい]だ。', 'The race, the 111th, is scheduled for May 30, 2027, at the Indianapolis Motor Speedway.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-17-november-trade-deficit',
       date: '2026-12-17',
       emoji: '🛢️',
