@@ -27,6 +27,170 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-19-hokkaido-quake-advisory',
+      date: '2026-12-19',
+      emoji: '🌏',
+      titleEn: 'Strong earthquake off eastern Hokkaido shakes Betsukai at upper 5; officials issue a one-week advisory for a possible larger quake',
+      sources: [
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUD18CGV0Y6A211C2000000/' },
+        { name: 'Hokkaido Shimbun', url: 'https://www.hokkaido-np.co.jp/article/1429640/' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261218de94083' },
+        { name: 'STV via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/fa931e2fd7156fe1e9d4fb48dc0753c50b393f76' },
+        { name: 'Weathernews', url: 'https://weathernews.jp/news/202612/182155quake/' },
+      ],
+      quiz: [
+        ['Where was the earthquake?', 'In Hokkaido', 'In Kyushu', 'In Okinawa', 'In Shikoku'],
+        ['What does the story say about a tsunami?', 'There was no worry of tsunami damage', 'A big tsunami hit the coast', 'A tsunami is expected next week', 'Everyone had to climb a mountain'],
+        ['For about how long should people be ready to escape quickly?', 'About one week', 'About one day', 'About one month', 'About one year'],
+      ],
+      levels: {
+        N5: {
+          title: '北海道[ほっかいどう]で　大[おお]きな　地震[じしん]',
+          lines: [
+            ['十八日[じゅうはちにち]の　夜[よる]、北海道[ほっかいどう]で　大[おお]きな　地震[じしん]が　ありました。', 'On the night of the 18th, there was a big earthquake in Hokkaido.'],
+            ['地震[じしん]の　場所[ばしょ]は、北海道[ほっかいどう]の　東[ひがし]の　海[うみ]です。', 'The earthquake was centred in the sea to the east of Hokkaido.'],
+            ['別海町[べつかいちょう]で、震度[しんど]5強[きょう]の　強[つよ]い　揺[ゆ]れが　ありました。', 'In Betsukai there was strong shaking of upper 5 on the Japanese scale.', '震度5強 (shindo go-kyō) is "upper 5" on Japan\'s intensity scale, which goes up to 7. Betsukai is a town in eastern Hokkaido.'],
+            ['津波[つなみ]の　心配[しんぱい]は　ありませんでした。', 'There was no worry about a tsunami.', 'The sea level might change a little, but no tsunami damage was expected.'],
+            ['けがを　した　人[ひと]の　情報[じょうほう]は　ありません。', 'There is no information about anyone being hurt.', '情報 means information.'],
+            ['気象庁[きしょうちょう]などは、もっと　大[おお]きな　地震[じしん]が　来[く]るかもしれないと　言[い]って　います。', 'The Japan Meteorological Agency and others say that an even bigger earthquake might come.', '気象庁 is the Japan Meteorological Agency. After a big quake, a bigger one is more likely than usual for a while.'],
+            ['北海道[ほっかいどう]や　東北[とうほく]などの　人[ひと]は、1週間[しゅうかん]ぐらい、すぐ　逃[に]げる　準備[じゅんび]を　して　おく　ことが　大切[たいせつ]です。', 'For about a week, it is important for people in Hokkaido, Tohoku and other areas to be ready to escape quickly.', '逃げる means to run away, to escape. 準備 means preparation.'],
+          ],
+        },
+        N4: {
+          title: '北海道[ほっかいどう]で震度[しんど]5強[きょう]　「後発[こうはつ]地震[じしん]注意[ちゅうい]情報[じょうほう]」が出[で]る',
+          lines: [
+            ['十八日[じゅうはちにち]の午後[ごご]9時[じ]55分[ふん]ごろ、北海道[ほっかいどう]の東[ひがし]の沖[おき]で大[おお]きな地震[じしん]がありました。', 'At about 9:55 p.m. on the 18th, there was a big earthquake off the east coast of Hokkaido.', '沖 means out at sea, off the coast.'],
+            ['北海道[ほっかいどう]の別海町[べつかいちょう]で、震度[しんど]5強[きょう]の揺[ゆ]れを観測[かんそく]しました。', 'Shaking of upper 5 was measured in Betsukai, Hokkaido.', '観測する means to observe, to measure.'],
+            ['地震[じしん]の大[おお]きさを示[しめ]すマグニチュードは、7.4と考[かんが]えられています。', 'The magnitude, which shows the size of the earthquake, is thought to be 7.4.'],
+            ['津波[つなみ]の被害[ひがい]の心配[しんぱい]はなく、けがをした人[ひと]の情報[じょうほう]もありませんが、中標津町[なかしべつちょう]の役場[やくば]では天井[てんじょう]の板[いた]が落[お]ちました。', 'There was no worry of tsunami damage and no information about anyone hurt, but ceiling panels fell at the Nakashibetsu town office.', '役場 is a town or village office. 天井 means ceiling.'],
+            ['気象庁[きしょうちょう]と防災庁[ぼうさいちょう]は、「後発[こうはつ]地震[じしん]注意[ちゅうい]情報[じょうほう]」を出[だ]しました。', 'The Japan Meteorological Agency and the Disaster Management Agency issued a "subsequent earthquake advisory".', 'This advisory says that after this quake, an even bigger one is more likely than usual.'],
+            ['対象[たいしょう]は、北海道[ほっかいどう]から関東[かんとう]までの7つの道県[どうけん]の182の市町村[しちょうそん]です。', 'It covers 182 cities, towns and villages in seven prefectures from Hokkaido to Kanto.', '対象 means the target, what something applies to. 道県 means Hokkaido (道) and prefectures (県).'],
+            ['1週間[しゅうかん]ぐらいは、ふだんの生活[せいかつ]を続[つづ]けながら、すぐに逃[に]げることができるように準備[じゅんび]しておくことが大切[たいせつ]です。', 'For about a week, it is important to keep living as usual while being ready to escape quickly.'],
+          ],
+        },
+        N3: {
+          title: '北海道[ほっかいどう]東方[とうほう]沖[おき]で地震[じしん]、別海町[べつかいちょう]で震度[しんど]5強[きょう]　後発[こうはつ]地震[じしん]注意[ちゅうい]情報[じょうほう]を発表[はっぴょう]',
+          lines: [
+            ['十八日[じゅうはちにち]午後[ごご]9時[じ]55分[ふん]ごろ、北海道[ほっかいどう]東方[とうほう]沖[おき]を震源[しんげん]とする地震[じしん]があり、別海町[べつかいちょう]で震度[しんど]5強[きょう]を観測[かんそく]した。', 'At about 9:55 p.m. on the 18th, an earthquake centred off eastern Hokkaido struck, and upper 5 was measured in Betsukai.', '震源 is the centre (focus) of an earthquake. 〜を震源とする means "with its centre at".'],
+            ['地震[じしん]の規模[きぼ]を示[しめ]すマグニチュードは当初[とうしょ]7.2と発表[はっぴょう]されたが、その後[ご]7.4に修正[しゅうせい]された。', 'The magnitude, which shows the size of the quake, was first announced as 7.2 but was later corrected to 7.4.', '当初 means at first. 修正する means to correct.'],
+            ['この地震[じしん]による津波[つなみ]の被害[ひがい]の心配[しんぱい]はないという。', 'There is said to be no worry of tsunami damage from this earthquake.'],
+            ['けが人[にん]の情報[じょうほう]は入[はい]っていないが、中標津町[なかしべつちょう]の役場[やくば]で天井[てんじょう]のパネルが十数枚[じゅうすうまい]落下[らっか]するなどの被害[ひがい]が出[で]た。', 'No injuries have been reported, but there was damage such as more than ten ceiling panels falling at the Nakashibetsu town office.', '十数枚 means "ten-odd" flat things. 落下する means to fall.'],
+            ['気象庁[きしょうちょう]と防災庁[ぼうさいちょう]は、巨大[きょだい]地震[じしん]が起[お]きる可能性[かのうせい]がふだんより高[たか]まっているとして、「北海道[ほっかいどう]・三陸[さんりく]沖[おき]後発[こうはつ]地震[じしん]注意[ちゅうい]情報[じょうほう]」を発表[はっぴょう]した。', 'Saying the chance of a huge earthquake is higher than usual, the Japan Meteorological Agency and the Disaster Management Agency issued the "Hokkaido and Sanriku coast subsequent earthquake advisory".', '三陸 is the Pacific coast of Aomori, Iwate and Miyagi in Tohoku. 〜として here means "saying that".'],
+            ['対象[たいしょう]は北海道[ほっかいどう]から千葉県[ちばけん]までの7道県[どうけん]182市町村[しちょうそん]で、1週間[しゅうかん]程度[ていど]は、すぐに避難[ひなん]できるよう備[そな]えることを呼[よ]びかけている。', 'It covers 182 municipalities in seven prefectures from Hokkaido to Chiba, and people are asked to be prepared to evacuate at once for about a week.', '避難 means evacuation. 備える means to prepare, to be ready.'],
+            ['揺[ゆ]れの強[つよ]かった地域[ちいき]では落石[らくせき]や崖崩[がけくず]れの危険性[きけんせい]が高[たか]まっており、注意[ちゅうい]が必要[ひつよう]だ。', 'In the areas that shook strongly, the danger of falling rocks and landslides has risen, and care is needed.', '崖崩れ is a cliff collapse, a landslide. 〜ており is the written form of 〜ていて.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-19-fridge-ice-maker-recall',
+      date: '2026-12-19',
+      emoji: '🧊',
+      titleEn: 'Ice-maker parts in about 22.3 million home refrigerators exceed a chemical limit; six makers recall them',
+      sources: [
+        { name: 'TBS NEWS DIG via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/eefe347debaf80694c368f66a74f0fea863cdeb8' },
+        { name: 'NNN via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/2074e163b6be814d088e49a190c62838d2ba4e45' },
+        { name: 'Livedoor News', url: 'https://news.livedoor.com/article/detail/33098433/' },
+      ],
+      quiz: [
+        ['Which part of the refrigerators has the problem?', 'The automatic ice maker', 'The door', 'The light inside', 'The power cable'],
+        ['About how many refrigerators use the part?', 'About 22.3 million', 'About 2,230', 'About 223,000', 'About 2 billion'],
+        ['What does the government suggest people think about doing?', 'Making ice by hand', 'Throwing their refrigerator away', 'Not drinking water', 'Turning the refrigerator off at night'],
+      ],
+      levels: {
+        N5: {
+          title: '冷蔵庫[れいぞうこ]の　氷[こおり]を　作[つく]る　機械[きかい]に　問題[もんだい]',
+          lines: [
+            ['十八日[じゅうはちにち]、厚生労働省[こうせいろうどうしょう]が　冷蔵庫[れいぞうこ]の　問題[もんだい]を　発表[はっぴょう]しました。', 'On the 18th, the Ministry of Health, Labour and Welfare announced a problem with refrigerators.', '厚生労働省 is the Ministry of Health, Labour and Welfare. 冷蔵庫 means refrigerator.'],
+            ['冷蔵庫[れいぞうこ]の　中[なか]で　氷[こおり]を　作[つく]る　機械[きかい]の　部品[ぶひん]です。', 'It is a part of the machine that makes ice inside the refrigerator.', 'This machine is the automatic ice maker (自動製氷機). 部品 means a part.'],
+            ['水[みず]を　送[おく]る　ポンプの　プラスチックの　部品[ぶひん]に、決[き]まりより　多[おお]い　化学[かがく]物質[ぶっしつ]が　入[はい]って　いました。', 'A plastic part of the pump that sends the water had more of a chemical substance than the rules allow.', '化学物質 means a chemical substance. The chemicals are bisphenol A types.'],
+            ['パナソニックや　シャープなど　6つの　会社[かいしゃ]の　冷蔵庫[れいぞうこ]、およそ　2230万台[まんだい]に　この　部品[ぶひん]が　使[つか]われて　います。', 'This part is used in about 22.3 million refrigerators from six companies, such as Panasonic and Sharp.', '〜台 is the counter for machines. 2230万 is 22.3 million.'],
+            ['会社[かいしゃ]は　この　部品[ぶひん]を　回収[かいしゅう]します。', 'The companies will recall this part.', '回収 means collecting things back, a recall.'],
+            ['今[いま]まで、体[からだ]が　悪[わる]く　なった　人[ひと]は　見[み]つかって　いません。', 'So far, no one has been found to have become ill.'],
+            ['国[くに]は、氷[こおり]を　自分[じぶん]で　作[つく]る　ことも　考[かんが]えて　ほしいと　言[い]って　います。', 'The government says it would like people to think about making ice themselves too.'],
+          ],
+        },
+        N4: {
+          title: '冷蔵庫[れいぞうこ]2230万台[まんだい]の部品[ぶひん]に基準[きじゅん]より多[おお]い化学[かがく]物質[ぶっしつ]',
+          lines: [
+            ['厚生労働省[こうせいろうどうしょう]は十八日[じゅうはちにち]、家[いえ]の冷蔵庫[れいぞうこ]の自動[じどう]製氷機[せいひょうき]の部品[ぶひん]から、法律[ほうりつ]の基準[きじゅん]より多[おお]い化学[かがく]物質[ぶっしつ]が見[み]つかったと発表[はっぴょう]しました。', 'On the 18th, the Ministry of Health, Labour and Welfare announced that more of a chemical substance than the legal standard allows had been found in a part of the automatic ice makers in home refrigerators.', '自動製氷機 is an automatic ice maker. 基準 means a standard.'],
+            ['問題[もんだい]の部品[ぶひん]は、氷[こおり]を作[つく]る水[みず]を送[おく]るポンプのプラスチックの歯車[はぐるま]で、「ビスフェノールA類[るい]」という物質[ぶっしつ]が入[はい]っていました。', 'The part in question is a plastic gear in the pump that sends the water for making ice, and it contained substances called "bisphenol A types".', '歯車 means a gear (wheel). 〜類 means "and similar kinds".'],
+            ['この部品[ぶひん]は、パナソニックやシャープ、日立[ひたち]など6社[しゃ]の冷蔵庫[れいぞうこ]、およそ2230万台[まんだい]に使[つか]われています。', 'This part is used in about 22.3 million refrigerators from six companies, such as Panasonic, Sharp and Hitachi.'],
+            ['6社[しゃ]は、部品[ぶひん]を自主[じしゅ]回収[かいしゅう]することを国[くに]に届[とど]け出[で]ました。', 'The six companies notified the government that they will voluntarily recall the part.', '自主回収 is a voluntary recall. 届け出る means to officially report, to notify.'],
+            ['今[いま]のところ、健康[けんこう]への被害[ひがい]は確認[かくにん]されていません。', 'So far, no harm to health has been confirmed.'],
+            ['氷[こおり]を作[つく]る水[みず]に物質[ぶっしつ]が溶[と]けたことも、まだ確認[かくにん]されていません。', 'It has not been confirmed either that the substance dissolved into the water used to make ice.', '溶ける means to melt, to dissolve.'],
+            ['厚生労働省[こうせいろうどうしょう]は、自動[じどう]製氷機[せいひょうき]を使[つか]わないで、手[て]で氷[こおり]を作[つく]ることも考[かんが]えてほしいと話[はな]しています。', 'The ministry says it would like people to also think about not using the automatic ice maker and making ice by hand.'],
+          ],
+        },
+        N3: {
+          title: '冷蔵庫[れいぞうこ]の自動[じどう]製氷機[せいひょうき]部品[ぶひん]に基準値[きじゅんち]超[こ]えの化学[かがく]物質[ぶっしつ]　6社[しゃ]が自主[じしゅ]回収[かいしゅう]',
+          lines: [
+            ['厚生労働省[こうせいろうどうしょう]は十八日[じゅうはちにち]、家庭用[かていよう]冷蔵庫[れいぞうこ]の自動[じどう]製氷機[せいひょうき]に使[つか]われている部品[ぶひん]から、食品[しょくひん]衛生法[えいせいほう]の基準値[きじゅんち]を超[こ]える化学[かがく]物質[ぶっしつ]が確認[かくにん]されたと発表[はっぴょう]した。', 'On the 18th, the Ministry of Health, Labour and Welfare announced that a chemical substance above the limit in the Food Sanitation Act had been found in a part used in the automatic ice makers of home refrigerators.', '食品衛生法 is the Food Sanitation Act, the law on food safety. 基準値 is a limit value.'],
+            ['問題[もんだい]となったのは給水[きゅうすい]ポンプに使[つか]われているプラスチック製[せい]の歯車[はぐるま]で、「ビスフェノールA類[るい]」が含[ふく]まれていた。', 'The problem was a plastic gear used in the water-supply pump, which contained "bisphenol A types".', '給水 means supplying water. 〜製 means "made of".'],
+            ['部品[ぶひん]は、パナソニックやシャープ、日立[ひたち]など家電[かでん]メーカー6社[しゃ]の冷蔵庫[れいぞうこ]、約[やく]2230万台[まんだい]に使[つか]われており、6社[しゃ]は部品[ぶひん]の自主[じしゅ]回収[かいしゅう]を国[くに]に届[とど]け出[で]た。', 'The part is used in about 22.3 million refrigerators from six home-appliance makers, such as Panasonic, Sharp and Hitachi, and the six notified the government of a voluntary recall of the part.', '家電 means home electrical appliances.'],
+            ['今回[こんかい]は部品[ぶひん]の材質[ざいしつ]が基準[きじゅん]に合[あ]わないおそれがあるというもので、氷[こおり]を作[つく]る水[みず]に物質[ぶっしつ]が溶[と]けたことは確認[かくにん]されていない。', 'This time the issue is that the material of the part may not meet the standard, and it has not been confirmed that the substance dissolved into the water for making ice.', '材質 means the material something is made of. The law has separate standards for the material itself and for what leaks out of it.'],
+            ['現時点[げんじてん]で健康[けんこう]被害[ひがい]の報告[ほうこく]はないという。', 'There are said to be no reports of harm to health at this point.'],
+            ['ただ、厚生労働省[こうせいろうどうしょう]は自動[じどう]製氷[せいひょう]機能[きのう]を使[つか]わず、手動[しゅどう]で氷[こおり]を作[つく]ることを検討[けんとう]するよう呼[よ]びかけている。', 'Still, the ministry is asking people to consider not using the automatic ice-making function and making ice by hand.', '手動 means by hand, manual. 〜ず is the written form of 〜ないで.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-19-co2-supramolecular-plastic',
+      date: '2026-12-19',
+      emoji: '🧪',
+      titleEn: 'RIKEN and University of Tokyo make a strong, reusable plastic from carbon dioxide in seconds',
+      sources: [
+        { name: 'RIKEN', url: 'https://www.riken.jp/press/2026/20261218_1/index.html' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOSG174YM0X11C26A2000000/' },
+        { name: 'Tokyo Shimbun', url: 'https://www.tokyo-np.co.jp/article/535626?rct=national' },
+        { name: 'Mynavi TECH+', url: 'https://news.mynavi.jp/techplus/article/20261218-5565769/' },
+      ],
+      quiz: [
+        ['What is the new plastic made with?', 'Carbon dioxide', 'Seaweed', 'Old paper', 'Sand from the beach'],
+        ['How quickly does it harden when carbon dioxide is put in?', 'In a few seconds', 'In a few weeks', 'In about a year', 'It never hardens'],
+        ['What can be done after the plastic is used?', 'It can be turned back into its materials and used again', 'It must be burned', 'It turns into water by itself', 'Nothing; it must be buried'],
+      ],
+      levels: {
+        N5: {
+          title: '二酸化炭素[にさんかたんそ]で　プラスチックを　作[つく]りました',
+          lines: [
+            ['十八日[じゅうはちにち]、理化学[りかがく]研究所[けんきゅうしょ]と　東京[とうきょう]大学[だいがく]の　グループが、新[あたら]しい　プラスチックを　発表[はっぴょう]しました。', 'On the 18th, a group from RIKEN and the University of Tokyo announced a new plastic.', '理化学研究所 is RIKEN, a big science research institute.'],
+            ['二酸化炭素[にさんかたんそ]を　使[つか]って　作[つく]る　プラスチックです。', 'It is a plastic made using carbon dioxide.', '二酸化炭素 is carbon dioxide, CO2.'],
+            ['二[ふた]つの　材料[ざいりょう]を　混[ま]ぜて、二酸化炭素[にさんかたんそ]を　入[い]れると、数秒[すうびょう]で　固[かた]く　なります。', 'When you mix two materials and put in carbon dioxide, it becomes hard in a few seconds.', '材料 means materials. 混ぜる means to mix. 数秒 means a few seconds.'],
+            ['空気[くうき]の　中[なか]の　二酸化炭素[にさんかたんそ]でも、数時間[すうじかん]で　固[かた]く　なります。', 'Even with the carbon dioxide in the air, it becomes hard in a few hours.'],
+            ['熱[あつ]く　しなくても　作[つく]る　ことが　できます。', 'It can be made without heating it.'],
+            ['使[つか]った　後[あと]は、もとの　材料[ざいりょう]と　二酸化炭素[にさんかたんそ]に　戻[もど]して、また　使[つか]う　ことが　できます。', 'After it is used, it can be turned back into the original materials and carbon dioxide and used again.', 'もと means the original state. 戻す means to put back, to return.'],
+            ['二酸化炭素[にさんかたんそ]を　減[へ]らす　ことにも　役[やく]に　立[た]つかも　しれません。', 'It may also help to reduce carbon dioxide.', '役に立つ means to be useful.'],
+          ],
+        },
+        N4: {
+          title: '二酸化炭素[にさんかたんそ]から新[あたら]しいプラスチック　理研[りけん]と東大[とうだい]',
+          lines: [
+            ['理化学[りかがく]研究所[けんきゅうしょ]と東京[とうきょう]大学[だいがく]の研究[けんきゅう]グループは十八日[じゅうはちにち]、二酸化炭素[にさんかたんそ]から新[あたら]しいプラスチックを作[つく]ることに成功[せいこう]したと発表[はっぴょう]しました。', 'On the 18th, a research group from RIKEN and the University of Tokyo announced that it had succeeded in making a new plastic from carbon dioxide.', '理研 and 東大 in the headline are the short names of 理化学研究所 and 東京大学. 成功する means to succeed.'],
+            ['「超分子[ちょうぶんし]プラスチック」というもので、研究[けんきゅう]はアメリカの科学[かがく]雑誌[ざっし]「サイエンス」に載[の]りました。', 'It is called a "supramolecular plastic", and the research appeared in the American science journal Science.', '超分子 means supramolecular: many molecules joined loosely together. 載る means to appear (in print).'],
+            ['2種類[しゅるい]の材料[ざいりょう]を混[ま]ぜて二酸化炭素[にさんかたんそ]を吹[ふ]き込[こ]むと、数秒[すうびょう]で分子[ぶんし]どうしがつながって固[かた]まります。', 'When two kinds of materials are mixed and carbon dioxide is blown in, the molecules join together and it hardens in a few seconds.', '吹き込む means to blow into. 分子 means molecule. 〜どうし means "with each other".'],
+            ['普通[ふつう]の温度[おんど]と気圧[きあつ]で作[つく]ることができ、反応[はんのう]を速[はや]くする特別[とくべつ]な物質[ぶっしつ]もいりません。', 'It can be made at normal temperature and air pressure, and no special substance to speed up the reaction is needed.', 'A substance that speeds up a reaction is called a catalyst (触媒).'],
+            ['空気[くうき]の中[なか]の少[すこ]しの二酸化炭素[にさんかたんそ]を使[つか]っても、数時間[すうじかん]で固[かた]まりました。', 'Even using the small amount of carbon dioxide in the air, it hardened in a few hours.'],
+            ['丈夫[じょうぶ]ですが、使[つか]った後[あと]は材料[ざいりょう]と二酸化炭素[にさんかたんそ]に戻[もど]して、もう一度[いちど]使[つか]うことができます。', 'It is strong, but after use it can be turned back into its materials and carbon dioxide and used once more.', '丈夫 means strong, tough.'],
+            ['二酸化炭素[にさんかたんそ]を減[へ]らすことにも役[やく]に立[た]つと期待[きたい]されています。', 'People hope it will also help to reduce carbon dioxide.', '期待する means to hope for, to expect (something good).'],
+          ],
+        },
+        N3: {
+          title: '二酸化炭素[にさんかたんそ]から「超分子[ちょうぶんし]プラスチック」を数秒[すうびょう]で合成[ごうせい]　理研[りけん]・東大[とうだい]',
+          lines: [
+            ['理化学[りかがく]研究所[けんきゅうしょ]と東京[とうきょう]大学[だいがく]の研究[けんきゅう]グループは十八日[じゅうはちにち]、二酸化炭素[にさんかたんそ]を原料[げんりょう]に「超分子[ちょうぶんし]プラスチック」を高速[こうそく]で合成[ごうせい]する技術[ぎじゅつ]を開発[かいはつ]したと発表[はっぴょう]した。', 'On the 18th, a research group from RIKEN and the University of Tokyo announced that it had developed a technique to quickly make a "supramolecular plastic" from carbon dioxide.', '原料 means raw material. 合成する means to synthesize, to make chemically.'],
+            ['成果[せいか]は米[べい]科学誌[かがくし]「サイエンス」に掲載[けいさい]された。', 'The results were published in the American science journal Science.', '米 here is short for America. 掲載する means to publish (in a paper or journal).'],
+            ['2種類[しゅるい]の原料[げんりょう]を混[ま]ぜて二酸化炭素[にさんかたんそ]を吹[ふ]き込[こ]むと、数秒[すうびょう]で分子[ぶんし]同士[どうし]が結[むす]び付[つ]き、固[かた]まるという。', 'When the two raw materials are mixed and carbon dioxide is blown in, the molecules bond to each other and it hardens in a few seconds.', '結び付く means to join, to bond.'],
+            ['常温[じょうおん]・常圧[じょうあつ]で反応[はんのう]が進[すす]み、触媒[しょくばい]も必要[ひつよう]ないのが特徴[とくちょう]だ。', 'A feature is that the reaction goes ahead at normal temperature and pressure, with no catalyst needed.', '常温・常圧 means normal temperature and pressure. 触媒 is a catalyst.'],
+            ['二酸化炭素[にさんかたんそ]の濃度[のうど]が0.045％程度[ていど]しかない空気[くうき]を使[つか]っても、数時間[すうじかん]で固[かた]まったという。', 'Even using air with only about 0.045% carbon dioxide, it hardened in a few hours.', '濃度 means concentration.'],
+            ['頑丈[がんじょう]な一方[いっぽう]で、使用後[しようご]は原料[げんりょう]と二酸化炭素[にさんかたんそ]を回収[かいしゅう]して再[ふたた]び合成[ごうせい]に使[つか]えることも確[たし]かめられた。', 'While it is tough, it was also shown that after use the raw materials and carbon dioxide can be recovered and used to make it again.', '頑丈 means sturdy, tough. 〜一方で means "while, on the other hand".'],
+            ['温室[おんしつ]効果[こうか]ガスの排出[はいしゅつ]削減[さくげん]につながる可能性[かのうせい]もあるとして、期待[きたい]が集[あつ]まっている。', 'Hopes are high, since it may also lead to cuts in greenhouse gas emissions.', '温室効果ガス is greenhouse gas. 排出削減 means cutting emissions.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-18-boj-rate-hike-1-5',
       date: '2026-12-18',
       emoji: '🏦',

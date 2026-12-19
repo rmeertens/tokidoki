@@ -22653,5 +22653,250 @@
     "だいひゃくじゅういっかい",
     "the 111th (event)",
     "number"
+  ],
+  "別海町": [
+    "べつかいちょう",
+    "Betsukai (town in eastern Hokkaido)",
+    "place name"
+  ],
+  "中標津町": [
+    "なかしべつちょう",
+    "Nakashibetsu (town in eastern Hokkaido)",
+    "place name"
+  ],
+  "後発地震注意情報": [
+    "こうはつじしんちゅういじょうほう",
+    "subsequent earthquake advisory (a warning that a bigger quake may follow)",
+    "noun"
+  ],
+  "後発地震": [
+    "こうはつじしん",
+    "a later (follow-up) earthquake",
+    "noun"
+  ],
+  "9時": [
+    "くじ",
+    "nine o'clock",
+    "number + counter"
+  ],
+  "55分ごろ": [
+    "ごじゅうごふんごろ",
+    "at about 55 minutes past",
+    "number + counter"
+  ],
+  "役場": [
+    "やくば",
+    "town / village office",
+    "noun"
+  ],
+  "道県": [
+    "どうけん",
+    "Hokkaido and prefectures",
+    "noun"
+  ],
+  "182": [
+    "ひゃくはちじゅうに",
+    "182",
+    "number"
+  ],
+  "パネル": [
+    "パネル",
+    "panel",
+    "noun"
+  ],
+  "十数枚": [
+    "じゅうすうまい",
+    "ten-odd (flat things)",
+    "number + counter"
+  ],
+  "三陸": [
+    "さんりく",
+    "Sanriku (Pacific coast of Tohoku)",
+    "place name"
+  ],
+  "1週間程度": [
+    "いっしゅうかんていど",
+    "about one week",
+    "noun"
+  ],
+  "落石": [
+    "らくせき",
+    "falling rocks",
+    "noun"
+  ],
+  "崖崩れ": [
+    "がけくずれ",
+    "landslide, cliff collapse",
+    "noun"
+  ],
+  "ポンプ": [
+    "ポンプ",
+    "pump",
+    "noun"
+  ],
+  "パナソニック": [
+    "パナソニック",
+    "Panasonic (electronics maker)",
+    "organization"
+  ],
+  "シャープ": [
+    "シャープ",
+    "Sharp (electronics maker)",
+    "organization"
+  ],
+  "2230万台": [
+    "にせんにひゃくさんじゅうまんだい",
+    "22.3 million (machines)",
+    "number + counter"
+  ],
+  "約2230万台": [
+    "やくにせんにひゃくさんじゅうまんだい",
+    "about 22.3 million (machines)",
+    "number + counter"
+  ],
+  "製氷": [
+    "せいひょう",
+    "ice making",
+    "noun"
+  ],
+  "製氷機": [
+    "せいひょうき",
+    "ice maker",
+    "noun"
+  ],
+  "自動製氷機": [
+    "じどうせいひょうき",
+    "automatic ice maker",
+    "noun"
+  ],
+  "ビスフェノールA": [
+    "ビスフェノールエー",
+    "bisphenol A (a chemical used in plastics)",
+    "noun"
+  ],
+  "ビスフェノールA類": [
+    "ビスフェノールエーるい",
+    "bisphenol A types (bisphenol A and related chemicals)",
+    "noun"
+  ],
+  "日立": [
+    "ひたち",
+    "Hitachi (electronics maker)",
+    "organization"
+  ],
+  "給水": [
+    "きゅうすい",
+    "water supply",
+    "noun"
+  ],
+  "家電": [
+    "かでん",
+    "home electrical appliances",
+    "noun"
+  ],
+  "材質": [
+    "ざいしつ",
+    "material (something is made of)",
+    "noun"
+  ],
+  "手動": [
+    "しゅどう",
+    "manual, by hand",
+    "noun"
+  ],
+  "固い": [
+    "かたい",
+    "hard, solid",
+    "adjective"
+  ],
+  "数時間": [
+    "すうじかん",
+    "a few hours",
+    "noun"
+  ],
+  "サイエンス": [
+    "サイエンス",
+    "Science (American science journal)",
+    "organization"
+  ],
+  "吹き込む": [
+    "ふきこむ",
+    "to blow into",
+    "verb"
+  ],
+  "固まる": [
+    "かたまる",
+    "to harden, to set",
+    "verb"
+  ],
+  "合成": [
+    "ごうせい",
+    "synthesis, making chemically",
+    "noun"
+  ],
+  "結び付く": [
+    "むすびつく",
+    "to join, to bond",
+    "verb"
+  ],
+  "常温": [
+    "じょうおん",
+    "normal (room) temperature",
+    "noun"
+  ],
+  "常圧": [
+    "じょうあつ",
+    "normal pressure",
+    "noun"
+  ],
+  "触媒": [
+    "しょくばい",
+    "catalyst",
+    "noun"
+  ],
+  "0.045％": [
+    "れいてんれいよんごパーセント",
+    "0.045 percent",
+    "number"
+  ],
+  "0.045％程度": [
+    "れいてんれいよんごパーセントていど",
+    "about 0.045 percent",
+    "number"
+  ],
+  "頑丈": [
+    "がんじょう",
+    "sturdy, tough",
+    "adjective"
+  ],
+  "温室": [
+    "おんしつ",
+    "greenhouse",
+    "noun"
+  ],
+  "温室効果ガス": [
+    "おんしつこうかガス",
+    "greenhouse gas",
+    "noun"
+  ],
+  "超分子": [
+    "ちょうぶんし",
+    "supramolecule (many molecules joined loosely together)",
+    "noun"
+  ],
+  "米科学誌": [
+    "べいかがくし",
+    "American science journal",
+    "noun"
+  ],
+  "食品衛生法": [
+    "しょくひんえいせいほう",
+    "Food Sanitation Act",
+    "noun"
+  ],
+  "自動製氷機能": [
+    "じどうせいひょうきのう",
+    "automatic ice-making function",
+    "noun"
   ]
 }
