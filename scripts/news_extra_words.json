@@ -22898,5 +22898,310 @@
     "じどうせいひょうきのう",
     "automatic ice-making function",
     "noun"
+  ],
+  "0.9点": [
+    "れいてんきゅうてん",
+    "0.9 points",
+    "number + counter"
+  ],
+  "284.7点": [
+    "にひゃくはちじゅうよんてんななてん",
+    "284.7 points",
+    "number + counter"
+  ],
+  "0.9点差": [
+    "れいてんきゅうてんさ",
+    "a gap of 0.9 points",
+    "number + counter"
+  ],
+  "23区": [
+    "にじゅうさんく",
+    "the 23 (special) wards of Tokyo",
+    "noun"
+  ],
+  "5センチ": [
+    "ごセンチ",
+    "5 centimetres",
+    "number + counter"
+  ],
+  "20センチ": [
+    "にじゅっセンチ",
+    "20 centimetres",
+    "number + counter"
+  ],
+  "4800億円": [
+    "よんせんはっぴゃくおくえん",
+    "480 billion yen",
+    "number"
+  ],
+  "約4800億円": [
+    "やくよんせんはっぴゃくおくえん",
+    "about 480 billion yen",
+    "number"
+  ],
+  "約12兆6000億円": [
+    "やくじゅうにちょうろくせんおくえん",
+    "about 12.6 trillion yen",
+    "number"
+  ],
+  "132メートル": [
+    "ひゃくさんじゅうにメートル",
+    "132 metres",
+    "number + counter"
+  ],
+  "133メートル": [
+    "ひゃくさんじゅうさんメートル",
+    "133 metres",
+    "number + counter"
+  ],
+  "第9戦": [
+    "だいきゅうせん",
+    "the ninth competition (of a series)",
+    "number + counter"
+  ],
+  "14位": [
+    "じゅうよんい",
+    "14th place",
+    "number + counter"
+  ],
+  "18位": [
+    "じゅうはちい",
+    "18th place",
+    "number + counter"
+  ],
+  "19位": [
+    "じゅうきゅうい",
+    "19th place",
+    "number + counter"
+  ],
+  "積雪": [
+    "せきせつ",
+    "snow cover, lying snow",
+    "noun"
+  ],
+  "南部": [
+    "なんぶ",
+    "southern part",
+    "noun"
+  ],
+  "平地": [
+    "へいち",
+    "flat land, lowlands",
+    "noun"
+  ],
+  "路面": [
+    "ろめん",
+    "road surface",
+    "noun"
+  ],
+  "凍結": [
+    "とうけつ",
+    "freezing, icing over",
+    "noun"
+  ],
+  "次第に": [
+    "しだいに",
+    "gradually",
+    "adverb"
+  ],
+  "小池": [
+    "こいけ",
+    "Koike (Yuriko Koike, Governor of Tokyo)",
+    "name"
+  ],
+  "百合子": [
+    "ゆりこ",
+    "Yuriko (given name)",
+    "name"
+  ],
+  "小池百合子": [
+    "こいけゆりこ",
+    "Yuriko Koike (Governor of Tokyo)",
+    "name"
+  ],
+  "ことに": [
+    "ことに",
+    "(〜ことになる) it has been decided that …",
+    "expression"
+  ],
+  "使い道": [
+    "つかいみち",
+    "use, what something is used for",
+    "noun"
+  ],
+  "大綱": [
+    "たいこう",
+    "outline, general plan",
+    "noun"
+  ],
+  "偏在": [
+    "へんざい",
+    "uneven distribution",
+    "noun"
+  ],
+  "突出": [
+    "とっしゅつ",
+    "standing out, being far above the rest",
+    "noun"
+  ],
+  "丸山": [
+    "まるやま",
+    "Maruyama (Nozomi Maruyama, ski jumper)",
+    "name"
+  ],
+  "丸山希": [
+    "まるやまのぞみ",
+    "Nozomi Maruyama (ski jumper)",
+    "name"
+  ],
+  "希": [
+    "のぞみ",
+    "Nozomi (given name)",
+    "name"
+  ],
+  "スイス": [
+    "スイス",
+    "Switzerland",
+    "place name"
+  ],
+  "伊藤": [
+    "いとう",
+    "Ito (Yuki Ito, ski jumper)",
+    "name"
+  ],
+  "有希": [
+    "ゆうき",
+    "Yuki (given name)",
+    "name"
+  ],
+  "伊藤有希": [
+    "いとうゆうき",
+    "Yuki Ito (ski jumper)",
+    "name"
+  ],
+  "エンゲルベルク": [
+    "エンゲルベルク",
+    "Engelberg (ski resort in Switzerland)",
+    "place name"
+  ],
+  "勢藤優花": [
+    "せとうゆうか",
+    "Yuka Seto (ski jumper)",
+    "name"
+  ],
+  "勢藤": [
+    "せとう",
+    "Seto (Yuka Seto, ski jumper)",
+    "name"
+  ],
+  "優花": [
+    "ゆうか",
+    "Yuka (given name)",
+    "name"
+  ],
+  "高梨": [
+    "たかなし",
+    "Takanashi (Sara Takanashi, ski jumper)",
+    "name"
+  ],
+  "沙羅": [
+    "さら",
+    "Sara (given name)",
+    "name"
+  ],
+  "高梨沙羅": [
+    "たかなしさら",
+    "Sara Takanashi (ski jumper)",
+    "name"
+  ],
+  "佐藤柚月": [
+    "さとうゆづき",
+    "Yuzuki Sato (ski jumper)",
+    "name"
+  ],
+  "柚月": [
+    "ゆづき",
+    "Yuzuki (given name)",
+    "name"
+  ],
+  "ノルディックスキー": [
+    "ノルディックスキー",
+    "Nordic skiing",
+    "noun"
+  ],
+  "北野建設": [
+    "きたのけんせつ",
+    "Kitano Construction (company)",
+    "organization"
+  ],
+  "土屋ホーム": [
+    "つちやホーム",
+    "Tsuchiya Home (company)",
+    "organization"
+  ],
+  "オカモトグループ": [
+    "オカモトグループ",
+    "Okamoto Group (company)",
+    "organization"
+  ],
+  "東京美装": [
+    "とうきょうびそう",
+    "Tokyo Biso (company)",
+    "organization"
+  ],
+  "惜しくも": [
+    "おしくも",
+    "narrowly, regrettably",
+    "adverb"
+  ],
+  "クラレ": [
+    "クラレ",
+    "Kuraray (chemical company)",
+    "organization"
+  ],
+  "低気圧": [
+    "ていきあつ",
+    "low-pressure system",
+    "noun"
+  ],
+  "30%": [
+    "さんじゅっパーセント",
+    "30 percent",
+    "number + counter"
+  ],
+  "52%": [
+    "ごじゅうにパーセント",
+    "52 percent",
+    "number + counter"
+  ],
+  "約30%": [
+    "やくさんじゅっパーセント",
+    "about 30 percent",
+    "number + counter"
+  ],
+  "約52%": [
+    "やくごじゅうにパーセント",
+    "about 52 percent",
+    "number + counter"
+  ],
+  "地方交付税": [
+    "ちほうこうふぜい",
+    "local allocation tax (money the state gives local governments)",
+    "noun"
+  ],
+  "再配分": [
+    "さいはいぶん",
+    "redistribution",
+    "noun"
+  ],
+  "1回目": [
+    "いっかいめ",
+    "the first time, the first round",
+    "number + counter"
+  ],
+  "7勝目": [
+    "ななしょうめ",
+    "seventh win",
+    "number + counter"
   ]
 }

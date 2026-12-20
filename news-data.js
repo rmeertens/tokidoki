@@ -27,6 +27,170 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-20-kanto-heavy-snow',
+      date: '2026-12-20',
+      emoji: '❄️',
+      titleEn: 'Heavy snow expected in Kanto-Koshin into Monday morning; snow may settle even in Tokyo\'s 23 wards',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261220de94553' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261219de94382' },
+        { name: 'tenki.jp', url: 'https://tenki.jp/forecaster/y_nakagawa/2026/12/19/41686.html' },
+        { name: 'Yomiuri via Infoseek', url: 'https://news.infoseek.co.jp/article/yomiuri_20261219_gyt1t00084/' },
+        { name: 'MBC via Infoseek', url: 'https://news.infoseek.co.jp/article/mbc_3169909/' },
+      ],
+      quiz: [
+        ['Where is heavy snow expected?', 'In Kanto, especially near the mountains', 'In Okinawa', 'In Kyushu, especially by the sea', 'Only out at sea'],
+        ['About how much snow may fall in Tokyo\'s 23 wards?', 'About 5 centimetres', 'About 50 centimetres', 'About 1 metre', 'About 1 millimetre'],
+        ['What day of the week is the 21st?', 'Monday', 'Saturday', 'Sunday', 'Friday'],
+      ],
+      levels: {
+        N5: {
+          title: '関東[かんとう]で　大雪[おおゆき]に　なるかもしれません',
+          lines: [
+            ['二十日[はつか]の　昼[ひる]すぎから　二十一日[にじゅういちにち]の　朝[あさ]まで、関東[かんとう]などで　雪[ゆき]が　たくさん　降[ふ]るかもしれません。', 'From early afternoon on the 20th until the morning of the 21st, a lot of snow may fall in Kanto and other areas.'],
+            ['山[やま]の　近[ちか]くでは、大雪[おおゆき]に　なりそうです。', 'Near the mountains, there will probably be heavy snow.', '大雪 (ōyuki) means heavy snow.'],
+            ['東京[とうきょう]の　町[まち]でも、雪[ゆき]が　積[つ]もるかもしれません。', 'Even in the city of Tokyo, the snow may settle.', '積もる means to pile up, to settle (snow).'],
+            ['気象庁[きしょうちょう]に　よると、東京[とうきょう]23区[く]で　雪[ゆき]が　5センチぐらい　降[ふ]るでしょう。', 'According to the Japan Meteorological Agency, about 5 centimetres of snow is likely to fall in Tokyo\'s 23 wards.', 'The 23 wards (23区) are the centre of Tokyo. 〜によると means "according to".'],
+            ['東京[とうきょう]の　西[にし]の　山[やま]の　ほうでは、20センチぐらい　降[ふ]るでしょう。', 'In the mountains in the west of Tokyo, about 20 centimetres is likely to fall.', 'This is the western part of the Tama area of Tokyo.'],
+            ['二十一日[にじゅういちにち]の　月曜日[げつようび]の　朝[あさ]は、電車[でんしゃ]や　車[くるま]が　遅[おく]れるかもしれません。', 'On the morning of Monday the 21st, trains and cars may be late.'],
+            ['道[みち]が　すべりやすいので、気[き]を　つけて　ください。', 'The roads will be slippery, so please be careful.', 'すべりやすい means easy to slip on, slippery.'],
+          ],
+        },
+        N4: {
+          title: '関東甲信[かんとうこうしん]で大雪[おおゆき]の見込[みこ]み　東京[とうきょう]23区[く]にも雪[ゆき]が積[つ]もるか',
+          lines: [
+            ['二十日[はつか]から二十一日[にじゅういちにち]の朝[あさ]にかけて、関東甲信[かんとうこうしん]の山[やま]の近[ちか]くを中心[ちゅうしん]に、大雪[おおゆき]になりそうです。', 'From the 20th to the morning of the 21st, there is likely to be heavy snow, mainly near the mountains in Kanto-Koshin.', '関東甲信 is the Kanto region plus Yamanashi and Nagano. 〜にかけて means "over, from ... to".'],
+            ['本州[ほんしゅう]の南[みなみ]を低気圧[ていきあつ]が進[すす]んでいるためです。', 'This is because an area of low pressure is moving along south of Honshu.', '低気圧 is a low-pressure system. 本州 is Japan\'s main island.'],
+            ['東京[とうきょう]23区[く]など、関東[かんとう]の南[みなみ]の平[たい]らな所[ところ]にも、雪[ゆき]が積[つ]もるおそれがあります。', 'Snow may settle even on the flat land of southern Kanto, such as Tokyo\'s 23 wards.', '〜おそれがある means "there is a risk that".'],
+            ['気象庁[きしょうちょう]の予想[よそう]では、24時間[じかん]に降[ふ]る雪[ゆき]は、東京[とうきょう]23区[く]で5センチ、多摩[たま]の西部[せいぶ]で20センチです。', 'In the Japan Meteorological Agency\'s forecast, the snow falling in 24 hours will be 5 cm in Tokyo\'s 23 wards and 20 cm in western Tama.', '多摩 (Tama) is the part of Tokyo west of the 23 wards. 西部 means the western part.'],
+            ['東京[とうきょう]23区[く]の雨[あめ]は、二十日[はつか]の夜[よる]に雪[ゆき]に変[か]わる見込[みこ]みです。', 'In Tokyo\'s 23 wards, the rain is expected to turn to snow on the night of the 20th.', '見込み means an expectation, a forecast.'],
+            ['二十日[はつか]には、もう電車[でんしゃ]などに影響[えいきょう]が出[で]始[はじ]めています。', 'On the 20th, trains and other transport were already starting to be affected.', '影響 means an effect, an influence.'],
+            ['二十一日[にじゅういちにち]の月曜日[げつようび]の朝[あさ]は、道[みち]が凍[こお]って、通勤[つうきん]や通学[つうがく]に影響[えいきょう]が出[で]るかもしれません。', 'On the morning of Monday the 21st, roads may freeze and affect people going to work and school.', '通勤 / 通学 mean going to work / going to school.'],
+          ],
+        },
+        N3: {
+          title: '関東甲信[かんとうこうしん]で大雪[おおゆき]の見込[みこ]み　東京[とうきょう]23区[く]も積雪[せきせつ]か',
+          lines: [
+            ['本州[ほんしゅう]の南[みなみ]を進[すす]む低気圧[ていきあつ]の影響[えいきょう]で、二十一日[にじゅういちにち]朝[あさ]にかけて、関東甲信[かんとうこうしん]や静岡県[しずおかけん]の山沿[やまぞ]いを中心[ちゅうしん]に大雪[おおゆき]となる見込[みこ]みだ。', 'Because of a low-pressure system moving south of Honshu, heavy snow is expected until the morning of the 21st, mainly in the mountain areas of Kanto-Koshin and Shizuoka Prefecture.', '山沿い means the areas along the mountains. 〜となる is a written form of 〜になる.'],
+            ['東京[とうきょう]23区[く]を含[ふく]む関東[かんとう]南部[なんぶ]の平地[へいち]でも、雪[ゆき]が積[つ]もるおそれがある。', 'Snow may settle even in the lowlands of southern Kanto, including Tokyo\'s 23 wards.', '平地 means flat land, lowlands. 〜を含む means "including".'],
+            ['気象庁[きしょうちょう]によると、24時間[じかん]の予想[よそう]降雪量[こうせつりょう]は東京[とうきょう]23区[く]で5センチ、多摩[たま]西部[せいぶ]で20センチとなっている。', 'According to the Japan Meteorological Agency, the forecast snowfall over 24 hours is 5 cm in Tokyo\'s 23 wards and 20 cm in western Tama.', '降雪量 means the amount of snowfall.'],
+            ['東京[とうきょう]の平地[へいち]では二十日[はつか]夜[よる]に雨[あめ]から雪[ゆき]に変[か]わる見込[みこ]みだが、最初[さいしょ]は雨[あめ]のため、すぐには積[つ]もらないとみられる。', 'In Tokyo\'s lowlands the rain is expected to turn to snow on the night of the 20th, but because it starts as rain, the snow is not expected to settle right away.', '〜とみられる means "is expected / thought to".'],
+            ['二十日[はつか]には、すでに首都圏[しゅとけん]の鉄道[てつどう]などに影響[えいきょう]が出[で]ている。', 'On the 20th, railways and other transport in the capital region were already affected.', '首都圏 is the Tokyo metropolitan area.'],
+            ['二十一日[にじゅういちにち]朝[あさ]は路面[ろめん]の凍結[とうけつ]による通勤[つうきん]・通学[つうがく]への影響[えいきょう]が心配[しんぱい]されており、交通[こうつう]情報[じょうほう]に注意[ちゅうい]が必要[ひつよう]だ。', 'On the morning of the 21st there are fears that icy roads will affect people going to work and school, and attention to traffic information is needed.', '路面の凍結 means icy road surfaces. 〜ており is the written form of 〜ていて.'],
+            ['東日本[ひがしにほん]の天気[てんき]は、二十一日[にじゅういちにち]は次第[しだい]に回復[かいふく]に向[む]かうとみられる。', 'The weather in eastern Japan is expected to gradually improve on the 21st.', '次第に means gradually. 回復に向かう means to head towards recovery.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-20-tokyo-tax-redistribution',
+      date: '2026-12-20',
+      emoji: '🏛️',
+      titleEn: 'Tokyo accepts handing about 480 billion yen more of its tax revenue to other regions after Koike meets Takaichi',
+      sources: [
+        { name: 'Jiji via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/ebefda0690b976839c26c02d20b0f1d0a4ca9f32' },
+        { name: 'Asahi via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/cc9f71728eb6ada2bc2ce33c55be1c5fbec04a75' },
+        { name: 'Jiji', url: 'https://www.jiji.com/jc/article?k=2026121800194&g=pol' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUA16AX20W6A211C2000000/' },
+        { name: 'TOKYO MX via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/701af4c2a5bbd6b6c6d305e6e31c21e2e4f51cd9' },
+      ],
+      quiz: [
+        ['Why does Tokyo get more tax money than other prefectures?', 'It has a lot of companies', 'It has the most farms', 'Its people pay no national tax', 'It has the most mountains'],
+        ['Who did Governor Koike meet on the 17th?', 'Prime Minister Takaichi', 'The Emperor', 'The governor of Osaka', 'The US president'],
+        ['About how much more of Tokyo\'s tax money will go to other regions?', 'About 480 billion yen', 'About 48 million yen', 'About 4,800 yen', 'About 48 trillion yen'],
+      ],
+      levels: {
+        N5: {
+          title: '東京都[とうきょうと]の　税金[ぜいきん]を　ほかの　地方[ちほう]へ',
+          lines: [
+            ['東京[とうきょう]には　会社[かいしゃ]が　たくさん　あります。', 'There are a lot of companies in Tokyo.'],
+            ['それで、東京都[とうきょうと]には　ほかの　県[けん]より　たくさん　税金[ぜいきん]が　入[はい]ります。', 'So Tokyo takes in much more tax money than other prefectures.', '税金 means tax. 東京都 is the Tokyo Metropolitan Government.'],
+            ['国[くに]は、この　お金[かね]を　もっと　ほかの　地方[ちほう]に　分[わ]けたいと　考[かんが]えて　いました。', 'The national government wanted to share more of this money with other regions.', '地方 means the regions outside the capital. 分ける means to divide, to share out.'],
+            ['東京都[とうきょうと]の　小池[こいけ]知事[ちじ]は、これに　反対[はんたい]して　いました。', 'Governor Koike of Tokyo was against this.', '知事 is the governor of a prefecture. Yuriko Koike is the governor of Tokyo.'],
+            ['十七日[じゅうしちにち]、小池[こいけ]知事[ちじ]は　高市[たかいち]総理大臣[そうりだいじん]と　会[あ]って、話[はな]しました。', 'On the 17th, Governor Koike met and talked with Prime Minister Takaichi.'],
+            ['そして、東京都[とうきょうと]の　税金[ぜいきん]から、新[あたら]しく　およそ　4800億[おく]円[えん]を　ほかの　地方[ちほう]に　分[わ]ける　ことに　なりました。', 'Then it was decided that about 480 billion yen more of Tokyo\'s tax money will go to other regions.', '億 is a hundred million, so 4800億円 is 480 billion yen.'],
+            ['小池[こいけ]知事[ちじ]は、国[くに]が　東京都[とうきょうと]の　お願[ねが]いも　聞[き]いて　くれたと　言[い]って、これを　受[う]け入[い]れました。', 'Governor Koike said the government had also listened to Tokyo\'s requests, and accepted this.', '受け入れる means to accept.'],
+          ],
+        },
+        N4: {
+          title: '東京都[とうきょうと]の税収[ぜいしゅう]4800億[おく]円[えん]を地方[ちほう]へ　小池[こいけ]知事[ちじ]が受[う]け入[い]れる',
+          lines: [
+            ['東京[とうきょう]には大[おお]きな会社[かいしゃ]が集[あつ]まっているため、東京都[とうきょうと]の税収[ぜいしゅう]はほかの地方[ちほう]よりずっと多[おお]くなっています。', 'Because big companies are gathered in Tokyo, Tokyo\'s tax revenue is much larger than that of other regions.', '税収 means tax revenue.'],
+            ['国[くに]はその差[さ]を小[ちい]さくするために、東京都[とうきょうと]の税金[ぜいきん]の一部[いちぶ]を地方[ちほう]に分[わ]ける仕組[しく]みを作[つく]っています。', 'To make that gap smaller, the government has set up a system that shares part of Tokyo\'s taxes with the regions.', '仕組み means a system, a mechanism. 一部 means a part.'],
+            ['十七日[じゅうしちにち]、東京都[とうきょうと]の小池[こいけ]百合子[ゆりこ]知事[ちじ]が総理大臣[そうりだいじん]官邸[かんてい]で高市[たかいち]早苗[さなえ]総理大臣[そうりだいじん]と会[あ]いました。', 'On the 17th, Tokyo Governor Yuriko Koike met Prime Minister Sanae Takaichi at the Prime Minister\'s Office.', '官邸 is the Prime Minister\'s Office.'],
+            ['話[はな]し合[あ]いの結果[けっか]、東京都[とうきょうと]の法人[ほうじん]事業税[じぎょうぜい]から、新[あたら]しくおよそ4800億[おく]円[えん]を地方[ちほう]に分[わ]けることになりました。', 'As a result of the talks, it was decided that about 480 billion yen more from Tokyo\'s corporate enterprise tax will go to the regions.', '法人事業税 is a business tax that companies pay to the prefecture.'],
+            ['小池[こいけ]知事[ちじ]はこれまで強[つよ]く反対[はんたい]していましたが、国[くに]が都[と]のお願[ねが]いも聞[き]いたため、「一定[いってい]の評価[ひょうか]をしたい」と話[はな]しました。', 'Governor Koike had strongly opposed it until now, but because the government also listened to Tokyo\'s requests, she said, "I would like to give it a certain amount of credit."', '都 (to) here means Tokyo. 一定の評価をしたい means she is partly satisfied.'],
+            ['国[くに]は、分[わ]けたお金[かね]の使[つか]い道[みち]をはっきりさせることや、鉄道[てつどう]の整備[せいび]などについて、前向[まえむ]きに考[かんが]えると伝[つた]えました。', 'The government said it would look positively at making clear how the shared money is used, and at building railways and other projects.', '使い道 means what something is used for. 整備 means building and maintaining. 前向きに means positively.'],
+            ['この内容[ないよう]は、十八日[じゅうはちにち]に自民党[じみんとう]と日本維新[にっぽんいしん]の会[かい]が決[き]めた来年度[らいねんど]の税制[ぜいせい]改正[かいせい]大綱[たいこう]に入[はい]りました。', 'This was included in the plan for next fiscal year\'s tax changes that the Liberal Democratic Party and Nippon Ishin no Kai decided on the 18th.', '税制改正大綱 is the ruling parties\' yearly outline of changes to the tax system.'],
+          ],
+        },
+        N3: {
+          title: '都[と]の税収[ぜいしゅう]4800億[おく]円[えん]を地方[ちほう]に再配分[さいはいぶん]　小池[こいけ]知事[ちじ]が偏在[へんざい]是正[ぜせい]を受[う]け入[い]れ',
+          lines: [
+            ['東京都[とうきょうと]の小池[こいけ]百合子[ゆりこ]知事[ちじ]は十七日[じゅうしちにち]、首相[しゅしょう]官邸[かんてい]で高市[たかいち]早苗[さなえ]首相[しゅしょう]と会談[かいだん]し、都[と]の税収[ぜいしゅう]を地方[ちほう]に配[くば]り直[なお]す「偏在[へんざい]是正[ぜせい]」の拡大[かくだい]を受[う]け入[い]れた。', 'On the 17th, Tokyo Governor Yuriko Koike met Prime Minister Sanae Takaichi at the Prime Minister\'s Office and accepted an expansion of the "correction of uneven distribution" that hands Tokyo\'s tax revenue out to the regions again.', '偏在是正 means correcting an uneven spread (here, of tax revenue). 拡大 means expansion.'],
+            ['企業[きぎょう]が集中[しゅうちゅう]する東京[とうきょう]は税収[ぜいしゅう]が突出[とっしゅつ]して多[おお]く、地方[ちほう]との格差[かくさ]が問題[もんだい]となってきた。', 'Tokyo, where companies are concentrated, has far more tax revenue than anywhere else, and the gap with the regions has become a problem.', '突出する means to stand out. 格差 means a gap, a disparity.'],
+            ['合意[ごうい]によると、都[と]の法人[ほうじん]事業税[じぎょうぜい]から国[くに]が集[あつ]めて地方[ちほう]に配[くば]る割合[わりあい]を、今[いま]の約[やく]30%から約[やく]52%に引[ひ]き上[あ]げ、新[あら]たに約[やく]4800億[おく]円[えん]を地方[ちほう]に回[まわ]す。', 'Under the agreement, the share of Tokyo\'s corporate enterprise tax that the state collects and hands out to the regions will rise from about 30% to about 52%, sending about 480 billion yen more to the regions.', '割合 means a proportion. 回す here means to send (money) on.'],
+            ['都[と]によると、これまでに地方[ちほう]に移[うつ]された都[と]の税収[ぜいしゅう]は累計[るいけい]で約[やく]12兆[ちょう]6000億[おく]円[えん]に上[のぼ]る。', 'According to Tokyo, the tax revenue moved from Tokyo to the regions so far adds up to about 12.6 trillion yen.', '累計 means the running total. 〜に上る means to reach, to amount to.'],
+            ['小池[こいけ]氏[し]は強[つよ]く反発[はんぱつ]していたが、会談[かいだん]後[ご]、都[と]の要望[ようぼう]が多[おお]く取[と]り入[い]れられたとして「一定[いってい]の評価[ひょうか]をしたい」と述[の]べた。', 'Koike had strongly pushed back, but after the meeting, saying many of Tokyo\'s requests had been taken in, she said, "I would like to give it a certain amount of credit."', '反発する means to push back, to oppose. 〜として here means "saying that".'],
+            ['首相[しゅしょう]は、再配分[さいはいぶん]した税収[ぜいしゅう]の使[つか]い道[みち]の明確化[めいかくか]や地方[ちほう]交付税[こうふぜい]制度[せいど]の見直[みなお]し、鉄道網[てつどうもう]の整備[せいび]などに前向[まえむ]きに取[と]り組[く]む考[かんが]えを示[しめ]した。', 'The prime minister indicated she would work positively on making clear how the redistributed revenue is used, reviewing the local allocation tax system, building up the rail network and more.', '地方交付税 is money the national government gives to local governments. 見直し means a review.'],
+            ['この措置[そち]は、自民党[じみんとう]と日本維新[にっぽんいしん]の会[かい]が十八日[じゅうはちにち]に決定[けってい]した2027年度[ねんど]の与党[よとう]税制[ぜいせい]改正[かいせい]大綱[たいこう]に盛[も]り込[こ]まれた。', 'The measure was included in the ruling parties\' outline of tax changes for fiscal 2027, decided by the Liberal Democratic Party and Nippon Ishin no Kai on the 18th.', '与党 means the ruling parties. 盛り込む means to include (in a plan).'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-20-maruyama-engelberg-win',
+      date: '2026-12-20',
+      emoji: '🎿',
+      titleEn: 'Ski jumper Nozomi Maruyama wins her first World Cup event of the season in Engelberg; Yuki Ito fourth',
+      sources: [
+        { name: 'Jiji', url: 'https://www.jiji.com/jc/article?k=2026121900573&g=spo&m=rss' },
+        { name: 'Daily Sports', url: 'https://www.daily.co.jp/general/2026/12/20/0021154272.shtml' },
+        { name: 'Beloud', url: 'https://www.beloud.com/news/153276101' },
+      ],
+      quiz: [
+        ['In which country was the competition?', 'Switzerland', 'Japan', 'Norway', 'Canada'],
+        ['How far did Maruyama jump in her second jump?', '133 metres', '103 metres', '33 metres', '230 metres'],
+        ['What place did Yuki Ito finish in?', 'Fourth', 'First', 'Second', 'Tenth'],
+      ],
+      levels: {
+        N5: {
+          title: 'スキージャンプ　丸山[まるやま]選手[せんしゅ]が　優勝[ゆうしょう]',
+          lines: [
+            ['十九日[じゅうくにち]、スイスで　スキージャンプの　ワールドカップが　ありました。', 'On the 19th, there was a ski jumping World Cup competition in Switzerland.', 'It was held in Engelberg, a mountain town in Switzerland.'],
+            ['女子[じょし]の　試合[しあい]で、日本[にほん]の　丸山[まるやま]希[のぞみ]選手[せんしゅ]が　優勝[ゆうしょう]しました。', 'In the women\'s competition, Japan\'s Nozomi Maruyama won.', '優勝する means to win a competition. 選手 is used after an athlete\'s name.'],
+            ['丸山[まるやま]選手[せんしゅ]は　1回目[かいめ]に　132メートル、2回目[かいめ]に　133メートル　飛[と]びました。', 'Maruyama jumped 132 metres on her first jump and 133 metres on her second.'],
+            ['今[いま]の　シーズンで　初[はじ]めての　優勝[ゆうしょう]です。', 'It is her first win of this season.'],
+            ['ワールドカップで　優勝[ゆうしょう]したのは、全部[ぜんぶ]で　7回目[かいめ]です。', 'It is her seventh World Cup win in all.'],
+            ['伊藤[いとう]有希[ゆうき]選手[せんしゅ]は　4位[い]でした。', 'Yuki Ito was fourth.'],
+            ['3位[い]の　選手[せんしゅ]とは　0.9点[てん]だけ　違[ちが]いました。', 'She was only 0.9 points behind the third-place jumper.', 'だけ means only, just.'],
+          ],
+        },
+        N4: {
+          title: 'スキージャンプのワールドカップ　丸山[まるやま]希[のぞみ]選手[せんしゅ]が今[こん]シーズン初[はじ]めて優勝[ゆうしょう]',
+          lines: [
+            ['スキージャンプのワールドカップ女子[じょし]の第[だい]9戦[せん]が、十九日[じゅうくにち]にスイスのエンゲルベルクで行[おこな]われました。', 'The ninth women\'s event of the ski jumping World Cup was held in Engelberg, Switzerland, on the 19th.', '第9戦 means the ninth competition. Engelberg is a mountain resort in central Switzerland.'],
+            ['日本[にほん]の丸山[まるやま]希[のぞみ]選手[せんしゅ]が、132メートルと133メートルを飛[と]んで優勝[ゆうしょう]しました。', 'Japan\'s Nozomi Maruyama won with jumps of 132 metres and 133 metres.'],
+            ['2回[かい]のジャンプの合計[ごうけい]は284.7点[てん]でした。', 'Her total for the two jumps was 284.7 points.', '合計 means the total.'],
+            ['丸山[まるやま]選手[せんしゅ]が優勝[ゆうしょう]したのは今[こん]シーズン初[はじ]めてで、ワールドカップでは全部[ぜんぶ]で7回目[かいめ]の優勝[ゆうしょう]です。', 'It was Maruyama\'s first win this season and her seventh World Cup win in all.', '今シーズン (kon-shīzun) means this season.'],
+            ['伊藤[いとう]有希[ゆうき]選手[せんしゅ]は4位[い]で、3位[い]の選手[せんしゅ]とはわずか0.9点[てん]の差[さ]でした。', 'Yuki Ito was fourth, just 0.9 points behind the third-place jumper.', 'わずか means only, just. 差 means a difference.'],
+            ['ほかの日本[にほん]の選手[せんしゅ]は、勢藤[せとう]優花[ゆうか]選手[せんしゅ]が14位[い]、高梨[たかなし]沙羅[さら]選手[せんしゅ]が18位[い]、佐藤[さとう]柚月[ゆづき]選手[せんしゅ]が19位[い]でした。', 'Among the other Japanese jumpers, Yuka Seto was 14th, Sara Takanashi 18th and Yuzuki Sato 19th.'],
+          ],
+        },
+        N3: {
+          title: 'ジャンプ女子[じょし]ワールドカップ　丸山[まるやま]が今季[こんき]初[はつ]優勝[ゆうしょう]、通算[つうさん]7勝目[しょうめ]',
+          lines: [
+            ['ノルディックスキーのワールドカップは十九日[じゅうくにち]、スイスのエンゲルベルクでジャンプ女子[じょし]個人[こじん]第[だい]9戦[せん]が行[おこな]われ、丸山[まるやま]希[のぞみ]（北野[きたの]建設[けんせつ]）が今季[こんき]初[はつ]優勝[ゆうしょう]を果[は]たした。', 'At the Nordic skiing World Cup in Engelberg, Switzerland, on the 19th, the ninth women\'s individual ski jumping event was held, and Nozomi Maruyama (Kitano Construction) won for the first time this season.', '今季 means this season. 果たす here means to achieve. The name in brackets is the company team she jumps for.'],
+            ['丸山[まるやま]は1回目[かいめ]に132メートル、2回目[かいめ]に133メートルを飛[と]び、合計[ごうけい]284.7点[てん]をマークした。', 'Maruyama jumped 132 metres in the first round and 133 metres in the second, scoring a total of 284.7 points.', 'マークする means to record (a score or time).'],
+            ['ワールドカップでの勝利[しょうり]は、通算[つうさん]7勝目[しょうめ]となった。', 'It was her seventh World Cup victory in total.', '通算 means in total, over a whole career.'],
+            ['伊藤[いとう]有希[ゆうき]（土屋[つちや]ホーム）は3位[い]まで0.9点[てん]差[さ]の4位[い]で、惜[お]しくも表彰台[ひょうしょうだい]を逃[のが]した。', 'Yuki Ito (Tsuchiya Home) was fourth, 0.9 points short of third place, narrowly missing the podium.', '惜しくも means narrowly, sadly. 表彰台を逃す means to miss the podium.'],
+            ['表彰台[ひょうしょうだい]に上[あ]がった日本[にほん]の選手[せんしゅ]は、丸山[まるやま]だけだった。', 'Maruyama was the only Japanese jumper to make the podium.', '表彰台に上がる means to stand on the podium (finish in the top three).'],
+            ['勢藤[せとう]優花[ゆうか]（オカモトグループ）は14位[い]、高梨[たかなし]沙羅[さら]（クラレ）は18位[い]、佐藤[さとう]柚月[ゆづき]（東京[とうきょう]美装[びそう]）は19位[い]だった。', 'Yuka Seto (Okamoto Group) was 14th, Sara Takanashi (Kuraray) 18th and Yuzuki Sato (Tokyo Biso) 19th.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-19-hokkaido-quake-advisory',
       date: '2026-12-19',
       emoji: '🌏',
