@@ -176,6 +176,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tokidoki.meertens.dev/news-week-2026-12-21.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://tokidoki.meertens.dev/news-week-2026-12-14.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.5</priority>
@@ -229,6 +234,21 @@
     <loc>https://tokidoki.meertens.dev/news-week-2026-10-05.html</loc>
     <lastmod>2026-10-11</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-21-utility-subsidy-march.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-21-high-school-ekiden.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-21-m1-gokai-captain.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-2026-12-20-kanto-heavy-snow.html</loc>

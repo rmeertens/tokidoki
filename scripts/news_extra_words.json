@@ -19281,7 +19281,7 @@
   ],
   "逃げ切る": [
     "にげきる",
-    "to hold on to a lead to the end",
+    "to stay ahead to the finish, to hold on to a lead",
     "verb"
   ],
   "前週": [
@@ -23203,5 +23203,260 @@
     "ななしょうめ",
     "seventh win",
     "number + counter"
+  ],
+  "1リットル": [
+    "いちリットル",
+    "one liter",
+    "number + counter"
+  ],
+  "175円": [
+    "ひゃくななじゅうごえん",
+    "175 yen",
+    "number + counter"
+  ],
+  "5円": [
+    "ごえん",
+    "5 yen",
+    "number + counter"
+  ],
+  "春先": [
+    "はるさき",
+    "early spring",
+    "noun"
+  ],
+  "四か月": [
+    "よんかげつ",
+    "four months",
+    "number + counter"
+  ],
+  "動向": [
+    "どうこう",
+    "trend, movement",
+    "noun"
+  ],
+  "駅伝": [
+    "えきでん",
+    "ekiden, long-distance relay race",
+    "noun"
+  ],
+  "7人": [
+    "しちにん",
+    "seven people",
+    "number + counter"
+  ],
+  "39年ぶり": [
+    "さんじゅうきゅうねんぶり",
+    "for the first time in 39 years",
+    "number + counter"
+  ],
+  "3秒": [
+    "さんびょう",
+    "three seconds",
+    "number + counter"
+  ],
+  "3秒差": [
+    "さんびょうさ",
+    "a 3-second margin",
+    "number + counter"
+  ],
+  "長野東": [
+    "ながのひがし",
+    "Nagano Higashi (high school)",
+    "organization"
+  ],
+  "埼玉栄": [
+    "さいたまさかえ",
+    "Saitama Sakae (high school)",
+    "organization"
+  ],
+  "佐久長聖": [
+    "さくちょうせい",
+    "Saku Chosei (high school)",
+    "organization"
+  ],
+  "大阪薫英女学院": [
+    "おおさかくんえいじょがくいん",
+    "Osaka Kunei Jogakuin (girls' high school)",
+    "organization"
+  ],
+  "たすき": [
+    "たすき",
+    "sash (passed between ekiden runners)",
+    "noun"
+  ],
+  "1分": [
+    "いっぷん",
+    "one minute",
+    "number + counter"
+  ],
+  "27秒": [
+    "にじゅうななびょう",
+    "27 seconds",
+    "number + counter"
+  ],
+  "5分": [
+    "ごふん",
+    "five minutes",
+    "number + counter"
+  ],
+  "57秒": [
+    "ごじゅうななびょう",
+    "57 seconds",
+    "number + counter"
+  ],
+  "2校": [
+    "にこう",
+    "two schools",
+    "number + counter"
+  ],
+  "2校目": [
+    "にこうめ",
+    "the second school",
+    "number + counter"
+  ],
+  "入れ替わる": [
+    "いれかわる",
+    "to change places, to swap",
+    "verb"
+  ],
+  "6区": [
+    "ろっく",
+    "the sixth leg (of a relay)",
+    "number + counter"
+  ],
+  "7区": [
+    "ななく",
+    "the seventh leg (of a relay)",
+    "number + counter"
+  ],
+  "追い上げ": [
+    "おいあげ",
+    "catching up from behind, a late charge",
+    "noun"
+  ],
+  "区間": [
+    "くかん",
+    "section, leg (of a relay)",
+    "noun"
+  ],
+  "5分台": [
+    "ごふんだい",
+    "in the five-minute range",
+    "number + counter"
+  ],
+  "豪快": [
+    "ごうかい",
+    "bold, hearty",
+    "na-adjective"
+  ],
+  "豪快キャプテン": [
+    "ごうかいキャプテン",
+    "Gokai Captain (comedy duo)",
+    "organization"
+  ],
+  "1万2663組": [
+    "いちまんにせんろっぴゃくろくじゅうさんくみ",
+    "12,663 groups / pairs",
+    "number + counter"
+  ],
+  "22代目": [
+    "にじゅうにだいめ",
+    "the 22nd (holder of a title)",
+    "number + counter"
+  ],
+  "チャンピオン": [
+    "チャンピオン",
+    "champion",
+    "noun"
+  ],
+  "生放送": [
+    "なまほうそう",
+    "live broadcast",
+    "noun"
+  ],
+  "エントリー": [
+    "エントリー",
+    "entry; to enter (a contest)",
+    "noun"
+  ],
+  "吉本興業": [
+    "よしもとこうぎょう",
+    "Yoshimoto Kogyo (comedy and entertainment company)",
+    "organization"
+  ],
+  "3組": [
+    "さんくみ",
+    "three groups / acts",
+    "number + counter"
+  ],
+  "真空ジェシカ": [
+    "しんくうジェシカ",
+    "Shinku Jessica (comedy duo)",
+    "organization"
+  ],
+  "ちゃんぴおんず": [
+    "ちゃんぴおんず",
+    "Champions (comedy duo)",
+    "organization"
+  ],
+  "べーやん": [
+    "べーやん",
+    "Beyan (comedian's stage name)",
+    "name"
+  ],
+  "山下ギャンブルゴリラ": [
+    "やましたギャンブルゴリラ",
+    "Yamashita Gamble Gorilla (comedian's stage name)",
+    "name"
+  ],
+  "結成": [
+    "けっせい",
+    "forming (a group)",
+    "noun"
+  ],
+  "858点": [
+    "はっぴゃくごじゅうはってん",
+    "858 points",
+    "number + counter"
+  ],
+  "決戦": [
+    "けっせん",
+    "deciding round, showdown",
+    "noun"
+  ],
+  "9人中": [
+    "きゅうにんちゅう",
+    "out of nine people",
+    "number + counter"
+  ],
+  "6票": [
+    "ろっぴょう",
+    "six votes",
+    "number + counter"
+  ],
+  "2026": [
+    "にせんにじゅうろく",
+    "2026",
+    "number"
+  ],
+  "審査員": [
+    "しんさいん",
+    "judge (in a contest)",
+    "noun"
+  ],
+  "M-1グランプリ": [
+    "エムワングランプリ",
+    "M-1 Grand Prix (manzai comedy contest)",
+    "noun"
+  ],
+  "金額": [
+    "きんがく",
+    "amount of money",
+    "noun"
+  ],
+  "かわす": [
+    "かわす",
+    "to dodge, to hold off",
+    "verb"
   ]
 }

@@ -27,6 +27,171 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-21-utility-subsidy-march',
+      date: '2026-12-21',
+      emoji: '⚡',
+      titleEn: 'Help with electricity and gas bills extended by a month to March; gasoline benchmark held at 175 yen',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261218de94020' },
+        { name: 'Japan Today', url: 'https://japantoday.com/category/national/japan-to-extend-electricity-gas-subsidies-by-1-month-through-march' },
+        { name: 'nippon.com (Jiji)', url: 'https://www.nippon.com/en/articles/-/59216' },
+        { name: 'Prime Minister\'s Office (29 October)', url: 'https://www.kantei.go.jp/jp/105/statement/2026/1029kaiken.html' },
+      ],
+      quiz: [
+        ['Until when will the help with electricity and gas bills now continue?', 'Until March', 'Until December', 'Until January', 'Until next summer'],
+        ['Until when was the help first planned to run?', 'Until February', 'Until April', 'Until the end of next year', 'Only for one week'],
+        ['About how much does gasoline cost now?', 'About 175 yen per liter', 'About 75 yen per liter', 'About 275 yen per liter', 'About 1,750 yen per liter'],
+      ],
+      levels: {
+        N5: {
+          title: '三月[さんがつ]も　電気[でんき]と　ガスが　安[やす]く　なります',
+          lines: [
+            ['高市[たかいち]さんは　十八日[じゅうはちにち]に　話[はなし]を　しました。', 'Prime Minister Takaichi gave a talk on the 18th.', 'Sanae Takaichi is Japan\'s prime minister.'],
+            ['国[くに]は　いま、電気[でんき]と　ガスの　お金[かね]を　安[やす]く　して　います。', 'The government is now making electricity and gas cheaper.'],
+            ['これは　二月[にがつ]までの　予定[よてい]でした。', 'This was planned to last until February.', '予定 means a plan, a schedule.'],
+            ['でも、三月[さんがつ]も　安[やす]く　する　ことに　なりました。', 'But it has been decided to make them cheaper in March too.', '〜ことになる means "it has been decided that".'],
+            ['三月[さんがつ]に　いくら　安[やす]く　なるかは、まだ　わかりません。', 'How much cheaper they will be in March is not known yet.'],
+            ['ガソリンは　いま　1リットル　175円[えん]ぐらいです。', 'Gasoline now costs about 175 yen per liter.'],
+            ['春[はる]まで、この　値段[ねだん]は　上[あ]がらない　予定[よてい]です。', 'This price is planned not to go up until spring.', '値段 means a price.'],
+          ],
+        },
+        N4: {
+          title: '電気[でんき]・ガス代[だい]の支援[しえん]、三月[さんがつ]まで延[の]ばす',
+          lines: [
+            ['高市[たかいち]首相[しゅしょう]は十八日[じゅうはちにち]、電気[でんき]・ガス代[だい]の支援[しえん]を1か月[げつ]延[の]ばして、来年[らいねん]の三月[さんがつ]も続[つづ]けると話[はな]しました。', 'Prime Minister Takaichi said on the 18th that support for electricity and gas bills would be extended by a month and continue in March next year.', '支援 means support, help. 延ばす means to extend.'],
+            ['支援[しえん]は十二月[じゅうにがつ]に始[はじ]まって、二月[にがつ]に終[お]わる予定[よてい]でした。', 'The support started in December and was planned to end in February.'],
+            ['ふつうの家[いえ]では、二月[にがつ]までの三[さん]か月[げつ]で七千円[ななせんえん]ぐらい安[やす]くなるそうです。', 'A typical household is said to pay about 7,000 yen less over the three months to February.'],
+            ['中東[ちゅうとう]の問題[もんだい]で、エネルギーの値段[ねだん]が高[たか]くなっているためです。', 'This is because energy prices have risen because of the problems in the Middle East.', '中東 means the Middle East. The support is an emergency measure against the effects of the situation there.'],
+            ['三月[さんがつ]にどのぐらい安[やす]くするかは、エネルギーの値段[ねだん]などを見[み]て決[き]めます。', 'How much cheaper to make it in March will be decided after looking at energy prices and other things.'],
+            ['ガソリンは、全国[ぜんこく]の平均[へいきん]が1リットル175円[えん]ぐらいになるように、国[くに]がお金[かね]を出[だ]しています。', 'For gasoline, the government pays money so that the national average is about 175 yen per liter.', '平均 means an average.'],
+            ['この値段[ねだん]は毎月[まいつき]5円[えん]ずつ上[あ]げる予定[よてい]でしたが、春[はる]の初[はじ]めまでは上[あ]げないことにしました。', 'This price was planned to go up by 5 yen every month, but it was decided not to raise it until early spring.', '〜ずつ means "each time, at a time".'],
+          ],
+        },
+        N3: {
+          title: '電気[でんき]・ガス料金[りょうきん]支援[しえん]を三月[さんがつ]まで延長[えんちょう]　ガソリンは175円[えん]に据[す]え置[お]き',
+          lines: [
+            ['高市[たかいち]首相[しゅしょう]は十八日[じゅうはちにち]、この冬[ふゆ]の電気[でんき]・ガス料金[りょうきん]への支援[しえん]を1か月[げつ]延長[えんちょう]し、来年[らいねん]三月[さんがつ]も実施[じっし]する考[かんが]えを示[しめ]した。', 'Prime Minister Takaichi said on the 18th that support for electricity and gas bills this winter would be extended by a month and also given in March next year.', '考えを示す means to state one\'s intention.'],
+            ['支援[しえん]は中東[ちゅうとう]情勢[じょうせい]を受[う]けた緊急[きんきゅう]の対策[たいさく]で、当初[とうしょ]は十二月[じゅうにがつ]から二月[にがつ]までの三[さん]か月[げつ]の予定[よてい]だった。', 'The support is an emergency measure in response to the situation in the Middle East, and was first planned for the three months from December to February.', '情勢 means a situation (political, international). 当初 means at first, originally.'],
+            ['延長[えんちょう]により、十二月[じゅうにがつ]から三月[さんがつ]までの四[よん]か月[げつ]の使用[しよう]分[ぶん]が対象[たいしょう]となる。', 'With the extension, four months of use, from December to March, will be covered.', '対象 means what something applies to.'],
+            ['二月[にがつ]までの三[さん]か月[げつ]で、標準的[ひょうじゅんてき]な家庭[かてい]の負担[ふたん]は七千円[ななせんえん]程度[ていど]減[へ]る見込[みこ]みだ。', 'Over the three months to February, the burden on a standard household is expected to fall by about 7,000 yen.'],
+            ['三月[さんがつ]分[ぶん]の支援[しえん]の金額[きんがく]は、エネルギー価格[かかく]の動向[どうこう]などを踏[ふ]まえて検討[けんとう]するという。', 'The amount of support for March will be considered in light of trends in energy prices and other factors.', '〜を踏まえて means "based on, taking into account".'],
+            ['また、ガソリン補助金[ほじょきん]の基準[きじゅん]価格[かかく]は毎月[まいつき]5円[えん]ずつ引[ひ]き上[あ]げる予定[よてい]だったが、春先[はるさき]までは1リットル175円[えん]に据[す]え置[お]く。', 'Also, the benchmark price for the gasoline subsidy was to be raised by 5 yen every month, but it will be kept at 175 yen per liter until early spring.', '据え置く means to leave something as it is (a price, a rate).'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-21-high-school-ekiden',
+      date: '2026-12-21',
+      emoji: '🏃',
+      titleEn: 'High school ekiden: Saitama Sakae win the boys\' race by 3 seconds, Nagano Higashi take a third straight girls\' title in record time',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261220de94481' },
+        { name: 'Daily Sports', url: 'https://www.daily.co.jp/general/2026/12/21/0021156892.shtml' },
+        { name: 'Rikujo Kyogi', url: 'https://www.rikujyokyogi.co.jp/archives/225857' },
+        { name: 'ippolab', url: 'https://ippolab.co.jp/rikujo/koukou-ekiden-2026-boys-result/' },
+        { name: 'ippolab', url: 'https://ippolab.co.jp/rikujo/koukou-ekiden-2026-girls-result/' },
+      ],
+      quiz: [
+        ['Where was the race held?', 'In Kyoto', 'In Tokyo', 'In Osaka', 'In Sapporo'],
+        ['How long had it been since the boys\' winners last won?', '39 years', '3 years', '9 years', '100 years'],
+        ['What did the girls\' winners do?', 'They won for the third year in a row', 'They won for the first time ever', 'They finished second by 3 seconds', 'They did not finish the race'],
+      ],
+      levels: {
+        N5: {
+          title: '高校生[こうこうせい]の　駅伝[えきでん]　埼玉栄[さいたまさかえ]と　長野東[ながのひがし]が　優勝[ゆうしょう]',
+          lines: [
+            ['二十日[はつか]、京都[きょうと]で　高校生[こうこうせい]の　駅伝[えきでん]の　大会[たいかい]が　ありました。', 'On the 20th, there was a high school ekiden race in Kyoto.', 'An ekiden (駅伝) is a long-distance relay race. The runners pass on a sash, a たすき.'],
+            ['男子[だんし]は　7人[にん]で、42キロぐらい　走[はし]ります。', 'In the boys\' race, seven runners run about 42 kilometres in all.', '男子 / 女子 mean boys\' / girls\' (or men\'s / women\'s).'],
+            ['男子[だんし]は、埼玉県[さいたまけん]の　埼玉栄[さいたまさかえ]高校[こうこう]が　勝[か]ちました。', 'In the boys\' race, Saitama Sakae High School from Saitama Prefecture won.'],
+            ['39年[ねん]ぶりの　優勝[ゆうしょう]です。', 'It is their first win in 39 years.', '優勝 means winning a championship. 〜ぶり means "for the first time in (a length of time)".'],
+            ['2番[ばん]の　佐久長聖[さくちょうせい]高校[こうこう]より、3秒[びょう]だけ　速[はや]かったです。', 'They were only 3 seconds faster than Saku Chosei High School in second place.', 'だけ means "only, just".'],
+            ['女子[じょし]は、長野県[ながのけん]の　長野東[ながのひがし]高校[こうこう]が　勝[か]ちました。', 'In the girls\' race, Nagano Higashi High School from Nagano Prefecture won.'],
+            ['3年[ねん]　続[つづ]けて　優勝[ゆうしょう]して、大会[たいかい]で　いちばん　速[はや]い　記録[きろく]も　出[だ]しました。', 'They won for the third year in a row and also set the fastest time in the race\'s history.', '記録 means a record.'],
+          ],
+        },
+        N4: {
+          title: '全国[ぜんこく]高校[こうこう]駅伝[えきでん]　埼玉栄[さいたまさかえ]が39年[ねん]ぶり優勝[ゆうしょう]、長野東[ながのひがし]は3連覇[れんぱ]',
+          lines: [
+            ['二十日[はつか]、京都市[きょうとし]で全国[ぜんこく]高校[こうこう]駅伝[えきでん]が行[おこな]われました。', 'On the 20th, the national high school ekiden was held in Kyoto City.', 'An ekiden (駅伝) is a long-distance relay race.'],
+            ['男子[だんし]は、マラソンと同[おな]じ距離[きょり]を7人[にん]でたすきをつないで走[はし]ります。', 'In the boys\' race, seven runners cover the same distance as a marathon, passing on the sash.', 'たすきをつなぐ means to pass the relay sash to the next runner.'],
+            ['男子[だんし]は埼玉栄[さいたまさかえ]高校[こうこう]が2時間[じかん]1分[ぷん]27秒[びょう]で、39年[ねん]ぶりに優勝[ゆうしょう]しました。', 'In the boys\' race, Saitama Sakae High School won in 2 hours 1 minute 27 seconds, its first win in 39 years.'],
+            ['先頭[せんとう]は何度[なんど]も変[か]わり、最後[さいご]は長野県[ながのけん]の佐久長聖[さくちょうせい]高校[こうこう]と3秒[びょう]の差[さ]でした。', 'The lead changed many times, and in the end they were 3 seconds ahead of Saku Chosei High School from Nagano Prefecture.', '先頭 means the lead, the front. 差 means a difference, a margin.'],
+            ['女子[じょし]は長野東[ながのひがし]高校[こうこう]が1時間[じかん]5分[ふん]57秒[びょう]で優勝[ゆうしょう]し、3連覇[れんぱ]をしました。', 'In the girls\' race, Nagano Higashi High School won in 1 hour 5 minutes 57 seconds, its third straight title.', '連覇 means winning titles in a row.'],
+            ['女子[じょし]で3年[ねん]続[つづ]けて優勝[ゆうしょう]した学校[がっこう]は、これで2校[こう]になりました。', 'With this, two schools have now won the girls\' race three years in a row.'],
+            ['長野東[ながのひがし]高校[こうこう]は、30年[ねん]ぶりに大会[たいかい]の記録[きろく]を破[やぶ]りました。', 'Nagano Higashi broke the race record, which had stood for 30 years.', '記録を破る means to break a record.'],
+          ],
+        },
+        N3: {
+          title: '全国[ぜんこく]高校[こうこう]駅伝[えきでん]　男子[だんし]は埼玉栄[さいたまさかえ]が3秒[びょう]差[さ]で制[せい]す　女子[じょし]は長野東[ながのひがし]が大会[たいかい]新[しん]で3連覇[れんぱ]',
+          lines: [
+            ['全国[ぜんこく]高校[こうこう]駅伝[えきでん]が二十日[はつか]、京都市[きょうとし]で行[おこな]われ、男子[だんし]は埼玉県[さいたまけん]の埼玉栄[さいたまさかえ]が2時間[じかん]1分[ぷん]27秒[びょう]で39年[ねん]ぶり2度[ど]目[め]の優勝[ゆうしょう]を果[は]たした。', 'The national high school ekiden was held in Kyoto City on the 20th, and in the boys\' race Saitama Sakae of Saitama Prefecture won in 2:01:27, its second title and first in 39 years.', '優勝を果たす means to achieve a championship win.'],
+            ['7人[にん]でマラソンと同[おな]じ距離[きょり]を走[はし]るレースは、先頭[せんとう]が何度[なんど]も入[い]れ替[か]わる激[はげ]しい展開[てんかい]となった。', 'The race, in which seven runners cover a marathon distance, turned into a fierce contest in which the lead changed hands again and again.', '入れ替わる means to change places. 展開 means how a race or story develops.'],
+            ['埼玉栄[さいたまさかえ]は6区[く]で再[ふたた]び先頭[せんとう]に立[た]ち、最後[さいご]は長野県[ながのけん]の佐久長聖[さくちょうせい]の追[お]い上[あ]げをかわして3秒[びょう]差[さ]で逃[に]げ切[き]った。', 'Saitama Sakae took the lead again on the sixth leg and, at the end, held off a charge by Saku Chosei of Nagano Prefecture to win by 3 seconds.', '区 here means a leg of the relay. 追い上げをかわす means to hold off a late charge; 逃げ切る means to stay ahead to the finish.'],
+            ['佐久長聖[さくちょうせい]は最後[さいご]の7区[く]で区間[くかん]新記録[しんきろく]が出[で]たが、わずかに届[とど]かなかった。', 'Saku Chosei\'s runner set a new record for the final seventh leg, but they fell just short.', '区間新記録 is a new record for one leg. 届かない means to fall short.'],
+            ['女子[じょし]は長野東[ながのひがし]が1時間[じかん]5分[ふん]57秒[びょう]の大会[たいかい]新記録[しんきろく]で優勝[ゆうしょう]し、史上[しじょう]2校[こう]目[め]の3連覇[れんぱ]を達成[たっせい]した。', 'In the girls\' race, Nagano Higashi won in a race record of 1:05:57, becoming only the second school in history to win three in a row.', '史上 means in history. 連覇 means titles in a row.'],
+            ['大会[たいかい]記録[きろく]が更新[こうしん]されたのは30年[ねん]ぶりで、1時間[じかん]5分[ふん]台[だい]で走[はし]ったのは史上[しじょう]初[はつ]だという。', 'It is the first time in 30 years that the race record has been broken, and the first time ever that a team has run in the 1-hour-5-minute range.', '〜台 after a number means "in the range of".'],
+            ['2位[い]は大阪府[おおさかふ]の大阪薫英女学院[おおさかくんえいじょがくいん]で、2年[ねん]連続[れんぞく]の2位[い]だった。', 'Second place went to Osaka Kunei Jogakuin of Osaka Prefecture, second for the second year running.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-21-m1-gokai-captain',
+      date: '2026-12-21',
+      emoji: '🎤',
+      titleEn: 'M-1 Grand Prix 2026: Gokai Captain come from third to win the manzai comedy title',
+      sources: [
+        { name: 'The Television', url: 'https://thetv.jp/news/detail/1469991/' },
+        { name: 'Modelpress', url: 'https://mdpr.jp/news/detail/4897044' },
+        { name: 'QJWeb', url: 'https://qjweb.jp/news/170255/' },
+        { name: 'Toremaga', url: 'https://news.toremaga.com/entertainment/entnews/4419997.html' },
+      ],
+      quiz: [
+        ['What is the M-1 Grand Prix a contest for?', 'Manzai comedy duos', 'Singers', 'Marathon runners', 'Cooks'],
+        ['How many of the nine judges chose the winners in the last round?', 'Six', 'All nine', 'Three', 'One'],
+        ['How much prize money do the winners get?', '10 million yen', '1 million yen', '100 million yen', '100,000 yen'],
+      ],
+      levels: {
+        N5: {
+          title: '「M-1グランプリ」　豪快[ごうかい]キャプテンが　優勝[ゆうしょう]',
+          lines: [
+            ['二十日[はつか]、テレビで　「M-1グランプリ」が　ありました。', 'On the 20th, the "M-1 Grand Prix" was on TV.', 'The M-1 Grand Prix is Japan\'s biggest manzai comedy contest, broadcast live every December.'],
+            ['いちばん　おもしろい　漫才[まんざい]を　決[き]める　大会[たいかい]です。', 'It is a contest to decide the funniest manzai.', '漫才 (manzai) is comedy by a pair: one says silly things (ボケ), the other corrects them (ツッコミ).'],
+            ['今年[ことし]は、いままでで　いちばん　多[おお]い　1万[まん]2663組[くみ]が　出[で]ました。', 'This year, 12,663 pairs and groups took part, the most ever.', '組 counts pairs or groups.'],
+            ['優勝[ゆうしょう]したのは　「豪快[ごうかい]キャプテン」です。', 'The winners were "Gokai Captain".', '豪快 means bold, hearty.'],
+            ['大阪[おおさか]で　仕事[しごと]を　して　いる　二人[ふたり]です。', 'They are a pair who work in Osaka.', 'The pair are Beyan and Yamashita Gamble Gorilla, stage names.'],
+            ['最後[さいご]の　戦[たたか]いで、9人[にん]の　審査員[しんさいん]の　中[なか]で　6人[にん]が　豪快[ごうかい]キャプテンを　選[えら]びました。', 'In the final round, 6 of the 9 judges chose Gokai Captain.', '審査員 means a judge (in a contest).'],
+            ['二人[ふたり]は　賞金[しょうきん]　1000万円[まんえん]を　もらいます。', 'The two get 10 million yen in prize money.', '賞金 means prize money.'],
+          ],
+        },
+        N4: {
+          title: '「M-1グランプリ2026」　豪快[ごうかい]キャプテンが22代目[だいめ]のチャンピオンに',
+          lines: [
+            ['漫才[まんざい]のいちばんを決[き]める「M-1グランプリ2026」の決勝[けっしょう]が二十日[はつか]、テレビで生放送[なまほうそう]されました。', 'The final of the "M-1 Grand Prix 2026", which decides the best manzai act, was broadcast live on TV on the 20th.', '漫才 (manzai) is comedy by a pair. 生放送 means a live broadcast.'],
+            ['今年[ことし]は、今[いま]までで一番[いちばん]多[おお]い1万[まん]2663組[くみ]がエントリーしました。', 'This year, 12,663 acts entered, the most ever.'],
+            ['優勝[ゆうしょう]したのは吉本興業[よしもとこうぎょう]の「豪快[ごうかい]キャプテン」で、22代目[だいめ]のチャンピオンになりました。', 'The winners were Yoshimoto Kogyo\'s "Gokai Captain", who became the 22nd champions.', '〜代目 counts holders of a title in order. Yoshimoto Kogyo is a big comedy company.'],
+            ['二人[ふたり]は2019年[ねん]にコンビを作[つく]り、決勝[けっしょう]に出[で]たのは2年[ねん]続[つづ]けて2回[かい]目[め]です。', 'The two formed their duo in 2019, and this was their second final, two years in a row.', 'コンビ is a comedy duo.'],
+            ['最初[さいしょ]のラウンドは3位[い]でしたが、最後[さいご]の3組[くみ]の戦[たたか]いで、審査員[しんさいん]9人[にん]の中[なか]の6人[にん]に選[えら]ばれました。', 'They were third in the first round, but in the last round between three acts, they were chosen by 6 of the 9 judges.'],
+            ['2位[い]は「真空[しんくう]ジェシカ」、3位[い]は「ちゃんぴおんず」でした。', 'Second were "Shinku Jessica" and third "Champions".'],
+            ['優勝[ゆうしょう]した二人[ふたり]には、賞金[しょうきん]1000万円[まんえん]が贈[おく]られます。', 'The winning pair will be given 10 million yen in prize money.', '贈る means to give, to award.'],
+          ],
+        },
+        N3: {
+          title: 'M-1グランプリ2026、豪快[ごうかい]キャプテンが逆転[ぎゃくてん]で22代目[だいめ]王者[おうじゃ]に',
+          lines: [
+            ['漫才[まんざい]日本一[にっぽんいち]を決[き]める「M-1グランプリ2026」の決勝[けっしょう]が二十日[はつか]に行[おこな]われ、「豪快[ごうかい]キャプテン」が22代目[だいめ]の王者[おうじゃ]となった。', 'The final of the "M-1 Grand Prix 2026", which decides Japan\'s best manzai act, was held on the 20th, and "Gokai Captain" became the 22nd champions.', '日本一 means the best in Japan. 王者 means a champion.'],
+            ['今年[ことし]の大会[たいかい]には、過去[かこ]最多[さいた]となる1万[まん]2663組[くみ]がエントリーした。', 'A record 12,663 acts entered this year\'s contest.', '過去最多 means the most ever.'],
+            ['豪快[ごうかい]キャプテンは、べーやんさんと山下[やました]ギャンブルゴリラさんが2019年[ねん]に結成[けっせい]した、大阪[おおさか]を拠点[きょてん]とするコンビで、決勝[けっしょう]進出[しんしゅつ]は2年[ねん]連続[れんぞく]2度[ど]目[め]だった。', 'Gokai Captain is an Osaka-based duo formed in 2019 by Beyan and Yamashita Gamble Gorilla, and it was their second final, two years running.', '拠点 means a base. 結成 means forming a group.'],
+            ['ファーストラウンドでは858点[てん]の3位[い]だったが、上位[じょうい]3組[くみ]による最終[さいしゅう]決戦[けっせん]で審査員[しんさいん]9人[にん]中[ちゅう]6票[ひょう]を集[あつ]め、逆転[ぎゃくてん]で優勝[ゆうしょう]をつかんだ。', 'They were third in the first round with 858 points, but in the final showdown between the top three acts they won 6 of the 9 judges\' votes and came from behind to take the title.', '逆転 means turning a contest around, coming from behind.'],
+            ['準優勝[じゅんゆうしょう]は真空[しんくう]ジェシカで、ファーストラウンドで1位[い]だったちゃんぴおんずは3位[い]となった。', 'The runners-up were Shinku Jessica, and Champions, who had been first in the first round, came third.', '準優勝 means second place, runner-up.'],
+            ['豪快[ごうかい]キャプテンは、昨年[さくねん]の決勝[けっしょう]では6位[い]だった。', 'Gokai Captain had come sixth in last year\'s final.'],
+            ['優勝[ゆうしょう]したコンビには、賞金[しょうきん]1000万円[まんえん]が贈[おく]られる。', 'The winning duo will be awarded 10 million yen in prize money.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-20-kanto-heavy-snow',
       date: '2026-12-20',
       emoji: '❄️',
