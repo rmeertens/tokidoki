@@ -23458,5 +23458,290 @@
     "かわす",
     "to dodge, to hold off",
     "verb"
+  ],
+  "2011年": [
+    "にせんじゅういちねん",
+    "the year 2011",
+    "number + counter"
+  ],
+  "1982年": [
+    "せんきゅうひゃくはちじゅうにねん",
+    "the year 1982",
+    "number + counter"
+  ],
+  "15年9か月ぶり": [
+    "じゅうごねんきゅうかげつぶり",
+    "for the first time in 15 years and 9 months",
+    "number + counter"
+  ],
+  "146人": [
+    "ひゃくよんじゅうろくにん",
+    "146 people",
+    "number + counter"
+  ],
+  "約113ヘクタール": [
+    "やくひゃくじゅうさんヘクタール",
+    "about 113 hectares",
+    "number + counter"
+  ],
+  "10個": [
+    "じゅっこ",
+    "ten (things)",
+    "number + counter"
+  ],
+  "4センチ": [
+    "よんセンチ",
+    "4 centimeters",
+    "number + counter"
+  ],
+  "約4センチ": [
+    "やくよんセンチ",
+    "about 4 centimeters",
+    "number + counter"
+  ],
+  "2頭": [
+    "にとう",
+    "two (large animals)",
+    "number + counter"
+  ],
+  "三字": [
+    "さんあざ",
+    "Sanaza (a district of Futaba)",
+    "place name"
+  ],
+  "羽鳥": [
+    "はとり",
+    "Hatori (a district of Futaba)",
+    "place name"
+  ],
+  "双葉町": [
+    "ふたばまち",
+    "Futaba (town in Fukushima)",
+    "place name"
+  ],
+  "須坂市": [
+    "すざかし",
+    "Suzaka City (in Nagano)",
+    "place name"
+  ],
+  "伊東市": [
+    "いとうし",
+    "Ito City (in Shizuoka)",
+    "place name"
+  ],
+  "住める": [
+    "すめる",
+    "can live",
+    "verb"
+  ],
+  "放射性物質": [
+    "ほうしゃせいぶっしつ",
+    "radioactive material",
+    "noun"
+  ],
+  "帰還": [
+    "きかん",
+    "return (home)",
+    "noun"
+  ],
+  "居住": [
+    "きょじゅう",
+    "living somewhere, residence",
+    "noun"
+  ],
+  "生活圏": [
+    "せいかつけん",
+    "area of daily life",
+    "noun"
+  ],
+  "傷む": [
+    "いたむ",
+    "to be damaged, to go bad",
+    "verb"
+  ],
+  "解体": [
+    "かいたい",
+    "demolition, taking apart",
+    "noun"
+  ],
+  "面積": [
+    "めんせき",
+    "area (size)",
+    "noun"
+  ],
+  "SLIM": [
+    "スリム",
+    "SLIM (Japan's Moon lander)",
+    "noun"
+  ],
+  "ダルメシアン": [
+    "ダルメシアン",
+    "Dalmatian",
+    "noun"
+  ],
+  "岡山大学": [
+    "おかやまだいがく",
+    "Okayama University",
+    "organization"
+  ],
+  "かんらん石": [
+    "かんらんせき",
+    "olivine (a green mineral)",
+    "noun"
+  ],
+  "月面": [
+    "げつめん",
+    "surface of the Moon",
+    "noun"
+  ],
+  "特殊": [
+    "とくしゅ",
+    "special, particular",
+    "な-adjective"
+  ],
+  "マグネシウム": [
+    "マグネシウム",
+    "magnesium",
+    "noun"
+  ],
+  "比率": [
+    "ひりつ",
+    "ratio",
+    "noun"
+  ],
+  "冬至": [
+    "とうじ",
+    "winter solstice",
+    "noun"
+  ],
+  "カピバラ": [
+    "カピバラ",
+    "capybara",
+    "noun"
+  ],
+  "ゆず": [
+    "ゆず",
+    "yuzu (a citrus fruit)",
+    "noun"
+  ],
+  "ゆず湯": [
+    "ゆずゆ",
+    "bath with yuzu in it",
+    "noun"
+  ],
+  "伊豆シャボテン動物公園": [
+    "いずシャボテンどうぶつこうえん",
+    "Izu Shaboten Zoo",
+    "organization"
+  ],
+  "須坂市動物園": [
+    "すざかしどうぶつえん",
+    "Suzaka City Zoo",
+    "organization"
+  ],
+  "催し": [
+    "もよおし",
+    "event",
+    "noun"
+  ],
+  "露天風呂": [
+    "ろてんぶろ",
+    "open-air bath",
+    "noun"
+  ],
+  "風物詩": [
+    "ふうぶつし",
+    "something typical of a season",
+    "noun"
+  ],
+  "親しむ": [
+    "したしむ",
+    "to be familiar with, to enjoy",
+    "verb"
+  ],
+  "湯だまり": [
+    "ゆだまり",
+    "puddle of hot water",
+    "noun"
+  ],
+  "くつろぐ": [
+    "くつろぐ",
+    "to relax, to make oneself at home",
+    "verb"
+  ],
+  "きっかけ": [
+    "きっかけ",
+    "trigger, what started something",
+    "noun"
+  ],
+  "51世帯": [
+    "ごじゅういっせたい",
+    "51 households",
+    "number + counter"
+  ],
+  "十二月一日": [
+    "じゅうにがつついたち",
+    "December 1",
+    "noun"
+  ],
+  "福島第一原発": [
+    "ふくしまだいいちげんぱつ",
+    "Fukushima Daiichi nuclear power plant",
+    "place name"
+  ],
+  "発電所": [
+    "はつでんしょ",
+    "power plant",
+    "noun"
+  ],
+  "全町民": [
+    "ぜんちょうみん",
+    "all the townspeople",
+    "noun"
+  ],
+  "除染": [
+    "じょせん",
+    "decontamination",
+    "noun"
+  ],
+  "塊": [
+    "かたまり",
+    "lump, mass",
+    "noun"
+  ],
+  "主に": [
+    "おもに",
+    "mainly",
+    "adverb"
+  ],
+  "雌": [
+    "めす",
+    "female (animal)",
+    "noun"
+  ],
+  "雄": [
+    "おす",
+    "male (animal)",
+    "noun"
+  ],
+  "同園": [
+    "どうえん",
+    "the same zoo / park",
+    "noun"
+  ],
+  "竹": [
+    "たけ",
+    "bamboo",
+    "noun"
+  ],
+  "昼": [
+    "ひる",
+    "daytime; noon",
+    "noun"
+  ],
+  "どうやって": [
+    "どうやって",
+    "how, in what way",
+    "adverb"
   ]
 }

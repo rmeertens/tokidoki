@@ -27,6 +27,172 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-22-futaba-evacuation-lifted',
+      date: '2026-12-22',
+      emoji: '🏡',
+      titleEn: 'People can live in two districts of Futaba, Fukushima again after 15 years and 9 months',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261221de94898' },
+        { name: 'nippon.com (Jiji)', url: 'https://www.nippon.com/en/articles/-/59280' },
+        { name: 'Fukushima Minyu', url: 'https://www.minyu-net.com/news/detail/2026122112095158662' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUF2110X0R21C26A2000000/' },
+        { name: 'Tokyo Shimbun', url: 'https://www.tokyo-np.co.jp/article/536306' },
+        { name: 'Fukushima Central TV', url: 'https://news.yahoo.co.jp/articles/7347656b7ee35691c68b46e77c46a20ab1c104d5' },
+      ],
+      quiz: [
+        ['What changed in two places in Futaba on the 21st?', 'People can live there again', 'A new nuclear plant opened', 'Everyone had to leave', 'A new station opened'],
+        ['Why did the people of the town have to leave?', 'Because of an accident at a nuclear power plant', 'Because of a big fire', 'Because of heavy snow', 'Because a dam was built'],
+        ['How many people went back to live there on the 21st?', 'Nobody', 'All 146', 'About 50', 'More than 1,000'],
+      ],
+      levels: {
+        N5: {
+          title: '福島県[ふくしまけん]の　双葉町[ふたばまち]　二[ふた]つの　場所[ばしょ]に　また　住[す]む　ことが　できます',
+          lines: [
+            ['福島県[ふくしまけん]に　双葉町[ふたばまち]と　いう　町[まち]が　あります。', 'There is a town called Futaba in Fukushima Prefecture.', '〜という means "called".'],
+            ['2011年[ねん]に　原子力[げんしりょく]発電所[はつでんしょ]の　事故[じこ]が　ありました。', 'In 2011 there was an accident at a nuclear power plant.', '原子力発電所 is a nuclear power plant. The accident at Fukushima Daiichi followed the big earthquake and tsunami of 11 March 2011.'],
+            ['町[まち]の　人[ひと]は　みんな、ほかの　町[まち]へ　行[い]きました。', 'Everyone in the town went to other towns.'],
+            ['二十一日[にじゅういちにち]から、町[まち]の　二[ふた]つの　場所[ばしょ]に　また　住[す]む　ことが　できます。', 'From the 21st, people can live in two places in the town again.', 'The two places are the districts of Sanaza and Hatori.'],
+            ['15年[ねん]9か月[げつ]ぶりです。', 'It is the first time in 15 years and 9 months.', '〜ぶり means "for the first time in (a length of time)".'],
+            ['でも、二十一日[にじゅういちにち]に　帰[かえ]った　人[ひと]は　いませんでした。', 'But nobody went back to live there on the 21st.'],
+            ['古[ふる]い　家[いえ]が　もう　ない　人[ひと]も　多[おお]いです。', 'Many people no longer have their old homes.'],
+          ],
+        },
+        N4: {
+          title: '福島県[ふくしまけん]双葉町[ふたばまち]、二[ふた]つの地区[ちく]で避難[ひなん]の指示[しじ]が終[お]わる',
+          lines: [
+            ['二十一日[にじゅういちにち]の午前[ごぜん]9時[じ]、福島県[ふくしまけん]双葉町[ふたばまち]の三字[さんあざ]と羽鳥[はとり]という二[ふた]つの地区[ちく]で、避難[ひなん]の指示[しじ]が終[お]わりました。', 'At 9 a.m. on the 21st, the evacuation order ended in two districts of Futaba, Fukushima Prefecture, called Sanaza and Hatori.', '避難 means evacuation; 指示 means an order, instructions. 地区 is a district.'],
+            ['2011年[ねん]の原子力[げんしりょく]発電所[はつでんしょ]の事故[じこ]で、双葉町[ふたばまち]の人[ひと]は全員[ぜんいん]、町[まち]を出[で]なければなりませんでした。', 'Because of the nuclear power plant accident in 2011, everyone in Futaba had to leave the town.', '原子力発電所 is a nuclear power plant.'],
+            ['この二[ふた]つの地区[ちく]に人[ひと]が住[す]めるようになるのは、15年[ねん]9か月[げつ]ぶりです。', 'It is the first time in 15 years and 9 months that people can live in these two districts.'],
+            ['国[くに]は、家[いえ]に帰[かえ]りたい人[ひと]のために、土[つち]などから放射性[ほうしゃせい]物質[ぶっしつ]を取[と]る作業[さぎょう]を進[すす]めてきました。', 'For the people who want to go home, the government has been removing radioactive material from the soil and other places.', '放射性物質 means radioactive material. This cleaning work is called 除染 (decontamination).'],
+            ['二[ふた]つの地区[ちく]には146人[にん]が登録[とうろく]していますが、二十一日[にじゅういちにち]には、だれも帰[かえ]りませんでした。', '146 people are registered in the two districts, but nobody went back to live there on the 21st.', '登録 here means being on the town\'s list of residents.'],
+            ['長[なが]い時間[じかん]がたって、家[いえ]がこわれたり、なくなったりした人[ひと]も多[おお]いからです。', 'This is because a long time has passed, and many people\'s homes have been damaged or are gone.'],
+            ['町[まち]は、来年[らいねん]の三月[さんがつ]ごろに、もう一[ひと]つの地区[ちく]でも指示[しじ]を終[お]わらせる予定[よてい]です。', 'The town plans to end the order in one more district around March next year.'],
+          ],
+        },
+        N3: {
+          title: '双葉町[ふたばまち]の2地区[ちく]で避難[ひなん]指示[しじ]解除[かいじょ]　「特定[とくてい]帰還[きかん]居住[きょじゅう]区域[くいき]」で初[はじ]めて',
+          lines: [
+            ['政府[せいふ]は二十一日[にじゅういちにち]午前[ごぜん]9時[じ]、福島県[ふくしまけん]双葉町[ふたばまち]の三字[さんあざ]と羽鳥[はとり]の2地区[ちく]、約[やく]113ヘクタールに出[だ]していた避難[ひなん]指示[しじ]を解除[かいじょ]した。', 'At 9 a.m. on the 21st, the government lifted the evacuation order for about 113 hectares in the two districts of Sanaza and Hatori in Futaba, Fukushima Prefecture.', '解除する means to lift (an order, a warning).'],
+            ['福島[ふくしま]第一[だいいち]原発[げんぱつ]の事故[じこ]で全町民[ぜんちょうみん]が避難[ひなん]して以来[いらい]、2地区[ちく]に住[す]めるようになるのは15年[ねん]9か月[げつ]ぶりだ。', 'It is the first time in 15 years and 9 months, since all the townspeople were evacuated because of the Fukushima Daiichi nuclear plant accident, that people can live in the two districts.', '〜て以来 means "ever since".'],
+            ['2地区[ちく]は、帰還[きかん]を希望[きぼう]する住民[じゅうみん]の生活圏[せいかつけん]を国[くに]が除染[じょせん]する「特定[とくてい]帰還[きかん]居住[きょじゅう]区域[くいき]」に含[ふく]まれており、この区域[くいき]での解除[かいじょ]は初[はじ]めてとなる。', 'The two districts are part of the "specified residential areas for returnees", where the state decontaminates the places used in daily life by residents who wish to return, and this is the first time the order has been lifted in such an area.', '帰還 means returning home. 生活圏 is the area someone uses in daily life.'],
+            ['十二月[じゅうにがつ]一日[ついたち]の時点[じてん]で51世帯[せたい]146人[にん]が住民[じゅうみん]登録[とうろく]しているが、解除[かいじょ]当日[とうじつ]に帰還[きかん]した人[ひと]はいなかった。', 'As of December 1, 146 people in 51 households were registered as residents, but nobody returned on the day the order was lifted.', '〜の時点で means "as of". 世帯 counts households.'],
+            ['長[なが]い避難[ひなん]の間[あいだ]に家[いえ]が傷[いた]んだり解体[かいたい]されたりした例[れい]も多[おお]く、物価高[ぶっかだか]も家[いえ]の再建[さいけん]を難[むずか]しくしている。', 'In many cases homes were damaged or demolished during the long evacuation, and high prices are also making it difficult to rebuild.', '解体 means demolition; 再建 means rebuilding.'],
+            ['町[まち]の面積[めんせき]の8割[わり]以上[いじょう]では今[いま]も避難[ひなん]指示[しじ]が続[つづ]いており、もう一[ひと]つの地区[ちく]については来年[らいねん]三月[さんがつ]ごろの解除[かいじょ]が予定[よてい]されている。', 'The evacuation order still continues in more than 80% of the town\'s area, and for one more district it is planned to be lifted around March next year.', '〜割 means tenths: 8割 is 80%.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-22-slim-moon-mantle-rock',
+      date: '2026-12-22',
+      emoji: '🌕',
+      titleEn: 'Japan\'s Moon lander SLIM found a rock from deep inside the Moon, a first on the lunar surface',
+      sources: [
+        { name: 'JAXA', url: 'https://www.jaxa.jp/press/2026/12/20261221-1_j.html' },
+        { name: 'Okayama University', url: 'https://www.okayama-u.ac.jp/tp/release/release_id1647.html' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261221de95411' },
+        { name: 'nippon.com (Jiji)', url: 'https://www.nippon.com/ja/articles/-/59353' },
+        { name: 'Sanyo Shimbun', url: 'https://www.sanyonews.jp/article/2042105' },
+        { name: 'Techno Edge', url: 'https://www.techno-edge.net/article/2026/12/21/6086.html' },
+      ],
+      quiz: [
+        ['What is SLIM?', 'A Japanese spacecraft that landed on the Moon', 'A telescope in Okayama', 'A rocket going to Mars', 'A kind of rock'],
+        ['What kind of names did the team give the rocks?', 'Names of kinds of dogs', 'Names of flowers', 'Names of Japanese cities', 'Names of astronauts'],
+        ['Where did the special rock come from?', 'Deep inside the Moon', 'The Earth', 'The Sun', 'Mars'],
+      ],
+      levels: {
+        N5: {
+          title: '日本[にほん]の　「SLIM」、月[つき]で　めずらしい　石[いし]を　見[み]つけました',
+          lines: [
+            ['「SLIM」は　日本[にほん]の　探査機[たんさき]です。', '"SLIM" is a Japanese space probe.', '探査機 is a space probe. SLIM is read スリム; it made Japan\'s first landing on the Moon.'],
+            ['2024年[ねん]の　一月[いちがつ]に　月[つき]へ　行[い]きました。', 'It went to the Moon in January 2024.'],
+            ['SLIMは　カメラで　10個[こ]の　石[いし]を　調[しら]べました。', 'SLIM examined ten rocks with its camera.', '調べる means to examine, to look into.'],
+            ['石[いし]には　犬[いぬ]の　種類[しゅるい]の　名前[なまえ]が　あります。', 'The rocks have the names of kinds of dogs.', '種類 means a kind, a type.'],
+            ['「ダルメシアン」と　いう　石[いし]は、月[つき]の　深[ふか]い　ところから　来[き]た　石[いし]でした。', 'The rock called "Dalmatian" was a rock that came from deep inside the Moon.', 'A Dalmatian is a white dog with black spots.'],
+            ['月[つき]の　上[うえ]で　このような　石[いし]を　見[み]つけたのは、はじめてです。', 'It is the first time a rock like this has been found on the Moon\'s surface.', 'このような means "like this".'],
+            ['この　石[いし]から、月[つき]が　どうやって　できたか、わかるかもしれません。', 'From this rock, we may learn how the Moon was made.', 'できる here means "to be made, to form". 〜かもしれません means "may, might".'],
+          ],
+        },
+        N4: {
+          title: '月[つき]の深[ふか]いところから来[き]た石[いし]、日本[にほん]の「SLIM」が初[はじ]めて発見[はっけん]',
+          lines: [
+            ['JAXAや岡山大学[おかやまだいがく]などは二十一日[にじゅういちにち]、月[つき]の「マントル」から来[き]た石[いし]を月[つき]の表面[ひょうめん]で初[はじ]めて見[み]つけたと発表[はっぴょう]しました。', 'JAXA, Okayama University and others announced on the 21st that they had found a rock from the Moon\'s "mantle" on its surface for the first time.', 'JAXA is Japan\'s space agency. The mantle is the thick layer under the surface (the crust).'],
+            ['石[いし]を調[しら]べたのは、2024年[ねん]一月[いちがつ]に月[つき]に着陸[ちゃくりく]した日本[にほん]の探査機[たんさき]「SLIM」です。', 'The rock was examined by the Japanese probe "SLIM", which landed on the Moon in January 2024.', '着陸 means landing.'],
+            ['SLIMは特別[とくべつ]なカメラを使[つか]って、近[ちか]くにある10個[こ]の石[いし]を調[しら]べました。', 'SLIM used a special camera to examine ten rocks near it.', 'The camera measures light, including light we cannot see, to tell what a rock is made of.'],
+            ['石[いし]には、わかりやすいように犬[いぬ]の種類[しゅるい]の名前[なまえ]がつけられています。', 'The rocks have been given the names of dog breeds so that they are easy to tell apart.'],
+            ['その中[なか]の「ダルメシアン」に、マントルに多[おお]い「かんらん石[せき]」がたくさん入[はい]っていました。', 'One of them, "Dalmatian", had a lot of olivine in it, a mineral common in the mantle.', 'かんらん石 is olivine, a green mineral.'],
+            ['いちばん大[おお]きいものは、4センチぐらいありました。', 'The biggest piece was about 4 centimetres.'],
+            ['この石[いし]は、月[つき]がどうやってできたかを知[し]るために役[やく]に立[た]つと考[かんが]えられています。', 'This rock is thought to be useful for learning how the Moon was made.'],
+          ],
+        },
+        N3: {
+          title: '月面[げつめん]でマントル由来[ゆらい]の岩石[がんせき]を初[はつ]発見[はっけん]　探査機[たんさき]「SLIM」の観測[かんそく]で',
+          lines: [
+            ['JAXAや岡山大学[おかやまだいがく]などの研究[けんきゅう]グループは二十一日[にじゅういちにち]、月[つき]のマントルに由来[ゆらい]する岩石[がんせき]を月面[げつめん]で初[はじ]めて発見[はっけん]したと発表[はっぴょう]した。', 'A research group from JAXA, Okayama University and others announced on the 21st that it had found a rock originating in the Moon\'s mantle on the lunar surface for the first time.', '〜に由来する means "to come from, to originate in".'],
+            ['2024年[ねん]一月[いちがつ]に日本[にほん]初[はつ]の月面[げつめん]着陸[ちゃくりく]に成功[せいこう]した探査機[たんさき]「SLIM」の観測[かんそく]データを分析[ぶんせき]した成果[せいか]で、アメリカの科学誌[かがくし]に掲載[けいさい]された。', 'The finding comes from analysing data from the probe SLIM, which made Japan\'s first successful Moon landing in January 2024, and was published in American science journals.', 'The two papers are in Science and Science Advances.'],
+            ['SLIMは特殊[とくしゅ]なカメラで周辺[しゅうへん]の岩石[がんせき]10個[こ]を観測[かんそく]し、研究[けんきゅう]グループはそれぞれに犬[いぬ]の種類[しゅるい]の名前[なまえ]をつけた。', 'SLIM observed ten rocks around it with a special camera, and the research group named each of them after a dog breed.'],
+            ['このうち「ダルメシアン」には、マントルに多[おお]いとされる「かんらん石[せき]」が、最大[さいだい]約[やく]4センチの塊[かたまり]で含[ふく]まれていた。', 'One of them, "Dalmatian", contained olivine, said to be common in the mantle, in lumps of up to about 4 centimetres.', 'かんらん石 is olivine. 塊 means a lump, a mass.'],
+            ['含[ふく]まれるマグネシウムと鉄[てつ]の比率[ひりつ]は、地球[ちきゅう]のものとは異[こと]なっていたという。', 'The ratio of magnesium to iron in it was reportedly different from that of the Earth.', '比率 means a ratio.'],
+            ['研究[けんきゅう]グループは、月[つき]が主[おも]に、昔[むかし]地球[ちきゅう]に衝突[しょうとつ]した天体[てんたい]の物質[ぶっしつ]からできた可能性[かのうせい]があるとみて、検証[けんしょう]を続[つづ]ける。', 'The group believes the Moon may have formed mainly from the material of a body that struck the Earth long ago, and will keep testing the idea.', 'This body is called Theia (テイア). 検証 means checking whether something is true.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-22-capybara-yuzu-bath',
+      date: '2026-12-22',
+      emoji: '🍊',
+      titleEn: 'Winter solstice: capybaras take baths with yuzu, a zoo tradition now 30 years old in Izu',
+      sources: [
+        { name: 'Izu Shaboten Zoo (PR Times)', url: 'https://prtimes.jp/main/html/rd/p/000000308.000038159.html' },
+        { name: 'Shinano Mainichi Shimbun', url: 'https://www.shinmai.co.jp/news/article/gf01dckviisqj6e1ga89elqg' },
+        { name: 'Izu Keizai Shimbun (Yahoo! News)', url: 'https://news.yahoo.co.jp/articles/a35aa0f4ef5b1edab728b6270e07adde618bd7ca' },
+        { name: 'J-Town Net', url: 'https://j-town.net/2026/12/20367688.html' },
+      ],
+      quiz: [
+        ['What is special about 22 December this year?', 'It has the shortest daytime of the year', 'It is the coldest day ever', 'It is a zoo\'s first day', 'It has the longest daytime of the year'],
+        ['What is put in the capybaras\' bath?', 'Yuzu', 'Milk', 'Snow', 'Green tea'],
+        ['How long ago did the zoo in Izu start its yuzu baths?', '30 years ago', '3 years ago', '10 years ago', '100 years ago'],
+      ],
+      levels: {
+        N5: {
+          title: '今日[きょう]は　冬至[とうじ]　カピバラも　ゆずの　おふろに　入[はい]ります',
+          lines: [
+            ['二十二日[にじゅうににち]は　冬至[とうじ]です。', 'The 22nd is the winter solstice.', '冬至 is the winter solstice, around 22 December.'],
+            ['一年[いちねん]で　いちばん　昼[ひる]が　短[みじか]い　日[ひ]です。', 'It is the day with the shortest daytime of the year.'],
+            ['日本[にほん]では、この　日[ひ]に　ゆずの　おふろに　入[はい]る　人[ひと]が　多[おお]いです。', 'In Japan, many people take a bath with yuzu on this day.', 'ゆず (yuzu) is a yellow citrus fruit with a strong, fresh smell. The bath is called ゆず湯.'],
+            ['静岡県[しずおかけん]の　伊豆[いず]の　動物園[どうぶつえん]では、カピバラが　ゆずの　おふろに　入[はい]ります。', 'At a zoo in Izu, Shizuoka Prefecture, capybaras take a bath with yuzu.', 'The zoo is Izu Shaboten Zoo in Ito City. Capybaras are the largest rodents in the world, from South America.'],
+            ['この　おふろは　30年[ねん]前[まえ]に　始[はじ]まりました。', 'These baths started 30 years ago.'],
+            ['長野県[ながのけん]の　動物園[どうぶつえん]でも、二十二日[にじゅうににち]に　カピバラが　ゆずの　おふろに　入[はい]りました。', 'At a zoo in Nagano Prefecture too, capybaras took a bath with yuzu on the 22nd.', 'This is Suzaka City Zoo.'],
+            ['カピバラは　寒[さむ]いのが　好[す]きではありません。', 'Capybaras do not like the cold.'],
+          ],
+        },
+        N4: {
+          title: '冬至[とうじ]にカピバラもゆず湯[ゆ]　伊豆[いず]の動物園[どうぶつえん]では30周年[しゅうねん]',
+          lines: [
+            ['二十二日[にじゅうににち]は、一年[いちねん]で昼[ひる]の時間[じかん]がいちばん短[みじか]い「冬至[とうじ]」です。', 'The 22nd is the winter solstice, when the daytime is the shortest of the year.', '冬至 is the winter solstice.'],
+            ['日本[にほん]には、冬至[とうじ]の日[ひ]にゆずを入[い]れたおふろに入[はい]る習慣[しゅうかん]があります。', 'Japan has a custom of taking a bath with yuzu in it on the winter solstice.', 'This bath is called ゆず湯. People say it keeps you from catching a cold.'],
+            ['静岡県[しずおかけん]の伊豆[いず]シャボテン動物[どうぶつ]公園[こうえん]で、この日[ひ]から「カピバラのゆず湯[ゆ]」が始[はじ]まります。', 'At Izu Shaboten Zoo in Shizuoka Prefecture, the "capybaras\' yuzu bath" starts on this day.', 'シャボテン is an old form of サボテン, "cactus": the park also has cactus greenhouses.'],
+            ['1996年[ねん]から毎年[まいとし]続[つづ]いていて、今年[ことし]で30周年[しゅうねん]になりました。', 'It has continued every year since 1996, and this year is its 30th anniversary.', '〜周年 counts anniversaries.'],
+            ['ゆず湯[ゆ]は来年[らいねん]の一月[いちがつ]十一日[じゅういちにち]までの予定[よてい]で、一日[いちにち]に2回[かい]見[み]ることができます。', 'The yuzu baths are planned until January 11 next year, and can be seen twice a day.'],
+            ['天気[てんき]が悪[わる]い日[ひ]や、カピバラの具合[ぐあい]がよくない日[ひ]は、中止[ちゅうし]になるかもしれません。', 'On days when the weather is bad or the capybaras are not feeling well, it may be cancelled.', '具合 means condition, how someone feels.'],
+            ['長野県[ながのけん]の須坂市[すざかし]動物園[どうぶつえん]でも、二十二日[にじゅうににち]に2頭[とう]のカピバラがゆず湯[ゆ]に入[はい]りました。', 'At Suzaka City Zoo in Nagano Prefecture too, two capybaras took a yuzu bath on the 22nd.', '頭 counts large animals.'],
+          ],
+        },
+        N3: {
+          title: '冬至[とうじ]の動物園[どうぶつえん]、カピバラもゆず湯[ゆ]で温[あたた]まる　伊豆[いず]では30周年[しゅうねん]',
+          lines: [
+            ['一年[いちねん]で最[もっと]も昼[ひる]が短[みじか]い冬至[とうじ]の二十二日[にじゅうににち]、各地[かくち]の動物園[どうぶつえん]でカピバラがゆず湯[ゆ]に入[はい]る催[もよお]しが企画[きかく]された。', 'On the 22nd, the winter solstice and the day with the shortest daytime of the year, zoos in several places planned events where capybaras take yuzu baths.', '催し means an event.'],
+            ['静岡県[しずおかけん]伊東市[いとうし]の伊豆[いず]シャボテン動物[どうぶつ]公園[こうえん]は、1996年[ねん]から毎年[まいとし]冬至[とうじ]の時期[じき]に「カピバラのゆず湯[ゆ]」を行[おこな]っており、今回[こんかい]で30周年[しゅうねん]を迎[むか]えた。', 'Izu Shaboten Zoo in Ito City, Shizuoka Prefecture, has held its "capybaras\' yuzu bath" around the winter solstice every year since 1996, and has now reached its 30th anniversary.', '〜周年を迎える means to reach an anniversary.'],
+            ['同園[どうえん]のカピバラの露天風呂[ろてんぶろ]は1982年[ねん]に始[はじ]まり、「伊豆[いず]の冬[ふゆ]の風物詩[ふうぶつし]」として親[した]しまれている。', 'The zoo\'s open-air bath for capybaras began in 1982, and is loved as a "sign of winter in Izu".', '風物詩 is something that makes people feel a season. 同園 means "the same zoo".'],
+            ['飼育員[しいくいん]がお湯[ゆ]で掃除[そうじ]をしていたところ、カピバラが湯[ゆ]だまりにお尻[しり]などをつけてくつろいでいたことが、きっかけだという。', 'It reportedly began when keepers were cleaning with hot water and the capybaras relaxed with their bottoms in the puddles.', '湯だまり is a puddle of hot water. きっかけ is what started something.'],
+            ['ゆず湯[ゆ]は来年[らいねん]一月[いちがつ]十一日[じゅういちにち]まで1日[にち]2回[かい]行[おこな]われる予定[よてい]だが、天候[てんこう]やカピバラの体調[たいちょう]によっては中止[ちゅうし]になる場合[ばあい]もある。', 'The yuzu baths are planned twice a day until January 11 next year, but may be cancelled depending on the weather and the capybaras\' health.', '〜によっては means "depending on".'],
+            ['長野県[ながのけん]の須坂市[すざかし]動物園[どうぶつえん]でも二十二日[にじゅうににち]、ゆずと竹[たけ]を入[い]れたお湯[ゆ]に雌[めす]と雄[おす]のカピバラが入[はい]った。', 'At Suzaka City Zoo in Nagano Prefecture too, a female and a male capybara took a bath with yuzu and bamboo in it on the 22nd.', '雌 means female and 雄 male (of animals). The two are called Awa (あわ) and Goemon (ゴエモン).'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-21-utility-subsidy-march',
       date: '2026-12-21',
       emoji: '⚡',
