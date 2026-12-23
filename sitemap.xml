@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-week-2026-12-21.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -234,6 +234,21 @@
     <loc>https://tokidoki.meertens.dev/news-week-2026-10-05.html</loc>
     <lastmod>2026-10-11</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-23-budget-record-151-trillion.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-23-keisei-oshiage-derailment.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-23-atrociraptor-strong-skull.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-2026-12-22-futaba-evacuation-lifted.html</loc>

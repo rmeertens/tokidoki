@@ -9916,7 +9916,7 @@
   ],
   "迫る": [
     "せまる",
-    "to press, to urge",
+    "to come close to; to press, to urge",
     "verb"
   ],
   "合区": [
@@ -23743,5 +23743,285 @@
     "どうやって",
     "how, in what way",
     "adverb"
+  ],
+  "151兆7000億円": [
+    "ひゃくごじゅういっちょうななせんおくえん",
+    "151.7 trillion yen",
+    "number"
+  ],
+  "30兆円": [
+    "さんじゅっちょうえん",
+    "30 trillion yen",
+    "number"
+  ],
+  "100兆円": [
+    "ひゃくちょうえん",
+    "100 trillion yen",
+    "number"
+  ],
+  "39兆5000億円": [
+    "さんじゅうきゅうちょうごせんおくえん",
+    "39.5 trillion yen",
+    "number"
+  ],
+  "151兆7000億円程度": [
+    "ひゃくごじゅういっちょうななせんおくえんていど",
+    "about 151.7 trillion yen",
+    "number"
+  ],
+  "約122兆3000億円": [
+    "やくひゃくにじゅうにちょうさんぜんおくえん",
+    "about 122.3 trillion yen",
+    "number"
+  ],
+  "重点": [
+    "じゅうてん",
+    "emphasis, priority",
+    "noun"
+  ],
+  "補正": [
+    "ほせい",
+    "revision, correction; (budget) supplementary",
+    "noun"
+  ],
+  "業績": [
+    "ぎょうせき",
+    "(business) results, performance",
+    "noun"
+  ],
+  "押上駅": [
+    "おしあげえき",
+    "Oshiage Station (Tokyo)",
+    "place name"
+  ],
+  "押上": [
+    "おしあげ",
+    "Oshiage (a place in Sumida Ward, Tokyo)",
+    "place name"
+  ],
+  "京成曳舟駅": [
+    "けいせいひきふねえき",
+    "Keisei Hikifune Station (Tokyo)",
+    "place name"
+  ],
+  "京成電鉄": [
+    "けいせいでんてつ",
+    "Keisei Electric Railway",
+    "organization"
+  ],
+  "京成": [
+    "けいせい",
+    "Keisei (a railway company)",
+    "organization"
+  ],
+  "押上線": [
+    "おしあげせん",
+    "the Oshiage Line",
+    "place name"
+  ],
+  "京急線": [
+    "けいきゅうせん",
+    "the Keikyu Line",
+    "place name"
+  ],
+  "八広": [
+    "やひろ",
+    "Yahiro (a station in Sumida Ward, Tokyo)",
+    "place name"
+  ],
+  "墨田区": [
+    "すみだく",
+    "Sumida Ward (Tokyo)",
+    "place name"
+  ],
+  "脱線": [
+    "だっせん",
+    "derailment, coming off the rails",
+    "noun, する verb"
+  ],
+  "130人": [
+    "ひゃくさんじゅうにん",
+    "130 people",
+    "number + counter"
+  ],
+  "8時": [
+    "はちじ",
+    "eight o'clock",
+    "number + counter"
+  ],
+  "8両": [
+    "はちりょう",
+    "eight (train) cars",
+    "number + counter"
+  ],
+  "20代": [
+    "にじゅうだい",
+    "one's twenties",
+    "number + counter"
+  ],
+  "80代": [
+    "はちじゅうだい",
+    "one's eighties",
+    "number + counter"
+  ],
+  "調査官": [
+    "ちょうさかん",
+    "investigator",
+    "noun"
+  ],
+  "運輸安全委員会": [
+    "うんゆあんぜんいいんかい",
+    "the Japan Transport Safety Board",
+    "organization"
+  ],
+  "編成": [
+    "へんせい",
+    "formation, make-up (of a train)",
+    "noun, する verb"
+  ],
+  "3両目": [
+    "さんりょうめ",
+    "the third car",
+    "number + counter"
+  ],
+  "4両目": [
+    "よんりょうめ",
+    "the fourth car",
+    "number + counter"
+  ],
+  "重傷": [
+    "じゅうしょう",
+    "serious injury",
+    "noun"
+  ],
+  "約160メートル": [
+    "やくひゃくろくじゅうメートル",
+    "about 160 metres",
+    "number + counter"
+  ],
+  "振動": [
+    "しんどう",
+    "vibration, shaking",
+    "noun, する verb"
+  ],
+  "派遣": [
+    "はけん",
+    "sending (someone to do a job)",
+    "noun, する verb"
+  ],
+  "直通": [
+    "ちょくつう",
+    "running through, direct (service)",
+    "noun, する verb"
+  ],
+  "恐竜": [
+    "きょうりゅう",
+    "dinosaur",
+    "noun"
+  ],
+  "アトロキラプトル": [
+    "アトロキラプトル",
+    "Atrociraptor (a dinosaur)",
+    "noun"
+  ],
+  "ヴェロキラプトル": [
+    "ヴェロキラプトル",
+    "Velociraptor (a dinosaur)",
+    "noun"
+  ],
+  "北海道大学": [
+    "ほっかいどうだいがく",
+    "Hokkaido University",
+    "organization"
+  ],
+  "カルガリー大学": [
+    "カルガリーだいがく",
+    "the University of Calgary (Canada)",
+    "organization"
+  ],
+  "2メートル": [
+    "にメートル",
+    "two metres",
+    "number + counter"
+  ],
+  "3メートル": [
+    "さんメートル",
+    "three metres",
+    "number + counter"
+  ],
+  "あご": [
+    "あご",
+    "jaw, chin",
+    "noun"
+  ],
+  "別々": [
+    "べつべつ",
+    "separate",
+    "な-adjective"
+  ],
+  "頭骨": [
+    "とうこつ",
+    "skull",
+    "noun"
+  ],
+  "前頭骨": [
+    "ぜんとうこつ",
+    "frontal bone (of the skull)",
+    "noun"
+  ],
+  "化石": [
+    "かせき",
+    "fossil",
+    "noun"
+  ],
+  "肉食": [
+    "にくしょく",
+    "meat-eating",
+    "noun"
+  ],
+  "アルバータ州": [
+    "アルバータしゅう",
+    "Alberta (a province of Canada)",
+    "place name"
+  ],
+  "地層": [
+    "ちそう",
+    "layer of earth or rock, stratum",
+    "noun"
+  ],
+  "コリー": [
+    "コリー",
+    "collie (a dog breed)",
+    "noun"
+  ],
+  "ピットブル": [
+    "ピットブル",
+    "pit bull (a dog breed)",
+    "noun"
+  ],
+  "7000万年前": [
+    "ななせんまんねんまえ",
+    "70 million years ago",
+    "number + counter"
+  ],
+  "外れる": [
+    "はずれる",
+    "to come off; to be wrong, to miss (a prediction)",
+    "verb"
+  ],
+  "長さ": [
+    "ながさ",
+    "length",
+    "noun"
+  ],
+  "運転士": [
+    "うんてんし",
+    "(train) driver",
+    "noun"
+  ],
+  "たとえる": [
+    "たとえる",
+    "to compare to, to liken to",
+    "verb"
   ]
 }

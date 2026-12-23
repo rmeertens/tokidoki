@@ -27,6 +27,171 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-23-budget-record-151-trillion',
+      date: '2026-12-23',
+      emoji: '💴',
+      titleEn: 'Next year\'s budget will be a record of about 151.7 trillion yen, Prime Minister Takaichi says',
+      sources: [
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUA227OZ0S6A221C2000000/' },
+        { name: 'Kyodo', url: 'https://news.yahoo.co.jp/articles/234dae830a0e56bcd3f7f3f151465e242bf3512c' },
+        { name: 'ANN', url: 'https://news.ksb.co.jp/ann/article/17157032' },
+        { name: 'Jiji', url: 'https://www.jiji.com/jc/article?k=2026122201134&g=pol' },
+      ],
+      quiz: [
+        ['What did Prime Minister Takaichi talk about on the 23rd?', 'The country\'s budget for next year', 'A trip to another country', 'A new holiday', 'The price of rice'],
+        ['How does next year\'s budget compare with earlier ones?', 'It is the biggest ever', 'It is the smallest in ten years', 'It is the same as this year\'s', 'It is a little smaller than this year\'s'],
+        ['When does the government plan to decide on the draft?', 'On the 25th', 'On the 31st', 'In April', 'It was decided on the 22nd'],
+      ],
+      levels: {
+        N5: {
+          title: '来年度[らいねんど]の　国[くに]の　予算[よさん]は　今[いま]までで　いちばん　多[おお]いです',
+          lines: [
+            ['国[くに]は　毎年[まいとし]、お金[かね]を　どう　使[つか]うか　決[き]めます。', 'Every year, the country decides how to use its money.'],
+            ['この　計画[けいかく]を　「予算[よさん]」と　いいます。', 'This plan is called the "budget".'],
+            ['二十三日[にじゅうさんにち]、高市[たかいち]首相[しゅしょう]が　来年度[らいねんど]の　予算[よさん]に　ついて　話[はな]しました。', 'On the 23rd, Prime Minister Takaichi talked about next fiscal year\'s budget.', '首相 is the prime minister. 来年度 is the next fiscal year: in Japan it starts in April.'],
+            ['予算[よさん]は　およそ　151兆[ちょう]7000億[おく]円[えん]です。', 'The budget is about 151.7 trillion yen.', '億 is a hundred million; 兆 is a trillion.'],
+            ['今年度[こんねんど]より　およそ　30兆[ちょう]円[えん]　多[おお]くて、今[いま]までで　いちばん　大[おお]きいです。', 'It is about 30 trillion yen more than this fiscal year\'s, and the biggest ever.'],
+            ['国[くに]を　守[まも]る　ための　お金[かね]も　多[おお]く　なります。', 'The money for defending the country will increase too.'],
+            ['政府[せいふ]は　二十五日[にじゅうごにち]に　この　案[あん]を　決[き]める　予定[よてい]です。', 'The government plans to decide on this draft on the 25th.', '案 is a draft, a proposal. After that, the Diet (parliament) still has to vote on it.'],
+          ],
+        },
+        N4: {
+          title: '来年度[らいねんど]の予算[よさん]案[あん]は151兆[ちょう]7000億[おく]円[えん]　今[いま]までで最[もっと]も多[おお]い',
+          lines: [
+            ['高市[たかいち]首相[しゅしょう]は二十三日[にじゅうさんにち]、来年度[らいねんど]の国[くに]の予算[よさん]案[あん]が、およそ151兆[ちょう]7000億[おく]円[えん]になると話[はな]しました。', 'Prime Minister Takaichi said on the 23rd that the draft national budget for next fiscal year will be about 151.7 trillion yen.', '案 is a draft, a proposal. The Japanese fiscal year (年度) starts in April.'],
+            ['今年度[こんねんど]の初[はじ]めの予算[よさん]より30兆[ちょう]円[えん]ぐらい多[おお]く、今[いま]までで最[もっと]も大[おお]きい予算[よさん]です。', 'It is about 30 trillion yen more than this fiscal year\'s initial budget, and the biggest budget ever.', 'This year\'s initial budget was about 122.3 trillion yen.'],
+            ['会社[かいしゃ]や産業[さんぎょう]を成長[せいちょう]させるためのお金[かね]や、国[くに]を守[まも]るためのお金[かね]が増[ふ]えます。', 'Money to help companies and industries grow and money to defend the country will increase.'],
+            ['前[まえ]は年度[ねんど]の途中[とちゅう]で追加[ついか]していたお金[かね]の一部[いちぶ]を、初[はじ]めから予算[よさん]に入[い]れたことも理由[りゆう]の一[ひと]つです。', 'Another reason is that some of the money that used to be added partway through the year has been put into the budget from the start.', 'A budget added during the year is called 補正予算 (a supplementary budget).'],
+            ['国[くに]に入[はい]る税金[ぜいきん]も増[ふ]えて、100兆[ちょう]円[えん]に近[ちか]くなりそうです。', 'The taxes the country receives will also increase, and look likely to come close to 100 trillion yen.'],
+            ['足[た]りないお金[かね]のために、国[くに]は新[あたら]しく39兆[ちょう]5000億[おく]円[えん]を借[か]りる予定[よてい]です。', 'To cover the money it lacks, the country plans to newly borrow 39.5 trillion yen.', 'It borrows by selling government bonds, 国債.'],
+            ['政府[せいふ]は二十五日[にじゅうごにち]にこの予算[よさん]案[あん]を決[き]めることにしています。', 'The government is set to decide on this draft budget on the 25th.'],
+          ],
+        },
+        N3: {
+          title: '来年度[らいねんど]予算[よさん]案[あん]、過去[かこ]最大[さいだい]の151兆[ちょう]7000億[おく]円[えん]に　高市[たかいち]首相[しゅしょう]が表明[ひょうめい]',
+          lines: [
+            ['高市[たかいち]首相[しゅしょう]は二十三日[にじゅうさんにち]、2027年度[ねんど]予算[よさん]案[あん]の一般[いっぱん]会計[かいけい]の総額[そうがく]が、過去[かこ]最大[さいだい]の151兆[ちょう]7000億[おく]円[えん]程度[ていど]になると表明[ひょうめい]した。', 'Prime Minister Takaichi stated on the 23rd that the general account total in the draft budget for fiscal 2027 will be about 151.7 trillion yen, the largest ever.', '一般会計 is the general account, the main part of the national budget. 表明する means to state publicly.'],
+            ['今年度[こんねんど]の当初[とうしょ]予算[よさん]の約[やく]122兆[ちょう]3000億[おく]円[えん]を30兆[ちょう]円[えん]近[ちか]く上回[うわまわ]る見込[みこ]みだ。', 'It is expected to exceed this fiscal year\'s initial budget of about 122.3 trillion yen by nearly 30 trillion yen.', '上回る means to be more than, to exceed.'],
+            ['企業[きぎょう]の投資[とうし]を後押[あとお]しする成長[せいちょう]投資[とうし]の枠[わく]を設[もう]けるほか、防衛力[ぼうえいりょく]の強化[きょうか]にも重点[じゅうてん]を置[お]く。', 'Besides setting up a category of growth investment to encourage companies to invest, it also puts emphasis on strengthening defence.', '枠 is a frame; in budgets, a set amount of money kept for something. 〜ほか means "besides".'],
+            ['これまで年度[ねんど]途中[とちゅう]の補正[ほせい]予算[よさん]で対応[たいおう]してきた事業[じぎょう]の一部[いちぶ]を当初[とうしょ]予算[よさん]に移[うつ]したことも、総額[そうがく]を押[お]し上[あ]げた。', 'Moving some of the projects that had been handled with supplementary budgets during the year into the initial budget also pushed up the total.', '補正予算 is a supplementary budget, added after the fiscal year has begun.'],
+            ['税収[ぜいしゅう]は、物価高[ぶっかだか]や好調[こうちょう]な企業[きぎょう]業績[ぎょうせき]を背景[はいけい]に、100兆[ちょう]円[えん]に迫[せま]る規模[きぼ]となる見通[みとお]しだ。', 'Tax revenue is forecast to come close to 100 trillion yen, against a background of rising prices and strong company results.', '〜を背景に means "against the background of". 迫る means to come close to.'],
+            ['新[あら]たに発行[はっこう]する国債[こくさい]は39兆[ちょう]5000億[おく]円[えん]に抑[おさ]える方針[ほうしん]で、政府[せいふ]は予算[よさん]案[あん]を二十五日[にじゅうごにち]に閣議[かくぎ]決定[けってい]する予定[よてい]だ。', 'The policy is to hold newly issued government bonds to 39.5 trillion yen, and the government plans to approve the draft budget in cabinet on the 25th.', '国債 are government bonds, a way for the state to borrow. 閣議決定 is a decision by the cabinet.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-23-keisei-oshiage-derailment',
+      date: '2026-12-23',
+      emoji: '🚃',
+      titleEn: 'A Keisei train comes off the rails near Oshiage Station in Tokyo; five passengers are hurt',
+      sources: [
+        { name: 'Jiji', url: 'https://www.jiji.com/jc/article?k=2026122300350&g=soc' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUD230VY0T21C26A2000000/' },
+        { name: 'TBS NEWS DIG', url: 'https://news.yahoo.co.jp/articles/4d301f22b1d4a3c05a6cf0bf32155097b09cefb6' },
+        { name: 'Yomiuri Shimbun', url: 'https://news.yahoo.co.jp/articles/7a08e71e49285adb356b66269f2f3ca5175c46af' },
+        { name: 'Asahi Shimbun', url: 'https://news.yahoo.co.jp/articles/c8e7426a4ea440a571b314740b31e0f7a9f401d8' },
+        { name: 'ANN', url: 'https://news.ksb.co.jp/ann/article/17156423' },
+      ],
+      quiz: [
+        ['What happened near Oshiage Station?', 'A train came off the rails', 'A train hit a car', 'A new line opened', 'A fire broke out in the station'],
+        ['How many people were hurt?', 'Five', 'Nobody', 'Eight', 'About 130'],
+        ['What do we know about the cause?', 'It is not known yet', 'It was the snow', 'The driver was asleep', 'An earthquake caused it'],
+      ],
+      levels: {
+        N5: {
+          title: '東京[とうきょう]の　押上駅[おしあげえき]の　近[ちか]くで　電車[でんしゃ]の　事故[じこ]',
+          lines: [
+            ['二十三日[にじゅうさんにち]の　朝[あさ]、東京[とうきょう]で　電車[でんしゃ]の　事故[じこ]が　ありました。', 'On the morning of the 23rd, there was a train accident in Tokyo.'],
+            ['押上駅[おしあげえき]の　近[ちか]くで、京成電鉄[けいせいでんてつ]の　電車[でんしゃ]が　線路[せんろ]から　外[はず]れました。', 'Near Oshiage Station, a train on the Keisei railway came off the rails.', '線路 is a railway track; 外れる means to come off. Oshiage is the station next to Tokyo Skytree.'],
+            ['電車[でんしゃ]には　およそ　130人[にん]が　乗[の]って　いました。', 'About 130 people were on the train.'],
+            ['5人[にん]が　けがを　しました。', 'Five people were hurt.'],
+            ['ほかの　人[ひと]も　みんな、電車[でんしゃ]から　外[そと]に　出[で]ました。', 'All the other people got out of the train too.'],
+            ['どうして　事故[じこ]が　あったか、まだ　わかりません。', 'It is not yet known why the accident happened.'],
+            ['国[くに]の　人[ひと]が　調[しら]べて　います。', 'People from the government are looking into it.', 'They are investigators from the Japan Transport Safety Board (運輸安全委員会).'],
+          ],
+        },
+        N4: {
+          title: '京成[けいせい]押上線[おしあげせん]で電車[でんしゃ]が脱線[だっせん]　5人[にん]がけが',
+          lines: [
+            ['二十三日[にじゅうさんにち]の午前[ごぜん]8時[じ]40分[ぷん]ごろ、東京都[とうきょうと]墨田区[すみだく]の京成[けいせい]押上線[おしあげせん]で、電車[でんしゃ]が脱線[だっせん]しました。', 'At around 8:40 a.m. on the 23rd, a train derailed on the Keisei Oshiage Line in Sumida Ward, Tokyo.', '脱線 means that a train comes off the rails.'],
+            ['電車[でんしゃ]は8両[りょう]で、前[まえ]から3番目[ばんめ]と4番目[ばんめ]の車両[しゃりょう]が線路[せんろ]から外[はず]れたということです。', 'The train had eight cars, and the third and fourth from the front reportedly came off the track.', '両 counts train cars; 車両 is a train car.'],
+            ['押上駅[おしあげえき]を出[で]てすぐに大[おお]きく揺[ゆ]れたので、運転士[うんてんし]が急[いそ]いで電車[でんしゃ]を止[と]めました。', 'It shook strongly just after leaving Oshiage Station, so the driver stopped the train in a hurry.', '運転士 is a train driver.'],
+            ['乗[の]っていたおよそ130人[にん]は、全員[ぜんいん]電車[でんしゃ]の外[そと]に避難[ひなん]しました。', 'The approximately 130 people on board were all evacuated from the train.'],
+            ['20代[だい]から80代[だい]の5人[にん]がけがをして、そのうち一人[ひとり]は重[おも]いけがです。', 'Five people from their 20s to their 80s were hurt, one of them seriously.', '20代 means "in one\'s twenties".'],
+            ['事故[じこ]の原因[げんいん]はまだわかっていないので、国[くに]の調査官[ちょうさかん]が調[しら]べています。', 'The cause of the accident is not yet known, so government investigators are looking into it.', '調査官 is an investigator.'],
+            ['押上線[おしあげせん]の一部[いちぶ]では電車[でんしゃ]が止[と]まり、ほかの線[せん]にも遅[おく]れが出[で]ました。', 'Trains stopped on part of the Oshiage Line, and there were delays on other lines too.'],
+          ],
+        },
+        N3: {
+          title: '京成[けいせい]押上線[おしあげせん]で列車[れっしゃ]脱線[だっせん]、乗客[じょうきゃく]5人[にん]けが　運輸[うんゆ]安全[あんぜん]委員会[いいんかい]が調査[ちょうさ]',
+          lines: [
+            ['二十三日[にじゅうさんにち]午前[ごぜん]8時[じ]40分[ぷん]ごろ、東京都[とうきょうと]墨田区[すみだく]の京成[けいせい]押上線[おしあげせん]押上駅[おしあげえき]と京成曳舟駅[けいせいひきふねえき]の間[あいだ]で、8両[りょう]編成[へんせい]の普通[ふつう]列車[れっしゃ]が脱線[だっせん]した。', 'At around 8:40 a.m. on the 23rd, an eight-car local train derailed between Oshiage and Keisei Hikifune stations on the Keisei Oshiage Line in Sumida Ward, Tokyo.', '〜両編成 says how many cars a train is made up of. 普通列車 is a local train.'],
+            ['国土交通省[こくどこうつうしょう]によると、脱線[だっせん]したのは3両目[りょうめ]と4両目[りょうめ]で、20代[だい]から80代[だい]の乗客[じょうきゃく]5人[にん]がけがをし、うち一人[ひとり]が重傷[じゅうしょう]だという。', 'According to the transport ministry, the third and fourth cars derailed, and five passengers from their 20s to their 80s were hurt, one of them seriously.', '重傷 is a serious injury; a light one is 軽傷.'],
+            ['押上駅[おしあげえき]を出[で]て約[やく]160メートル走[はし]ったところで大[おお]きな振動[しんどう]があり、運転士[うんてんし]が非常[ひじょう]ブレーキで列車[れっしゃ]を止[と]めたとされる。', 'It is said that there was a big jolt about 160 metres after leaving Oshiage Station, and the driver stopped the train with the emergency brake.', '振動 is a vibration, a shaking. 〜とされる means "is said to".'],
+            ['車内[しゃない]にはおよそ130人[にん]の乗客[じょうきゃく]がいたが、全員[ぜんいん]が避難[ひなん]した。', 'There were about 130 passengers inside, and all of them were evacuated.'],
+            ['事故[じこ]の原因[げんいん]はわかっておらず、国[くに]の運輸[うんゆ]安全[あんぜん]委員会[いいんかい]は鉄道[てつどう]事故[じこ]調査官[ちょうさかん]3人[にん]を現地[げんち]に派遣[はけん]し、調査[ちょうさ]を始[はじ]めた。', 'The cause is not known, and the Japan Transport Safety Board sent three railway accident investigators to the site and began an investigation.', '〜ておらず is the written form of 〜ていなくて. 派遣 means sending someone to do a job.'],
+            ['この事故[じこ]で押上[おしあげ]と八広[やひろ]の間[あいだ]の運転[うんてん]が見合[みあ]わせとなり、直通[ちょくつう]運転[うんてん]をしている京急線[けいきゅうせん]などにも影響[えいきょう]が広[ひろ]がった。', 'Because of the accident, services between Oshiage and Yahiro were suspended, and the effects spread to the Keikyu Line and others that run through trains with it.', '運転見合わせ is what stations announce when trains are stopped. 直通運転 means trains running through from one line onto another.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-23-atrociraptor-strong-skull',
+      date: '2026-12-23',
+      emoji: '🦖',
+      titleEn: 'The small dinosaur Atrociraptor may have had a strong bite, says a study with Hokkaido University',
+      sources: [
+        { name: 'Hokkaido University', url: 'https://www.hokudai.ac.jp/' },
+        { name: 'University of Calgary', url: 'https://news.ucalgary.ca/news/rare-fossils-pit-bull-among-raptors-found-near-drumheller' },
+        { name: 'CBC', url: 'https://www.cbc.ca/news/science/atrociraptor-fossils-9.7462212' },
+        { name: 'Phys.org', url: 'https://phys.org/news/2026-12-rare-fossils-pit-bull-raptors.html' },
+        { name: 'Geology Page', url: 'https://www.geologypage.com/2026/12/atrociraptor-fossil-skull-bones-robust-raptor.html' },
+      ],
+      quiz: [
+        ['Where were the bones found?', 'In Canada', 'In Hokkaido', 'In Mongolia', 'In China'],
+        ['What did the researchers learn about the dinosaur\'s head?', 'It was wide', 'It was very long and thin', 'It had three horns', 'It had no teeth'],
+        ['What may this dinosaur have been good at?', 'Biting hard', 'Swimming', 'Flying', 'Climbing trees'],
+      ],
+      levels: {
+        N5: {
+          title: '小[ちい]さい　恐竜[きょうりゅう]　かむ　力[ちから]が　強[つよ]かったかもしれません',
+          lines: [
+            ['アトロキラプトルは　小[ちい]さい　恐竜[きょうりゅう]です。', 'Atrociraptor is a small dinosaur.', '恐竜 is a dinosaur.'],
+            ['およそ　7000万年前[まんねんまえ]に　いました。', 'It lived about 70 million years ago.'],
+            ['ほかの　動物[どうぶつ]の　肉[にく]を　食[た]べました。', 'It ate the meat of other animals.'],
+            ['カナダで　この　恐竜[きょうりゅう]の　頭[あたま]の　骨[ほね]が　見[み]つかりました。', 'Bones from the head of this dinosaur were found in Canada.', '骨 is a bone. The researchers think they are very likely from Atrociraptor, but are not 100% certain.'],
+            ['カナダや　北海道大学[ほっかいどうだいがく]の　人[ひと]が　骨[ほね]を　調[しら]べました。', 'People from Canada and Hokkaido University examined the bones.'],
+            ['この　恐竜[きょうりゅう]の　頭[あたま]は　広[ひろ]くて、強[つよ]い　形[かたち]でした。', 'This dinosaur\'s head was wide and had a strong shape.'],
+            ['かむ　力[ちから]も　強[つよ]かったかもしれません。', 'Its bite may have been strong too.', 'かむ means to bite. 〜かもしれません means "may, might".'],
+          ],
+        },
+        N4: {
+          title: '小[ちい]さい恐竜[きょうりゅう]「アトロキラプトル」　かむ力[ちから]が強[つよ]かった可能性[かのうせい]',
+          lines: [
+            ['カナダの大学[だいがく]や北海道大学[ほっかいどうだいがく]などの研究[けんきゅう]グループが、「アトロキラプトル」という恐竜[きょうりゅう]の頭[あたま]の骨[ほね]を調[しら]べました。', 'A research group from universities in Canada, Hokkaido University and others examined bones from the head of a dinosaur called "Atrociraptor".', 'Atrociraptor also appears in the film "Jurassic World Dominion".'],
+            ['アトロキラプトルは、およそ7000万年前[まんねんまえ]に今[いま]のカナダに住[す]んでいた、肉[にく]を食[た]べる恐竜[きょうりゅう]です。', 'Atrociraptor was a meat-eating dinosaur that lived in what is now Canada about 70 million years ago.'],
+            ['長[なが]さは2メートルから3メートルぐらいだったと考[かんが]えられています。', 'It is thought to have been about 2 to 3 metres long.'],
+            ['今[いま]まではあごの骨[ほね]しか見[み]つかっていなかったので、頭[あたま]の形[かたち]がよくわかりませんでした。', 'Until now only jaw bones had been found, so the shape of its head was not well known.', 'あご is the jaw.'],
+            ['今回[こんかい]、目[め]の上[うえ]にある骨[ほね]が二[ふた]つ見[み]つかり、頭[あたま]の幅[はば]が広[ひろ]かったことがわかりました。', 'This time two bones from above the eyes were found, showing that its head was wide.', '幅 means width.'],
+            ['研究[けんきゅう]グループは、同[おな]じ仲間[なかま]の「ヴェロキラプトル」より、かむ力[ちから]が強[つよ]かったかもしれないと考[かんが]えています。', 'The research group thinks its bite may have been stronger than that of its relative "Velociraptor".', '仲間 here means an animal of the same group.'],
+            ['ただし、骨[ほね]は別々[べつべつ]に見[み]つかったので、同[おな]じ種類[しゅるい]の恐竜[きょうりゅう]かどうかは、まだはっきりしていません。', 'However, the bones were found separately, so it is not yet certain whether they are from the same kind of dinosaur.', 'ただし means "however, but note that". The new bones were found apart from the jaw bones.'],
+          ],
+        },
+        N3: {
+          title: '小型[こがた]恐竜[きょうりゅう]アトロキラプトル、強[つよ]いかむ力[ちから]か　頑丈[がんじょう]な頭骨[とうこつ]の化石[かせき]を分析[ぶんせき]',
+          lines: [
+            ['カナダのカルガリー大学[だいがく]や北海道大学[ほっかいどうだいがく]などの研究[けんきゅう]グループは、小型[こがた]の肉食[にくしょく]恐竜[きょうりゅう]「アトロキラプトル」のものとみられる頭[あたま]の骨[ほね]の化石[かせき]を分析[ぶんせき]し、カナダの科学誌[かがくし]に発表[はっぴょう]した。', 'A research group from the University of Calgary in Canada, Hokkaido University and others analysed fossil head bones thought to belong to the small meat-eating dinosaur "Atrociraptor", and published the results in a Canadian science journal.', 'The paper is in the Canadian Journal of Earth Sciences. Yoshitsugu Kobayashi of the Hokkaido University Museum took part.'],
+            ['化石[かせき]はカナダ西部[せいぶ]アルバータ州[しゅう]のおよそ7000万年前[まんねんまえ]の地層[ちそう]で見[み]つかったもので、目[め]の上[うえ]にあたる「前頭骨[ぜんとうこつ]」と呼[よ]ばれる骨[ほね]が二[ふた]つある。', 'The fossils were found in rock layers about 70 million years old in the province of Alberta in western Canada, and consist of two bones called "frontal bones", from above the eyes.', '地層 is a layer of earth or rock. 〜にあたる means "to correspond to".'],
+            ['アトロキラプトルは2004年[ねん]に名前[なまえ]がつけられたが、これまではあごの骨[ほね]しか知[し]られておらず、頭[あたま]全体[ぜんたい]の形[かたち]はよくわかっていなかった。', 'Atrociraptor was named in 2004, but until now only its jaw bones were known, and the shape of the whole head was not well understood.'],
+            ['分析[ぶんせき]の結果[けっか]、頭骨[とうこつ]は幅[はば]が広[ひろ]く頑丈[がんじょう]で、近[ちか]い仲間[なかま]のヴェロキラプトルよりも強[つよ]い力[ちから]でかむことができた可能性[かのうせい]があるという。', 'The analysis showed that the skull was wide and sturdy, and the animal may have been able to bite with more force than its close relative Velociraptor.', '頭骨 is a skull; 頑丈 means sturdy, solidly built.'],
+            ['研究者[けんきゅうしゃ]は、犬[いぬ]にたとえるなら、ヴェロキラプトルの頭[あたま]の形[かたち]はコリー、アトロキラプトルはピットブルに似[に]ていると説明[せつめい]している。', 'A researcher explains that, compared to dogs, the shape of Velociraptor\'s head is like a collie\'s and Atrociraptor\'s like a pit bull\'s.', '〜にたとえる means to compare to, to liken to. A collie has a long, narrow head; a pit bull has a wide, heavy one.'],
+            ['ただし、あごの骨[ほね]とは別[べつ]の場所[ばしょ]で見[み]つかったため、同[おな]じ種類[しゅるい]の恐竜[きょうりゅう]だと完全[かんぜん]に証明[しょうめい]されたわけではない。', 'However, because they were found separately from the jaw bones, it has not been completely proven that they are from the same species of dinosaur.', '〜わけではない means "it does not mean that".'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-22-futaba-evacuation-lifted',
       date: '2026-12-22',
       emoji: '🏡',
