@@ -27,6 +27,168 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-24-year-end-heavy-snow',
+      date: '2026-12-24',
+      emoji: '❄️',
+      titleEn: 'Heavy snow may fall along the Sea of Japan side on the 26th and 27th, just as people travel home for New Year',
+      sources: [
+        { name: 'Kyodo', url: 'https://news.yahoo.co.jp/articles/897e1410fb98f85b04789acbaeefe817e8d11dde' },
+        { name: 'Tokyo Shimbun', url: 'https://www.tokyo-np.co.jp/article/537191' },
+        { name: 'tenki.jp', url: 'https://tenki.jp/forecaster/t_yoshida/2026/12/24/41747.html' },
+        { name: 'FNN', url: 'https://topics.smt.docomo.ne.jp/article/fnn/nation/fnn-1177265' },
+      ],
+      quiz: [
+        ['When may a lot of snow fall?', 'On the 26th and 27th', 'On the 24th only', 'On New Year\'s Day only', 'In February'],
+        ['Where may it snow the most?', 'On the Sea of Japan side', 'In Okinawa', 'Only in Tokyo', 'On small islands in the Pacific'],
+        ['What does the Meteorological Agency ask people who are travelling to do?', 'Check the newest weather information', 'Travel only by plane', 'Leave on the 27th', 'Buy new shoes'],
+      ],
+      levels: {
+        N5: {
+          title: '二十六日[にじゅうろくにち]から　雪[ゆき]が　たくさん　降[ふ]るかもしれません',
+          lines: [
+            ['二十六日[にじゅうろくにち]と　二十七日[にじゅうしちにち]は、とても　寒[さむ]く　なります。', 'It will get very cold on the 26th and 27th.'],
+            ['日本海[にほんかい]の　近[ちか]くでは、雪[ゆき]が　たくさん　降[ふ]るかもしれません。', 'Near the Sea of Japan, a lot of snow may fall.', '日本海 is the Sea of Japan, between Japan and the Asian continent. Its coast gets some of the heaviest snow in the world.'],
+            ['大阪[おおさか]でも　雪[ゆき]が　降[ふ]るかもしれません。', 'It may snow in Osaka too.'],
+            ['年[とし]の　終[お]わりには、たくさんの　人[ひと]が　家族[かぞく]の　家[いえ]に　帰[かえ]ります。', 'At the end of the year, many people go back to their family\'s home.', 'Going back to your home town for New Year is called 帰省.'],
+            ['雪[ゆき]で　電車[でんしゃ]や　バスが　止[と]まるかもしれません。', 'Trains and buses may stop because of the snow.'],
+            ['気象庁[きしょうちょう]は、出[で]かける　人[ひと]に、新[あたら]しい　天気[てんき]の　情報[じょうほう]を　見[み]るように　言[い]って　います。', 'The Meteorological Agency is telling people who are going out to look at the newest weather information.', '気象庁 is the Japan Meteorological Agency, the government\'s weather office. 〜ように言う means "to tell someone to …".'],
+          ],
+        },
+        N4: {
+          title: '26日[にち]から27日[にち]に大雪[おおゆき]の可能性[かのうせい]　日本海[にほんかい]側[がわ]で注意[ちゅうい]',
+          lines: [
+            ['気象庁[きしょうちょう]は二十四日[にじゅうよっか]、二十六日[にじゅうろくにち]から二十七日[にじゅうしちにち]にかけて大雪[おおゆき]になるおそれがあると発表[はっぴょう]しました。', 'The Meteorological Agency announced on the 24th that there is a risk of heavy snow from the 26th to the 27th.'],
+            ['この冬[ふゆ]でいちばん冷[つめ]たい空気[くうき]が、日本[にほん]の上[うえ]に入[はい]ってくるからです。', 'This is because the coldest air of this winter so far will come in over Japan.'],
+            ['北日本[きたにほん]から西日本[にしにほん]の日本海[にほんかい]側[がわ]を中心[ちゅうしん]に、雪[ゆき]がたくさん降[ふ]る可能性[かのうせい]があります。', 'A lot of snow may fall, mainly on the Sea of Japan side from northern to western Japan.', '日本海側 is the side of Japan that faces the Sea of Japan; the other side is 太平洋側, the Pacific side.'],
+            ['大阪[おおさか]などでも、初[はじ]めての雪[ゆき]が降[ふ]るかもしれません。', 'In Osaka and other places too, the first snow of the season may fall.', 'The first snow of the season is called 初雪.'],
+            ['道路[どうろ]が凍[こお]ったり、電車[でんしゃ]やバスが遅[おく]れたりする可能性[かのうせい]があります。', 'Roads may freeze, and trains and buses may be delayed.'],
+            ['年末[ねんまつ]は、ふるさとに帰[かえ]る人[ひと]や旅行[りょこう]に行[い]く人[ひと]が多[おお]い時期[じき]です。', 'The end of the year is a time when many people go back to their home towns or go on trips.'],
+            ['気象庁[きしょうちょう]は、出[で]かける前[まえ]に新[あたら]しい天気[てんき]の情報[じょうほう]を確認[かくにん]するように呼[よ]びかけています。', 'The Meteorological Agency is urging people to check the newest weather information before they go out.'],
+          ],
+        },
+        N3: {
+          title: '今季[こんき]一番[いちばん]の寒気[かんき]、26日[にち]から大雪[おおゆき]の可能性[かのうせい]　帰省[きせい]に注意[ちゅうい]',
+          lines: [
+            ['気象庁[きしょうちょう]は二十四日[にじゅうよっか]、二十六日[にじゅうろくにち]から二十七日[にじゅうしちにち]にかけて、北日本[きたにほん]から西日本[にしにほん]の日本海[にほんかい]側[がわ]を中心[ちゅうしん]に大雪[おおゆき]となるおそれがあると発表[はっぴょう]した。', 'The Meteorological Agency announced on the 24th that there is a risk of heavy snow from the 26th to the 27th, mainly on the Sea of Japan side from northern to western Japan.'],
+            ['今季[こんき]一番[いちばん]の強[つよ]い寒気[かんき]が流[なが]れ込[こ]むためで、地域[ちいき]によっては警報[けいほう]級[きゅう]の大雪[おおゆき]になる可能性[かのうせい]がある。', 'This is because the strongest cold air of the season will flow in, and in some areas the snow may be heavy enough for a warning.', '警報級 means "at warning level": bad enough that the agency would issue a 警報, a weather warning.'],
+            ['日本気象協会[にほんきしょうきょうかい]によると、山陰[さんいん]や北陸[ほくりく]では短[みじか]い時間[じかん]に雪[ゆき]が急激[きゅうげき]に積[つ]もるおそれもあるという。', 'According to the Japan Weather Association, in San\'in and Hokuriku there is also a risk of snow piling up rapidly in a short time.', '山陰 is the Sea of Japan coast of western Honshu (Tottori, Shimane); 北陸 is the coast further north-east (Fukui, Ishikawa, Toyama, Niigata). Sudden heavy snowfall is called ドカ雪.'],
+            ['西日本[にしにほん]の平地[へいち]でも雪[ゆき]の積[つ]もる所[ところ]があるとみられ、大阪[おおさか]などで初雪[はつゆき]が観測[かんそく]される可能性[かのうせい]もある。', 'Snow is expected to settle in some places even on low ground in western Japan, and the first snow of the season may be observed in Osaka and elsewhere.'],
+            ['気象庁[きしょうちょう]は、積雪[せきせつ]や路面[ろめん]の凍結[とうけつ]による交通[こうつう]の乱[みだ]れのほか、雪崩[なだれ]などにも注意[ちゅうい]を呼[よ]びかけている。', 'The agency is calling for caution about avalanches and other dangers, as well as disruption to transport from settled snow and icy roads.', '雪崩 (avalanche) has a special reading, なだれ.'],
+            ['年末[ねんまつ]の帰省[きせい]の時期[じき]と重[かさ]なるため、移動[いどう]する人[ひと]には最新[さいしん]の気象[きしょう]情報[じょうほう]を確認[かくにん]するよう求[もと]めている。', 'As this coincides with the time when people go home for the end of the year, it is asking those who travel to check the latest weather information.', '帰省 is going back to your home town, above all at New Year and during Obon in August.'],
+            ['北日本[きたにほん]の日本海[にほんかい]側[がわ]などでは三十日[さんじゅうにち]ごろからも雪[ゆき]の量[りょう]がかなり多[おお]くなる可能性[かのうせい]があり、年明[としあ]けにかけて注意[ちゅうい]が必要[ひつよう]だ。', 'On the Sea of Japan side of northern Japan and elsewhere, there may be a great deal of snow from around the 30th too, and care is needed into the new year.', 'The agency put out an early notice of snow so heavy that it comes about once in ten years for the time of year.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-24-vitamin-a-memory-mice',
+      date: '2026-12-24',
+      emoji: '🥕',
+      titleEn: 'Vitamin A may help memory: University of Tokyo and Toyama researchers see an effect in mice',
+      sources: [
+        { name: 'Molecular Brain', url: 'https://link.springer.com/article/10.1186/s13041-026-01357-4' },
+        { name: 'University of Toyama', url: 'https://www.u-toyama.ac.jp/news-topics/145888/' },
+        { name: 'Mynavi News', url: 'https://news.mynavi.jp/techplus/article/20261223-5590616/' },
+      ],
+      quiz: [
+        ['Which animals did the researchers study?', 'Mice', 'Dogs', 'Monkeys', 'Rabbits'],
+        ['What happened when they were given a substance made from vitamin A?', 'Their memory got better', 'They slept longer', 'They grew bigger', 'They ran faster'],
+        ['What is not known yet?', 'Whether it works the same way in people', 'Whether carrots have vitamin A', 'Whether mice have a memory', 'Which universities did the study'],
+      ],
+      levels: {
+        N5: {
+          title: 'ビタミンAは　頭[あたま]に　いいですか？　ネズミで　調[しら]べました',
+          lines: [
+            ['ビタミンAは　体[からだ]に　大切[たいせつ]な　ものです。', 'Vitamin A is something important for the body.'],
+            ['にんじんや　卵[たまご]などを　食[た]べると、体[からだ]に　入[はい]ります。', 'It gets into the body when you eat things like carrots and eggs.', 'Carrots have β-carotene, which the body turns into vitamin A.'],
+            ['東京大学[とうきょうだいがく]や　富山大学[とやまだいがく]の　人[ひと]が、ネズミで　ビタミンAの　働[はたら]きを　調[しら]べました。', 'People from the University of Tokyo and the University of Toyama used mice to study what vitamin A does.', 'ネズミ is a mouse or rat. Laboratory mice are usually called マウス.'],
+            ['ビタミンAから　できる　ものを　ネズミの　頭[あたま]の　中[なか]に　入[い]れました。', 'They put something that is made from vitamin A inside the mice\'s heads.', 'It is retinoic acid, which the body makes from vitamin A. It went into a part of the brain that is important for memory.'],
+            ['ネズミは　前[まえ]に　見[み]た　物[もの]を　よく　覚[おぼ]えて　いました。', 'The mice remembered well the things they had seen before.'],
+            ['人[ひと]も　同[おな]じか　どうかは、まだ　わかりません。', 'It is not yet known whether it is the same in people.'],
+          ],
+        },
+        N4: {
+          title: 'ビタミンAに記憶[きおく]をよくする働[はたら]きか　東京大学[とうきょうだいがく]などがマウスで研究[けんきゅう]',
+          lines: [
+            ['東京大学[とうきょうだいがく]や富山大学[とやまだいがく]などの研究[けんきゅう]チームが、ビタミンAと記憶[きおく]の関係[かんけい]を調[しら]べました。', 'A research team from the University of Tokyo, the University of Toyama and others studied the relationship between vitamin A and memory.'],
+            ['ビタミンAは、体[からだ]の中[なか]で「レチノイン酸[さん]」というものに変[か]わって働[はたら]きます。', 'Vitamin A works by changing into something called "retinoic acid" in the body.'],
+            ['チームは、マウスの脳[のう]の、記憶[きおく]に大切[たいせつ]な部分[ぶぶん]にレチノイン酸[さん]を入[い]れました。', 'The team put retinoic acid into the part of the mice\'s brains that is important for memory.', 'This part is the hippocampus, 海馬 in Japanese.'],
+            ['すると、マウスは前[まえ]に見[み]た物[もの]や、前[まえ]に会[あ]ったほかのマウスをよく覚[おぼ]えていました。', 'Then the mice remembered well things they had seen before and other mice they had met before.'],
+            ['反対[はんたい]に、レチノイン酸[さん]が働[はたら]かないようにすると、記憶[きおく]する力[ちから]が弱[よわ]くなりました。', 'On the other hand, when they stopped the retinoic acid from working, the power to remember became weaker.'],
+            ['ただ、これはマウスの研究[けんきゅう]で、人[ひと]でも同[おな]じかどうかはまだわかっていません。', 'However, this is a study of mice, and it is not yet known whether it is the same in people.'],
+            ['ビタミンAをたくさん食[た]べれば記憶[きおく]がよくなる、とは言[い]えません。', 'It cannot be said that your memory will get better if you eat a lot of vitamin A.', 'Too much vitamin A can also be bad for you.'],
+          ],
+        },
+        N3: {
+          title: 'ビタミンAが記憶力[きおくりょく]を高[たか]める可能性[かのうせい]　東京大学[とうきょうだいがく]などがマウスで確認[かくにん]',
+          lines: [
+            ['ビタミンAに記憶力[きおくりょく]を高[たか]める働[はたら]きがあることをマウスの実験[じっけん]で確[たし]かめたと、東京大学[とうきょうだいがく]や富山大学[とやまだいがく]などの研究[けんきゅう]チームが発表[はっぴょう]した。', 'A research team from the University of Tokyo, the University of Toyama and others announced that it had confirmed in experiments on mice that vitamin A works to improve memory.'],
+            ['チームは、ビタミンAが体内[たいない]で変化[へんか]してできる「レチノイン酸[さん]」を、記憶[きおく]をつかさどる脳[のう]の海馬[かいば]に投与[とうよ]した。', 'The team gave "retinoic acid", which forms when vitamin A changes inside the body, to the hippocampus, the part of the brain in charge of memory.', '海馬 is the hippocampus; the word is also written for the seahorse, whose shape it resembles. 投与する means to give a medicine or substance.'],
+            ['その結果[けっか]、物[もの]を見分[みわ]ける記憶[きおく]と、ほかのマウスを見分[みわ]ける記憶[きおく]の両方[りょうほう]が向上[こうじょう]した。', 'As a result, both the memory for telling objects apart and the memory for telling other mice apart improved.'],
+            ['逆[ぎゃく]に、レチノイン酸[さん]を受[う]け取[と]る分子[ぶんし]の働[はたら]きを妨[さまた]げると、記憶[きおく]の能力[のうりょく]は低下[ていか]したという。', 'Conversely, when they blocked the molecule that receives retinoic acid, the ability to remember declined, they say.', 'Such a molecule is called a receptor, 受容体.'],
+            ['記憶[きおく]に関[かか]わる遺伝子[いでんし]の働[はたら]きが活発[かっぱつ]になることで、記憶力[きおくりょく]が高[たか]まるとみられる。', 'It is thought that memory improves because genes involved in memory become more active.'],
+            ['ただし、研究[けんきゅう]はマウスなどを使[つか]った段階[だんかい]で、食事[しょくじ]でビタミンAを増[ふ]やせば人[ひと]の記憶力[きおくりょく]が上[あ]がるとは言[い]えない。', 'However, the research is still at the stage of using mice and the like, and it cannot be said that people\'s memory will improve if they take in more vitamin A in their food.', 'The team also used cells grown in the laboratory.'],
+            ['チームは、年齢[ねんれい]に伴[ともな]う記憶力[きおくりょく]の低下[ていか]や認知症[にんちしょう]の研究[けんきゅう]に役立[やくだ]つことを期待[きたい]している。', 'The team hopes it will be useful for research on the decline of memory with age and on dementia.', '認知症 is dementia.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-24-matsushima-still-number-one',
+      date: '2026-12-24',
+      emoji: '🏓',
+      titleEn: 'Table tennis: Sora Matsushima, 19, is still world No. 1 as the year draws to a close',
+      sources: [
+        { name: 'Takkyu Okoku', url: 'https://news.yahoo.co.jp/articles/62e343086a325fa542cd783363b676371ddc7ad3' },
+        { name: 'Olympics.com', url: 'https://www.olympics.com/ja/news/table-tennis-matsushima-sora-men-singles-no-1-top-things-to-know' },
+        { name: 'Olympics.com (2026 review)', url: 'https://www.olympics.com/ja/news/japan-table-tennis-2026-review' },
+        { name: 'Rallys', url: 'https://rallys.online/worldranking/2026-41worldranking-m/' },
+      ],
+      quiz: [
+        ['What sport does Sora Matsushima play?', 'Table tennis', 'Tennis', 'Badminton', 'Judo'],
+        ['When did he first become world No. 1?', 'In October', 'In January', 'Last year', 'This week'],
+        ['How long had it been since a Japanese man was No. 1?', '46 years', '4 years', '19 years', '100 years'],
+      ],
+      levels: {
+        N5: {
+          title: '卓球[たっきゅう]の　松島[まつしま]選手[せんしゅ]　今週[こんしゅう]も　世界[せかい]で　1位[い]です',
+          lines: [
+            ['松島[まつしま]輝空[そら]選手[せんしゅ]は　卓球[たっきゅう]の　選手[せんしゅ]です。', 'Sora Matsushima is a table tennis player.', '卓球 is table tennis. 選手 after a name means "player" and is used instead of さん in sports news.'],
+            ['今[いま]　19歳[さい]です。', 'He is 19 years old now.'],
+            ['10月[がつ]に、初[はじ]めて　世界[せかい]で　1位[い]に　なりました。', 'In October, he became No. 1 in the world for the first time.', '1位 is first place.'],
+            ['日本[にほん]の　男[おとこ]の　選手[せんしゅ]が　1位[い]に　なったのは、46年[ねん]ぶりです。', 'It was the first time in 46 years that a Japanese man had become No. 1.', '〜ぶり means "for the first time in …".'],
+            ['二十一日[にじゅういちにち]の　ランキングでも、松島[まつしま]選手[せんしゅ]は　1位[い]でした。', 'In the ranking of the 21st too, Matsushima was No. 1.', 'The world ranking comes out every week.'],
+            ['2位[い]は　中国[ちゅうごく]の　選手[せんしゅ]です。', 'No. 2 is a player from China.'],
+            ['日本[にほん]の　女[おんな]の　選手[せんしゅ]も　強[つよ]くて、4人[にん]が　10位[い]までに　入[はい]って　います。', 'Japan\'s women are strong too: four of them are in the top 10.'],
+          ],
+        },
+        N4: {
+          title: '卓球[たっきゅう]の松島[まつしま]輝空[そら]選手[せんしゅ]　世界[せかい]ランキング1位[い]を守[まも]る',
+          lines: [
+            ['二十一日[にじゅういちにち]に卓球[たっきゅう]の新[あたら]しい世界[せかい]ランキングが発表[はっぴょう]されました。', 'The new table tennis world ranking was announced on the 21st.'],
+            ['男子[だんし]シングルスでは、19歳[さい]の松島[まつしま]輝空[そら]選手[せんしゅ]が1位[い]を守[まも]りました。', 'In the men\'s singles, 19-year-old Sora Matsushima kept his No. 1 place.'],
+            ['松島[まつしま]選手[せんしゅ]は10月[がつ]に初[はじ]めて世界[せかい]1位[い]になりました。', 'Matsushima became world No. 1 for the first time in October.'],
+            ['日本[にほん]の男子[だんし]選手[せんしゅ]が1位[い]になるのは、1980年[ねん]の小野[おの]誠治[せいじ]さんから46年[ねん]ぶりのことでした。', 'It was the first time in 46 years, since Seiji Ono in 1980, that a Japanese man had become No. 1.'],
+            ['今年[ことし]は7月[がつ]にアメリカ、10月[がつ]に中国[ちゅうごく]で行[おこな]われた大[おお]きな大会[たいかい]で優勝[ゆうしょう]しています。', 'This year he won big tournaments held in the United States in July and in China in October.', 'These are the US Smash and the China Smash, two of the "Grand Smash" events, the biggest on the tour.'],
+            ['日本[にほん]の男子[だんし]は、4位[い]に張本[はりもと]智和[ともかず]選手[せんしゅ]、9位[い]に戸上[とがみ]隼輔[しゅんすけ]選手[せんしゅ]も入[はい]っています。', 'Among Japan\'s men, Tomokazu Harimoto is also there in 4th place and Shunsuke Togami in 9th.'],
+            ['女子[じょし]も4人[にん]が10位[い]までに入[はい]っていて、日本[にほん]の選手[せんしゅ]は男女[だんじょ]で7人[にん]になります。', 'Four women are in the top 10 as well, making seven Japanese players, men and women together.'],
+          ],
+        },
+        N3: {
+          title: '卓球[たっきゅう]・松島[まつしま]輝空[そら]、世界[せかい]ランキング1位[い]を維持[いじ]　トップ10に日本[にほん]勢[ぜい]7人[にん]',
+          lines: [
+            ['二十一日[にじゅういちにち]に発表[はっぴょう]された卓球[たっきゅう]の世界[せかい]ランキングで、男子[だんし]シングルスの松島[まつしま]輝空[そら]が1位[い]を維持[いじ]した。', 'In the table tennis world ranking announced on the 21st, Sora Matsushima kept No. 1 in the men\'s singles.', 'Newspapers often leave out 選手 after an athlete\'s name in results.'],
+            ['7680ポイントを獲得[かくとく]しており、2位[い]の王楚欽[おうそきん]（中国[ちゅうごく]）との差[さ]は942ポイントある。', 'He has 7,680 points, 942 more than No. 2, Wang Chuqin of China.', '王楚欽 is Wang Chuqin; おうそきん is the Japanese reading of the characters.'],
+            ['19歳[さい]の松島[まつしま]は10月[がつ]、日本[にほん]男子[だんし]としては1980年[ねん]の小野[おの]誠治[せいじ]以来[いらい]46年[ねん]ぶりに世界[せかい]1位[い]となった。', 'In October, the 19-year-old Matsushima became the first Japanese man to be world No. 1 in 46 years, since Seiji Ono in 1980.', '〜以来 means "since".'],
+            ['7月[がつ]にアメリカ、10月[がつ]には中国[ちゅうごく]で開[ひら]かれた「グランドスマッシュ」を制[せい]し、今年[ことし]は大[おお]きく飛躍[ひやく]した。', 'He won the "Grand Smash" events held in the United States in July and in China in October, and made a big leap forward this year.', '制する means to win, to take a tournament. Grand Smashes are the biggest events on the tour.'],
+            ['男子[だんし]では張本[はりもと]智和[ともかず]が4位[い]、戸上[とがみ]隼輔[しゅんすけ]が9位[い]で、日本[にほん]勢[ぜい]3人[にん]がトップ10に入[はい]っている。', 'Among the men, Tomokazu Harimoto is 4th and Shunsuke Togami 9th, so three Japanese players are in the top 10.', '勢 (read ぜい) after a country means its players as a group.'],
+            ['女子[じょし]も3位[い]の張本[はりもと]美和[みわ]、6位[い]の早田[はやた]ひなら4人[にん]がトップ10に名[な]を連[つら]ねた。', 'Four women are also on the top 10 list, among them Miwa Harimoto in 3rd and Hina Hayata in 6th.', 'Miwa is Tomokazu Harimoto\'s younger sister. 名を連ねる means to be on a list with others.'],
+            ['松島[まつしま]は、2028年[ねん]のロサンゼルス五輪[ごりん]を最大[さいだい]の目標[もくひょう]にしている。', 'Matsushima\'s biggest goal is the 2028 Los Angeles Olympics.', '五輪, "five rings", is the newspaper word for the Olympics.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-23-budget-record-151-trillion',
       date: '2026-12-23',
       emoji: '💴',
