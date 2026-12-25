@@ -27,6 +27,166 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-25-mynaportal-data-leak',
+      date: '2026-12-25',
+      emoji: '🔐',
+      titleEn: 'Data on about 300,000 people may have leaked after someone broke into online application systems used through Mynaportal',
+      sources: [
+        { name: 'Digital Agency', url: 'https://www.digital.go.jp/press/20261225_01' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/' },
+        { name: 'Keitai Watch', url: 'https://k-tai.watch.impress.co.jp/docs/news/2168134.html' },
+        { name: 'Nikkei Asia (Kyodo)', url: 'https://asia.nikkei.com/spotlight/cybersecurity/japan-government-issued-personal-ids-involved-in-online-hack' },
+      ],
+      quiz: [
+        ['How many people\'s information may have leaked?', 'About 300,000', 'About 300', 'About 3 million', 'About 30 million'],
+        ['What kind of information may have leaked?', 'Names and addresses', 'Photos of families', 'School test results', 'Train tickets'],
+        ['What can people still use?', 'Their My Number cards', 'The online applications that were stopped', 'Nothing at all', 'Only paper money'],
+      ],
+      levels: {
+        N5: {
+          title: '30万人[まんにん]の　名前[なまえ]や　住所[じゅうしょ]が　外[そと]に　出[で]たかもしれません',
+          lines: [
+            ['「マイナポータル」は　国[くに]の　サイトです。', '"Mynaportal" is a government website.', 'マイナポータル is where people use their My Number card to deal with government offices online.'],
+            ['インターネットで　役所[やくしょ]の　手続[てつづ]きが　できます。', 'You can do city hall paperwork on the internet.', '役所 is a city or ward office. 手続き is a procedure, such as reporting that you have moved.'],
+            ['十九日[じゅうくにち]、だれかが　この　手続[てつづ]きの　システムに　入[はい]ったことが　わかりました。', 'On the 19th, it was found that someone had got into the system for this paperwork.'],
+            ['30万人[まんにん]ぐらいの　名前[なまえ]や　住所[じゅうしょ]が　外[そと]に　出[で]たかもしれません。', 'The names and addresses of about 300,000 people may have got out.'],
+            ['デジタル庁[ちょう]は、すぐに　システムを　止[と]めました。', 'The Digital Agency stopped the system right away.', 'デジタル庁 is the Digital Agency, the government office for online services.'],
+            ['今[いま]も　この　手続[てつづ]きは　インターネットで　できません。', 'Even now, this paperwork cannot be done on the internet.'],
+            ['マイナンバーカードは　いつもと　同[おな]じように　使[つか]えます。', 'My Number cards can be used the same as always.', 'マイナンバーカード is the ID card with a person\'s 12-digit My Number.'],
+          ],
+        },
+        N4: {
+          title: 'マイナポータルの申請[しんせい]システムに不正[ふせい]アクセス　30万人[まんにん]の情報[じょうほう]が漏[も]れた可能性[かのうせい]',
+          lines: [
+            ['デジタル庁[ちょう]は二十五日[にじゅうごにち]、約[やく]30万人[まんにん]の個人[こじん]情報[じょうほう]が漏[も]れた可能性[かのうせい]があると発表[はっぴょう]しました。', 'The Digital Agency announced on the 25th that the personal information of about 300,000 people may have leaked.'],
+            ['国[くに]のサイト「マイナポータル」から使[つか]う申請[しんせい]システムに、不正[ふせい]アクセスがあったのです。', 'There had been unauthorized access to the application system used through the government website Mynaportal.', '不正アクセス is getting into a computer system without permission.'],
+            ['十九日[じゅうくにち]にシステムでエラーがいくつも見[み]つかり、調[しら]べて分[わ]かりました。', 'On the 19th several errors were found in the system, and it came to light when they were looked into.'],
+            ['漏[も]れたかもしれない情報[じょうほう]は、ほとんどが名前[なまえ]や住所[じゅうしょ]ですが、マイナンバーも約[やく]9000人[にん]分[ぶん]あります。', 'Most of the information that may have leaked is names and addresses, but it also includes the My Numbers of about 9,000 people.', 'マイナンバー is the 12-digit number that every resident of Japan has.'],
+            ['デジタル庁[ちょう]によると、この情報[じょうほう]が悪[わる]いことに使[つか]われたという報告[ほうこく]は、まだありません。', 'According to the Digital Agency, there are no reports yet of this information being used for anything bad.'],
+            ['システムは止[と]まっているので、急[いそ]いでいる人[ひと]は役所[やくしょ]の窓口[まどぐち]で申請[しんせい]しなければなりません。', 'The system has been stopped, so people in a hurry have to apply at the counter of their local office.'],
+            ['マイナンバーカードは、今[いま]までと同[おな]じように使[つか]うことができます。', 'My Number cards can be used the same way as before.'],
+          ],
+        },
+        N3: {
+          title: 'マイナポータルの電子[でんし]申請[しんせい]に不正[ふせい]アクセス、約[やく]30万人[まんにん]分[ぶん]の情報[じょうほう]漏[も]れか',
+          lines: [
+            ['デジタル庁[ちょう]は二十五日[にじゅうごにち]、「マイナポータル」から利用[りよう]する電子[でんし]申請[しんせい]などのシステムが不正[ふせい]アクセスを受[う]け、約[やく]30万人[まんにん]分[ぶん]の個人[こじん]情報[じょうほう]が漏[も]れた可能性[かのうせい]があると発表[はっぴょう]した。', 'The Digital Agency announced on the 25th that systems used through Mynaportal, such as the one for online applications, had been accessed without authorization, and that the personal information of about 300,000 people may have leaked.', 'マイナポータル is the government\'s website for My Number card holders.'],
+            ['大半[たいはん]は氏名[しめい]や住所[じゅうしょ]などだが、マイナンバーが約[やく]9000人[にん]分[ぶん]、銀行[ぎんこう]などの口座[こうざ]番号[ばんごう]も約[やく]1万[まん]1000人[にん]分[ぶん]含[ふく]まれるという。', 'Most of it is names, addresses and the like, but it reportedly also includes the My Numbers of about 9,000 people and the bank account numbers of about 11,000.', 'The account numbers had been entered to apply for things like child allowance.'],
+            ['同庁[どうちょう]は十九日[じゅうくにち]に複数[ふくすう]のエラーを検知[けんち]して調査[ちょうさ]を始[はじ]め、不正[ふせい]アクセスが判明[はんめい]したため、その日[ひ]のうちに二[ふた]つのサービスを停止[ていし]した。', 'The agency detected several errors on the 19th and began to investigate; when the unauthorized access came to light, it stopped two services the same day.', '同庁 means "the same agency". The other service is for people setting up a company.'],
+            ['個人[こじん]情報[じょうほう]の悪用[あくよう]などの被害[ひがい]は確認[かくにん]されておらず、マイナンバーだけで個人[こじん]情報[じょうほう]を引[ひ]き出[だ]すことはできないと説明[せつめい]している。', 'It explains that no harm such as misuse of the personal information has been confirmed, and that personal information cannot be pulled out with a My Number alone.', '〜ておらず is the written form of 〜ていなくて.'],
+            ['情報[じょうほう]が漏[も]れたおそれのある人[ひと]には、特定[とくてい]でき次第[しだい]、順次[じゅんじ]通知[つうち]する方針[ほうしん]だ。', 'It plans to notify the people whose information may have leaked, one after another, as soon as they have been identified.', '〜次第 after a verb stem means "as soon as".'],
+            ['引[ひ]っ越[こ]しやパスポートなどのオンライン申請[しんせい]は停止[ていし]が続[つづ]いており、来年[らいねん]一月[いちがつ]のできるだけ早[はや]い時期[じき]の復旧[ふっきゅう]を目指[めざ]している。', 'Online applications for things like moving house and passports remain suspended, and the agency aims to restore them as early as possible in January.', '復旧 is getting something that broke down working again.'],
+            ['一方[いっぽう]、マイナンバーカードや、カードを保険証[ほけんしょう]として使[つか]う「マイナ保険証[ほけんしょう]」は、これまでどおり利用[りよう]できる。', 'Meanwhile, My Number cards, and the "Myna health insurance card" that uses the card as proof of insurance, can be used as before.', '〜どおり means "just as".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-25-early-bedtime-height',
+      date: '2026-12-25',
+      emoji: '😴',
+      titleEn: 'Small children who go to bed before 10 grow a tiny bit more, a Tottori University study of 49,000 finds',
+      sources: [
+        { name: 'University Journal Online', url: 'https://univ-journal.jp/1004042/' },
+      ],
+      quiz: [
+        ['What did the researchers look at?', 'When children go to bed and how much they grow', 'What children eat for breakfast', 'How fast children can run', 'How many books children read'],
+        ['Which children grew a little more?', 'Those who went to bed before 10 at night', 'Those who went to bed after 10 at night', 'Those who slept in the daytime', 'Those who got up at 10'],
+        ['How big was the difference?', 'About 1 millimetre', 'About 1 centimetre', 'About 10 centimetres', 'About 1 metre'],
+      ],
+      levels: {
+        N5: {
+          title: '早[はや]く　寝[ね]る　子[こ]どもは　大[おお]きく　なりますか？',
+          lines: [
+            ['鳥取大学[とっとりだいがく]の　人[ひと]が、子[こ]どもの　寝[ね]る　時間[じかん]と　背[せ]の　高[たか]さを　調[しら]べました。', 'People at Tottori University studied children\'s bedtimes and height.', '鳥取 is a prefecture on the Sea of Japan coast. 背の高さ is a person\'s height.'],
+            ['日本[にほん]の　小[ちい]さい　子[こ]ども、4万[まん]9000人[にん]ぐらいを　調[しら]べました。', 'They studied about 49,000 small children in Japan.'],
+            ['夜[よる]　十時[じゅうじ]より　前[まえ]に　寝[ね]る　子[こ]どもは、背[せ]が　少[すこ]し　高[たか]く　なりました。', 'The children who go to bed before ten at night grew a little taller.', 'That is, a little more than the children who go to bed at ten or later.'],
+            ['でも、違[ちが]いは　1ミリぐらいです。', 'But the difference is about 1 millimetre.', 'ミリ is short for ミリメートル. The exact figure is about 0.13 cm over a year and a half.'],
+            ['とても　小[ちい]さい　違[ちが]いです。', 'It is a very small difference.'],
+            ['早[はや]く　寝[ね]たから　背[せ]が　高[たか]く　なったか　どうかは、まだ　わかりません。', 'It is not yet known whether they grew taller because they went to bed early.'],
+          ],
+        },
+        N4: {
+          title: '夜[よる]十時[じゅうじ]より前[まえ]に寝[ね]る子[こ]どもは、身長[しんちょう]が少[すこ]し大[おお]きく伸[の]びる',
+          lines: [
+            ['鳥取大学[とっとりだいがく]の研究[けんきゅう]グループが、子[こ]どもの寝[ね]る時間[じかん]と身長[しんちょう]の関係[かんけい]を調[しら]べました。', 'A research group at Tottori University studied the relationship between children\'s bedtimes and their height.'],
+            ['使[つか]ったのは、全国[ぜんこく]の約[やく]4万[まん]9000人[にん]の子[こ]どものデータです。', 'What they used was data on about 49,000 children from all over the country.'],
+            ['一歳半[いっさいはん]から三歳[さんさい]までの間[あいだ]に、身長[しんちょう]がどのくらい伸[の]びたかを比[くら]べました。', 'They compared how much the children\'s height grew between the ages of one and a half and three.'],
+            ['すると、夜[よる]十時[じゅうじ]より前[まえ]に寝[ね]る子[こ]どものほうが、約[やく]0.13センチ大[おお]きく伸[の]びていました。', 'They found that the children who went to bed before ten at night had grown about 0.13 centimetres more.'],
+            ['一[いち]ミリくらいの、とても小[ちい]さな違[ちが]いです。', 'It is a very small difference, about one millimetre.'],
+            ['日本[にほん]には「寝[ね]る子[こ]は育[そだ]つ」という言葉[ことば]があります。', 'Japan has a saying: "Children who sleep well grow well."', '寝る子は育つ is an old proverb, literally "a child who sleeps grows".'],
+            ['ただし、早[はや]く寝[ね]れば必[かなら]ず背[せ]が高[たか]くなると分[わ]かったわけではありません。', 'However, this does not mean it is now known that children will always get taller if they go to bed early.', '〜わけではない means "it does not mean that …".'],
+          ],
+        },
+        N3: {
+          title: '22時[じ]前[まえ]に寝[ね]る幼児[ようじ]は身長[しんちょう]の伸[の]びがわずかに大[おお]きい　鳥取大学[とっとりだいがく]が4万[まん]9000人[にん]を分析[ぶんせき]',
+          lines: [
+            ['鳥取大学[とっとりだいがく]の研究[けんきゅう]グループは、22時[じ]より前[まえ]に寝[ね]る子[こ]どもは、22時[じ]以降[いこう]に寝[ね]る子[こ]どもに比[くら]べて幼児期[ようじき]の身長[しんちょう]の伸[の]びが大[おお]きいとする分析[ぶんせき]結果[けっか]をまとめた。', 'A research group at Tottori University has put together an analysis showing that children who go to bed before 10 p.m. grow more in early childhood than those who go to bed at 10 p.m. or later.', '幼児期 is early childhood, from about age one until school.'],
+            ['分析[ぶんせき]には、環境省[かんきょうしょう]が行[おこな]っている全国[ぜんこく]調査[ちょうさ]「エコチル調査[ちょうさ]」に参加[さんか]した約[やく]4万[まん]9000人[にん]のデータが使[つか]われた。', 'The analysis used data on about 49,000 children taking part in the "Eco-Chil" study, a nationwide survey run by the Environment Ministry.', 'エコチル is from エコロジー and チルドレン. The study looks at how the environment affects children\'s health.'],
+            ['一歳半[いっさいはん]から三歳[さんさい]までの十八[じゅうはち]か月間[げつかん]で、早[はや]く寝[ね]る子[こ]どもの身長[しんちょう]の伸[の]びは約[やく]0.13センチ大[おお]きかった。', 'Over the 18 months from age one and a half to three, the children with early bedtimes grew about 0.13 centimetres more.'],
+            ['差[さ]は一[いち]ミリ余[あま]りとわずかだが、統計[とうけい]の上[うえ]では偶然[ぐうぜん]とは考[かんが]えにくい違[ちが]いだという。', 'The gap is slight, a little over one millimetre, but statistically it is reportedly unlikely to be chance.', '〜にくい after a verb stem means "hard to". Scientists call such a result 統計的に有意, statistically significant.'],
+            ['同[おな]じ年齢[ねんれい]と性別[せいべつ]の標準的[ひょうじゅんてき]な身長[しんちょう]と比[くら]べた指標[しひょう]でも、同[おな]じ傾向[けいこう]が見[み]られた。', 'The same tendency was seen in a measure that compares children with the standard height for their age and sex.'],
+            ['これまで、睡眠[すいみん]時間[じかん]の長[なが]さと幼児期[ようじき]の身長[しんちょう]の伸[の]びとの関係[かんけい]については一貫[いっかん]した結論[けつろん]がなく、寝[ね]る時刻[じこく]の影響[えいきょう]も十分[じゅうぶん]に調[しら]べられていなかった。', 'Until now there had been no consistent conclusion about how length of sleep relates to growth in early childhood, and the effect of bedtime had not been studied enough either.'],
+            ['ただし、今回[こんかい]の結果[けっか]は、早[はや]く寝[ね]ることが身長[しんちょう]を伸[の]ばす直接[ちょくせつ]の原因[げんいん]だと証明[しょうめい]したものではない。', 'However, these results do not prove that going to bed early is a direct cause of children growing taller.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-25-kohaku-song-order',
+      date: '2026-12-25',
+      emoji: '🎤',
+      titleEn: 'NHK announces the running order for the New Year\'s Eve Kohaku: Mrs. GREEN APPLE sing last for the second year',
+      sources: [
+        { name: 'Oricon', url: 'https://www.oricon.co.jp/special/76762/?anc=270' },
+        { name: 'Mynavi News', url: 'https://news.mynavi.jp/article/20261225-5599535/' },
+        { name: 'MANTANWEB', url: 'https://mantan-web.jp/article/20261225dog00m200012000a.html' },
+        { name: 'THE FIRST TIMES', url: 'https://www.thefirsttimes.jp/news/0000366435/' },
+      ],
+      quiz: [
+        ['When is Kohaku on television?', 'On 31 December', 'On 25 December', 'On 1 January', 'On 3 January'],
+        ['Who sings last this year?', 'Mrs. GREEN APPLE', 'MISIA', 'CUTIE STREET', 'Mana Ashida'],
+        ['Which teams are in the show?', 'A red team and a white team', 'A blue team and a green team', 'A Tokyo team and an Osaka team', 'A teachers\' team and a students\' team'],
+      ],
+      levels: {
+        N5: {
+          title: '「紅白[こうはく]」で　最後[さいご]に　歌[うた]う　人[ひと]が　決[き]まりました',
+          lines: [
+            ['十二月[じゅうにがつ]　三十一日[さんじゅういちにち]の　夜[よる]に、テレビで　「紅白[こうはく]歌合戦[うたがっせん]」が　あります。', 'On the night of 31 December, "Kohaku Uta Gassen" is on television.', '紅白歌合戦 means "red and white song battle". NHK has made it since 1951, and many families watch it on New Year\'s Eve.'],
+            ['赤[あか]の　チームと　白[しろ]の　チームが　歌[うた]を　歌[うた]います。', 'A red team and a white team sing songs.', 'The red team is mostly women, the white team mostly men.'],
+            ['二十五日[にじゅうごにち]に、歌[うた]う　順番[じゅんばん]が　わかりました。', 'On the 25th, the order in which they will sing became known.', '順番 is order, whose turn comes when.'],
+            ['いちばん　最後[さいご]は　「ミセス・グリーン・アップル」です。', 'Last of all is "Mrs. GREEN APPLE".', 'Mrs. GREEN APPLE is a three-man band, often called just ミセス.'],
+            ['去年[きょねん]も　最後[さいご]に　歌[うた]いました。', 'They sang last a year ago too.'],
+            ['「紅白[こうはく]」は　夜[よる]　七時[しちじ]　二十分[にじゅっぷん]に　始[はじ]まります。', 'Kohaku starts at 7:20 in the evening.'],
+          ],
+        },
+        N4: {
+          title: '紅白[こうはく]歌合戦[うたがっせん]の曲順[きょくじゅん]を発表[はっぴょう]　最後[さいご]は2年[ねん]続[つづ]けてミセス',
+          lines: [
+            ['NHKは二十五日[にじゅうごにち]、大[おお]みそかに放送[ほうそう]する「紅白[こうはく]歌合戦[うたがっせん]」の歌[うた]の順番[じゅんばん]を発表[はっぴょう]しました。', 'On the 25th, NHK announced the order of songs for "Kohaku Uta Gassen", to be broadcast on New Year\'s Eve.', '大みそか is 31 December, the last day of the year.'],
+            ['紅白[こうはく]は、紅組[あかぐみ]と白組[しろぐみ]に分[わ]かれて歌[うた]う番組[ばんぐみ]で、今年[ことし]で77回目[かいめ]です。', 'Kohaku is a programme where the singers are split into a red team and a white team, and this year\'s is the 77th.'],
+            ['最初[さいしょ]に歌[うた]うのは、紅組[あかぐみ]が「キューティーストリート」、白組[しろぐみ]が「エエグループ」です。', 'The first to sing are CUTIE STREET for the red team and Aぇ! group for the white team.', 'The names are written CUTIE STREET and Aぇ! group. Both are pop idol groups.'],
+            ['番組[ばんぐみ]のいちばん最後[さいご]に歌[うた]うのは、白組[しろぐみ]の「ミセス・グリーン・アップル」です。', 'The last of all to sing in the programme is Mrs. GREEN APPLE, of the white team.'],
+            ['ミセスが最後[さいご]に歌[うた]うのは、去年[きょねん]に続[つづ]いて2回目[かいめ]です。', 'It is the second time that Mrs. GREEN APPLE sing last, following last year.'],
+            ['紅組[あかぐみ]の最後[さいご]はミーシャさんで、8年[ねん]続[つづ]けて選[えら]ばれました。', 'The red team\'s last singer is MISIA, chosen for the eighth year in a row.', 'She writes her name MISIA.'],
+            ['放送[ほうそう]は午後[ごご]七時[しちじ]二十分[にじゅっぷん]に始[はじ]まり、十一時[じゅういちじ]四十五分[よんじゅうごふん]まで続[つづ]きます。', 'The broadcast starts at 7:20 p.m. and goes on until 11:45.'],
+          ],
+        },
+        N3: {
+          title: '第[だい]77回[かい]紅白[こうはく]歌合戦[うたがっせん]の曲順[きょくじゅん]決[き]まる　大[おお]トリは2年[ねん]連続[れんぞく]でミセス',
+          lines: [
+            ['NHKは二十五日[にじゅうごにち]、大[おお]みそかに放送[ほうそう]する「第[だい]77回[かい]NHK紅白[こうはく]歌合戦[うたがっせん]」の曲順[きょくじゅん]を発表[はっぴょう]した。', 'On the 25th, NHK announced the running order for the "77th NHK Kohaku Uta Gassen", which it will broadcast on New Year\'s Eve.', '曲順 is the order of the songs.'],
+            ['番組[ばんぐみ]の最後[さいご]を飾[かざ]る「大[おお]トリ」は、白組[しろぐみ]のミセス・グリーン・アップルが2年[ねん]連続[れんぞく]で務[つと]め、この日[ひ]のための特別[とくべつ]メドレーを披露[ひろう]する。', 'The "ōtori", who closes the programme, will be the white team\'s Mrs. GREEN APPLE for the second year in a row, performing a special medley for the day.', 'トリ is the last performer of a show, and 大トリ the very last. It is seen as a great honour.'],
+            ['紅組[あかぐみ]のトリは8年[ねん]連続[れんぞく]でミーシャさんとなり、「ラストダンスあなたと」を歌[うた]う予定[よてい]だ。', 'The red team\'s last performer will be MISIA for the eighth year in a row, and she is due to sing "Last Dance Anata to".', 'She writes her name MISIA.'],
+            ['トップバッターは、紅組[あかぐみ]がキューティーストリート、白組[しろぐみ]がエエグループに決[き]まった。', 'The first performers were set as CUTIE STREET for the red team and Aぇ! group for the white team.', 'トップバッター, the first batter in baseball, is used for whoever goes first. The names are written CUTIE STREET and Aぇ! group.'],
+            ['後半[こうはん]は、白組[しろぐみ]のエビダンと紅組[あかぐみ]のピンク・レディーから始[はじ]まるという。', 'The second half will reportedly start with EBiDAN of the white team and Pink Lady of the red team.', 'ピンク・レディー is a duo that had a string of huge hits in the late 1970s. エビダン is written EBiDAN.'],
+            ['司会[しかい]は、俳優[はいゆう]の芦田愛菜[あしだまな]さんと堺雅人[さかいまさと]さん、二宮和也[にのみやかずなり]さん、NHKの鈴木奈穂子[すずきなおこ]アナウンサーの4人[にん]が担当[たんとう]する。', 'The four hosts are the actors Mana Ashida and Masato Sakai, Kazunari Ninomiya, and NHK announcer Naoko Suzuki.', '司会 is the host of a show.'],
+            ['「こえていこう、歌[うた]とともに。」をテーマに、午後[ごご]七時[しちじ]二十分[にじゅっぷん]から十一時[じゅういちじ]四十五分[よんじゅうごふん]まで、途中[とちゅう]のニュースを挟[はさ]んで放送[ほうそう]される。', 'With the theme "Let\'s go beyond, together with song", it will be broadcast from 7:20 p.m. to 11:45 p.m., with a break for the news.', '〜とともに means "together with". こえる is to go over or beyond something.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-24-year-end-heavy-snow',
       date: '2026-12-24',
       emoji: '❄️',

@@ -24223,5 +24223,285 @@
     "にほんぜい",
     "the Japanese players (as a group)",
     "noun"
+  ],
+  "30万人": [
+    "さんじゅうまんにん",
+    "300,000 people",
+    "noun"
+  ],
+  "約30万人": [
+    "やくさんじゅうまんにん",
+    "about 300,000 people",
+    "noun"
+  ],
+  "約30万人分": [
+    "やくさんじゅうまんにんぶん",
+    "(data) of about 300,000 people",
+    "noun"
+  ],
+  "約9000人分": [
+    "やくきゅうせんにんぶん",
+    "(data) of about 9,000 people",
+    "noun"
+  ],
+  "約1万1000人分": [
+    "やくいちまんせんにんぶん",
+    "(data) of about 11,000 people",
+    "noun"
+  ],
+  "4万9000人": [
+    "よんまんきゅうせんにん",
+    "49,000 people",
+    "noun"
+  ],
+  "約4万9000人": [
+    "やくよんまんきゅうせんにん",
+    "about 49,000 people",
+    "noun"
+  ],
+  "マイナポータル": [
+    "まいなぽーたる",
+    "Mynaportal (the government's My Number website)",
+    "noun"
+  ],
+  "マイナンバー": [
+    "まいなんばー",
+    "My Number (each resident's 12-digit ID number)",
+    "noun"
+  ],
+  "マイナ保険証": [
+    "まいなほけんしょう",
+    "My Number card used as a health insurance card",
+    "noun"
+  ],
+  "エラー": [
+    "えらー",
+    "error",
+    "noun"
+  ],
+  "判明": [
+    "はんめい",
+    "coming to light, becoming clear",
+    "noun"
+  ],
+  "引き出す": [
+    "ひきだす",
+    "to pull out, to draw out",
+    "verb"
+  ],
+  "1ミリ": [
+    "いちみり",
+    "1 millimetre",
+    "noun"
+  ],
+  "一ミリ": [
+    "いちみり",
+    "1 millimetre",
+    "noun"
+  ],
+  "一ミリ余り": [
+    "いちみりあまり",
+    "a little over 1 millimetre",
+    "noun"
+  ],
+  "0.13センチ": [
+    "れいてんいちさんせんち",
+    "0.13 centimetres",
+    "noun"
+  ],
+  "三歳": [
+    "さんさい",
+    "three years old",
+    "noun"
+  ],
+  "一歳半": [
+    "いっさいはん",
+    "one and a half years old",
+    "noun"
+  ],
+  "22時": [
+    "にじゅうにじ",
+    "10 p.m. (22:00)",
+    "noun"
+  ],
+  "十一時": [
+    "じゅういちじ",
+    "eleven o'clock",
+    "noun"
+  ],
+  "四十五分": [
+    "よんじゅうごふん",
+    "forty-five minutes (past)",
+    "noun"
+  ],
+  "十八か月間": [
+    "じゅうはちかげつかん",
+    "(for) 18 months",
+    "noun"
+  ],
+  "鳥取大学": [
+    "とっとりだいがく",
+    "Tottori University",
+    "organization"
+  ],
+  "環境省": [
+    "かんきょうしょう",
+    "Ministry of the Environment",
+    "organization"
+  ],
+  "エコチル調査": [
+    "えこちるちょうさ",
+    "Eco-Chil study (Japan Environment and Children's Study)",
+    "noun"
+  ],
+  "幼児期": [
+    "ようじき",
+    "early childhood",
+    "noun"
+  ],
+  "指標": [
+    "しひょう",
+    "index, measure",
+    "noun"
+  ],
+  "紅白": [
+    "こうはく",
+    "red and white; Kohaku (the New Year's Eve song show)",
+    "noun"
+  ],
+  "歌合戦": [
+    "うたがっせん",
+    "song contest, singing battle",
+    "noun"
+  ],
+  "紅組": [
+    "あかぐみ",
+    "the red team",
+    "noun"
+  ],
+  "白組": [
+    "しろぐみ",
+    "the white team",
+    "noun"
+  ],
+  "大みそか": [
+    "おおみそか",
+    "New Year's Eve, 31 December",
+    "noun"
+  ],
+  "曲順": [
+    "きょくじゅん",
+    "order of the songs",
+    "noun"
+  ],
+  "大トリ": [
+    "おおとり",
+    "the very last performer of a show",
+    "noun"
+  ],
+  "トリ": [
+    "とり",
+    "the last performer of a show",
+    "noun"
+  ],
+  "メドレー": [
+    "めどれー",
+    "medley",
+    "noun"
+  ],
+  "披露": [
+    "ひろう",
+    "performing or showing in public",
+    "noun"
+  ],
+  "司会": [
+    "しかい",
+    "host, MC",
+    "noun"
+  ],
+  "ラストダンス": [
+    "らすとだんす",
+    "last dance",
+    "noun"
+  ],
+  "トップバッター": [
+    "とっぷばったー",
+    "the one who goes first (from baseball: lead-off batter)",
+    "noun"
+  ],
+  "ミセス・グリーン・アップル": [
+    "みせす・ぐりーん・あっぷる",
+    "Mrs. GREEN APPLE (a band)",
+    "organization"
+  ],
+  "ミセス": [
+    "みせす",
+    "Mrs. GREEN APPLE (short name)",
+    "organization"
+  ],
+  "キューティーストリート": [
+    "きゅーてぃーすとりーと",
+    "CUTIE STREET (an idol group)",
+    "organization"
+  ],
+  "エエグループ": [
+    "ええぐるーぷ",
+    "Aぇ! group (an idol group)",
+    "organization"
+  ],
+  "エビダン": [
+    "えびだん",
+    "EBiDAN (a group of boy bands)",
+    "organization"
+  ],
+  "ピンク・レディー": [
+    "ぴんく・れでぃー",
+    "Pink Lady (a singing duo)",
+    "organization"
+  ],
+  "ミーシャ": [
+    "みーしゃ",
+    "MISIA (a singer)",
+    "name"
+  ],
+  "芦田愛菜": [
+    "あしだまな",
+    "Mana Ashida (an actor)",
+    "name"
+  ],
+  "堺雅人": [
+    "さかいまさと",
+    "Masato Sakai (an actor)",
+    "name"
+  ],
+  "二宮和也": [
+    "にのみやかずなり",
+    "Kazunari Ninomiya",
+    "name"
+  ],
+  "鈴木奈穂子": [
+    "すずきなおこ",
+    "Naoko Suzuki (an NHK announcer)",
+    "name"
+  ],
+  "挟む": [
+    "はさむ",
+    "to put between, to insert",
+    "verb"
+  ],
+  "77回目": [
+    "ななじゅうななかいめ",
+    "the 77th time",
+    "noun"
+  ],
+  "77回": [
+    "ななじゅうななかい",
+    "77 times; (第77回) the 77th",
+    "noun"
+  ],
+  "保険証": [
+    "ほけんしょう",
+    "health insurance card",
+    "noun"
   ]
 }
