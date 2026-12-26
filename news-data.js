@@ -27,6 +27,167 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-26-tamori-leaves-music-station',
+      date: '2026-12-26',
+      emoji: '🕶️',
+      titleEn: 'Tamori, 81, steps down as host of the TV show Music Station in his 40th year',
+      sources: [
+        { name: 'Oricon', url: 'https://www.oricon.co.jp/news/2502465/full/' },
+        { name: 'Oricon (new hosts)', url: 'https://www.oricon.co.jp/news/2502637/full/' },
+        { name: 'Livedoor News', url: 'https://news.livedoor.com/article/detail/33157574/' },
+      ],
+      quiz: [
+        ['What kind of programme is Music Station?', 'A music show', 'A cooking show', 'A quiz show', 'A news show'],
+        ['What did Tamori announce?', 'That it was his last day as host', 'That he will make a new song', 'That the show is ending', 'That he will move abroad'],
+        ['Who will host the show from next year?', 'Two announcers', 'Two singers', 'Tamori alone', 'Nobody has been chosen'],
+      ],
+      levels: {
+        N5: {
+          title: 'タモリさんが　「Mステ」の　司会[しかい]を　やめました',
+          lines: [
+            ['「ミュージックステーション」は　有名[ゆうめい]な　歌[うた]の　番組[ばんぐみ]です。', '"Music Station" is a famous music programme.', 'The show is on TV Asahi and is often called Mステ (Emu-sute) for short.'],
+            ['タモリさんは　この　番組[ばんぐみ]の　司会[しかい]でした。', 'Tamori was the host of this programme.', '司会 is the host of a show. Tamori is a comedian and TV host known for his dark glasses.'],
+            ['二十五日[にじゅうごにち]の　番組[ばんぐみ]で、「今日[きょう]が　最後[さいご]です」と　話[はな]しました。', 'On the programme on the 25th, he said that today was his last.', 'This gives the meaning of what he said, not his exact words.'],
+            ['タモリさんは　今[いま]　81歳[さい]です。', 'Tamori is now 81 years old.'],
+            ['1987年[ねん]から　ずっと　司会[しかい]を　しました。', 'He had been the host ever since 1987.'],
+            ['来年[らいねん]からは、二人[ふたり]の　アナウンサーが　司会[しかい]を　します。', 'From next year, two announcers will be the hosts.'],
+          ],
+        },
+        N4: {
+          title: 'タモリさんが「ミュージックステーション」の司会[しかい]を卒業[そつぎょう]',
+          lines: [
+            ['タレントのタモリさんが二十五日[にじゅうごにち]、音楽[おんがく]番組[ばんぐみ]「ミュージックステーション」の司会[しかい]をやめると発表[はっぴょう]しました。', 'On the 25th, the TV personality Tamori announced that he was stepping down as host of the music programme "Music Station".', 'タレント is a TV personality. In the headline, 卒業 (graduation) is a gentle way to say that someone leaves a show or group.'],
+            ['この日[ひ]の特別[とくべつ]番組[ばんぐみ]の生放送[なまほうそう]で、今夜[こんや]が最後[さいご]だと伝[つた]えたのです。', 'He broke the news during that day\'s special live broadcast, saying that tonight was the last time.', '生放送 is a live broadcast.'],
+            ['「ミュージックステーション」は1986年[ねん]に始[はじ]まり、今年[ことし]で40年[ねん]になりました。', '"Music Station" began in 1986, and turned 40 this year.'],
+            ['タモリさんは次[つぎ]の年[とし]の四月[しがつ]に、二人目[ふたりめ]の司会者[しかいしゃ]になりました。', 'Tamori became its second host in April of the following year.'],
+            ['2021年[ねん]には、同[おな]じ人[ひと]が一番[いちばん]長[なが]く司会[しかい]をしている生放送[なまほうそう]の音楽[おんがく]番組[ばんぐみ]として、ギネス世界[せかい]記録[きろく]に選[えら]ばれています。', 'In 2021 it was recognised by Guinness World Records as the live music programme hosted for the longest time by the same person.'],
+            ['番組[ばんぐみ]は来年[らいねん]も続[つづ]きます。', 'The programme will continue next year.'],
+            ['新[あたら]しい司会[しかい]は、テレビ朝日[あさひ]の草薙和輝[くさなぎかずき]アナウンサーと谷胡桃[たにくるみ]アナウンサーです。', 'The new hosts are TV Asahi announcers Kazuki Kusanagi and Kurumi Tani.'],
+          ],
+        },
+        N3: {
+          title: 'タモリさん、「Mステ」司会[しかい]を卒業[そつぎょう]　40年目[ねんめ]で幕[まく]',
+          lines: [
+            ['81歳[さい]のタレント、タモリさんが二十五日[にじゅうごにち]、テレビ朝日[あさひ]の音楽[おんがく]番組[ばんぐみ]「ミュージックステーション」の司会[しかい]を、この日[ひ]の放送[ほうそう]をもって卒業[そつぎょう]すると発表[はっぴょう]した。', 'On the 25th, 81-year-old TV personality Tamori announced that he was leaving as host of TV Asahi\'s music programme "Music Station" with that day\'s broadcast.', '〜をもって is a formal way to say "as of" or "with" a point in time. 幕 in the headline is a stage curtain: it comes down when something ends.'],
+            ['午後[ごご]四時[よじ]半[はん]から生放送[なまほうそう]された年末[ねんまつ]の特別[とくべつ]番組[ばんぐみ]の中[なか]で明[あき]らかにしたもので、突然[とつぜん]の知[し]らせに驚[おどろ]きが広[ひろ]がった。', 'He revealed it during the year-end special, broadcast live from 4:30 p.m., and the sudden news came as a surprise to many.'],
+            ['「ミュージックステーション」は1986年[ねん]十月[じゅうがつ]に始[はじ]まり、タモリさんは翌年[よくねん]四月[しがつ]に二代目[にだいめ]の司会者[しかいしゃ]に就任[しゅうにん]した。', '"Music Station" began in October 1986, and Tamori took over as its second host in April of the following year.', '〜代目 counts the people who have held a position, one after another.'],
+            ['2021年[ねん]には、同一[どういつ]の司会者[しかいしゃ]による生放送[なまほうそう]の音楽[おんがく]番組[ばんぐみ]として世界[せかい]で最[もっと]も長[なが]く続[つづ]いているとして、ギネス世界[せかい]記録[きろく]に認定[にんてい]されている。', 'In 2021 it was certified by Guinness World Records as the world\'s longest-running live music programme with the same host.'],
+            ['最後[さいご]のあいさつでは、番組[ばんぐみ]のスタッフや、歴代[れきだい]の女性[じょせい]アナウンサーへの感謝[かんしゃ]を述[の]べたという。', 'In his closing words he reportedly thanked the programme\'s staff and the women announcers who had worked beside him over the years.', '歴代 means all those who have held a role up to now.'],
+            ['番組[ばんぐみ]は来年[らいねん]以降[いこう]も続[つづ]き、同局[どうきょく]の草薙和輝[くさなぎかずき]アナウンサーが後任[こうにん]を務[つと]める。', 'The programme will continue next year and beyond, with the station\'s announcer Kazuki Kusanagi taking his place.', '同局 means "the same station". 後任 is the person who takes over a job.'],
+            ['今年[ことし]十月[じゅうがつ]から番組[ばんぐみ]に出演[しゅつえん]している谷胡桃[たにくるみ]アナウンサーとともに、二人[ふたり]で進行[しんこう]を担当[たんとう]する予定[よてい]だ。', 'He is due to run the show as a pair with announcer Kurumi Tani, who has appeared on it since October this year.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-26-tokyo-prices-up-3-1',
+      date: '2026-12-26',
+      emoji: '💡',
+      titleEn: 'Prices in Tokyo rise 3.1% in December, back above 3% for the first time in a year and a half',
+      sources: [
+        { name: 'TV Tokyo Biz', url: 'https://txbiz.tv-tokyo.co.jp/hiru/news/post_355114' },
+        { name: 'Japan Planners', url: 'https://www.japan-planners.com/blog/8280/' },
+        { name: 'ANN', url: 'https://news.ksb.co.jp/ann/article/17163298' },
+        { name: 'LIMO', url: 'https://limo.media/articles/-/155858' },
+      ],
+      quiz: [
+        ['How much did prices in Tokyo rise from a year ago?', '3.1%', '0.3%', '13%', '31%'],
+        ['Which of these went up?', 'Electricity and gas', 'Only rice', 'Train tickets', 'Nothing at all'],
+        ['What happened to the price of rice?', 'It went down', 'It doubled', 'It stayed the same', 'It went up a little'],
+      ],
+      levels: {
+        N5: {
+          title: '東京[とうきょう]で　電気[でんき]や　ガスが　高[たか]く　なりました',
+          lines: [
+            ['国[くに]が　東京[とうきょう]の　十二月[じゅうにがつ]の　いろいろな　物[もの]の　値段[ねだん]を　調[しら]べました。', 'The government looked at the prices of various things in Tokyo in December.', 'The figures are for the 23 wards of central Tokyo.'],
+            ['去年[きょねん]の　十二月[じゅうにがつ]より　3.1%　高[たか]く　なりました。', 'They were 3.1% higher than in December last year.', 'This leaves out fresh food, such as vegetables and fish, because its price changes a lot with the weather.'],
+            ['電気[でんき]や　ガスの　お金[かね]が　とても　高[たか]く　なりました。', 'The cost of electricity and gas went up a lot.'],
+            ['牛肉[ぎゅうにく]や　ハンバーガーも　高[たか]いです。', 'Beef and hamburgers are expensive too.'],
+            ['でも、お米[こめ]は　去年[きょねん]より　安[やす]く　なりました。', 'But rice became cheaper than last year.'],
+            ['冬[ふゆ]は　寒[さむ]いですから、電気[でんき]や　ガスを　たくさん　使[つか]います。', 'Winter is cold, so people use a lot of electricity and gas.'],
+          ],
+        },
+        N4: {
+          title: '東京[とうきょう]の物価[ぶっか]が3.1%上[あ]がる　電気代[でんきだい]やガス代[だい]が高[たか]くなったため',
+          lines: [
+            ['総務省[そうむしょう]は二十五日[にじゅうごにち]、東京[とうきょう]23区[く]の十二月[じゅうにがつ]の物価[ぶっか]を発表[はっぴょう]しました。', 'On the 25th, the Ministry of Internal Affairs announced December prices in Tokyo\'s 23 wards.', 'These are early figures, based on prices in the middle of the month.'],
+            ['野菜[やさい]や魚[さかな]などの生鮮食品[せいせんしょくひん]を除[のぞ]くと、去年[きょねん]の同[おな]じ月[つき]より3.1%上[あ]がりました。', 'Leaving out fresh food such as vegetables and fish, they were up 3.1% from the same month last year.'],
+            ['3%より高[たか]くなったのは、1年[ねん]6か月[げつ]ぶりです。', 'It is the first time in a year and six months that the figure has been above 3%.', '〜ぶり means "for the first time in".'],
+            ['一番[いちばん]大[おお]きな理由[りゆう]は、電気代[でんきだい]やガス代[だい]が高[たか]くなったことです。', 'The biggest reason is that electricity and gas bills have gone up.'],
+            ['電気代[でんきだい]は11.6%、ガス代[だい]は18.5%上[あ]がりました。', 'Electricity rose 11.6%, and gas 18.5%.', 'The gas figure is for city gas (都市ガス), which comes to homes through pipes.'],
+            ['食[た]べ物[もの]も高[たか]くなっていて、牛肉[ぎゅうにく]やハンバーガーの値段[ねだん]も上[あ]がっています。', 'Food is getting more expensive too, and the prices of beef and hamburgers are also up.'],
+            ['一方[いっぽう]で、去年[きょねん]とても高[たか]かった米[こめ]は、30%以上[いじょう]安[やす]くなりました。', 'On the other hand, rice, which was very expensive last year, became more than 30% cheaper.'],
+          ],
+        },
+        N3: {
+          title: '東京[とうきょう]23区[く]の物価[ぶっか]3.1%上昇[じょうしょう]　1年[ねん]6か月[げつ]ぶりの3%台[だい]',
+          lines: [
+            ['総務省[そうむしょう]が二十五日[にじゅうごにち]に発表[はっぴょう]した東京[とうきょう]23区[く]の十二月[じゅうにがつ]の消費者物価指数[しょうひしゃぶっかしすう]は、生鮮食品[せいせんしょくひん]を除[のぞ]く総合[そうごう]で、前[まえ]の年[とし]の同[おな]じ月[つき]に比[くら]べて3.1%上昇[じょうしょう]した。', 'The December consumer price index for Tokyo\'s 23 wards, released by the Ministry of Internal Affairs on the 25th, rose 3.1% from the same month a year earlier, excluding fresh food.', 'These are preliminary figures for the middle of the month. The Tokyo index comes out before the national one and is watched as an early sign of it.'],
+            ['伸[の]び率[りつ]は十一月[じゅういちがつ]の2.8%から拡大[かくだい]し、2025年[ねん]六月[ろくがつ]以来[いらい]、1年[ねん]6か月[げつ]ぶりに3%台[だい]となった。', 'The rate of increase widened from 2.8% in November, reaching the 3% range for the first time in a year and six months, since June 2025.', '〜台 after a number means "in the range of": 3%台 is 3.0% to 3.9%.'],
+            ['主[おも]な要因[よういん]はエネルギー価格[かかく]で、都市[とし]ガス代[だい]は18.5%上[あ]がり、電気代[でんきだい]も11.6%値上[ねあ]がりした。', 'The main factor was energy prices, with city gas up 18.5% and electricity up 11.6%.'],
+            ['生鮮食品[せいせんしょくひん]を除[のぞ]く食料[しょくりょう]も3.1%上[あ]がり、国産[こくさん]の牛肉[ぎゅうにく]や外食[がいしょく]のハンバーガーなどの値上[ねあ]がりが目立[めだ]った。', 'Food excluding fresh food also rose 3.1%, with notable increases for items such as domestic beef and restaurant hamburgers.'],
+            ['これに対[たい]し、昨年[さくねん]高値[たかね]が続[つづ]いていた米[こめ]は、30%を超[こ]える大幅[おおはば]な下落[げらく]となった。', 'In contrast, rice, whose price had stayed high last year, fell sharply, by more than 30%.'],
+            ['物価[ぶっか]の上昇率[じょうしょうりつ]が、日本銀行[にっぽんぎんこう]が目標[もくひょう]とする2%を上回[うわまわ]るのは、4か月[げつ]連続[れんぞく]だ。', 'It is the fourth month in a row that the rate of price increase has been above the Bank of Japan\'s 2% target.'],
+            ['日銀[にちぎん]は今月[こんげつ]、利上[りあ]げを決[き]めたばかりで、追加[ついか]の利上[りあ]げがいつになるのかにも関心[かんしん]が集[あつ]まっている。', 'The Bank of Japan decided on an interest rate rise only this month, and attention is also on when a further rise might come.', '利上げ is raising interest rates. The bank raised its key rate to 1.5% on 18 December.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-26-moyamoya-disease-cause',
+      date: '2026-12-26',
+      emoji: '🧠',
+      titleEn: 'Researchers find what may cause moyamoya disease, a rare illness of the blood vessels in the brain',
+      sources: [
+        { name: 'Tohoku University', url: 'https://www.tohoku.ac.jp/japanese/2026/12/press20261225-01-moyamoya.html' },
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026122401076&g=soc' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUF238F10T21C26A2000000/' },
+        { name: 'Fukushima Minyu (Kyodo)', url: 'https://www.minyu-net.com/newspack/detail/2026122401001732' },
+      ],
+      quiz: [
+        ['Which part of the body does moyamoya disease affect?', 'The blood vessels of the brain', 'The bones of the legs', 'The skin', 'The teeth'],
+        ['What does the study say may be the cause?', 'The body attacks good parts of its own cells by mistake', 'People eat too much sugar', 'A virus from animals', 'Not sleeping enough'],
+        ['What do the researchers hope for?', 'New medicine or treatment', 'A new hospital in Kyoto', 'A new name for the disease', 'More rain'],
+      ],
+      levels: {
+        N5: {
+          title: '「もやもや病[びょう]」は　どうして　なりますか？',
+          lines: [
+            ['「もやもや病[びょう]」は　頭[あたま]の　中[なか]の　病気[びょうき]です。', '"Moyamoya disease" is an illness inside the head.', 'もやもや means hazy, like smoke: that is how the tiny extra blood vessels look in a picture of the brain.'],
+            ['脳[のう]の　血管[けっかん]が　細[ほそ]く　なります。', 'The blood vessels of the brain become narrow.', '脳 is the brain and 血管 is a blood vessel.'],
+            ['どうして　この　病気[びょうき]に　なるか、よく　わかりませんでした。', 'It was not well understood why people get this illness.'],
+            ['京都[きょうと]などの　大学[だいがく]の　人[ひと]が、細胞[さいぼう]を　使[つか]って　調[しら]べました。', 'People at universities in Kyoto and elsewhere studied it using cells.', '細胞 is a cell, the tiny unit that living things are made of.'],
+            ['体[からだ]が　細胞[さいぼう]の　中[なか]の　いい　ものを、まちがえて　こわすのかもしれません。', 'The body may be breaking good things inside the cells by mistake.', 'The "good things" are mitochondria, which make energy for the cell.'],
+            ['これから、新[あたら]しい　薬[くすり]が　できるかもしれません。', 'New medicine may be made in the future.'],
+          ],
+        },
+        N4: {
+          title: '難[むずか]しい病気[びょうき]「もやもや病[びょう]」　原因[げんいん]と思[おも]われることを発見[はっけん]',
+          lines: [
+            ['京都産業大学[きょうとさんぎょうだいがく]や東北大学[とうほくだいがく]などの研究[けんきゅう]グループが、「もやもや病[びょう]」の原因[げんいん]と思[おも]われることを見[み]つけました。', 'A research group from Kyoto Sangyo University, Tohoku University and others has found what seems to be the cause of "moyamoya disease".'],
+            ['もやもや病[びょう]は、脳[のう]の血管[けっかん]が細[ほそ]くなって、血[ち]が流[なが]れにくくなる病気[びょうき]です。', 'Moyamoya disease is an illness in which the blood vessels of the brain become narrow and blood does not flow easily.', '〜にくい after a verb stem means "hard to".'],
+            ['「ミステリン」という遺伝子[いでんし]が関係[かんけい]していることは、2011年[ねん]に分[わ]かっていました。', 'It had been known since 2011 that a gene called "mysterin" is involved.', '遺伝子 is a gene. Mysterin is also called RNF213.'],
+            ['しかし、どうして病気[びょうき]になるのかは、ずっと分[わ]からないままでした。', 'But why it makes people ill had long remained unknown.', '〜まま means that something stays as it is.'],
+            ['ミステリンには、体[からだ]に入[はい]った悪[わる]いものを細胞[さいぼう]の中[なか]からなくす働[はたら]きがあります。', 'Mysterin has the job of clearing away bad things that have got into the body from inside cells.', 'The bad things are germs, such as bacteria.'],
+            ['研究[けんきゅう]グループによると、この遺伝子[いでんし]が変[か]わると、細胞[さいぼう]に必要[ひつよう]なミトコンドリアを間違[まちが]えて攻撃[こうげき]するようです。', 'According to the group, when this gene is changed, it seems to attack by mistake the mitochondria that cells need.', 'ミトコンドリア are the parts of a cell that make its energy.'],
+            ['この働[はたら]きを弱[よわ]くすることができれば、新[あたら]しい治療[ちりょう]につながるかもしれません。', 'If this action can be weakened, it may lead to a new treatment.'],
+          ],
+        },
+        N3: {
+          title: '難病[なんびょう]「もやもや病[びょう]」、誤[あやま]った免疫[めんえき]反応[はんのう]が原因[げんいん]か　京都産業大学[きょうとさんぎょうだいがく]など',
+          lines: [
+            ['京都産業大学[きょうとさんぎょうだいがく]や東北大学[とうほくだいがく]などの研究[けんきゅう]グループは、脳[のう]の血管[けっかん]が細[ほそ]くなる難病[なんびょう]「もやもや病[びょう]」について、発病[はつびょう]の原因[げんいん]とみられる現象[げんしょう]を特定[とくてい]したと発表[はっぴょう]した。', 'A research group from Kyoto Sangyo University, Tohoku University and others announced that it has identified a phenomenon thought to cause "moyamoya disease", an intractable illness in which the blood vessels of the brain narrow.', '難病 is a disease that is hard to cure. か at the end of the headline marks something not yet certain.'],
+            ['この病気[びょうき]に関[かか]わる遺伝子[いでんし]「ミステリン」は2011年[ねん]に見[み]つかっていたが、その変異[へんい]がどのように発病[はつびょう]につながるのかは不明[ふめい]だった。', 'The gene involved in the disease, "mysterin", was found in 2011, but it was unclear how its mutations lead to the illness.', '変異 is a mutation, a change in a gene.'],
+            ['正常[せいじょう]なミステリンは、細胞[さいぼう]に入[はい]ってきた病原体[びょうげんたい]を取[と]り除[のぞ]く免疫[めんえき]の役割[やくわり]を担[にな]っている。', 'Normal mysterin plays an immune role, removing pathogens that have got into cells.', '病原体 is a pathogen: a germ that causes disease, such as a bacterium or virus.'],
+            ['ところが、変異[へんい]したミステリンは、細胞[さいぼう]にもともとある正常[せいじょう]なミトコンドリアを病原体[びょうげんたい]と間違[まちが]えて攻撃[こうげき]し、分解[ぶんかい]してしまうことがわかった。', 'However, it was found that mutated mysterin mistakes normal mitochondria, which are in the cell to begin with, for pathogens, and attacks and breaks them down.', 'ミトコンドリア make the energy that a cell needs.'],
+            ['その結果[けっか]、動脈[どうみゃく]の細胞[さいぼう]で炎症[えんしょう]が起[お]き、血管[けっかん]の内側[うちがわ]が硬[かた]く厚[あつ]くなって、血液[けつえき]が流[なが]れにくくなっている可能性[かのうせい]が高[たか]いという。', 'As a result, it is reportedly highly likely that inflammation occurs in the cells of the arteries, making the inside of the vessels hard and thick so that blood does not flow easily.', '動脈 is an artery. 炎症 is inflammation.'],
+            ['研究[けんきゅう]グループは、この遺伝子[いでんし]の働[はたら]きを抑[おさ]える方法[ほうほう]などによって、新[あたら]しい治療法[ちりょうほう]を開発[かいはつ]できる可能性[かのうせい]があるとみている。', 'The group believes a new treatment could be developed, for example with a way of holding back the action of this gene.'],
+            ['ただし、今回[こんかい]の成果[せいか]は細胞[さいぼう]を使[つか]った実験[じっけん]によるもので、治療[ちりょう]に役立[やくだ]てるにはさらに研究[けんきゅう]が必要[ひつよう]だ。', 'However, these results come from experiments using cells, and more research is needed before they can be of use in treatment.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-25-mynaportal-data-leak',
       date: '2026-12-25',
       emoji: '🔐',

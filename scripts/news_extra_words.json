@@ -24503,5 +24503,220 @@
     "ほけんしょう",
     "health insurance card",
     "noun"
+  ],
+  "タモリ": [
+    "たもり",
+    "Tamori (TV host)",
+    "name"
+  ],
+  "草薙和輝": [
+    "くさなぎかずき",
+    "Kazuki Kusanagi (TV Asahi announcer)",
+    "name"
+  ],
+  "谷胡桃": [
+    "たにくるみ",
+    "Kurumi Tani (TV Asahi announcer)",
+    "name"
+  ],
+  "京都産業大学": [
+    "きょうとさんぎょうだいがく",
+    "Kyoto Sangyo University",
+    "organization"
+  ],
+  "東北大学": [
+    "とうほくだいがく",
+    "Tohoku University",
+    "organization"
+  ],
+  "テレビ朝日": [
+    "てれびあさひ",
+    "TV Asahi (television network)",
+    "organization"
+  ],
+  "もやもや病": [
+    "もやもやびょう",
+    "moyamoya disease",
+    "noun"
+  ],
+  "司会者": [
+    "しかいしゃ",
+    "host, presenter",
+    "noun"
+  ],
+  "治療法": [
+    "ちりょうほう",
+    "method of treatment",
+    "noun"
+  ],
+  "二代目": [
+    "にだいめ",
+    "the second (person in a role)",
+    "noun"
+  ],
+  "Mステ": [
+    "えむすて",
+    "\"M-Sute\", short for Music Station",
+    "noun"
+  ],
+  "ミュージックステーション": [
+    "みゅーじっくすてーしょん",
+    "Music Station (TV music show)",
+    "noun"
+  ],
+  "ギネス世界記録": [
+    "ぎねすせかいきろく",
+    "Guinness World Records",
+    "noun"
+  ],
+  "81歳": [
+    "はちじゅういっさい",
+    "81 years old",
+    "noun"
+  ],
+  "1987年": [
+    "せんきゅうひゃくはちじゅうななねん",
+    "1987",
+    "noun"
+  ],
+  "1986年": [
+    "せんきゅうひゃくはちじゅうろくねん",
+    "1986",
+    "noun"
+  ],
+  "40年": [
+    "よんじゅうねん",
+    "40 years",
+    "noun"
+  ],
+  "40年目": [
+    "よんじゅうねんめ",
+    "the 40th year",
+    "noun"
+  ],
+  "タレント": [
+    "たれんと",
+    "TV personality",
+    "noun"
+  ],
+  "をもって": [
+    "をもって",
+    "as of, with (a point in time)",
+    "expression"
+  ],
+  "四時半": [
+    "よじはん",
+    "half past four",
+    "noun"
+  ],
+  "翌年": [
+    "よくねん",
+    "the following year",
+    "noun"
+  ],
+  "スタッフ": [
+    "すたっふ",
+    "staff, crew",
+    "noun"
+  ],
+  "同局": [
+    "どうきょく",
+    "the same station",
+    "noun"
+  ],
+  "ハンバーガー": [
+    "はんばーがー",
+    "hamburger",
+    "noun"
+  ],
+  "国産": [
+    "こくさん",
+    "domestically produced",
+    "noun"
+  ],
+  "4か月": [
+    "よんかげつ",
+    "four months",
+    "noun"
+  ],
+  "ミステリン": [
+    "みすてりん",
+    "mysterin (a gene, also called RNF213)",
+    "noun"
+  ],
+  "ミトコンドリア": [
+    "みとこんどりあ",
+    "mitochondria",
+    "noun"
+  ],
+  "難病": [
+    "なんびょう",
+    "intractable disease, illness that is hard to cure",
+    "noun"
+  ],
+  "発病": [
+    "はつびょう",
+    "onset of a disease, falling ill",
+    "noun"
+  ],
+  "変異": [
+    "へんい",
+    "mutation",
+    "noun"
+  ],
+  "不明": [
+    "ふめい",
+    "unclear, unknown",
+    "na-adjective"
+  ],
+  "取り除く": [
+    "とりのぞく",
+    "to remove, to get rid of",
+    "verb"
+  ],
+  "もともと": [
+    "もともと",
+    "originally, from the start",
+    "adverb"
+  ],
+  "動脈": [
+    "どうみゃく",
+    "artery",
+    "noun"
+  ],
+  "炎症": [
+    "えんしょう",
+    "inflammation",
+    "noun"
+  ],
+  "役立てる": [
+    "やくだてる",
+    "to put to use",
+    "verb"
+  ],
+  "3.1%": [
+    "さんてんいちパーセント",
+    "3.1 percent",
+    "number + counter"
+  ],
+  "2.8%": [
+    "にてんはちパーセント",
+    "2.8 percent",
+    "number + counter"
+  ],
+  "18.5%": [
+    "じゅうはちてんごパーセント",
+    "18.5 percent",
+    "number + counter"
+  ],
+  "11.6%": [
+    "じゅういちてんろくパーセント",
+    "11.6 percent",
+    "number + counter"
+  ],
+  "主": [
+    "おも",
+    "main, chief",
+    "な-adjective"
   ]
 }
