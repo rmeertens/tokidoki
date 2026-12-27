@@ -27,6 +27,164 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-27-birth-rate-targets-dropped',
+      date: '2026-12-27',
+      emoji: '👶',
+      titleEn: 'Thirteen prefectures have dropped their birth rate targets, saying the number does not show the real situation',
+      sources: [
+        { name: 'Yomiuri Shimbun via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/b9b308ec4dea34cc1a1197cad8fed18bb949a217' },
+        { name: 'Yomiuri Shimbun via d menu News', url: 'https://topics.smt.docomo.ne.jp/topnews/politics/1000/2282fec39236e0b2bf96c65f0e17c168' },
+        { name: '8and', url: 'https://8and.jp/2026/12/27/%E3%80%8C%E5%87%BA%E7%94%9F%E7%8E%87%E3%81%AE%E7%9B%AE%E6%A8%99%E3%80%8D%E3%82%9213%E7%9C%8C%E3%81%8C%E5%8F%96%E3%82%8A%E4%B8%8B%E3%81%92%E3%80%80%E5%AF%8C%E5%B1%B1%E3%81%AF%E5%85%A8%E5%9B%BD%E3%82%88/' },
+      ],
+      quiz: [
+        ['What have 13 prefectures stopped using?', 'A target for the birth rate', 'A tax on families', 'A day off for parents', 'A school entrance test'],
+        ['What can make the birth rate go up even if few babies are born?', 'Young women moving to other places', 'More hospitals being built', 'Older people having more free time', 'Children starting school earlier'],
+        ['How many prefectures had such a target before?', '38', '13', '47', '10'],
+      ],
+      levels: {
+        N5: {
+          title: '13の　県[けん]が　「出生率[しゅっしょうりつ]」の　目標[もくひょう]を　やめました',
+          lines: [
+            ['日本[にほん]では　子[こ]どもが　少[すく]なく　なって　います。', 'In Japan, the number of children is falling.'],
+            ['38の　県[けん]などに　「出生率[しゅっしょうりつ]」の　目標[もくひょう]が　ありました。', '38 prefectures had a target for the "birth rate".', '出生率 here is the average number of children a woman has in her life. 目標 is a target or goal. "県など" because Hokkaido, Osaka and Kyoto are not called 県.'],
+            ['でも、13の　県[けん]が　この　目標[もくひょう]を　やめました。', 'But 13 of them have dropped this target.'],
+            ['若[わか]い　女[おんな]の　人[ひと]が　ほかの　町[まち]へ　行[い]くと、この　数字[すうじ]は　高[たか]く　なります。', 'When young women move to other towns, this number goes up.', 'The rate counts children per woman. If women without children leave, the average for those who stay gets higher.'],
+            ['でも、赤[あか]ちゃんは　多[おお]く　なりません。', 'But the number of babies does not go up.'],
+            ['だから、数字[すうじ]だけでは　よく　わかりません。', 'So the number alone does not tell you much.'],
+          ],
+        },
+        N4: {
+          title: '出生率[しゅっしょうりつ]の目標[もくひょう]をやめる県[けん]が増[ふ]える　「本当[ほんとう]の様子[ようす]がわからない」',
+          lines: [
+            ['子[こ]どもを増[ふ]やすために決[き]めた「出生率[しゅっしょうりつ]」の目標[もくひょう]を、やめる県[けん]が増[ふ]えています。', 'More and more prefectures are dropping the birth rate targets they set in order to have more children born.', '出生率 here is the average number of children a woman has in her life. The headline sums up the prefectures\' reason; it is not a quote.'],
+            ['読売新聞[よみうりしんぶん]が47の都道府県[とどうふけん]を調[しら]べました。', 'The Yomiuri Shimbun newspaper surveyed all 47 prefectures.', '都道府県 is the word for all of Japan\'s prefectures: 都 (Tokyo), 道 (Hokkaido), 府 (Osaka and Kyoto) and 県 (the other 43).'],
+            ['目標[もくひょう]があった38の道府県[どうふけん]のうち、秋田県[あきたけん]や富山県[とやまけん]など13の県[けん]がやめていました。', 'Of the 38 that had a target, 13, including Akita and Toyama, had dropped it.', '道府県 is 都道府県 without Tokyo.'],
+            ['出生率[しゅっしょうりつ]は、結婚[けっこん]していない若[わか]い女性[じょせい]が県[けん]の外[そと]へ引[ひ]っ越[こ]すと、高[たか]くなることがあります。', 'The birth rate can go up when young unmarried women move out of the prefecture.'],
+            ['そのため、生[う]まれる子[こ]どもが減[へ]っていても、数字[すうじ]はよく見[み]えてしまいます。', 'Because of this, the number can look good even when fewer children are being born.'],
+            ['富山県[とやまけん]の去年[きょねん]の出生率[しゅっしょうりつ]は全国[ぜんこく]より高[たか]かったのに、生[う]まれた子[こ]どもの数[かず]は大[おお]きく減[へ]っています。', 'Toyama\'s birth rate last year was higher than the national figure, yet the number of children born there has fallen a lot.'],
+          ],
+        },
+        N3: {
+          title: '出生率[しゅっしょうりつ]の目標値[もくひょうち]、13県[けん]が取[と]り下[さ]げ　「実態[じったい]を反映[はんえい]せず」',
+          lines: [
+            ['少子化[しょうしか]対策[たいさく]として掲[かか]げてきた出生率[しゅっしょうりつ]の目標値[もくひょうち]を、取[と]り下[さ]げる県[けん]が相次[あいつ]いでいることが、読売新聞[よみうりしんぶん]の調査[ちょうさ]でわかった。', 'One prefecture after another is withdrawing the birth rate target it had set as a measure against the falling number of children, a Yomiuri Shimbun survey has found.', '相次ぐ means to happen one after another. In the headline, 〜せず is a written form of 〜しないで: "without reflecting the real situation".'],
+            ['47都道府県[とどうふけん]のうち目標[もくひょう]を掲[かか]げていたのは38道府県[どうふけん]で、その3割[わり]を超[こ]える13県[けん]がすでに取[と]り下[さ]げていたという。', 'Of the 47 prefectures, 38 had set a target, and 13 of them, over 30%, had reportedly already withdrawn it.'],
+            ['このうち10県[けん]は、この3年間[ねんかん]に見直[みなお]しており、動[うご]きが急速[きゅうそく]に広[ひろ]がっている。', 'Ten of these made the change within the past three years, and the move is spreading fast.'],
+            ['出生率[しゅっしょうりつ]は、子[こ]どものいない未婚[みこん]の女性[じょせい]が転出[てんしゅつ]するほど高[たか]くなる傾向[けいこう]があり、若[わか]い世代[せだい]が流出[りゅうしゅつ]する地方[ちほう]の実態[じったい]を的確[てきかく]に示[しめ]していないとされる。', 'The birth rate tends to rise the more unmarried women without children move away, so it is said not to show accurately the real situation of regions that are losing their young people.', '転出 is moving out of an area. 流出 is "flowing out", used for people leaving a region.'],
+            ['富山県[とやまけん]では、2025年[ねん]の出生率[しゅっしょうりつ]が1.29と全国[ぜんこく]の1.14を上回[うわまわ]った一方[いっぽう]、出生数[しゅっしょうすう]は大幅[おおはば]に減[へ]っている。', 'In Toyama, the birth rate for 2025 was 1.29, above the national 1.14, while the number of births has fallen sharply.'],
+            ['秋田県[あきたけん]は2025年[ねん]に1.44とする目標[もくひょう]を掲[かか]げていたが、実際[じっさい]には1.03にとどまり、今年[ことし]三月[さんがつ]に取[と]り下[さ]げた。', 'Akita had a target of 1.44 for 2025, but the actual figure was only 1.03, and it withdrew the target in March this year.', '〜にとどまる means "to reach no more than".'],
+            ['高[たか]い目標[もくひょう]に基[もと]づいて計画[けいかく]された施設[しせつ]などの規模[きぼ]が、実際[じっさい]の人口[じんこう]に合[あ]わなくなるという問題[もんだい]も指摘[してき]されている。', 'Another problem pointed out is that facilities planned on the basis of high targets end up the wrong size for the actual population.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-27-iwaki-amber-moth',
+      date: '2026-12-27',
+      emoji: '🦋',
+      titleEn: 'A new kind of primitive moth is found in amber about 87 million years old from Iwaki, Fukushima',
+      sources: [
+        { name: 'Paleontological Research (the paper)', url: 'https://www.jstage.jst.go.jp/article/prpsj/30/0/30_260029/_article' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261225de97642' },
+        { name: 'Beloud (local news)', url: 'https://www.beloud.com/news/154099983' },
+      ],
+      quiz: [
+        ['Where was the insect found?', 'Inside amber', 'In the sea', 'In a tree in a park', 'Under the snow'],
+        ['What kind of insect is it?', 'A relative of butterflies', 'A kind of bee', 'A kind of ant', 'A kind of beetle'],
+        ['When did it live?', 'In the time of the dinosaurs', 'About 100 years ago', 'About 2,000 years ago', 'Before there was any life on land'],
+      ],
+      levels: {
+        N5: {
+          title: '福島県[ふくしまけん]で　とても　古[ふる]い　虫[むし]が　見[み]つかりました',
+          lines: [
+            ['福島県[ふくしまけん]の　いわき市[し]で、小[ちい]さい　虫[むし]の　化石[かせき]が　見[み]つかりました。', 'A fossil of a small insect was found in Iwaki, Fukushima.', '化石 is a fossil. Iwaki is a city on the coast, known for its fossils.'],
+            ['虫[むし]は　きれいな　「こはく」の　中[なか]に　いました。', 'The insect was inside a beautiful piece of amber.', 'こはく (amber) is sticky juice from trees that became hard like a stone over millions of years.'],
+            ['この　虫[むし]は　ちょうの　仲間[なかま]です。', 'This insect is a relative of butterflies.', '仲間 here means the same family of animals. Moths and butterflies belong to one group.'],
+            ['恐竜[きょうりゅう]が　いた　時代[じだい]の　虫[むし]です。', 'It is an insect from the time when there were dinosaurs.'],
+            ['今[いま]まで　だれも　知[し]らない　虫[むし]でした。', 'It was an insect that nobody had known about until now.'],
+            ['名前[なまえ]は　「イワキコバネガ」です。', 'Its name is "Iwaki-kobanega".', 'The name means "small-winged moth of Iwaki".'],
+          ],
+        },
+        N4: {
+          title: 'こはくの中[なか]から新[あたら]しい種類[しゅるい]の虫[むし]　恐竜[きょうりゅう]の時代[じだい]のちょうの仲間[なかま]',
+          lines: [
+            ['福島県立博物館[ふくしまけんりつはくぶつかん]などのグループは、いわき市[し]で見[み]つかったこはくの中[なか]の虫[むし]が、新[あたら]しい種類[しゅるい]だと発表[はっぴょう]しました。', 'A group including the Fukushima Museum announced that an insect in amber found in Iwaki is a new species.', 'こはく (amber) is tree resin that became hard over millions of years. Insects caught in it can be kept in very good condition.'],
+            ['この虫[むし]はちょうの仲間[なかま]で、「イワキコバネガ」という名前[なまえ]がつけられました。', 'It is a relative of butterflies, and has been given the name "Iwaki-kobanega".', 'コバネガ is a family of tiny moths (Micropterigidae) that still exists today.'],
+            ['こはくは、今[いま]から約[やく]8700万年前[まんねんまえ]の、恐竜[きょうりゅう]がいた時代[じだい]のものです。', 'The amber is from about 87 million years ago, when there were dinosaurs.'],
+            ['グループは、あごの形[かたち]や羽[はね]の模様[もよう]などを調[しら]べました。', 'The group looked at things like the shape of its jaws and the pattern on its wings.'],
+            ['この虫[むし]は、ちょうの仲間[なかま]の中[なか]でも、とても古[ふる]いグループに入[はい]ります。', 'Even among the relatives of butterflies, it belongs to a very old group.'],
+            ['このグループの化石[かせき]が東[ひがし]アジアで見[み]つかったのは、初[はじ]めてです。', 'It is the first time a fossil of this group has been found in East Asia.'],
+          ],
+        },
+        N3: {
+          title: 'いわきの琥珀[こはく]から新属新種[しんぞくしんしゅ]のガの化石[かせき]　東[ひがし]アジアで初[はじ]めて',
+          lines: [
+            ['福島県立博物館[ふくしまけんりつはくぶつかん]などの研究[けんきゅう]グループは、いわき市[し]の地層[ちそう]から見[み]つかった琥珀[こはく]の中[なか]の昆虫[こんちゅう]が、新属新種[しんぞくしんしゅ]のガの化石[かせき]だと発表[はっぴょう]した。', 'A research group including the Fukushima Museum announced that an insect in amber found in rock layers in Iwaki is the fossil of a moth of a new genus and species.', '新属新種: not only a new species (種) but one that needs a new genus (属), the group above it.'],
+            ['「イワキコバネガ」と名付[なづ]けられたこの昆虫[こんちゅう]は、チョウやガの仲間[なかま]の中[なか]で最[もっと]も原始的[げんしてき]とされるグループに属[ぞく]する。', 'The insect, named "Iwaki-kobanega", belongs to the group considered the most primitive among butterflies and moths.', 'Its scientific name is Iwakimicropterix mischievosa.'],
+            ['琥珀[こはく]は木[き]の樹脂[じゅし]がとても長[なが]い間[あいだ]に固[かた]まったもので、今回[こんかい]のものは約[やく]8700万年前[まんねんまえ]の白亜紀[はくあき]後期[こうき]の地層[ちそう]から見[み]つかった。', 'Amber is tree resin that has hardened over a very long time, and this piece came from rock layers of the Late Cretaceous, about 87 million years ago.', '白亜紀 (the Cretaceous) was the last period of the dinosaurs.'],
+            ['研究[けんきゅう]グループは、あごの形[かたち]や羽[はね]の模様[もよう]などの特徴[とくちょう]から、これまでに知[し]られていない種類[しゅるい]だと判断[はんだん]した。', 'From features such as the shape of its jaws and the pattern on its wings, the group judged it to be a kind not known until now.'],
+            ['この仲間[なかま]の化石[かせき]が東[ひがし]アジアで確認[かくにん]されたのは、初[はじ]めてだという。', 'It is reportedly the first time a fossil of this family has been confirmed in East Asia.'],
+            ['恐竜[きょうりゅう]の時代[じだい]の確実[かくじつ]な化石[かせき]は、これまでミャンマーの琥珀[こはく]からしか見[み]つかっていなかった。', 'Until now, definite fossils of it from the age of the dinosaurs had been found only in amber from Myanmar.', 'The amber from Kachin in northern Myanmar is one of the world\'s richest sources of insects from the time of the dinosaurs.'],
+            ['いわき市[し]の琥珀[こはく]からは、今年[ことし]もアブやハエの新種[しんしゅ]が報告[ほうこく]されるなど、昆虫[こんちゅう]化石[かせき]の発見[はっけん]が相次[あいつ]いでいる。', 'Insect fossils keep being found in Iwaki\'s amber, with new species of bee fly and long-legged fly also reported this year.', 'アブ and ハエ are both kinds of fly.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-27-nakai-wins-nationals',
+      date: '2026-12-27',
+      emoji: '⛸️',
+      titleEn: 'Figure skating: Ami Nakai, 18, wins the Japanese national title for the first time and goes to the World Championships',
+      sources: [
+        { name: 'Kyodo News via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/9dbd1cee05b23cc21d665d2fcc21561d6e24ef8e' },
+        { name: 'Chunichi Sports', url: 'https://www.chunichi.co.jp/article/1358781' },
+        { name: 'THE ANSWER', url: 'https://the-ans.jp/chart/769645/' },
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261226de98272' },
+      ],
+      quiz: [
+        ['What did Ami Nakai do?', 'She won the national championships for the first time', 'She stopped skating', 'She won for the fifth time in a row', 'She came third'],
+        ['Where was the competition held?', 'In Osaka', 'In Tokyo', 'In Hokkaido', 'In Finland'],
+        ['What will she do next March?', 'Skate at the World Championships', 'Skate at the Olympics', 'Start university in Finland', 'Become a coach'],
+      ],
+      levels: {
+        N5: {
+          title: 'フィギュアスケート　中井[なかい]亜美[あみ]選手[せんしゅ]が　日本[にほん]で　1番[ばん]に　なりました',
+          lines: [
+            ['大阪[おおさか]で　フィギュアスケートの　大[おお]きな　大会[たいかい]が　ありました。', 'There was a big figure skating competition in Osaka.', 'This is the All-Japan Championships (全日本選手権), which decides the best skaters in Japan each December.'],
+            ['二十六日[にじゅうろくにち]に、中井[なかい]亜美[あみ]選手[せんしゅ]が　優勝[ゆうしょう]しました。', 'On the 26th, Ami Nakai won.', '優勝 means winning a competition. 選手 is added to an athlete\'s name.'],
+            ['中井[なかい]選手[せんしゅ]は　18歳[さい]です。', 'Nakai is 18.'],
+            ['この　大会[たいかい]で　優勝[ゆうしょう]したのは　はじめてです。', 'It is the first time she has won this competition.'],
+            ['難[むずか]しい　ジャンプも　とても　上手[じょうず]でした。', 'She did a difficult jump very well too.', 'The jump is the triple Axel, with three and a half turns in the air.'],
+            ['来年[らいねん]の　三月[さんがつ]に、フィンランドで　世界[せかい]の　大会[たいかい]に　出[で]ます。', 'Next March, she will skate at the world competition in Finland.'],
+          ],
+        },
+        N4: {
+          title: 'フィギュア全日本選手権[ぜんにほんせんしゅけん]　中井[なかい]亜美[あみ]選手[せんしゅ]が初[はじ]めて優勝[ゆうしょう]',
+          lines: [
+            ['フィギュアスケートの全日本選手権[ぜんにほんせんしゅけん]が大阪府[おおさかふ]の門真市[かどまし]で開[ひら]かれています。', 'The Japan Figure Skating Championships are being held in Kadoma, Osaka Prefecture.'],
+            ['二十六日[にじゅうろくにち]に女子[じょし]のフリーが行[おこな]われ、中井[なかい]亜美[あみ]選手[せんしゅ]（18）が初[はじ]めて優勝[ゆうしょう]しました。', 'The women\'s free skate was held on the 26th, and Ami Nakai, 18, won for the first time.', 'The number in brackets is her age. フリー is the free skate, the longer of the two programs.'],
+            ['中井[なかい]選手[せんしゅ]は、二月[にがつ]のミラノ・コルティナオリンピックで銅[どう]メダルを取[と]った選手[せんしゅ]です。', 'Nakai is the skater who won a bronze medal at the Milano Cortina Olympics in February.'],
+            ['ショートプログラムでもフリーでも、難[むずか]しいトリプルアクセルを成功[せいこう]させました。', 'She landed the difficult triple Axel in both the short program and the free skate.', 'トリプルアクセル is a jump with three and a half turns.'],
+            ['合計[ごうけい]は230.29点[てん]で、2位[い]の住吉[すみよし]りをん選手[せんしゅ]より約[やく]15点[てん]高[たか]い点[てん]でした。', 'Her total was 230.29 points, about 15 more than Rion Sumiyoshi in second place.'],
+            ['今月[こんげつ]のグランプリファイナルで優勝[ゆうしょう]した島田[しまだ]麻央[まお]選手[せんしゅ]は、3位[い]でした。', 'Mao Shimada, who won the Grand Prix Final this month, was third.'],
+            ['中井[なかい]選手[せんしゅ]は、来年[らいねん]三月[さんがつ]にフィンランドで開[ひら]かれる世界選手権[せかいせんしゅけん]に出[で]ることが決[き]まりました。', 'It has been decided that Nakai will skate at the World Championships in Finland next March.'],
+          ],
+        },
+        N3: {
+          title: '中井[なかい]亜美[あみ]、全日本[ぜんにほん]初[はつ]優勝[ゆうしょう]　世界選手権[せかいせんしゅけん]代表[だいひょう]に決定[けってい]',
+          lines: [
+            ['フィギュアスケートの全日本選手権[ぜんにほんせんしゅけん]は二十六日[にじゅうろくにち]、大阪府[おおさかふ]門真市[かどまし]で女子[じょし]フリーが行[おこな]われ、中井[なかい]亜美[あみ]（18）が合計[ごうけい]230.29点[てん]で初優勝[はつゆうしょう]を果[は]たした。', 'At the Japan Figure Skating Championships, the women\'s free skate was held on the 26th in Kadoma, Osaka Prefecture, and Ami Nakai, 18, won her first title with a total of 230.29 points.', '〜を果たす means to achieve something. Sports reports often leave out 選手 after an athlete\'s name.'],
+            ['ショートプログラムで首位[しゅい]に立[た]った中井[なかい]は、フリーでもトリプルアクセルを成功[せいこう]させ、149.11点[てん]で1位[い]となった。', 'Nakai, who led after the short program, landed a triple Axel in the free skate too, and came first in it with 149.11 points.', '首位 means first place.'],
+            ['2位[い]は住吉[すみよし]りをんで215.48点[てん]、3位[い]は島田[しまだ]麻央[まお]で212.48点[てん]だった。', 'Second was Rion Sumiyoshi with 215.48 points, and third Mao Shimada with 212.48.'],
+            ['今月[こんげつ]のグランプリファイナルを制[せい]した島田[しまだ]は、フリーの冒頭[ぼうとう]のトリプルアクセルで転倒[てんとう]し、得点[とくてん]を伸[の]ばすことができなかった。', 'Shimada, who won the Grand Prix Final this month, fell on the triple Axel at the start of her free skate and could not add enough points.', '制する means to win (a competition).'],
+            ['二月[にがつ]のミラノ・コルティナ五輪[ごりん]で銅[どう]メダルを獲得[かくとく]した中井[なかい]にとって、全日本[ぜんにほん]は5度目[どめ]の出場[しゅつじょう]で、表彰台[ひょうしょうだい]に立[た]つのも初[はじ]めてだった。', 'For Nakai, who won bronze at the Milano Cortina Olympics in February, it was her fifth time at the nationals, and her first time on the podium there as well.', '五輪 (five rings) is a newspaper word for the Olympics.'],
+            ['この大会[たいかい]では、昨季[さくき]限[かぎ]りで引退[いんたい]した坂本[さかもと]花織[かおり]が5連覇[れんぱ]していた。', 'Kaori Sakamoto, who retired at the end of last season, had won this competition five times in a row.', '昨季限りで means "with last season as the end". 連覇 is winning the same title several times in a row.'],
+            ['中井[なかい]は優勝[ゆうしょう]により、来年[らいねん]三月[さんがつ]にフィンランドのタンペレで開[ひら]かれる世界選手権[せかいせんしゅけん]の代表[だいひょう]に決[き]まった。', 'With the win, Nakai was chosen for the World Championships, to be held in Tampere, Finland, next March.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-26-tamori-leaves-music-station',
       date: '2026-12-26',
       emoji: '🕶️',

@@ -851,7 +851,7 @@
   ],
   "流出": [
     "りゅうしゅつ",
-    "leak, outflow",
+    "outflow, leak; leaving (of people from a region)",
     "noun"
   ],
   "侵入": [
@@ -24718,5 +24718,300 @@
     "おも",
     "main, chief",
     "な-adjective"
+  ],
+  "13県": [
+    "じゅうさんけん",
+    "13 prefectures",
+    "number + counter"
+  ],
+  "10県": [
+    "じゅっけん",
+    "ten prefectures",
+    "number + counter"
+  ],
+  "出生率": [
+    "しゅっしょうりつ",
+    "birth rate",
+    "noun"
+  ],
+  "出生数": [
+    "しゅっしょうすう",
+    "number of births",
+    "noun"
+  ],
+  "目標値": [
+    "もくひょうち",
+    "target figure",
+    "noun"
+  ],
+  "読売新聞": [
+    "よみうりしんぶん",
+    "the Yomiuri Shimbun (newspaper)",
+    "organization"
+  ],
+  "47都道府県": [
+    "よんじゅうななとどうふけん",
+    "the 47 prefectures",
+    "number + counter"
+  ],
+  "38道府県": [
+    "さんじゅうはちどうふけん",
+    "38 prefectures",
+    "number + counter"
+  ],
+  "富山県": [
+    "とやまけん",
+    "Toyama Prefecture",
+    "place name"
+  ],
+  "秋田県": [
+    "あきたけん",
+    "Akita Prefecture",
+    "place name"
+  ],
+  "実態": [
+    "じったい",
+    "actual situation, reality",
+    "noun"
+  ],
+  "未婚": [
+    "みこん",
+    "unmarried",
+    "noun, の-adjective"
+  ],
+  "転出": [
+    "てんしゅつ",
+    "moving out (of an area)",
+    "noun, する verb"
+  ],
+  "的確": [
+    "てきかく",
+    "accurate, precise",
+    "な-adjective"
+  ],
+  "1.44": [
+    "いってんよんよん",
+    "1.44",
+    "number"
+  ],
+  "1.03": [
+    "いってんぜろさん",
+    "1.03",
+    "number"
+  ],
+  "1.29": [
+    "いってんにきゅう",
+    "1.29",
+    "number"
+  ],
+  "1.14": [
+    "いってんいちよん",
+    "1.14",
+    "number"
+  ],
+  "いわき市": [
+    "いわきし",
+    "Iwaki (city in Fukushima)",
+    "place name"
+  ],
+  "いわき": [
+    "いわき",
+    "Iwaki (city in Fukushima)",
+    "place name"
+  ],
+  "福島県立博物館": [
+    "ふくしまけんりつはくぶつかん",
+    "Fukushima Museum",
+    "organization"
+  ],
+  "ちょう": [
+    "ちょう",
+    "butterfly",
+    "noun"
+  ],
+  "チョウ": [
+    "チョウ",
+    "butterfly",
+    "noun"
+  ],
+  "ガ": [
+    "ガ",
+    "moth",
+    "noun"
+  ],
+  "イワキコバネガ": [
+    "イワキコバネガ",
+    "Iwaki-kobanega (a fossil moth)",
+    "noun"
+  ],
+  "東アジア": [
+    "ひがしアジア",
+    "East Asia",
+    "place name"
+  ],
+  "琥珀": [
+    "こはく",
+    "amber",
+    "noun"
+  ],
+  "こはく": [
+    "こはく",
+    "amber",
+    "noun"
+  ],
+  "新種": [
+    "しんしゅ",
+    "new species",
+    "noun"
+  ],
+  "新属新種": [
+    "しんぞくしんしゅ",
+    "new genus and species",
+    "noun"
+  ],
+  "昆虫": [
+    "こんちゅう",
+    "insect",
+    "noun"
+  ],
+  "樹脂": [
+    "じゅし",
+    "resin",
+    "noun"
+  ],
+  "後期": [
+    "こうき",
+    "late period",
+    "noun"
+  ],
+  "白亜紀": [
+    "はくあき",
+    "the Cretaceous period",
+    "noun"
+  ],
+  "8700万年前": [
+    "はっせんななひゃくまんねんまえ",
+    "87 million years ago",
+    "number + counter"
+  ],
+  "ミャンマー": [
+    "ミャンマー",
+    "Myanmar",
+    "place name"
+  ],
+  "アブ": [
+    "アブ",
+    "horsefly, gadfly; bee fly",
+    "noun"
+  ],
+  "ハエ": [
+    "ハエ",
+    "fly",
+    "noun"
+  ],
+  "1番": [
+    "いちばん",
+    "number one, first",
+    "number + counter"
+  ],
+  "門真市": [
+    "かどまし",
+    "Kadoma (city in Osaka)",
+    "place name"
+  ],
+  "230.29点": [
+    "にひゃくさんじゅってんにきゅうてん",
+    "230.29 points",
+    "number + counter"
+  ],
+  "149.11点": [
+    "ひゃくよんじゅうきゅうてんいちいちてん",
+    "149.11 points",
+    "number + counter"
+  ],
+  "215.48点": [
+    "にひゃくじゅうごてんよんはちてん",
+    "215.48 points",
+    "number + counter"
+  ],
+  "212.48点": [
+    "にひゃくじゅうにてんよんはちてん",
+    "212.48 points",
+    "number + counter"
+  ],
+  "住吉": [
+    "すみよし",
+    "Sumiyoshi (family name)",
+    "name"
+  ],
+  "りをん": [
+    "りをん",
+    "Rion (given name)",
+    "name"
+  ],
+  "坂本": [
+    "さかもと",
+    "Sakamoto (family name)",
+    "name"
+  ],
+  "花織": [
+    "かおり",
+    "Kaori (given name)",
+    "name"
+  ],
+  "全日本": [
+    "ぜんにほん",
+    "All-Japan (championships)",
+    "noun"
+  ],
+  "全日本選手権": [
+    "ぜんにほんせんしゅけん",
+    "the All-Japan Championships",
+    "noun"
+  ],
+  "世界選手権": [
+    "せかいせんしゅけん",
+    "World Championships",
+    "noun"
+  ],
+  "5度目": [
+    "ごどめ",
+    "fifth time",
+    "number + counter"
+  ],
+  "5連覇": [
+    "ごれんぱ",
+    "five titles in a row",
+    "number + counter"
+  ],
+  "昨季": [
+    "さくき",
+    "last season",
+    "noun"
+  ],
+  "タンペレ": [
+    "タンペレ",
+    "Tampere (city in Finland)",
+    "place name"
+  ],
+  "13": [
+    "じゅうさん",
+    "thirteen",
+    "number"
+  ],
+  "47": [
+    "よんじゅうなな",
+    "forty-seven",
+    "number"
+  ],
+  "取り下げ": [
+    "とりさげ",
+    "withdrawal",
+    "noun, する verb"
+  ],
+  "仲間": [
+    "なかま",
+    "companions, friends; the same family (of animals)",
+    "noun"
   ]
 }
