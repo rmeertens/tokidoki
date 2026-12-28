@@ -25013,5 +25013,305 @@
     "なかま",
     "companions, friends; the same family (of animals)",
     "noun"
+  ],
+  "東国原英夫": [
+    "ひがしこくばるひでお",
+    "Hideo Higashikokubaru, elected governor of Miyazaki",
+    "name"
+  ],
+  "東国原": [
+    "ひがしこくばる",
+    "Higashikokubaru (family name)",
+    "name"
+  ],
+  "英夫": [
+    "ひでお",
+    "Hideo (given name)",
+    "name"
+  ],
+  "河野俊嗣": [
+    "こうのしゅんじ",
+    "Shunji Kono, governor of Miyazaki until this election",
+    "name"
+  ],
+  "河野": [
+    "こうの",
+    "Kono (family name)",
+    "name"
+  ],
+  "俊嗣": [
+    "しゅんじ",
+    "Shunji (given name)",
+    "name"
+  ],
+  "約31万票": [
+    "やくさんじゅういちまんびょう",
+    "about 310,000 votes",
+    "number + counter"
+  ],
+  "約19万票": [
+    "やくじゅうきゅうまんびょう",
+    "about 190,000 votes",
+    "number + counter"
+  ],
+  "約2万票": [
+    "やくにまんびょう",
+    "about 20,000 votes",
+    "number + counter"
+  ],
+  "約12万票": [
+    "やくじゅうにまんびょう",
+    "about 120,000 votes",
+    "number + counter"
+  ],
+  "31万2870票": [
+    "さんじゅういちまんにせんはっぴゃくななじゅうひょう",
+    "312,870 votes",
+    "number + counter"
+  ],
+  "19万2400票": [
+    "じゅうきゅうまんにせんよんひゃっぴょう",
+    "192,400 votes",
+    "number + counter"
+  ],
+  "返り咲き": [
+    "かえりざき",
+    "a comeback to a position one held before",
+    "noun"
+  ],
+  "返り咲く": [
+    "かえりざく",
+    "to return to a position one held before; to bloom again",
+    "verb"
+  ],
+  "5期目": [
+    "ごきめ",
+    "the fifth term (of office)",
+    "number + counter"
+  ],
+  "1期": [
+    "いっき",
+    "one term (of office)",
+    "number + counter"
+  ],
+  "26市町村": [
+    "にじゅうろくしちょうそん",
+    "26 cities, towns and villages",
+    "number + counter"
+  ],
+  "19市町村": [
+    "じゅうきゅうしちょうそん",
+    "19 cities, towns and villages",
+    "number + counter"
+  ],
+  "60.52%": [
+    "ろくじゅってんごにパーセント",
+    "60.52 percent",
+    "number + counter"
+  ],
+  "56.69%": [
+    "ごじゅうろくてんろくきゅうパーセント",
+    "56.69 percent",
+    "number + counter"
+  ],
+  "得票数": [
+    "とくひょうすう",
+    "number of votes won",
+    "noun"
+  ],
+  "投票率": [
+    "とうひょうりつ",
+    "voter turnout",
+    "noun"
+  ],
+  "知事選": [
+    "ちじせん",
+    "election for governor",
+    "noun"
+  ],
+  "任期満了": [
+    "にんきまんりょう",
+    "the end of a term of office",
+    "noun"
+  ],
+  "100日": [
+    "ひゃくにち",
+    "100 days",
+    "number + counter"
+  ],
+  "約100日後": [
+    "やくひゃくにちご",
+    "about 100 days later",
+    "number + counter"
+  ],
+  "0.1度": [
+    "れいてんいちど",
+    "0.1 degrees",
+    "number + counter"
+  ],
+  "0.4度": [
+    "れいてんよんど",
+    "0.4 degrees",
+    "number + counter"
+  ],
+  "海中": [
+    "かいちゅう",
+    "in the sea, underwater",
+    "noun"
+  ],
+  "海水": [
+    "かいすい",
+    "sea water",
+    "noun"
+  ],
+  "上下": [
+    "じょうげ",
+    "up and down, top and bottom",
+    "noun"
+  ],
+  "運び込む": [
+    "はこびこむ",
+    "to carry in",
+    "verb"
+  ],
+  "フロート": [
+    "フロート",
+    "float (an instrument that drifts in the sea)",
+    "noun"
+  ],
+  "西側": [
+    "にしがわ",
+    "the west side",
+    "noun"
+  ],
+  "半年間": [
+    "はんとしかん",
+    "for half a year",
+    "noun"
+  ],
+  "ぴょん": [
+    "ぴょん",
+    "Pyon (the penguin's name); hop!",
+    "name"
+  ],
+  "和歌山県": [
+    "わかやまけん",
+    "Wakayama Prefecture",
+    "place name"
+  ],
+  "白浜町": [
+    "しらはまちょう",
+    "Shirahama (town in Wakayama)",
+    "place name"
+  ],
+  "アドベンチャーワールド": [
+    "アドベンチャーワールド",
+    "Adventure World (a zoo and amusement park in Wakayama)",
+    "organization"
+  ],
+  "両足": [
+    "りょうあし",
+    "both feet, both legs",
+    "noun"
+  ],
+  "キタイワトビペンギン": [
+    "キタイワトビペンギン",
+    "northern rockhopper penguin",
+    "noun"
+  ],
+  "メス": [
+    "メス",
+    "female (animal)",
+    "noun"
+  ],
+  "16の国": [
+    "じゅうろくのくに",
+    "16 countries",
+    "number + counter"
+  ],
+  "約8000件": [
+    "やくはっせんけん",
+    "about 8,000 (entries)",
+    "number + counter"
+  ],
+  "跳ねる": [
+    "はねる",
+    "to jump, to hop",
+    "verb"
+  ],
+  "込める": [
+    "こめる",
+    "to put (a feeling, a wish) into",
+    "verb"
+  ],
+  "絶滅危惧種": [
+    "ぜつめつきぐしゅ",
+    "endangered species",
+    "noun"
+  ],
+  "繁殖": [
+    "はんしょく",
+    "breeding",
+    "noun"
+  ],
+  "精子": [
+    "せいし",
+    "sperm",
+    "noun"
+  ],
+  "親子": [
+    "おやこ",
+    "parent and child",
+    "noun"
+  ],
+  "人工授精": [
+    "じんこうじゅせい",
+    "artificial insemination",
+    "noun"
+  ],
+  "62グラム": [
+    "ろくじゅうにグラム",
+    "62 grams",
+    "number + counter"
+  ],
+  "1975グラム": [
+    "せんきゅうひゃくななじゅうごグラム",
+    "1,975 grams",
+    "number + counter"
+  ],
+  "熱": [
+    "ねつ",
+    "heat; fever",
+    "noun"
+  ],
+  "退く": [
+    "しりぞく",
+    "to step down, to retreat",
+    "verb"
+  ],
+  "辞める": [
+    "やめる",
+    "to quit, to leave (a job)",
+    "verb"
+  ],
+  "16年ぶり": [
+    "じゅうろくねんぶり",
+    "for the first time in 16 years",
+    "number + counter"
+  ],
+  "人工衛星": [
+    "じんこうえいせい",
+    "(artificial) satellite",
+    "noun"
+  ],
+  "暖かさ": [
+    "あたたかさ",
+    "warmth",
+    "noun"
+  ],
+  "知事選挙": [
+    "ちじせんきょ",
+    "election for governor",
+    "noun"
   ]
 }

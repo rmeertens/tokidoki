@@ -27,6 +27,163 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-28-miyazaki-governor-returns',
+      date: '2026-12-28',
+      emoji: '🗳️',
+      titleEn: 'Former TV entertainer Hideo Higashikokubaru is elected governor of Miyazaki again, returning after 16 years',
+      sources: [
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOJC099260Z01C26A2000000/' },
+        { name: 'MRT Miyazaki Broadcasting via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/a17c148bc1f93f99bded8f3fde26fad9e991f81c' },
+        { name: 'Nikkan Sports via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/40ba8d1dd6388cf9fd1328cbdf9ec1bb64c1b53c' },
+        { name: 'UMK Miyazaki via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/eecaf66068142d23d2570d9c0c8300cd98981768' },
+      ],
+      quiz: [
+        ['What did people in Miyazaki choose on the 27th?', 'A governor', 'A new prefecture flag', 'A mayor of Tokyo', 'A place for a new airport'],
+        ['What did Mr. Higashikokubaru do before?', 'He appeared on TV', 'He was a doctor', 'He was a baseball player', 'He ran a hotel'],
+        ['How long is it since he was last governor?', '16 years', '4 years', '6 years', '60 years'],
+      ],
+      levels: {
+        N5: {
+          title: '宮崎県[みやざきけん]の　知事[ちじ]に　東国原[ひがしこくばる]さん　16年[ねん]ぶり',
+          lines: [
+            ['二十七日[にじゅうしちにち]に　宮崎県[みやざきけん]で　選挙[せんきょ]が　ありました。', 'There was an election in Miyazaki Prefecture on the 27th.', 'Miyazaki is in the south-east of Kyushu.'],
+            ['県[けん]の　知事[ちじ]を　決[き]める　選挙[せんきょ]です。', 'It was an election to choose the governor of the prefecture.', '知事 is the governor, the head of a prefecture.'],
+            ['東国原[ひがしこくばる]英夫[ひでお]さんが　勝[か]ちました。', 'Hideo Higashikokubaru won.'],
+            ['東国原[ひがしこくばる]さんは　69歳[さい]です。', 'Mr. Higashikokubaru is 69 years old.'],
+            ['前[まえ]は　テレビに　よく　出[で]て　いました。', 'He used to be on TV a lot.', 'He was a comedian, known then by the stage name そのまんま東.'],
+            ['16年前[ねんまえ]にも　宮崎県[みやざきけん]の　知事[ちじ]でした。', 'He was also the governor of Miyazaki 16 years ago.'],
+            ['東国原[ひがしこくばる]さんは　「今回[こんかい]は　辞[や]めません」と　言[い]いました。', 'Mr. Higashikokubaru said, "This time I won\'t quit."', '辞める is to leave a job. Last time he was governor for only one term.'],
+          ],
+        },
+        N4: {
+          title: '宮崎県[みやざきけん]知事[ちじ]選挙[せんきょ]　東国原[ひがしこくばる]さんが16年[ねん]ぶりに知事[ちじ]に戻[もど]る',
+          lines: [
+            ['二十七日[にじゅうしちにち]、宮崎県[みやざきけん]の知事[ちじ]を決[き]める選挙[せんきょ]がありました。', 'An election to choose the governor of Miyazaki Prefecture was held on the 27th.', '知事 is the governor, the head of a prefecture.'],
+            ['前[まえ]に知事[ちじ]だった東国原[ひがしこくばる]英夫[ひでお]さんが、今[いま]の知事[ちじ]の河野[こうの]俊嗣[しゅんじ]さんたちに勝[か]ちました。', 'Hideo Higashikokubaru, a former governor, beat the current governor, Shunji Kono, and one other candidate.'],
+            ['東国原[ひがしこくばる]さんはテレビで有名[ゆうめい]になった人[ひと]で、知事[ちじ]に戻[もど]るのは16年[ねん]ぶりです。', 'Mr. Higashikokubaru became famous on TV, and he returns as governor after 16 years.', 'He was a comedian, known then by the stage name そのまんま東.'],
+            ['東国原[ひがしこくばる]さんは約[やく]31万票[まんびょう]、河野[こうの]さんは約[やく]19万票[まんびょう]でした。', 'Mr. Higashikokubaru got about 310,000 votes and Mr. Kono about 190,000.', '票 is a vote, and also the counter for votes: 312,870 to 192,400.'],
+            ['前[まえ]の選挙[せんきょ]では、東国原[ひがしこくばる]さんが約[やく]2万票[まんびょう]の差[さ]で負[ま]けていました。', 'In the last election, Mr. Higashikokubaru had lost by about 20,000 votes.'],
+            ['東国原[ひがしこくばる]さんは以前[いぜん]、知事[ちじ]を1回[かい]だけで辞[や]めたので、「宮崎[みやざき]を捨[す]てた」と言[い]われたこともありました。', 'Because he left after just one term before, some people had said that he "abandoned Miyazaki".', 'He went on to run for governor of Tokyo.'],
+            ['選挙[せんきょ]に勝[か]った後[あと]、東国原[ひがしこくばる]さんは「今回[こんかい]は辞[や]めません」と話[はな]しました。', 'After winning the election, he said, "This time I won\'t quit."'],
+          ],
+        },
+        N3: {
+          title: '宮崎県[みやざきけん]知事選[ちじせん]、東国原[ひがしこくばる]氏[し]が当選[とうせん]　16年[ねん]ぶりの返[かえ]り咲[ざ]き',
+          lines: [
+            ['任期[にんき]満了[まんりょう]に伴[ともな]う宮崎県[みやざきけん]知事選[ちじせん]は二十七日[にじゅうしちにち]に投票[とうひょう]が行[おこな]われ、元[もと]知事[ちじ]の東国原[ひがしこくばる]英夫[ひでお]氏[し]が、現職[げんしょく]の河野[こうの]俊嗣[しゅんじ]氏[し]らを破[やぶ]って当選[とうせん]した。', 'Voting took place on the 27th in the Miyazaki governor\'s election, held because the term was ending, and former governor Hideo Higashikokubaru was elected, defeating the incumbent, Shunji Kono, and one other candidate.', '任期満了 is the end of a term of office. 現職 is the person now in the post.'],
+            ['タレント出身[しゅっしん]の東国原[ひがしこくばる]氏[し]が知事[ちじ]に返[かえ]り咲[ざ]くのは16年[ねん]ぶりとなる。', 'It is 16 years since Mr. Higashikokubaru, who comes from the entertainment world, was last governor.', '返り咲く is "to bloom again": to return to a position one used to hold. タレント is a TV personality.'],
+            ['得票数[とくひょうすう]は東国原[ひがしこくばる]氏[し]が31万[まん]2870票[ひょう]、5期目[きめ]を目指[めざ]した河野[こうの]氏[し]が19万[まん]2400票[ぴょう]で、約[やく]12万票[まんびょう]の大差[たいさ]がついた。', 'Mr. Higashikokubaru received 312,870 votes and Mr. Kono, who was seeking a fifth term, 192,400, a wide gap of about 120,000.', '期 counts terms of office.'],
+            ['東国原[ひがしこくばる]氏[し]は、県内[けんない]26市町村[しちょうそん]のうち19市町村[しちょうそん]で最[もっと]も多[おお]くの票[ひょう]を得[え]た。', 'Mr. Higashikokubaru won the most votes in 19 of the prefecture\'s 26 cities, towns and villages.'],
+            ['前回[ぜんかい]の選挙[せんきょ]では、河野[こうの]氏[し]に約[やく]2万票[まんびょう]の差[さ]で敗[やぶ]れていた。', 'In the previous election, he had lost to Mr. Kono by about 20,000 votes.'],
+            ['以前[いぜん]は知事[ちじ]を1期[き]で退[しりぞ]いて東京都[とうきょうと]知事選[ちじせん]に立候補[りっこうほ]し、批判[ひはん]を受[う]けたこともあり、当選[とうせん]後[ご]には「今回[こんかい]は辞[や]めません」と述[の]べた。', 'He had once been criticised for stepping down after one term and running for governor of Tokyo, and after his victory he said, "This time I won\'t quit."'],
+            ['投票率[とうひょうりつ]は60.52%で、前回[ぜんかい]の56.69%を上回[うわまわ]った。', 'Turnout was 60.52%, above the 56.69% of the previous election.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-28-typhoon-heat-memory',
+      date: '2026-12-28',
+      emoji: '🌀',
+      titleEn: 'The sea "remembers" summer typhoons: heat left underwater comes back to the surface about 100 days later',
+      sources: [
+        { name: 'Hokkaido University (research news)', url: 'https://www.hokudai.ac.jp/news/research/' },
+        { name: 'TIISYS (the press release)', url: 'https://tiisys.com/blog/2026/12/25/post-218785/' },
+      ],
+      quiz: [
+        ['What happens to warm water when a typhoon passes?', 'It goes down into the sea', 'It turns into ice', 'It flows into rivers', 'It becomes less salty'],
+        ['When does the warmth come back up to the surface?', 'After about 100 days', 'After about 10 days', 'After about 100 years', 'The next morning'],
+        ['What did the scientists use to study the sea?', 'Satellites and instruments in the sea', 'Old fishing diaries', 'Whales with cameras', 'Water from hot springs'],
+      ],
+      levels: {
+        N5: {
+          title: '夏[なつ]の　台風[たいふう]が　冬[ふゆ]の　海[うみ]を　暖[あたた]かく　します',
+          lines: [
+            ['夏[なつ]の　台風[たいふう]は、とても　強[つよ]い　風[かぜ]を　海[うみ]に　吹[ふ]きます。', 'Summer typhoons blow very strong winds over the sea.'],
+            ['その　とき、海[うみ]の　上[うえ]の　暖[あたた]かい　水[みず]が　下[した]へ　行[い]きます。', 'When that happens, the warm water at the top of the sea goes down.', 'The wind mixes the sea like a spoon in a cup: warm water goes down, and cold water comes up.'],
+            ['北海道大学[ほっかいどうだいがく]の　先生[せんせい]たちが、この　水[みず]を　調[しら]べました。', 'Researchers at Hokkaido University studied this water.'],
+            ['海[うみ]の　中[なか]の　機械[きかい]と　人工衛星[じんこうえいせい]を　使[つか]いました。', 'They used instruments in the sea and satellites.', '人工衛星 is a satellite that people have put into space.'],
+            ['暖[あたた]かい　水[みず]は　海[うみ]の　中[なか]を　西[にし]へ　行[い]きます。', 'The warm water travels west under the sea.'],
+            ['そして、100日[にち]ぐらい　後[あと]に、海[うみ]の　上[うえ]が　少[すこ]し　暖[あたた]かく　なります。', 'Then, about 100 days later, the top of the sea becomes a little warmer.'],
+          ],
+        },
+        N4: {
+          title: '海[うみ]は夏[なつ]の台風[たいふう]を「覚[おぼ]えている」　約[やく]100日後[にちご]に海[うみ]の表面[ひょうめん]が暖[あたた]かくなる',
+          lines: [
+            ['夏[なつ]の台風[たいふう]が、冬[ふゆ]の海[うみ]を少[すこ]し暖[あたた]かくしていることがわかりました。', 'It has been found that summer typhoons make the winter sea a little warmer.'],
+            ['北海道大学[ほっかいどうだいがく]の研究[けんきゅう]グループが二十五日[にじゅうごにち]に発表[はっぴょう]しました。', 'A research group at Hokkaido University announced this on the 25th.'],
+            ['台風[たいふう]の強[つよ]い風[かぜ]は海[うみ]の水[みず]を混[ま]ぜるので、海[うみ]の表面[ひょうめん]は冷[つめ]たくなり、暖[あたた]かさは海[うみ]の中[なか]に入[はい]ります。', 'The strong winds of a typhoon mix the sea water, so the surface gets colder and the warmth goes down into the sea.'],
+            ['グループは、海[うみ]の中[なか]の機械[きかい]と人工衛星[じんこうえいせい]のデータを使[つか]って、その後[あと]の動[うご]きを調[しら]べました。', 'The group used data from instruments in the sea and from satellites to study how it moved after that.', 'The instruments are floats, which drift in the sea and measure its temperature at different depths.'],
+            ['暖[あたた]かい水[みず]は西[にし]へ動[うご]き、半年[はんとし]以上[いじょう]も海[うみ]の中[なか]に残[のこ]っていました。', 'The warm water moved west, and stayed in the sea for half a year or more.'],
+            ['そして、台風[たいふう]が過[す]ぎてから約[やく]100日後[にちご]に、海[うみ]の表面[ひょうめん]の温度[おんど]がいつもより0.1度[ど]から0.4度[ど]高[たか]くなりました。', 'And about 100 days after a typhoon had passed, the temperature at the surface became 0.1 to 0.4 degrees higher than usual.', 'This was seen to the west of the area the typhoon had passed over.'],
+          ],
+        },
+        N3: {
+          title: '夏[なつ]の台風[たいふう]の「記憶[きおく]」、冬[ふゆ]の海[うみ]を暖[あたた]める　約[やく]100日後[にちご]に熱[ねつ]が海面[かいめん]へ',
+          lines: [
+            ['夏[なつ]の台風[たいふう]が海中[かいちゅう]に残[のこ]した熱[ねつ]が、約[やく]100日後[にちご]に再[ふたた]び海面[かいめん]に現[あらわ]れ、冬[ふゆ]の海[うみ]を暖[あたた]めていることがわかったと、北海道大学[ほっかいどうだいがく]の研究[けんきゅう]グループが二十五日[にじゅうごにち]に発表[はっぴょう]した。', 'Heat left in the sea by summer typhoons reappears at the surface about 100 days later and warms the winter sea, a Hokkaido University research group announced on the 25th.'],
+            ['台風[たいふう]は強風[きょうふう]によって海水[かいすい]を上下[じょうげ]に混[ま]ぜ、海面[かいめん]付近[ふきん]を冷[ひ]やす一方[いっぽう]、表面[ひょうめん]の熱[ねつ]を海中[かいちゅう]へ運[はこ]び込[こ]むとされる。', 'With its strong winds, a typhoon mixes sea water up and down; it is said to cool the area near the surface while carrying the surface heat down into the sea.'],
+            ['研究[けんきゅう]グループは、北西[ほくせい]太平洋[たいへいよう]を観測[かんそく]するフロートと人工衛星[じんこうえいせい]のデータを分析[ぶんせき]し、この熱[ねつ]のその後[ご]の動[うご]きを調[しら]べた。', 'The group analysed data from floats observing the north-west Pacific and from satellites, to find out what this heat did afterwards.', 'フロート are instruments that drift in the sea and measure its temperature at different depths.'],
+            ['その結果[けっか]、海中[かいちゅう]の暖[あたた]かい水[みず]は西[にし]へ移動[いどう]しながら、少[すく]なくとも半年間[はんとしかん]残[のこ]ることが示[しめ]された。', 'The results showed that the warm water in the sea lasts for at least half a year while moving west.'],
+            ['台風[たいふう]の通過[つうか]から約[やく]100日後[にちご]には、通過[つうか]した海域[かいいき]の西側[にしがわ]で、海面[かいめん]水温[すいおん]が平年[へいねん]より0.1度[ど]から0.4度[ど]高[たか]くなっていた。', 'About 100 days after a typhoon had passed, the sea surface temperature to the west of the area it had crossed was 0.1 to 0.4 degrees above normal.', '平年 is an average year, used for weather. 海域 is an area of sea.'],
+            ['冬[ふゆ]になると海[うみ]の表面[ひょうめん]近[ちか]くの水[みず]がより深[ふか]くまで混[ま]ざるようになり、海中[かいちゅう]に残[のこ]っていた熱[ねつ]が取[と]り込[こ]まれるためだと考[かんが]えられている。', 'This is thought to be because in winter the water near the surface mixes down to greater depths, and takes in the heat that had stayed below.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-28-rockhopper-chick-pyon',
+      date: '2026-12-28',
+      emoji: '🐧',
+      titleEn: 'A penguin chick in Wakayama, said to be a world first, is named "Pyon", chosen from about 8,000 entries',
+      sources: [
+        { name: 'Adventure World', url: 'https://www.aws-s.com/topics/detail?id=top4840' },
+        { name: 'Wakayama Keizai Shimbun (press release)', url: 'https://wakayama.keizai.biz/release/710573/' },
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026112700623&g=soc' },
+        { name: 'Koubo', url: 'https://koubo.jp/article/154674' },
+      ],
+      quiz: [
+        ['What is "Pyon"?', 'The name of a baby penguin', 'The name of a new zoo', 'A kind of fish', 'A dance for children'],
+        ['Why was this name chosen?', 'Because this penguin jumps', 'Because it swims fast', 'Because it is always asleep', 'Because it has a loud voice'],
+        ['When was the baby born?', 'In October', 'In April', 'In July', 'On New Year\'s Day'],
+      ],
+      levels: {
+        N5: {
+          title: 'ペンギンの　赤[あか]ちゃんの　名前[なまえ]は　「ぴょん」です',
+          lines: [
+            ['和歌山県[わかやまけん]の　アドベンチャーワールドに　ペンギンの　赤[あか]ちゃんが　います。', 'There is a baby penguin at Adventure World in Wakayama Prefecture.', 'Adventure World is a big zoo, aquarium and amusement park in the town of Shirahama.'],
+            ['十月[じゅうがつ]に　生[う]まれた　女[おんな]の　子[こ]です。', 'She is a girl, born in October.'],
+            ['赤[あか]ちゃんの　名前[なまえ]は　「ぴょん」に　なりました。', 'The baby has been named "Pyon".', 'ぴょん is the sound word for a light jump, like "hop!".'],
+            ['この　ペンギンは　両足[りょうあし]で　ジャンプします。', 'This kind of penguin jumps with both feet together.', 'It is a northern rockhopper penguin. In Japanese, イワトビ means "rock jumping".'],
+            ['だから、「ぴょん」と　いう　名前[なまえ]です。', 'That is why her name is "Pyon".'],
+            ['たくさんの　人[ひと]が　名前[なまえ]を　考[かんが]えて、送[おく]りました。', 'A lot of people thought of names and sent them in.'],
+          ],
+        },
+        N4: {
+          title: '世界[せかい]で初[はじ]めての方法[ほうほう]で生[う]まれたペンギン、名前[なまえ]は「ぴょん」',
+          lines: [
+            ['和歌山県[わかやまけん]白浜町[しらはまちょう]のアドベンチャーワールドは、ペンギンの赤[あか]ちゃんの名前[なまえ]を「ぴょん」に決[き]めました。', 'Adventure World in Shirahama, Wakayama, has decided on the name "Pyon" for its baby penguin.', 'Adventure World is a big zoo, aquarium and amusement park. ぴょん is the sound word for a light jump.'],
+            ['赤[あか]ちゃんは「キタイワトビペンギン」のメスで、十月[じゅうがつ]二十八日[にじゅうはちにち]に生[う]まれました。', 'The chick is a female northern rockhopper penguin, born on October 28.'],
+            ['キタイワトビペンギンは数[かず]が減[へ]っていて、いなくなるかもしれない動物[どうぶつ]です。', 'Northern rockhopper penguins are falling in number, and are animals that may disappear.'],
+            ['アドベンチャーワールドによると、この種類[しゅるい]のペンギンが人工授精[じんこうじゅせい]で生[う]まれたのは、世界[せかい]で初[はじ]めてです。', 'According to Adventure World, it is the first time in the world that this kind of penguin has been born by artificial insemination.', '人工授精 is artificial insemination: people help an egg to be fertilised.'],
+            ['名前[なまえ]を募集[ぼしゅう]すると、16の国[くに]と地域[ちいき]から約[やく]8000件[けん]も集[あつ]まりました。', 'When the park asked for names, about 8,000 came in, from 16 countries and regions.', '募集する is to invite people to send something in or to apply.'],
+            ['「ぴょん」には、両足[りょうあし]でジャンプするように、未来[みらい]へ大[おお]きく進[すす]んでほしいという気持[きも]ちが入[はい]っています。', 'The name "Pyon" carries the wish that she will move far into the future, just as she jumps with both feet.'],
+          ],
+        },
+        N3: {
+          title: '人工授精[じんこうじゅせい]で「世界初[せかいはつ]」のペンギン、名前[なまえ]は「ぴょん」に　約[やく]8000件[けん]の応募[おうぼ]',
+          lines: [
+            ['和歌山県[わかやまけん]白浜町[しらはまちょう]のアドベンチャーワールドは、人工授精[じんこうじゅせい]で生[う]まれたキタイワトビペンギンの赤[あか]ちゃんの名前[なまえ]を「ぴょん」に決[き]めたと発表[はっぴょう]した。', 'Adventure World in Shirahama, Wakayama, announced that it has chosen the name "Pyon" for a northern rockhopper penguin chick born by artificial insemination.', '人工授精 is artificial insemination. ぴょん is the sound word for a light jump.'],
+            ['名前[なまえ]は十二月[じゅうにがつ]十三日[じゅうさんにち]から二十一日[にじゅういちにち]まで募集[ぼしゅう]され、16の国[くに]と地域[ちいき]から約[やく]8000件[けん]の応募[おうぼ]があった。', 'Names were invited from December 13 to 21, and about 8,000 entries came from 16 countries and regions.', 'The exact number was 7,635; 166 people had suggested ぴょん.'],
+            ['両足[りょうあし]をそろえて跳[は]ねる姿[すがた]から名付[なづ]けられ、未来[みらい]へ大[おお]きく飛躍[ひやく]してほしいという願[ねが]いが込[こ]められている。', 'It comes from the way she hops with both feet together, and holds the wish that she will make a great leap into the future.', '飛躍 is a leap, also used for great progress.'],
+            ['キタイワトビペンギンは絶滅[ぜつめつ]危惧種[きぐしゅ]に指定[してい]されており、同園[どうえん]によると、人工授精[じんこうじゅせい]による繁殖[はんしょく]の成功[せいこう]は世界[せかい]で初[はじ]めてだという。', 'The northern rockhopper is listed as an endangered species, and according to the park, this is the first successful breeding by artificial insemination in the world.', '同園 is "the same park": Adventure World. The claim is based on the park\'s own check of papers and breeding records.'],
+            ['赤[あか]ちゃんは十月[じゅうがつ]二十八日[にじゅうはちにち]に生[う]まれ、DNA鑑定[かんてい]で、精子[せいし]を提供[ていきょう]した雄[おす]との親子[おやこ]関係[かんけい]が確認[かくにん]された。', 'The chick was born on October 28, and a DNA test confirmed that the male that had provided the sperm is its father.', '鑑定 is an expert examination.'],
+            ['生[う]まれた時[とき]に62グラムだった体重[たいじゅう]は、十二月[じゅうにがつ]二十六日[にじゅうろくにち]には1975グラムまで増[ふ]えた。', 'Her weight, 62 grams at birth, had grown to 1,975 grams by December 26.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-27-birth-rate-targets-dropped',
       date: '2026-12-27',
       emoji: '👶',
