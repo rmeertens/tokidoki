@@ -16495,7 +16495,7 @@
     "organization"
   ],
   "文科相": [
-    "ぶんかしょう",
+    "もんかしょう",
     "Education Minister (short for 文部科学大臣)",
     "noun"
   ],
@@ -25313,5 +25313,255 @@
     "ちじせんきょ",
     "election for governor",
     "noun"
+  ],
+  "高階": [
+    "たかがい",
+    "Takagai (family name)",
+    "name"
+  ],
+  "恵美子": [
+    "えみこ",
+    "Emiko (given name)",
+    "name"
+  ],
+  "高階恵美子": [
+    "たかがいえみこ",
+    "Emiko Takagai, the new education minister",
+    "name"
+  ],
+  "工藤": [
+    "くどう",
+    "Kudo (family name)",
+    "name"
+  ],
+  "結心": [
+    "ゆな",
+    "Yuna (given name)",
+    "name"
+  ],
+  "工藤結心": [
+    "くどうゆな",
+    "Yuna Kudo, a basketball player at Tokai Fukuoka",
+    "name"
+  ],
+  "東海大福岡": [
+    "とうかいだいふくおか",
+    "Tokai Fukuoka (a high school in Fukuoka Prefecture)",
+    "organization"
+  ],
+  "桜花学園": [
+    "おうかがくえん",
+    "Oka Gakuen (a high school in Aichi Prefecture)",
+    "organization"
+  ],
+  "開志国際": [
+    "かいしこくさい",
+    "Kaishi Kokusai (a high school in Niigata Prefecture)",
+    "organization"
+  ],
+  "中部大第一": [
+    "ちゅうぶだいだいいち",
+    "Chubu Daiichi (a high school in Aichi Prefecture)",
+    "organization"
+  ],
+  "大阪大学": [
+    "おおさかだいがく",
+    "the University of Osaka",
+    "organization"
+  ],
+  "東京体育館": [
+    "とうきょうたいいくかん",
+    "Tokyo Metropolitan Gymnasium",
+    "place name"
+  ],
+  "福岡県": [
+    "ふくおかけん",
+    "Fukuoka Prefecture",
+    "place name"
+  ],
+  "愛知県": [
+    "あいちけん",
+    "Aichi Prefecture",
+    "place name"
+  ],
+  "ウインターカップ": [
+    "ウインターカップ",
+    "Winter Cup (the national high school basketball championship)",
+    "noun"
+  ],
+  "トップリーグ": [
+    "トップリーグ",
+    "top league",
+    "noun"
+  ],
+  "9万円": [
+    "きゅうまんえん",
+    "90,000 yen",
+    "number + counter"
+  ],
+  "会費": [
+    "かいひ",
+    "fee (to attend or belong)",
+    "noun"
+  ],
+  "講師": [
+    "こうし",
+    "speaker, lecturer",
+    "noun"
+  ],
+  "更迭": [
+    "こうてつ",
+    "replacing someone in an important post",
+    "noun, する verb"
+  ],
+  "厚生労働副大臣": [
+    "こうせいろうどうふくだいじん",
+    "vice minister of health, labour and welfare",
+    "noun"
+  ],
+  "通常国会": [
+    "つうじょうこっかい",
+    "ordinary Diet session (starts in January)",
+    "noun"
+  ],
+  "26": [
+    "にじゅうろく",
+    "twenty-six",
+    "number"
+  ],
+  "32": [
+    "さんじゅうに",
+    "thirty-two",
+    "number"
+  ],
+  "52": [
+    "ごじゅうに",
+    "fifty-two",
+    "number"
+  ],
+  "71": [
+    "ななじゅういち",
+    "seventy-one",
+    "number"
+  ],
+  "72": [
+    "ななじゅうに",
+    "seventy-two",
+    "number"
+  ],
+  "97": [
+    "きゅうじゅうなな",
+    "ninety-seven",
+    "number"
+  ],
+  "5点": [
+    "ごてん",
+    "five points",
+    "number + counter"
+  ],
+  "2年生": [
+    "にねんせい",
+    "second-year student",
+    "noun"
+  ],
+  "誇る": [
+    "ほこる",
+    "to boast, to be proud of",
+    "verb"
+  ],
+  "守備": [
+    "しゅび",
+    "defence",
+    "noun"
+  ],
+  "粘る": [
+    "ねばる",
+    "to hang on, to not give up",
+    "verb"
+  ],
+  "10分間": [
+    "じゅっぷんかん",
+    "for ten minutes",
+    "number + counter"
+  ],
+  "接戦": [
+    "せっせん",
+    "close game",
+    "noun"
+  ],
+  "アシスト": [
+    "アシスト",
+    "assist (a pass that leads to a score)",
+    "noun"
+  ],
+  "1歳": [
+    "いっさい",
+    "one year old",
+    "number + counter"
+  ],
+  "3歳": [
+    "さんさい",
+    "three years old",
+    "number + counter"
+  ],
+  "方言": [
+    "ほうげん",
+    "dialect",
+    "noun"
+  ],
+  "偏り": [
+    "かたより",
+    "lean to one side, bias",
+    "noun"
+  ],
+  "頻度": [
+    "ひんど",
+    "frequency",
+    "noun"
+  ],
+  "語彙": [
+    "ごい",
+    "vocabulary",
+    "noun"
+  ],
+  "形容詞": [
+    "けいようし",
+    "adjective",
+    "noun"
+  ],
+  "スワヒリ語": [
+    "スワヒリご",
+    "Swahili",
+    "noun"
+  ],
+  "主語": [
+    "しゅご",
+    "subject (of a sentence)",
+    "noun"
+  ],
+  "個人主義": [
+    "こじんしゅぎ",
+    "individualism",
+    "noun"
+  ],
+  "体育館": [
+    "たいいくかん",
+    "gymnasium",
+    "noun"
+  ],
+  "24回": [
+    "にじゅうよんかい",
+    "24 times",
+    "number + counter"
+  ],
+  "約1分半": [
+    "やくいっぷんはん",
+    "about a minute and a half",
+    "number + counter"
+  ],
+  "事実上": [
+    "じじつじょう",
+    "in effect, practically",
+    "adverb"
   ]
 }

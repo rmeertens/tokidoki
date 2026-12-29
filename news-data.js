@@ -27,6 +27,167 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-29-education-minister-resigns',
+      date: '2026-12-29',
+      emoji: '🏛️',
+      titleEn: 'Education Minister Yoshihiro Seki resigns over his fundraising parties, the second minister to leave Takaichi\'s cabinet',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026122800189&g=pol' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUD280KN0Y6A221C2000000/' },
+        { name: 'The Japan Times', url: 'https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/' },
+        { name: 'Asahi Shimbun via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/a56ec780d1dbe0f434f26030e682d9ac36fc8f1e' },
+      ],
+      quiz: [
+        ['What did Mr. Seki do on the 28th?', 'He quit as education minister', 'He became prime minister', 'He opened a new school', 'He won an election'],
+        ['What was the problem about?', 'Parties to collect money', 'A trip abroad', 'A mistake in a school test', 'A car accident'],
+        ['Who is Ms. Takagai?', 'The new education minister', 'The prime minister', 'A school principal', 'The head of a company'],
+      ],
+      levels: {
+        N5: {
+          title: '文部科学大臣[もんぶかがくだいじん]の　関[せき]さんが　仕事[しごと]を　辞[や]めました',
+          lines: [
+            ['二十八日[にじゅうはちにち]、文部科学大臣[もんぶかがくだいじん]の　関[せき]芳弘[よしひろ]さんが　仕事[しごと]を　辞[や]めました。', 'On the 28th, the education minister, Yoshihiro Seki, quit his job.', '文部科学大臣 is the Minister of Education, Culture, Sports, Science and Technology.'],
+            ['文部科学大臣[もんぶかがくだいじん]は、学校[がっこう]や　スポーツの　仕事[しごと]を　する　大臣[だいじん]です。', 'The education minister is the minister who works on schools and sports.'],
+            ['関[せき]さんは、お金[かね]を　集[あつ]める　パーティーを　しました。', 'Mr. Seki held parties to collect money.', 'Politicians in Japan sell tickets to parties to raise money for their political work.'],
+            ['その　パーティーに　国[くに]の　役所[やくしょ]の　人[ひと]を　呼[よ]びました。', 'He invited people from government offices to those parties.', '役所 is a government office.'],
+            ['たくさんの　人[ひと]が　「それは　よくないです」と　言[い]いました。', 'Many people said that this was not good.'],
+            ['新[あたら]しい　大臣[だいじん]は　高階[たかがい]恵美子[えみこ]さんです。', 'The new minister is Emiko Takagai.'],
+          ],
+        },
+        N4: {
+          title: '関[せき]文部科学大臣[もんぶかがくだいじん]が辞[や]める　お金[かね]を集[あつ]めるパーティーが問題[もんだい]に',
+          lines: [
+            ['関[せき]芳弘[よしひろ]文部科学大臣[もんぶかがくだいじん]が二十八日[にじゅうはちにち]、高市[たかいち]首相[しゅしょう]に会[あ]って、大臣[だいじん]を辞[や]めました。', 'On the 28th, Education Minister Yoshihiro Seki met Prime Minister Takaichi and quit as minister.', '文部科学大臣 is the Minister of Education, Culture, Sports, Science and Technology.'],
+            ['関[せき]さんは、政治[せいじ]のお金[かね]を集[あつ]めるパーティーに国[くに]の役所[やくしょ]の人[ひと]を呼[よ]んで、話[はなし]をしてもらっていました。', 'Mr. Seki had invited people from government offices to parties held to raise political funds, and had them give talks.'],
+            ['パーティーに出[で]るために、会社[かいしゃ]の人[ひと]たちは一人[ひとり]9万円[まんえん]を払[はら]ったそうです。', 'People from companies reportedly paid 90,000 yen each to attend.'],
+            ['関[せき]さんは、国会[こっかい]の仕事[しごと]に影響[えいきょう]が出[で]るのはよくないと考[かんが]えて、辞[や]めることにしました。', 'Mr. Seki decided to quit because he thought it would not be good for the work of parliament to be affected.', '国会 is the Diet, Japan\'s parliament.'],
+            ['しかし、法律[ほうりつ]には違反[いはん]していないと話[はな]しています。', 'However, he says that he has not broken the law.'],
+            ['高市[たかいち]首相[しゅしょう]の内閣[ないかく]で大臣[だいじん]が問題[もんだい]で辞[や]めるのは、十月[じゅうがつ]に続[つづ]いて二人目[ふたりめ]です。', 'He is the second minister in Prime Minister Takaichi\'s cabinet to quit over a problem, after one in October.', '内閣 is the cabinet: the prime minister and the other ministers. The first was the agriculture minister.'],
+            ['新[あたら]しい文部科学大臣[もんぶかがくだいじん]には、高階[たかがい]恵美子[えみこ]さんがなりました。', 'Emiko Takagai became the new education minister.', 'She was once a nurse, and later a vice minister of health.'],
+          ],
+        },
+        N3: {
+          title: '関[せき]文科相[もんかしょう]が辞任[じにん]、政治[せいじ]資金[しきん]パーティー問題[もんだい]で　後任[こうにん]に高階[たかがい]氏[し]',
+          lines: [
+            ['関[せき]芳弘[よしひろ]文部科学相[もんぶかがくしょう]は二十八日[にじゅうはちにち]、自身[じしん]の政治[せいじ]資金[しきん]パーティーをめぐる問題[もんだい]で高市[たかいち]首相[しゅしょう]に辞表[じひょう]を提出[ていしゅつ]し、受理[じゅり]された。', 'On the 28th, Education Minister Yoshihiro Seki handed Prime Minister Takaichi his resignation over the problem of his political fundraising parties, and it was accepted.', '相 after a ministry\'s name means its minister; headlines shorten 文部科学相 to 文科相. 辞表 is a letter of resignation.'],
+            ['関[せき]氏[し]は、企業[きぎょう]の関係者[かんけいしゃ]から一人[ひとり]9万円[まんえん]の会費[かいひ]を集[あつ]めたパーティーに中央[ちゅうおう]省庁[しょうちょう]の職員[しょくいん]を招[まね]き、講師[こうし]として政策[せいさく]を説明[せつめい]させたとして批判[ひはん]されていた。', 'Mr. Seki had been criticised for inviting ministry officials to parties for which business people paid a fee of 90,000 yen each, and having them explain policies as speakers.', '省庁 are the ministries and agencies of the central government.'],
+            ['関[せき]氏[し]は辞任[じにん]の理由[りゆう]について、国会[こっかい]の日程[にってい]に影響[えいきょう]を与[あた]えるのは良[よ]くないと考[かんが]えたと説明[せつめい]する一方[いっぽう]、法令[ほうれい]違反[いはん]はなかったとの認識[にんしき]を示[しめ]した。', 'As the reason for resigning, Mr. Seki explained that he thought it was not good to affect the Diet\'s schedule, while saying that in his view there was no breach of the law.', '認識を示す is to state how one sees something.'],
+            ['来月[らいげつ]始[はじ]まる通常[つうじょう]国会[こっかい]への影響[えいきょう]を避[さ]けるため、首相[しゅしょう]が事実上[じじつじょう]更迭[こうてつ]したとみられている。', 'It is believed that the prime minister in effect dismissed him, to avoid an impact on the ordinary Diet session that starts next month.', '更迭 is replacing someone in an important post. 事実上 means "in effect".'],
+            ['高市[たかいち]政権[せいけん]での閣僚[かくりょう]の辞任[じにん]は、十月[じゅうがつ]の農林水産相[のうりんすいさんしょう]に続[つづ]いて二人目[ふたりめ]となる。', 'It is the second resignation of a minister under the Takaichi government, after the agriculture minister in October.', '閣僚 is a cabinet minister. 政権 is a government, an administration.'],
+            ['首相[しゅしょう]は、関[せき]氏[し]を大臣[だいじん]に選[えら]んだ自[みずか]らの責任[せきにん]を重[おも]く受[う]け止[と]めていると述[の]べた。', 'The prime minister said she takes seriously her own responsibility for having chosen Mr. Seki as minister.', 'This is called 任命責任, responsibility for an appointment.'],
+            ['後任[こうにん]の高階[たかがい]氏[し]は衆院[しゅういん]議員[ぎいん]で、厚生[こうせい]労働[ろうどう]副大臣[ふくだいじん]などを務[つと]めた経験[けいけん]を持[も]つ。', 'His successor, Ms. Takagai, is a Lower House member who has served in posts including vice minister of health, labour and welfare.', 'Her full name is Emiko Takagai (高階恵美子). 衆院 is short for 衆議院, the Lower House.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-29-winter-cup-finals',
+      date: '2026-12-29',
+      emoji: '🏀',
+      titleEn: 'High school basketball: Tokai Fukuoka win their first girls\' title by one point, and Kaishi Kokusai take the boys\' final',
+      sources: [
+        { name: 'Japan Basketball Association', url: 'https://www.japanbasketball.jp/convention/104219' },
+        { name: 'Basketball King (girls\' final)', url: 'https://basketballking.jp/news/japan/20261228/650526.html' },
+        { name: 'Basketball King (boys\' final)', url: 'https://basketballking.jp/news/japan/20261229/650689.html' },
+        { name: 'Sankei Shimbun via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/eeb204d8d621cd514790fb948a26d3d48585ee47' },
+      ],
+      quiz: [
+        ['What sport is the story about?', 'Basketball', 'Volleyball', 'Rugby', 'Table tennis'],
+        ['How close was the girls\' final?', 'One point', 'Ten points', 'Twenty-six points', 'It was a draw'],
+        ['How many times had Tokai Fukuoka\'s girls won before?', 'Never', 'Once', 'Four times', 'Twenty-four times'],
+      ],
+      levels: {
+        N5: {
+          title: '高校生[こうこうせい]の　バスケットボール　東海大福岡[とうかいだいふくおか]が　初[はじ]めて　1番[ばん]に',
+          lines: [
+            ['東京[とうきょう]で　高校生[こうこうせい]の　バスケットボールの　大[おお]きい　大会[たいかい]が　ありました。', 'There was a big high school basketball tournament in Tokyo.', 'It is called the Winter Cup (ウインターカップ), and is held every December.'],
+            ['二十八日[にじゅうはちにち]は　女子[じょし]の　最後[さいご]の　試合[しあい]でした。', 'The 28th was the last game for the girls.'],
+            ['東海大福岡[とうかいだいふくおか]と　桜花学園[おうかがくえん]が　試合[しあい]を　しました。', 'Tokai Fukuoka and Oka Gakuen played.', 'The two schools are in Fukuoka and Aichi prefectures.'],
+            ['とても　いい　試合[しあい]で、52対[たい]51でした。', 'It was a very good game, and ended 52 to 51.', '対 is "to" or "versus" in a score.'],
+            ['東海大福岡[とうかいだいふくおか]が　1点[てん]だけ　多[おお]く　取[と]って、勝[か]ちました。', 'Tokai Fukuoka scored just one more point, and won.'],
+            ['東海大福岡[とうかいだいふくおか]の　女子[じょし]が　1番[ばん]に　なるのは　初[はじ]めてです。', 'It is the first time that Tokai Fukuoka\'s girls have come first.'],
+            ['二十九日[にじゅうくにち]の　男子[だんし]の　試合[しあい]は、新潟[にいがた]の　開志国際[かいしこくさい]が　勝[か]ちました。', 'In the boys\' game on the 29th, Kaishi Kokusai from Niigata won.'],
+          ],
+        },
+        N4: {
+          title: '高校[こうこう]バスケの全国[ぜんこく]大会[たいかい]　女子[じょし]は東海大福岡[とうかいだいふくおか]が1点[てん]差[さ]で初[はじ]めての優勝[ゆうしょう]',
+          lines: [
+            ['高校生[こうこうせい]のバスケットボールの全国[ぜんこく]大会[たいかい]「ウインターカップ」の女子[じょし]の決勝[けっしょう]が、二十八日[にじゅうはちにち]に東京[とうきょう]でありました。', 'The girls\' final of the "Winter Cup", the national high school basketball tournament, was held in Tokyo on the 28th.', '決勝 is the final.'],
+            ['福岡県[ふくおかけん]の東海大福岡[とうかいだいふくおか]が、愛知県[あいちけん]の桜花学園[おうかがくえん]に52対[たい]51で勝[か]って、初[はじ]めて優勝[ゆうしょう]しました。', 'Tokai Fukuoka from Fukuoka Prefecture beat Oka Gakuen from Aichi 52 to 51 and won the title for the first time.', 'The school\'s full name is 東海大学付属福岡高校.'],
+            ['桜花学園[おうかがくえん]は、この大会[たいかい]で24回[かい]も優勝[ゆうしょう]したことがある強[つよ]いチームです。', 'Oka Gakuen are a strong team that have won this tournament as many as 24 times.'],
+            ['試合[しあい]の前半[ぜんはん]が終[お]わったとき、東海大福岡[とうかいだいふくおか]は5点[てん]負[ま]けていました。', 'When the first half ended, Tokai Fukuoka were losing by five points.', 'The score was 26 to 31.'],
+            ['しかし、試合[しあい]が終[お]わる約[やく]1分半[ぷんはん]前[まえ]に、2年生[ねんせい]の工藤[くどう]結心[ゆな]選手[せんしゅ]がシュートを決[き]めて、逆転[ぎゃくてん]しました。', 'But about a minute and a half before the end, second-year Yuna Kudo made a shot, and they came from behind to lead.', '選手 after a name means "player, athlete". 逆転 is turning a game around.'],
+            ['二十九日[にじゅうくにち]には男子[だんし]の決勝[けっしょう]もあり、新潟県[にいがたけん]の開志国際[かいしこくさい]が97対[たい]71で勝[か]ちました。', 'The boys\' final was on the 29th, and Kaishi Kokusai from Niigata Prefecture won 97 to 71.'],
+            ['開志国際[かいしこくさい]が優勝[ゆうしょう]するのは、4年[ねん]ぶり2回目[かいめ]です。', 'It is Kaishi Kokusai\'s second title, and their first in four years.'],
+          ],
+        },
+        N3: {
+          title: '高校[こうこう]バスケ、東海大福岡[とうかいだいふくおか]が1点[てん]差[さ]で初[はつ]優勝[ゆうしょう]　男子[だんし]は開志国際[かいしこくさい]が4年[ねん]ぶり2度目[どめ]',
+          lines: [
+            ['バスケットボールの全国[ぜんこく]高校[こうこう]選手権[せんしゅけん]「ウインターカップ」は二十八日[にじゅうはちにち]、東京[とうきょう]体育館[たいいくかん]で女子[じょし]の決勝[けっしょう]が行[おこな]われ、東海大福岡[とうかいだいふくおか]が桜花学園[おうかがくえん]（愛知[あいち]）を52対[たい]51で破[やぶ]り、初優勝[はつゆうしょう]を果[は]たした。', 'The girls\' final of the "Winter Cup", the national high school basketball championship, was played at the Tokyo Metropolitan Gymnasium on the 28th, and Tokai Fukuoka beat Oka Gakuen (Aichi) 52 to 51 for their first title.', '選手権 is a championship. 優勝を果たす is to achieve a win.'],
+            ['過去[かこ]に24回[かい]の優勝[ゆうしょう]を誇[ほこ]る桜花学園[おうかがくえん]に対[たい]し、東海大福岡[とうかいだいふくおか]は前半[ぜんはん]を26対[たい]31とリードされて終[お]えた。', 'Against Oka Gakuen, who boast 24 past titles, Tokai Fukuoka finished the first half behind, 26 to 31.'],
+            ['後半[こうはん]は守備[しゅび]で粘[ねば]り、最後[さいご]の10分間[ぷんかん]は何度[なんど]もリードが入[い]れ替[か]わる激[はげ]しい接戦[せっせん]となった。', 'In the second half they held on in defence, and the last ten minutes were a fierce, close battle in which the lead changed hands again and again.', '接戦 is a close game. The lead is reported to have changed nine times in the last quarter.'],
+            ['1点[てん]を追[お]う残[のこ]り1分[ぷん]27秒[びょう]、2年生[ねんせい]の工藤[くどう]結心[ゆな]選手[せんしゅ]がシュートを決[き]めて逆転[ぎゃくてん]し、そのまま逃[に]げ切[き]った。', 'With 1 minute 27 seconds left and one point behind, second-year Yuna Kudo made a shot to take the lead, and they held on to win.', '逃げ切る is to stay ahead until the end.'],
+            ['東海大福岡[とうかいだいふくおか]は秋[あき]に行[おこな]われた18歳[さい]以下[いか]のトップリーグも制[せい]しており、今[こん]シーズン二[ふた]つ目[め]のタイトルとなった。', 'Tokai Fukuoka also won the under-18 top league held in the autumn, so this is their second title of the season.', '制する here means to win, to take a title.'],
+            ['二十九日[にじゅうくにち]の男子[だんし]決勝[けっしょう]では、開志国際[かいしこくさい]（新潟[にいがた]）が中部大第一[ちゅうぶだいだいいち]（愛知[あいち]）に97対[たい]71で快勝[かいしょう]し、4年[ねん]ぶり2度目[どめ]の頂点[ちょうてん]に立[た]った。', 'In the boys\' final on the 29th, Kaishi Kokusai (Niigata) beat Chubu Daiichi (Aichi) comfortably, 97 to 71, to reach the top for the second time, and the first in four years.', '快勝 is an easy, convincing win. 頂点に立つ is to stand at the summit: to become champions.'],
+            ['開志国際[かいしこくさい]の池田[いけだ]選手[せんしゅ]は、大会[たいかい]を通[つう]じて72アシストを記録[きろく]し、これまでの最多[さいた]記録[きろく]の58を大[おお]きく更新[こうしん]した。', 'Kaishi Kokusai\'s Ikeda recorded 72 assists over the tournament, far beyond the previous record of 58.', '記録を更新する is to break a record.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-29-first-words-32-languages',
+      date: '2026-12-29',
+      emoji: '👶',
+      titleEn: 'Small children learn nouns first in most languages, but less strongly in Japanese, a study of 32 languages and dialects finds',
+      sources: [
+        { name: 'Okayama University', url: 'https://www.okayama-u.ac.jp/tp/release/release_id1653.html' },
+        { name: 'EurekAlert (The University of Osaka)', url: 'https://www.eurekalert.org/news-releases/1156967' },
+        { name: 'ABC News via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/126804d1e81cec16fc8249a3bdcbe7b387197dee' },
+        { name: 'PubMed (the paper)', url: 'https://pubmed.ncbi.nlm.nih.gov/43219280/' },
+      ],
+      quiz: [
+        ['What did the researchers study?', 'The words small children learn', 'How children learn to walk', 'What children like to eat', 'How long children sleep'],
+        ['What kind of words do small children learn a lot of in most languages?', 'Names of things', 'Numbers', 'Greetings', 'Words for colours'],
+        ['How is Japanese different?', 'The lean toward names of things is weaker', 'Children do not learn names of things', 'Children start talking much later', 'Children learn only verbs'],
+      ],
+      levels: {
+        N5: {
+          title: '小[ちい]さい　子[こ]どもは　どんな　言葉[ことば]を　覚[おぼ]えますか',
+          lines: [
+            ['大阪大学[おおさかだいがく]などの　先生[せんせい]たちが、小[ちい]さい　子[こ]どもの　言葉[ことば]を　調[しら]べました。', 'Researchers at the University of Osaka and elsewhere studied the words of small children.'],
+            ['1歳[さい]から　3歳[さい]ぐらいの　子[こ]どもです。', 'The children were about one to three years old.'],
+            ['日本語[にほんご]や　英語[えいご]など、32の　言葉[ことば]を　調[しら]べました。', 'They studied 32 languages, such as Japanese and English.', 'The 32 include dialects, such as different kinds of English.'],
+            ['多[おお]くの　国[くに]の　子[こ]どもは、「犬[いぬ]」や　「靴[くつ]」の　ような　物[もの]の　名前[なまえ]を　よく　覚[おぼ]えます。', 'Children in many countries learn a lot of names of things, like "dog" or "shoe".', 'Words like these are called nouns, 名詞. The two words are our examples.'],
+            ['でも、日本語[にほんご]では　それが　少[すこ]し　弱[よわ]いです。', 'But in Japanese this is a little weaker.'],
+            ['お母[かあ]さんや　お父[とう]さんが　よく　使[つか]う　言葉[ことば]も　大切[たいせつ]です。', 'The words that mothers and fathers often use are important too.'],
+          ],
+        },
+        N4: {
+          title: '子[こ]どもが初[はじ]めに覚[おぼ]える言葉[ことば]は、国[くに]や言語[げんご]によって違[ちが]う　32の言語[げんご]を調査[ちょうさ]',
+          lines: [
+            ['小[ちい]さい子[こ]どもが覚[おぼ]えやすい言葉[ことば]は、言語[げんご]によって違[ちが]うことがわかりました。', 'It has been found that the words small children learn easily differ from language to language.'],
+            ['大阪大学[おおさかだいがく]などの研究[けんきゅう]グループが、32の言語[げんご]と方言[ほうげん]のデータを比[くら]べました。', 'A research group from the University of Osaka and elsewhere compared data on 32 languages and dialects.', 'Stanford University in the US also took part.'],
+            ['ほとんどの言語[げんご]で、子[こ]どもは物[もの]の名前[なまえ]などの「名詞[めいし]」を多[おお]く覚[おぼ]えていました。', 'In almost all the languages, children had learned many "nouns", such as the names of things.', 'The exception was Swahili, spoken in East Africa.'],
+            ['しかし、日本語[にほんご]のように「私[わたし]は」などを言[い]わなくてもいい言語[げんご]では、その特徴[とくちょう]が弱[よわ]いそうです。', 'However, in languages like Japanese, where you don\'t have to say things like "I", this feature is said to be weaker.', 'In 「食べました」, for example, nobody says who ate: the subject is left out.'],
+            ['また、親[おや]が名詞[めいし]をよく使[つか]う言語[げんご]では、子[こ]どもも名詞[めいし]を多[おお]く覚[おぼ]えていることがわかりました。', 'They also found that in languages where parents use nouns a lot, children learn a lot of nouns too.'],
+            ['動詞[どうし]も同[おな]じで、よく聞[き]く種類[しゅるい]の言葉[ことば]のほうが覚[おぼ]えやすいようです。', 'It is the same with verbs: the kinds of words they hear often seem to be easier to learn.'],
+          ],
+        },
+        N3: {
+          title: '幼児[ようじ]が覚[おぼ]える言葉[ことば]、言語[げんご]で違[ちが]い　日本語[にほんご]は「名詞[めいし]への偏[かたよ]り」が弱[よわ]い',
+          lines: [
+            ['幼[おさな]い子[こ]どもが早[はや]い時期[じき]に覚[おぼ]える言葉[ことば]の種類[しゅるい]は、言語[げんご]の文法[ぶんぽう]や、耳[みみ]にする言葉[ことば]の頻度[ひんど]などと関係[かんけい]していることが、大阪大学[おおさかだいがく]などの研究[けんきゅう]グループの調査[ちょうさ]でわかった。', 'The kinds of words that young children learn early are related to things such as the grammar of the language and how often they hear the words, a study by a group from the University of Osaka and elsewhere has found.', '耳にする is to hear, to happen to hear. 頻度 is frequency.'],
+            ['研究[けんきゅう]グループは、世界[せかい]の32の言語[げんご]と方言[ほうげん]について、1歳[さい]から3歳[さい]までの子[こ]どもの語彙[ごい]データを分析[ぶんせき]し、名詞[めいし]、動詞[どうし]、形容詞[けいようし]への偏[かたよ]りを比較[ひかく]した。', 'The group analysed vocabulary data for children aged one to three in 32 languages and dialects of the world, and compared how far they lean toward nouns, verbs and adjectives.', '偏り is a lean or bias to one side. 語彙 is vocabulary.'],
+            ['その結果[けっか]、スワヒリ語[ご]を除[のぞ]くほとんどの言語[げんご]で名詞[めいし]への偏[かたよ]りがみられたが、その強[つよ]さには大[おお]きな差[さ]があった。', 'The results showed a lean toward nouns in almost all the languages except Swahili, but its strength varied greatly.'],
+            ['日本語[にほんご]のように主語[しゅご]を省略[しょうりゃく]できる言語[げんご]では、名詞[めいし]への偏[かたよ]りが比較的[ひかくてき]弱[よわ]い傾向[けいこう]があるという。', 'In languages such as Japanese, where the subject can be left out, the lean toward nouns tends to be relatively weak, they say.', '主語 is the subject of a sentence.'],
+            ['また、親[おや]などが話[はな]しかける時[とき]に名詞[めいし]や動詞[どうし]を多[おお]く使[つか]う言語[げんご]ほど、子[こ]どもが覚[おぼ]える言葉[ことば]も同[おな]じ方向[ほうこう]に偏[かたよ]っていた。', 'Also, the more nouns or verbs parents and others use in a language when they talk to children, the more the words the children learn lean the same way.'],
+            ['個人[こじん]主義[しゅぎ]の傾向[けいこう]が強[つよ]い地域[ちいき]ほど名詞[めいし]への偏[かたよ]りが強[つよ]いという関係[かんけい]もみられたが、文化[ぶんか]より文法[ぶんぽう]や言葉[ことば]の頻度[ひんど]のほうが関係[かんけい]が強[つよ]かったとしている。', 'There was also a link in which regions with stronger individualism lean more toward nouns, but they say grammar and word frequency were more strongly related than culture.', '個人主義 is individualism.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-28-miyazaki-governor-returns',
       date: '2026-12-28',
       emoji: '🗳️',
