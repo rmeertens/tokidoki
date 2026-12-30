@@ -25563,5 +25563,330 @@
     "じじつじょう",
     "in effect, practically",
     "adverb"
+  ],
+  "6万1060円": [
+    "ろくまんせんろくじゅうえん",
+    "61,060 yen",
+    "number + counter"
+  ],
+  "1万円": [
+    "いちまんえん",
+    "10,000 yen",
+    "number + counter"
+  ],
+  "304円": [
+    "さんびゃくよえん",
+    "304 yen",
+    "number + counter"
+  ],
+  "1万720円": [
+    "いちまんななひゃくにじゅうえん",
+    "10,720 yen",
+    "number + counter"
+  ],
+  "7万円": [
+    "ななまんえん",
+    "70,000 yen",
+    "number + counter"
+  ],
+  "46銭": [
+    "よんじゅうろくせん",
+    "46 sen (0.46 yen)",
+    "number + counter"
+  ],
+  "7万2000円": [
+    "ななまんにせんえん",
+    "72,000 yen",
+    "number + counter"
+  ],
+  "3000円": [
+    "さんぜんえん",
+    "3,000 yen",
+    "number + counter"
+  ],
+  "7万円台": [
+    "ななまんえんだい",
+    "the 70,000-yen range",
+    "number + counter"
+  ],
+  "5万円": [
+    "ごまんえん",
+    "50,000 yen",
+    "number + counter"
+  ],
+  "20歳": [
+    "はたち",
+    "20 years old",
+    "number + counter"
+  ],
+  "17歳": [
+    "じゅうななさい",
+    "17 years old",
+    "number + counter"
+  ],
+  "2歳": [
+    "にさい",
+    "two years old",
+    "number + counter"
+  ],
+  "15対11": [
+    "じゅうごたいじゅういち",
+    "15 to 11 (score)",
+    "number + counter"
+  ],
+  "大納会": [
+    "だいのうかい",
+    "last trading day of the year",
+    "noun"
+  ],
+  "巨額": [
+    "きょがく",
+    "huge sum of money",
+    "noun"
+  ],
+  "バドミントン": [
+    "バドミントン",
+    "badminton",
+    "noun"
+  ],
+  "素直": [
+    "すなお",
+    "simple, honest, frank",
+    "な-adjective"
+  ],
+  "喜べる": [
+    "よろこべる",
+    "can be happy, can rejoice",
+    "verb"
+  ],
+  "第一": [
+    "だいいち",
+    "first, number one",
+    "noun"
+  ],
+  "第二": [
+    "だいに",
+    "second, number two",
+    "noun"
+  ],
+  "痛める": [
+    "いためる",
+    "to hurt, to injure (a part of the body)",
+    "verb"
+  ],
+  "棄権": [
+    "きけん",
+    "withdrawing (from a match), abstaining",
+    "noun"
+  ],
+  "干支": [
+    "えと",
+    "zodiac animal (of the year)",
+    "noun"
+  ],
+  "交代": [
+    "こうたい",
+    "change, taking turns",
+    "noun"
+  ],
+  "交代式": [
+    "こうたいしき",
+    "handover ceremony",
+    "noun"
+  ],
+  "引き継ぎ式": [
+    "ひきつぎしき",
+    "handover ceremony",
+    "noun"
+  ],
+  "引継書": [
+    "ひきつぎしょ",
+    "handover document",
+    "noun"
+  ],
+  "役目": [
+    "やくめ",
+    "role, duty",
+    "noun"
+  ],
+  "トカラウマ": [
+    "トカラウマ",
+    "Tokara horse (small native breed)",
+    "noun"
+  ],
+  "登場": [
+    "とうじょう",
+    "appearance (on stage)",
+    "noun"
+  ],
+  "読み上げる": [
+    "よみあげる",
+    "to read out loud",
+    "verb"
+  ],
+  "しゃれ": [
+    "しゃれ",
+    "pun, joke",
+    "noun"
+  ],
+  "交える": [
+    "まじえる",
+    "to mix in, to include",
+    "verb"
+  ],
+  "やりとり": [
+    "やりとり",
+    "exchange, back-and-forth",
+    "noun"
+  ],
+  "ポニー": [
+    "ポニー",
+    "pony",
+    "noun"
+  ],
+  "巡る": [
+    "めぐる",
+    "to go around",
+    "verb"
+  ],
+  "午年": [
+    "うまどし",
+    "year of the horse",
+    "noun"
+  ],
+  "未年": [
+    "ひつじどし",
+    "year of the sheep",
+    "noun"
+  ],
+  "宮崎友花": [
+    "みやざきともか",
+    "Tomoka Miyazaki (badminton player)",
+    "name"
+  ],
+  "宮崎さん": [
+    "みやざきさん",
+    "Ms. Miyazaki (badminton player)",
+    "name"
+  ],
+  "宮崎選手": [
+    "みやざきせんしゅ",
+    "Miyazaki (badminton player)",
+    "name"
+  ],
+  "松本紗季": [
+    "まつもとさき",
+    "Saki Matsumoto (badminton player)",
+    "name"
+  ],
+  "松本": [
+    "まつもと",
+    "Matsumoto (surname)",
+    "name"
+  ],
+  "沖本優大": [
+    "おきもとゆうだい",
+    "Yudai Okimoto (badminton player)",
+    "name"
+  ],
+  "沖本": [
+    "おきもと",
+    "Okimoto (surname)",
+    "name"
+  ],
+  "高橋": [
+    "たかはし",
+    "Takahashi (surname)",
+    "name"
+  ],
+  "コハル": [
+    "コハル",
+    "Koharu (a horse)",
+    "name"
+  ],
+  "ダイキチ": [
+    "ダイキチ",
+    "Daikichi (a sheep)",
+    "name"
+  ],
+  "トワ": [
+    "トワ",
+    "Towa (a sheep)",
+    "name"
+  ],
+  "北九州市": [
+    "きたきゅうしゅうし",
+    "Kitakyushu City (Fukuoka)",
+    "place name"
+  ],
+  "鹿児島市": [
+    "かごしまし",
+    "Kagoshima City",
+    "place name"
+  ],
+  "平川動物公園": [
+    "ひらかわどうぶつこうえん",
+    "Hirakawa Zoological Park (Kagoshima)",
+    "place name"
+  ],
+  "通天閣": [
+    "つうてんかく",
+    "Tsutenkaku Tower (Osaka)",
+    "place name"
+  ],
+  "羊": [
+    "ひつじ",
+    "sheep",
+    "noun"
+  ],
+  "最終日": [
+    "さいしゅうび",
+    "the last day",
+    "noun"
+  ],
+  "試合後": [
+    "しあいご",
+    "after the match",
+    "noun"
+  ],
+  "今大会": [
+    "こんたいかい",
+    "this tournament",
+    "noun"
+  ],
+  "9対6": [
+    "きゅうたいろく",
+    "9 to 6 (score)",
+    "number + counter"
+  ],
+  "2対0": [
+    "にたいゼロ",
+    "2 to 0 (score)",
+    "number + counter"
+  ],
+  "21点": [
+    "にじゅういってん",
+    "21 points",
+    "number + counter"
+  ],
+  "5試合": [
+    "ごしあい",
+    "five matches",
+    "number + counter"
+  ],
+  "6万円台": [
+    "ろくまんえんだい",
+    "the 60,000-yen range",
+    "number + counter"
+  ],
+  "71回目": [
+    "ななじゅういっかいめ",
+    "the 71st time",
+    "number + counter"
+  ],
+  "12年ぶり": [
+    "じゅうにねんぶり",
+    "for the first time in twelve years",
+    "number + counter"
   ]
 }

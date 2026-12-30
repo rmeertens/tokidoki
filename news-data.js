@@ -27,6 +27,169 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-30-nikkei-year-end-60000',
+      date: '2026-12-30',
+      emoji: '📈',
+      titleEn: 'The Nikkei ends 2026 at 61,060 yen, its first year-end finish above 60,000, after its biggest yearly gain ever',
+      sources: [
+        { name: 'TV Asahi (ANN) via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/3ae767576f7e46b3be6edd72cf0062e7b8566dcb' },
+        { name: 'Kabutan', url: 'https://kabutan.jp/news/marketnews/?b=n202612300805' },
+        { name: 'Mainichi Shimbun via d Menu News', url: 'https://topics.smt.docomo.ne.jp/topnews/business/1000/3d5aa98ad2b7ea26274b5e9a5ce787fa' },
+        { name: 'Nikkei Veritas', url: 'https://www.nikkei.com/prime/veritas/article/DGXZQOUB179FM0X11C26A2000000' },
+      ],
+      quiz: [
+        ['What was special about the 30th?', 'It was the last day of the year for the stock market', 'It was the first day of a new stock market', 'The stock market was closed', 'Prices fell more than ever before'],
+        ['Where did the Nikkei average end the year?', 'A little above 61,000 yen', 'A little above 51,000 yen', 'Just under 60,000 yen', 'A little above 71,000 yen'],
+        ['What did many people buy this year?', 'Shares in AI companies', 'Shares in food companies', 'New houses', 'Gold'],
+      ],
+      levels: {
+        N5: {
+          title: '日経平均[にっけいへいきん]が　年[とし]の　終[お]わりに　初[はじ]めて　6万[まん]円[えん]より　高[たか]く　なりました',
+          lines: [
+            ['三十日[さんじゅうにち]は、東京[とうきょう]の　株[かぶ]の　市場[しじょう]の　今年[ことし]　最後[さいご]の　日[ひ]でした。', 'The 30th was the last day of the year for the Tokyo stock market.', '株 are shares (stocks) in a company. 市場 is a market.'],
+            ['日経平均[にっけいへいきん]は　6万[まん]1060円[えん]に　なりました。', 'The Nikkei average ended at 61,060 yen.', '日経平均 is the average price of 225 big companies on the Tokyo stock market.'],
+            ['年[とし]の　終[お]わりに　6万[まん]円[えん]より　高[たか]いのは　初[はじ]めてです。', 'It is the first time that it has been above 60,000 yen at the end of a year.'],
+            ['今年[ことし]は、1年[ねん]で　1万[まん]円[えん]ぐらい　高[たか]く　なりました。', 'This year it went up by about 10,000 yen in one year.'],
+            ['たくさんの　人[ひと]が　AIの　会社[かいしゃ]の　株[かぶ]を　買[か]いました。', 'Many people bought shares in AI companies.'],
+            ['でも、十一月[じゅういちがつ]には　とても　安[やす]く　なった　日[ひ]も　ありました。', 'But in November there were also days when it became much cheaper.'],
+          ],
+        },
+        N4: {
+          title: '日経平均[にっけいへいきん]6万[まん]1060円[えん]　年末[ねんまつ]に6万[まん]円[えん]を超[こ]えたのは初[はじ]めて',
+          lines: [
+            ['三十日[さんじゅうにち]、東京[とうきょう]の株式[かぶしき]市場[しじょう]は今年[ことし]最後[さいご]の取引[とりひき]の日[ひ]でした。', 'The 30th was the last trading day of the year on the Tokyo stock market.', 'The day is called 大納会 (dainōkai). 取引 is trading, dealing.'],
+            ['日経平均[にっけいへいきん]株価[かぶか]は、前[まえ]の日[ひ]より304円[えん]高[たか]い6万[まん]1060円[えん]で終[お]わりました。', 'The Nikkei average ended at 61,060 yen, 304 yen higher than the day before.', '株価 is a share price.'],
+            ['年末[ねんまつ]の終[お]わりの値段[ねだん]が6万[まん]円[えん]を超[こ]えたのは、初[はじ]めてです。', 'It is the first time that the price at the end of a year has been above 60,000 yen.'],
+            ['この1年[ねん]で1万[まん]720円[えん]上[あ]がって、上[あ]がった金額[きんがく]は今[いま]までで一番[いちばん]大[おお]きくなりました。', 'It rose by 10,720 yen over the year, the largest rise so far.', 'The old record, 10,444 yen, was from 2025.'],
+            ['AIへの期待[きたい]が大[おお]きくなり、四月[しがつ]に6万[まん]円[えん]、六月[ろくがつ]に7万[まん]円[えん]を超[こ]えました。', 'Hopes for AI grew, and it passed 60,000 yen in April and 70,000 yen in June.'],
+            ['しかし、十一月[じゅういちがつ]にはAIにお金[かね]を使[つか]いすぎているという心配[しんぱい]が広[ひろ]がり、急[きゅう]に下[さ]がりました。', 'But in November worries spread that too much money was being spent on AI, and it fell suddenly.'],
+            ['来年[らいねん]は、また7万[まん]円[えん]まで上[あ]がるかもしれないと言[い]う人[ひと]もいます。', 'Some people say that next year it may go up to 70,000 yen again.'],
+          ],
+        },
+        N3: {
+          title: '日経平均[にっけいへいきん]、年末[ねんまつ]では初[はつ]の6万[まん]円[えん]台[だい]　年間[ねんかん]の上[あ]げ幅[はば]は過去[かこ]最大[さいだい]',
+          lines: [
+            ['今年[ことし]最後[さいご]の取引[とりひき]となる「大納会[だいのうかい]」を迎[むか]えた三十日[さんじゅうにち]の東京[とうきょう]株式[かぶしき]市場[しじょう]で、日経平均[にっけいへいきん]株価[かぶか]は前日[ぜんじつ]より304円[えん]65銭[せん]高[たか]い6万[まん]1060円[えん]46銭[せん]で取引[とりひき]を終[お]えた。', 'On the Tokyo stock market on the 30th, the last trading day of the year, the Nikkei average closed at 61,060.46 yen, up 304.65 yen from the day before.', '大納会 is the stock exchange\'s last trading day of the year; the first one is 大発会. 銭 is a hundredth of a yen.'],
+            ['年末[ねんまつ]の終値[おわりね]が6万[まん]円[えん]を超[こ]えるのは、これが初[はじ]めてである。', 'This is the first time that the year-end close has been above 60,000 yen.', '終値 is the closing price.'],
+            ['年間[ねんかん]の上[あ]げ幅[はば]は1万[まん]720円[えん]に達[たっ]し、2025年[ねん]を上回[うわまわ]って2年[ねん]連続[れんぞく]で過去[かこ]最大[さいだい]を更新[こうしん]した。', 'The rise over the year reached 10,720 yen, more than in 2025, setting a new record for the second year in a row.', '上げ幅 is the size of a rise. In percent, it was about 21%.'],
+            ['AIへの期待[きたい]から株価[かぶか]は四月[しがつ]に6万[まん]円[えん]、六月[ろくがつ]には7万[まん]円[えん]を突破[とっぱ]し、7万[まん]2000円[えん]を超[こ]える最高値[さいこうね]を記録[きろく]した。', 'On hopes for AI, the index broke through 60,000 yen in April and 70,000 yen in June, reaching a record high of over 72,000 yen.', '最高値 is the highest price ever.'],
+            ['一方[いっぽう]、十一月[じゅういちがつ]にはAIへの巨額[きょがく]の投資[とうし]に対[たい]する不安[ふあん]が広[ひろ]がり、1日[にち]で3000円[えん]以上[いじょう]下落[げらく]する場面[ばめん]もあった。', 'On the other hand, in November anxiety spread about the huge investments in AI, and there were times when it fell by more than 3,000 yen in a single day.'],
+            ['市場[しじょう]では、来年[らいねん]は7万[まん]円[えん]台[だい]を回復[かいふく]するとの見方[みかた]がある。', 'In the market, there is a view that it will recover to the 70,000-yen range next year.', '〜との見方がある reports an opinion that some people hold.'],
+            ['ただし、アメリカの景気[けいき]次第[しだい]では5万[まん]円[えん]程度[ていど]まで下[さ]がるおそれがあると指摘[してき]する声[こえ]も出[で]ている。', 'However, some also point out that, depending on the US economy, it could fall to around 50,000 yen.', '声 here means an opinion that people voice.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-30-badminton-all-japan',
+      date: '2026-12-30',
+      emoji: '🏸',
+      titleEn: 'Badminton: Tomoka Miyazaki, 20, wins her second All Japan title as her 17-year-old opponent is hurt; Yudai Okimoto takes his first',
+      sources: [
+        { name: 'Kyodo News via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/9248f8fd900d745c995b0941cf271476107e4243' },
+        { name: 'Chunichi Sports', url: 'https://www.chunichi.co.jp/article/1359981' },
+        { name: 'Badminton Spirit (men\'s final)', url: 'https://www.badspi.jp/202612301427/' },
+        { name: 'Star News (15-point scoring)', url: 'https://www.starnewskorea.com/en/sports/2026/12/25/2026122509512666429' },
+      ],
+      quiz: [
+        ['How did the women\'s final end?', 'One player was hurt and stopped', 'It was a draw', 'It was stopped by snow', 'It went on for three hours'],
+        ['How are Ms. Miyazaki and Ms. Matsumoto connected?', 'They went to the same high school', 'They are sisters', 'They are mother and daughter', 'They play together as a pair'],
+        ['What did Mr. Okimoto do?', 'He won the men\'s title for the first time', 'He won the men\'s title for the fifth time', 'He lost the final', 'He stopped playing badminton'],
+      ],
+      levels: {
+        N5: {
+          title: 'バドミントンの　大[おお]きい　大会[たいかい]　宮崎[みやざき]友花[ともか]さんが　1番[ばん]に　なりました',
+          lines: [
+            ['三十日[さんじゅうにち]、東京[とうきょう]で　バドミントンの　大[おお]きい　大会[たいかい]が　ありました。', 'On the 30th, there was a big badminton tournament in Tokyo.', 'It is the All Japan Championships (全日本総合選手権), and the 30th was its last day.'],
+            ['女子[じょし]の　最後[さいご]の　試合[しあい]は、宮崎[みやざき]友花[ともか]さんと　松本[まつもと]紗季[さき]さんでした。', 'The women\'s last game was between Tomoka Miyazaki and Saki Matsumoto.'],
+            ['宮崎[みやざき]さんは　20歳[さい]、松本[まつもと]さんは　17歳[さい]の　高校生[こうこうせい]です。', 'Ms. Miyazaki is 20, and Ms. Matsumoto is a 17-year-old high school student.'],
+            ['宮崎[みやざき]さんも　前[まえ]に　同[おな]じ　高校[こうこう]に　いました。', 'Ms. Miyazaki was at the same high school before.'],
+            ['松本[まつもと]さんは　足[あし]が　痛[いた]く　なって、試合[しあい]を　やめました。', 'Ms. Matsumoto\'s leg began to hurt, and she stopped the game.', 'She hurt her knee.'],
+            ['宮崎[みやざき]さんが　勝[か]ちましたが、とても　うれしい　気持[きも]ちでは　ありませんでした。', 'Ms. Miyazaki won, but she did not feel very happy.', 'She was sorry that her opponent had been hurt.'],
+            ['男子[だんし]は、沖本[おきもと]優大[ゆうだい]さんが　初[はじ]めて　1番[ばん]に　なりました。', 'In the men\'s event, Yudai Okimoto came first for the first time.'],
+          ],
+        },
+        N4: {
+          title: 'バドミントン全日本[ぜんにほん]総合[そうごう]　宮崎[みやざき]友花[ともか]が2年[ねん]ぶりに優勝[ゆうしょう]',
+          lines: [
+            ['バドミントンの日本一[にっぽんいち]を決[き]める大会[たいかい]の決勝[けっしょう]が、三十日[さんじゅうにち]に東京[とうきょう]でありました。', 'The finals of the tournament that decides Japan\'s best badminton players were held in Tokyo on the 30th.', '決勝 is the final. 日本一 is the best in Japan.'],
+            ['女子[じょし]シングルスは、20歳[さい]の宮崎[みやざき]友花[ともか]選手[せんしゅ]が2年[ねん]ぶり2回目[かいめ]の優勝[ゆうしょう]をしました。', 'In the women\'s singles, 20-year-old Tomoka Miyazaki won her second title, and her first in two years.', '選手 after a name means "player, athlete".'],
+            ['相手[あいて]は、同[おな]じ高校[こうこう]の後輩[こうはい]で17歳[さい]の松本[まつもと]紗季[さき]選手[せんしゅ]でした。', 'Her opponent was 17-year-old Saki Matsumoto, who is from the same high school, a few years below her.', '後輩 is someone who joined the same school or company after you.'],
+            ['宮崎[みやざき]選手[せんしゅ]が最初[さいしょ]のゲームを15対[たい]11で取[と]りましたが、次[つぎ]のゲームの途中[とちゅう]で松本[まつもと]選手[せんしゅ]が膝[ひざ]にけがをしました。', 'Miyazaki took the first game 15 to 11, but in the middle of the next game Matsumoto hurt her knee.', '対 is "to" or "versus" in a score.'],
+            ['松本[まつもと]選手[せんしゅ]は試合[しあい]を続[つづ]けることができませんでした。', 'Matsumoto was not able to continue the match.'],
+            ['宮崎[みやざき]選手[せんしゅ]は、相手[あいて]がけがをしたので素直[すなお]には喜[よろこ]べないと話[はな]しました。', 'Miyazaki said that she could not simply be happy, because her opponent had been hurt.', '素直に here means "simply, without mixed feelings".'],
+            ['男子[だんし]シングルスでは、21歳[さい]の沖本[おきもと]優大[ゆうだい]選手[せんしゅ]が初[はじ]めて優勝[ゆうしょう]しました。', 'In the men\'s singles, 21-year-old Yudai Okimoto won for the first time.'],
+          ],
+        },
+        N3: {
+          title: 'バドミントン全日本[ぜんにほん]総合[そうごう]、宮崎[みやざき]友花[ともか]が2度目[どめ]の優勝[ゆうしょう]　男子[だんし]は沖本[おきもと]優大[ゆうだい]が初[はつ]の頂点[ちょうてん]',
+          lines: [
+            ['バドミントンの全日本[ぜんにほん]総合[そうごう]選手権[せんしゅけん]は三十日[さんじゅうにち]、東京[とうきょう]で最終日[さいしゅうび]を迎[むか]え、女子[じょし]シングルスは宮崎[みやざき]友花[ともか]選手[せんしゅ]が2年[ねん]ぶり2度目[どめ]の優勝[ゆうしょう]を決[き]めた。', 'The All Japan Badminton Championships reached their final day in Tokyo on the 30th, and Tomoka Miyazaki won the women\'s singles for the second time, and the first in two years.', '選手権 is a championship. This was the 80th one.'],
+            ['決勝[けっしょう]の相手[あいて]は、同[おな]じ高校[こうこう]の後輩[こうはい]にあたる17歳[さい]の松本[まつもと]紗季[さき]選手[せんしゅ]だった。', 'Her opponent in the final was 17-year-old Saki Matsumoto, from the same high school as her.', '〜にあたる here says what relation someone is to you.'],
+            ['宮崎[みやざき]選手[せんしゅ]は第一[だいいち]ゲームを15対[たい]11で先取[せんしゅ]し、第二[だいに]ゲームも9対[たい]6とリードしたが、ここで松本[まつもと]選手[せんしゅ]が膝[ひざ]を痛[いた]めて途中[とちゅう]棄権[きけん]した。', 'Miyazaki took the first game 15 to 11 and was leading the second 9 to 6 when Matsumoto hurt her knee and retired from the match.', '途中棄権 is giving up partway through a match or race.'],
+            ['20歳[さい]の宮崎[みやざき]選手[せんしゅ]は試合後[しあいご]、相手[あいて]がけがをしたことで複雑[ふくざつ]な気持[きも]ちだと述[の]べ、素直[すなお]には喜[よろこ]べない様子[ようす]だった。', 'After the match, the 20-year-old Miyazaki said she had mixed feelings because her opponent was injured, and did not seem able to simply be happy.', '複雑な気持ち are mixed feelings.'],
+            ['男子[だんし]シングルスは21歳[さい]の沖本[おきもと]優大[ゆうだい]選手[せんしゅ]が高橋[たかはし]選手[せんしゅ]を2対[たい]0で下[くだ]し、初優勝[はつゆうしょう]を果[は]たした。', 'In the men\'s singles, 21-year-old Yudai Okimoto beat Takahashi 2 to 0 for his first title.', '下す here means to beat an opponent.'],
+            ['沖本[おきもと]選手[せんしゅ]は今[こん]大会[たいかい]の5試合[しあい]すべてで、1ゲームも落[お]とさずに勝[か]ち上[あ]がった。', 'Okimoto won all five of his matches at this tournament without losing a single game.', 'ゲームを落とす is to lose a game.'],
+            ['大会[たいかい]では今年[ことし]初[はじ]めて、1ゲームを従来[じゅうらい]の21点[てん]ではなく15点[てん]で争[あらそ]う方式[ほうしき]が採用[さいよう]された。', 'This year, for the first time, the tournament used a system in which each game is played to 15 points instead of the previous 21.', '従来の means "up to now, conventional".'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-30-horse-to-sheep',
+      date: '2026-12-30',
+      emoji: '🐑',
+      titleEn: 'From horse to sheep: zoos around Japan hand over the year to 2027\'s zodiac animal',
+      sources: [
+        { name: 'Minami-Nippon Shimbun', url: 'https://373news.com/news/local/detail/245034' },
+        { name: 'Hirakawa Zoological Park', url: 'https://hirakawazoo.jp/2026/12/22/%E3%82%A6%E3%83%9E%E3%81%8B%E3%82%89%E3%83%92%E3%83%84%E3%82%B8%E3%81%B8%EF%BD%9E%E5%B9%B2%E6%94%AF%E3%81%AE%E4%BA%A4%E4%BB%A3%E5%BC%8F%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%BE%E3%81%99%EF%BC%81/' },
+        { name: 'NHK (Kitakyushu)', url: 'https://news.web.nhk/newsweb/na/nd-20261229de99287' },
+        { name: 'Radio Kansai (Tsutenkaku)', url: 'https://jocr.jp/raditopi/2026/12/25/714424/' },
+      ],
+      quiz: [
+        ['Which animal\'s year is 2027?', 'The sheep', 'The horse', 'The snake', 'The monkey'],
+        ['What did the horse\'s side give to the sheep\'s side?', 'A paper', 'A scarf', 'A cake', 'A bell'],
+        ['What could children do at the zoo?', 'Touch the sheep\'s wool', 'Ride the horse', 'Give the sheep a bath', 'Take a sheep home'],
+      ],
+      levels: {
+        N5: {
+          title: '来年[らいねん]は　羊[ひつじ]の　年[とし]です　動物園[どうぶつえん]で　馬[うま]から　羊[ひつじ]へ',
+          lines: [
+            ['日本[にっぽん]では、毎年[まいとし]　その　年[とし]の　動物[どうぶつ]が　あります。', 'In Japan, every year has its own animal.', 'There are twelve animals, called 干支 (eto), so each one comes back every twelve years.'],
+            ['今年[ことし]は　馬[うま]の　年[とし]で、来年[らいねん]は　羊[ひつじ]の　年[とし]です。', 'This year is the year of the horse, and next year is the year of the sheep.'],
+            ['二十七日[にじゅうしちにち]、鹿児島[かごしま]の　動物園[どうぶつえん]に　馬[うま]と　羊[ひつじ]が　来[き]ました。', 'On the 27th, a horse and sheep came together at a zoo in Kagoshima.', 'Kagoshima is in the south of Kyushu.'],
+            ['馬[うま]の　名前[なまえ]は　コハルで、羊[ひつじ]の　名前[なまえ]は　ダイキチと　トワです。', 'The horse\'s name is Koharu, and the sheep\'s names are Daikichi and Towa.'],
+            ['馬[うま]から　羊[ひつじ]に、大切[たいせつ]な　紙[かみ]を　渡[わた]しました。', 'An important paper was handed from the horse to the sheep.', 'With this paper, the horse passes on the job of being the animal of the year.'],
+            ['子[こ]どもたちは　羊[ひつじ]の　毛[け]を　触[さわ]りました。', 'The children touched the sheep\'s wool.'],
+          ],
+        },
+        N4: {
+          title: '馬[うま]から羊[ひつじ]へ　動物園[どうぶつえん]で「干支[えと]」が交代[こうたい]',
+          lines: [
+            ['もうすぐ新[あたら]しい年[とし]になるので、いろいろな動物園[どうぶつえん]で「干支[えと]」の動物[どうぶつ]が交代[こうたい]する行事[ぎょうじ]がありました。', 'As the new year is coming soon, various zoos held events where the zodiac animals change places.', '干支 is the cycle of twelve animals, one for each year.'],
+            ['2026年[ねん]は馬[うま]の年[とし]で、2027年[ねん]は羊[ひつじ]の年[とし]です。', '2026 is the year of the horse, and 2027 is the year of the sheep.'],
+            ['鹿児島市[かごしまし]の平川動物公園[ひらかわどうぶつこうえん]では二十七日[にじゅうしちにち]、馬[うま]のコハルと羊[ひつじ]のダイキチとトワが出[で]ました。', 'At Hirakawa Zoological Park in Kagoshima City on the 27th, Koharu the horse and the sheep Daikichi and Towa took part.', 'Koharu is a Tokara horse, a small kind of horse from islands in Kagoshima.'],
+            ['馬[うま]から羊[ひつじ]に、仕事[しごと]を頼[たの]むための書類[しょるい]が渡[わた]されました。', 'A document for passing on the job was handed from the horse to the sheep.'],
+            ['動物園[どうぶつえん]の人[ひと]は羊[ひつじ]の代[か]わりに、楽[たの]しい一年[いちねん]になるようにという言葉[ことば]を読[よ]みました。', 'A zookeeper read out words for the sheep, wishing for a fun year.', 'It was a pun: 「メエ～いっぱい楽しい一年に」. メエ is the sound a sheep makes, and 目いっぱい means "as much as possible".'],
+            ['そのあと、子[こ]どもたちは羊[ひつじ]の毛[け]を触[さわ]ることができました。', 'After that, the children were able to touch the sheep\'s wool.'],
+            ['二十九日[にじゅうくにち]には、北九州市[きたきゅうしゅうし]の動物園[どうぶつえん]でも同[おな]じような行事[ぎょうじ]がありました。', 'On the 29th, there was a similar event at a zoo in Kitakyushu City too.'],
+          ],
+        },
+        N3: {
+          title: '午年[うまどし]から未年[ひつじどし]へ、各地[かくち]の動物園[どうぶつえん]で干支[えと]の引[ひ]き継[つ]ぎ式[しき]',
+          lines: [
+            ['年末[ねんまつ]を迎[むか]え、今年[ことし]の干支[えと]の馬[うま]から来年[らいねん]の羊[ひつじ]へと役目[やくめ]を引[ひ]き継[つ]ぐ催[もよお]しが、各地[かくち]の動物園[どうぶつえん]などで開[ひら]かれている。', 'As the end of the year arrives, events where this year\'s zodiac animal, the horse, hands over its role to next year\'s, the sheep, are being held at zoos and other places around the country.', 'For the years, special kanji are used: 午 for the horse and 未 for the sheep.'],
+            ['鹿児島市[かごしまし]の平川動物公園[ひらかわどうぶつこうえん]では二十七日[にじゅうしちにち]に交代式[こうたいしき]が行[おこな]われ、2歳[さい]の雌[めす]のトカラウマ「コハル」と、雄[おす]の羊[ひつじ]「ダイキチ」と「トワ」が登場[とうじょう]した。', 'At Hirakawa Zoological Park in Kagoshima City, a handover ceremony was held on the 27th, with Koharu, a two-year-old female Tokara horse, and the male sheep Daikichi and Towa.', 'The Tokara horse is a small native breed from the Tokara Islands in Kagoshima.'],
+            ['馬[うま]から羊[ひつじ]へ引継書[ひきつぎしょ]が渡[わた]され、飼育員[しいくいん]が楽[たの]しい一年[いちねん]になるようにと羊[ひつじ]の気持[きも]ちを代[か]わりに読[よ]み上[あ]げた。', 'A handover document was passed from the horse to the sheep, and a keeper read out the sheep\'s feelings on its behalf, wishing for a fun year.', '引継書 is a document given to the person who takes over a job.'],
+            ['子[こ]どもたちが羊[ひつじ]の毛[け]に触[ふ]れる機会[きかい]も設[もう]けられた。', 'Children were also given a chance to touch the sheep\'s wool.', '機会を設ける is to arrange an opportunity.'],
+            ['北九州市[きたきゅうしゅうし]の動物園[どうぶつえん]でも二十九日[にじゅうくにち]に引[ひ]き継[つ]ぎ式[しき]があり、干支[えと]にちなんだしゃれを交[まじ]えたやりとりが行[おこな]われたという。', 'At a zoo in Kitakyushu City too, a handover ceremony was held on the 29th, reportedly with an exchange full of puns on the zodiac animals.', 'しゃれ is a pun. 〜にちなんだ means "connected with, inspired by".'],
+            ['大阪[おおさか]の通天閣[つうてんかく]では二十五日[にじゅうごにち]、71回目[かいめ]となる恒例[こうれい]の式[しき]にポニーと羊[ひつじ]が参加[さんか]した。', 'At Tsutenkaku in Osaka, a pony and a sheep took part on the 25th in the traditional ceremony, now in its 71st edition.', '通天閣 is a famous tower in Osaka. 恒例の means "customary, held every year".'],
+            ['干支[えと]は12の動物[どうぶつ]が順番[じゅんばん]に巡[めぐ]るもので、羊[ひつじ]の年[とし]は2015年[ねん]以来[いらい]12年[ねん]ぶりとなる。', 'The zodiac goes round twelve animals in order, and it will be the first year of the sheep in twelve years, since 2015.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-29-education-minister-resigns',
       date: '2026-12-29',
       emoji: '🏛️',
