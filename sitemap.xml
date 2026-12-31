@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-week-2026-12-28.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -239,6 +239,21 @@
     <loc>https://tokidoki.meertens.dev/news-week-2026-10-05.html</loc>
     <lastmod>2026-10-11</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-31-new-year-snow-alert.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-31-record-award-four-in-a-row.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tokidoki.meertens.dev/news-2026-12-31-riken-xray-element-sensor.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tokidoki.meertens.dev/news-2026-12-30-nikkei-year-end-60000.html</loc>

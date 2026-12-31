@@ -25888,5 +25888,255 @@
     "じゅうにねんぶり",
     "for the first time in twelve years",
     "number + counter"
+  ],
+  "元日": [
+    "がんじつ",
+    "New Year's Day, January 1",
+    "noun"
+  ],
+  "70センチ": [
+    "ななじゅっセンチ",
+    "70 centimetres",
+    "number + counter"
+  ],
+  "50センチ": [
+    "ごじゅっセンチ",
+    "50 centimetres",
+    "number + counter"
+  ],
+  "動ける": [
+    "うごける",
+    "to be able to move",
+    "verb"
+  ],
+  "吹雪": [
+    "ふぶき",
+    "blizzard, snowstorm",
+    "noun"
+  ],
+  "猛吹雪": [
+    "もうふぶき",
+    "violent blizzard",
+    "noun"
+  ],
+  "国交省": [
+    "こっこうしょう",
+    "the transport ministry (short for 国土交通省)",
+    "organization"
+  ],
+  "冬型": [
+    "ふゆがた",
+    "winter type (of weather pattern)",
+    "noun"
+  ],
+  "気圧配置": [
+    "きあつはいち",
+    "pressure pattern (on a weather map)",
+    "noun"
+  ],
+  "立ち往生": [
+    "たちおうじょう",
+    "being stranded, getting stuck",
+    "noun"
+  ],
+  "上越": [
+    "じょうえつ",
+    "Joetsu (area of Niigata; Shinkansen line)",
+    "place name"
+  ],
+  "運休": [
+    "うんきゅう",
+    "cancellation (of a train, bus…)",
+    "noun"
+  ],
+  "断続的": [
+    "だんぞくてき",
+    "intermittent, on and off",
+    "na-adjective"
+  ],
+  "帰省先": [
+    "きせいさき",
+    "the home town one goes back to",
+    "noun"
+  ],
+  "Uターン": [
+    "ユーターン",
+    "U-turn; the return trip from one's home town",
+    "noun"
+  ],
+  "ブランド・ニュー": [
+    "ブランド・ニュー",
+    "Brand New (song title)",
+    "title"
+  ],
+  "スパイダーマン": [
+    "スパイダーマン",
+    "Spider-Man",
+    "title"
+  ],
+  "浜崎あゆみ": [
+    "はまさきあゆみ",
+    "Ayumi Hamasaki (singer)",
+    "name"
+  ],
+  "エグザイル": [
+    "エグザイル",
+    "EXILE (dance and vocal group)",
+    "organization"
+  ],
+  "プレッシャー": [
+    "プレッシャー",
+    "pressure",
+    "noun"
+  ],
+  "第68回": [
+    "だいろくじゅうはちかい",
+    "the 68th",
+    "number + counter"
+  ],
+  "3人組": [
+    "さんにんぐみ",
+    "group of three, trio",
+    "noun"
+  ],
+  "バンド": [
+    "バンド",
+    "band (music)",
+    "noun"
+  ],
+  "1959年": [
+    "せんきゅうひゃくごじゅうきゅうねん",
+    "(the year) 1959",
+    "number + counter"
+  ],
+  "主題歌": [
+    "しゅだいか",
+    "theme song",
+    "noun"
+  ],
+  "1億回": [
+    "いちおくかい",
+    "100 million times",
+    "number + counter"
+  ],
+  "ボーカル": [
+    "ボーカル",
+    "vocalist, vocals",
+    "noun"
+  ],
+  "ものすごい": [
+    "ものすごい",
+    "tremendous, terrific",
+    "i-adjective"
+  ],
+  "僕ら": [
+    "ぼくら",
+    "we, us (used by men)",
+    "pronoun"
+  ],
+  "称号": [
+    "しょうごう",
+    "title, honour",
+    "noun"
+  ],
+  "大森元貴": [
+    "おおもりもとき",
+    "Motoki Ohmori (singer of Mrs. GREEN APPLE)",
+    "name"
+  ],
+  "大森": [
+    "おおもり",
+    "Ohmori (family name)",
+    "name"
+  ],
+  "センサー": [
+    "センサー",
+    "sensor",
+    "noun"
+  ],
+  "ソニー": [
+    "ソニー",
+    "Sony",
+    "organization"
+  ],
+  "ノイズ": [
+    "ノイズ",
+    "noise",
+    "noun"
+  ],
+  "分布": [
+    "ぶんぷ",
+    "distribution",
+    "noun"
+  ],
+  "光子": [
+    "こうし",
+    "photon",
+    "noun"
+  ],
+  "測定": [
+    "そくてい",
+    "measurement",
+    "noun, する verb"
+  ],
+  "電極": [
+    "でんきょく",
+    "electrode",
+    "noun"
+  ],
+  "配線": [
+    "はいせん",
+    "wiring",
+    "noun"
+  ],
+  "0.65ミリ": [
+    "れいてんろくごミリ",
+    "0.65 millimetres",
+    "number + counter"
+  ],
+  "シリコン": [
+    "シリコン",
+    "silicon",
+    "noun"
+  ],
+  "一月一日": [
+    "いちがつついたち",
+    "January 1",
+    "noun"
+  ],
+  "厚さ": [
+    "あつさ",
+    "thickness",
+    "noun"
+  ],
+  "電気信号": [
+    "でんきしんごう",
+    "electrical signal",
+    "noun"
+  ],
+  "受賞曲": [
+    "じゅしょうきょく",
+    "prize-winning song",
+    "noun"
+  ],
+  "日本版": [
+    "にほんばん",
+    "Japanese version",
+    "noun"
+  ],
+  "新国立劇場": [
+    "しんこくりつげきじょう",
+    "the New National Theatre, Tokyo",
+    "place name"
+  ],
+  "作曲賞": [
+    "さっきょくしょう",
+    "composition award",
+    "noun"
+  ],
+  "アルバム賞": [
+    "アルバムしょう",
+    "album award",
+    "noun"
   ]
 }

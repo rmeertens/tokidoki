@@ -27,6 +27,169 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2026-12-31-new-year-snow-alert',
+      date: '2026-12-31',
+      emoji: '🌨️',
+      titleEn: 'Heavy snow and blizzards expected from New Year\'s Day: the transport ministry and weather agency issue an emergency announcement',
+      sources: [
+        { name: 'NHK', url: 'https://news.web.nhk/newsweb/na/nd-20261231de99699' },
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026123100255&g=soc&m=rss' },
+        { name: 'TV Asahi (ANN) via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/8eeea9bc6029cb683392b875b8d3f73717a593a9' },
+        { name: 'Japan Meteorological Agency (28 December)', url: 'https://www.jma.go.jp/jma/press/2612/28a/20261228.html' },
+      ],
+      quiz: [
+        ['When is the weather expected to get bad?', 'From New Year\'s Day', 'In the middle of January', 'It was bad only on the 30th', 'In February'],
+        ['What may happen to the Shinkansen?', 'Trains may be late or stop', 'Tickets may become cheaper', 'More trains may run at night', 'A new line may open'],
+        ['What are people going out asked to do?', 'Check the newest information', 'Take a taxi', 'Leave before sunrise', 'Call the weather agency'],
+      ],
+      levels: {
+        N5: {
+          title: '一月[いちがつ]一日[ついたち]から　雪[ゆき]が　たくさん　降[ふ]るかもしれません',
+          lines: [
+            ['一月[いちがつ]一日[ついたち]から、天気[てんき]が　とても　悪[わる]く　なりそうです。', 'The weather looks set to get very bad from January 1.'],
+            ['日本海[にほんかい]の　近[ちか]くでは、雪[ゆき]が　たくさん　降[ふ]るかもしれません。', 'Near the Sea of Japan, a lot of snow may fall.', '日本海 is the Sea of Japan, between Japan and the Asian continent.'],
+            ['風[かぜ]も　とても　強[つよ]く　なりそうです。', 'The wind looks set to get very strong too.'],
+            ['雪[ゆき]で　車[くるま]が　動[うご]かなく　なるかもしれません。', 'Cars may get stuck because of the snow.'],
+            ['新幹線[しんかんせん]も　遅[おく]れたり、止[と]まったり　するかもしれません。', 'Shinkansen trains may also be late or stop.', '新幹線 is Japan\'s network of high-speed trains.'],
+            ['お正月[しょうがつ]は、たくさんの　人[ひと]が　家族[かぞく]の　家[いえ]に　行[い]きます。', 'At New Year, many people go to their family\'s home.'],
+            ['出[で]かける　人[ひと]は、新[あたら]しい　情報[じょうほう]を　見[み]て　ください。', 'If you are going out, please look at the newest information.'],
+          ],
+        },
+        N4: {
+          title: '元日[がんじつ]から大雪[おおゆき]のおそれ　国[くに]が「緊急[きんきゅう]発表[はっぴょう]」',
+          lines: [
+            ['国土交通省[こくどこうつうしょう]と気象庁[きしょうちょう]は三十一日[さんじゅういちにち]、大雪[おおゆき]について「緊急[きんきゅう]発表[はっぴょう]」をしました。', 'On the 31st, the transport ministry and the Meteorological Agency made an "emergency announcement" about heavy snow.', '国土交通省 is the Ministry of Land, Infrastructure, Transport and Tourism; 気象庁, the weather agency, is part of it.'],
+            ['一月[いちがつ]一日[ついたち]から、日本海[にほんかい]側[がわ]を中心[ちゅうしん]に、雪[ゆき]と風[かぜ]がとても強[つよ]くなりそうです。', 'From January 1, snow and wind look set to become very strong, mainly on the Sea of Japan side.'],
+            ['二日[ふつか]の朝[あさ]までの24時間[じかん]に、東北[とうほく]や北陸[ほくりく]などの多[おお]い所[ところ]では70センチの雪[ゆき]が降[ふ]ると予想[よそう]されています。', 'In the 24 hours to the morning of the 2nd, 70 centimetres of snow is forecast in the snowiest places in Tohoku, Hokuriku and elsewhere.', '東北 is the north-east of Honshu; 北陸 is the central coast on the Sea of Japan.'],
+            ['気象庁[きしょうちょう]は、車[くるま]が雪[ゆき]で動[うご]けなくなるおそれがあると言[い]っています。', 'The Meteorological Agency says there is a risk that cars will get stuck in the snow.'],
+            ['JR東日本[ひがしにほん]によると、強[つよ]い風[かぜ]のため、東北[とうほく]新幹線[しんかんせん]などが遅[おく]れたり止[と]まったりする可能性[かのうせい]があります。', 'According to JR East, the Tohoku Shinkansen and other lines may be late or stop because of strong winds.', 'JR東日本 is the railway company JR East. It named five lines: Tohoku, Joetsu, Hokuriku, Yamagata and Akita.'],
+            ['お正月[しょうがつ]は、ふるさとから帰[かえ]る人[ひと]や旅行[りょこう]をする人[ひと]が多[おお]い時期[じき]です。', 'New Year is a time when many people travel back from their home towns or go on trips.'],
+            ['出[で]かける前[まえ]に、天気[てんき]や電車[でんしゃ]の新[あたら]しい情報[じょうほう]を確認[かくにん]することが大切[たいせつ]です。', 'It is important to check the newest information about the weather and trains before you go out.'],
+          ],
+        },
+        N3: {
+          title: '元日[がんじつ]から大雪[おおゆき]・猛吹雪[もうふぶき]のおそれ　国交省[こっこうしょう]と気象庁[きしょうちょう]が緊急[きんきゅう]発表[はっぴょう]',
+          lines: [
+            ['元日[がんじつ]以降[いこう]、日本海[にほんかい]側[がわ]を中心[ちゅうしん]に大雪[おおゆき]や猛吹雪[もうふぶき]が予想[よそう]されるとして、国土交通省[こくどこうつうしょう]と気象庁[きしょうちょう]は三十一日[さんじゅういちにち]に会見[かいけん]を開[ひら]き、「緊急[きんきゅう]発表[はっぴょう]」を行[おこな]った。', 'Saying that heavy snow and blizzards are forecast from New Year\'s Day, mainly on the Sea of Japan side, the transport ministry and the Meteorological Agency held a press conference on the 31st and issued an "emergency announcement".', '猛吹雪 is a violent blizzard; 吹雪 (snowstorm) has a special reading, ふぶき. 国交省 in the headline is short for 国土交通省.'],
+            ['日本[にほん]付近[ふきん]は元日[がんじつ]から二日[ふつか]にかけて、強[つよ]い冬型[ふゆがた]の気圧[きあつ]配置[はいち]になる見込[みこ]みだ。', 'From New Year\'s Day to the 2nd, a strong winter pressure pattern is expected to form around Japan.', '冬型の気圧配置 is the usual winter pattern, with high pressure to the west and low pressure to the east. It brings cold north-westerly winds, and snow to the Sea of Japan side.'],
+            ['二日[ふつか]午前[ごぜん]6時[じ]までの24時間[じかん]に降[ふ]る雪[ゆき]の量[りょう]は、多[おお]い所[ところ]で東北[とうほく]や関東甲信[かんとうこうしん]、北陸[ほくりく]、東海[とうかい]で70センチ、北海道[ほっかいどう]と近畿[きんき]で50センチと予想[よそう]されている。', 'In the 24 hours to 6 a.m. on the 2nd, up to 70 centimetres of snow is forecast in Tohoku, Kanto-Koshin, Hokuriku and Tokai, and up to 50 centimetres in Hokkaido and Kinki.', '関東甲信 is the Kanto region plus Yamanashi and Nagano.'],
+            ['気象庁[きしょうちょう]は、大雪[おおゆき]や猛吹雪[もうふぶき]による車[くるま]の立[た]ち往生[おうじょう]など、交通[こうつう]への影響[えいきょう]に警戒[けいかい]するよう呼[よ]びかけている。', 'The agency is urging people to be on guard for effects on traffic, such as vehicles getting stranded in heavy snow and blizzards.', '立ち往生 is being stuck, unable to go forward or back.'],
+            ['JR東日本[ひがしにほん]も、強風[きょうふう]のため、東北[とうほく]や上越[じょうえつ]、北陸[ほくりく]など五[いつ]つの新幹線[しんかんせん]で遅[おく]れや運休[うんきゅう]が出[で]る可能性[かのうせい]があると発表[はっぴょう]した。', 'JR East has also announced that strong winds may cause delays and cancellations on five Shinkansen lines, including the Tohoku, Joetsu and Hokuriku.', 'The other two are the Yamagata and Akita Shinkansen.'],
+            ['雪[ゆき]は年明[としあ]けから1週間[しゅうかん]ほど断続的[だんぞくてき]に降[ふ]り、積雪[せきせつ]がかなり多[おお]くなるおそれがある。', 'Snow is expected to fall on and off for about a week from the start of the year, and there is a risk that a great deal will build up.'],
+            ['帰省先[きせいさき]から戻[もど]る「Uターン」の時期[じき]と重[かさ]なるため、最新[さいしん]の気象[きしょう]情報[じょうほう]や交通[こうつう]情報[じょうほう]を確認[かくにん]する必要[ひつよう]がある。', 'As this coincides with the "U-turn" period, when people return from their home towns, it is necessary to check the latest weather and traffic information.', 'Uターン is the rush back to the cities after New Year or Obon.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-31-record-award-four-in-a-row',
+      date: '2026-12-31',
+      emoji: '🏆',
+      titleEn: 'Mrs. GREEN APPLE win the Japan Record Award for the fourth year in a row, a first in its history',
+      sources: [
+        { name: 'Mynavi News', url: 'https://news.mynavi.jp/article/20261230-5628835/' },
+        { name: 'Oricon News', url: 'https://www.oricon.co.jp/news/2503508/full/' },
+        { name: 'Fukui Shimbun', url: 'https://www.fukuishimbun.co.jp/articles/-/2785015' },
+        { name: 'Mantan Web', url: 'https://mantan-web.jp/article/20261230dog00m200057000a.html' },
+      ],
+      quiz: [
+        ['What did Mrs. GREEN APPLE win on the 30th?', 'The top prize of the Japan Record Award', 'A prize for new singers', 'A prize for the best film', 'A singing contest on the radio'],
+        ['How many years in a row have they won it?', 'Four', 'Two', 'Three', 'Ten'],
+        ['What is the winning song used in?', 'A Spider-Man film', 'A cooking programme', 'A train station', 'A football tournament'],
+      ],
+      levels: {
+        N5: {
+          title: 'ミセス・グリーン・アップルが　4年[ねん]　続[つづ]けて　レコード大賞[たいしょう]を　もらいました',
+          lines: [
+            ['三十日[さんじゅうにち]の　夜[よる]、テレビで　日本[にほん]レコード大賞[たいしょう]が　ありました。', 'On the evening of the 30th, the Japan Record Award was on TV.', '日本レコード大賞 is one of Japan\'s best-known music prizes, given on TV every year on December 30.'],
+            ['今年[ことし]の　いちばん　いい　歌[うた]を　選[えら]ぶ　番組[ばんぐみ]です。', 'It is a programme that chooses the best song of the year.'],
+            ['ミセス・グリーン・アップルが　大賞[たいしょう]を　もらいました。', 'Mrs. GREEN APPLE received the top prize.', 'Mrs. GREEN APPLE is a three-man band, often called just ミセス.'],
+            ['歌[うた]の　名前[なまえ]は　「ブランド・ニュー」です。', 'The name of the song is "Brand New".', 'The title is written in English, "Brand New".'],
+            ['「スパイダーマン」の　映画[えいが]の　歌[うた]です。', 'It is a song for a "Spider-Man" film.', 'It is the theme song of the Japanese version of "Spider-Man: Brand New Day".'],
+            ['ミセスは　4年[ねん]　続[つづ]けて　大賞[たいしょう]を　もらいました。', 'They have received the top prize four years in a row.'],
+            ['4年[ねん]　続[つづ]けて　大賞[たいしょう]を　もらった　人[ひと]は、今[いま]まで　いませんでした。', 'Until now, nobody had received the top prize four years in a row.'],
+          ],
+        },
+        N4: {
+          title: 'ミセスがレコード大賞[たいしょう]　4年[ねん]続[つづ]けては初[はじ]めて',
+          lines: [
+            ['三十日[さんじゅうにち]、「日本[にほん]レコード大賞[たいしょう]」の発表[はっぴょう]が東京[とうきょう]の新国立劇場[しんこくりつげきじょう]でありました。', 'On the 30th, the winners of the "Japan Record Award" were announced at the New National Theatre in Tokyo.'],
+            ['大賞[たいしょう]に選[えら]ばれたのは、ミセス・グリーン・アップルの「ブランド・ニュー」です。', 'The song chosen for the top prize was "Brand New" by Mrs. GREEN APPLE.', 'The title is written in English, "Brand New".'],
+            ['この曲[きょく]は、映画[えいが]「スパイダーマン」の日本[にほん]版[ばん]のために使[つか]われました。', 'This song was used for the Japanese version of a "Spider-Man" film.', 'The film is "Spider-Man: Brand New Day".'],
+            ['ミセスは2023年[ねん]から4年[ねん]続[つづ]けて大賞[たいしょう]をもらいました。', 'Mrs. GREEN APPLE have received the top prize four years in a row, since 2023.', 'The earlier winning songs were ケセラセラ (2023), ライラック (2024) and ダーリン (2025).'],
+            ['これまでは、浜崎[はまさき]あゆみさんとエグザイルも3年[ねん]続[つづ]けて大賞[たいしょう]をもらいましたが、4年[ねん]は初[はじ]めてです。', 'Ayumi Hamasaki and EXILE had also won the top prize three years in a row, but four years is a first.', 'Ayumi Hamasaki is a singer who won from 2001 to 2003; エグザイル is EXILE, a dance and vocal group that won from 2008 to 2010.'],
+            ['歌[うた]を歌[うた]う大森[おおもり]元貴[もとき]さんは、とても大[おお]きなプレッシャーがあったと話[はな]しました。', 'The singer, Motoki Ohmori, said that he had felt very great pressure.'],
+            ['ミセスは三十一日[さんじゅういちにち]の「紅白[こうはく]歌合戦[うたがっせん]」にも出[で]て、最後[さいご]に歌[うた]う予定[よてい]です。', 'Mrs. GREEN APPLE are also due to appear on "Kohaku" on the 31st and sing last.', '紅白歌合戦 is NHK\'s big New Year\'s Eve music show.'],
+          ],
+        },
+        N3: {
+          title: 'レコード大賞[たいしょう]、ミセスが史上[しじょう]初[はつ]の4連覇[れんぱ]　「ブランド・ニュー」で受賞[じゅしょう]',
+          lines: [
+            ['第[だい]68回[かい]日本[にほん]レコード大賞[たいしょう]が三十日[さんじゅうにち]に発表[はっぴょう]され、3人組[にんぐみ]バンドのミセス・グリーン・アップルが「ブランド・ニュー」で大賞[たいしょう]に輝[かがや]いた。', 'The 68th Japan Record Award was announced on the 30th, and the three-man band Mrs. GREEN APPLE took the top prize with "Brand New".', '〜に輝く, literally "to shine", is a news expression for winning a prize.'],
+            ['ミセスの大賞[たいしょう]受賞[じゅしょう]は2023年[ねん]から4年[ねん]連続[れんぞく]で、1959年[ねん]に始[はじ]まったこの賞[しょう]の歴史[れきし]で4連覇[れんぱ]は初[はじ]めてだ。', 'It is their fourth top prize in a row since 2023, and the first time anyone has won four in a row in the history of the award, which began in 1959.', '連覇 is winning a title several times in a row.'],
+            ['これまでの最多[さいた]は3連覇[れんぱ]で、ミセスのほかに浜崎[はまさき]あゆみさんとエグザイルも達成[たっせい]していた。', 'Until now the most had been three in a row, achieved by Ayumi Hamasaki and EXILE as well as Mrs. GREEN APPLE.', 'Hamasaki won from 2001 to 2003, EXILE (エグザイル) from 2008 to 2010.'],
+            ['受賞[じゅしょう]曲[きょく]は映画[えいが]「スパイダーマン」の日本[にほん]版[ばん]主題歌[しゅだいか]で、配信[はいしん]での再生[さいせい]回数[かいすう]は1億[おく]回[かい]を超[こ]えている。', 'The winning song is the theme song of the Japanese version of a "Spider-Man" film, and it has been played more than 100 million times on streaming services.', '配信 here is music streaming. The film is "Spider-Man: Brand New Day".'],
+            ['ボーカルの大森[おおもり]元貴[もとき]さんは「ものすごいプレッシャーがありました」と振[ふ]り返[かえ]り、「僕[ぼく]らにとっては大[おお]きすぎる称号[しょうごう]」と語[かた]った。', 'The vocalist, Motoki Ohmori, looked back, saying "There was tremendous pressure", and called it "a title that is too big for us".'],
+            ['大森[おおもり]さんは別[べつ]の曲[きょく]で作曲[さっきょく]賞[しょう]も受賞[じゅしょう]し、バンドのアルバムも特別[とくべつ]アルバム賞[しょう]に選[えら]ばれた。', 'Ohmori also received the composition award for another song, and the band\'s album was chosen for the special album award.', 'The other song is "lulu." and the album is "POPS".'],
+            ['ミセスは三十一日[さんじゅういちにち]の「NHK紅白[こうはく]歌合戦[うたがっせん]」でも、2年[ねん]連続[れんぞく]で番組[ばんぐみ]の最後[さいご]に歌[うた]う予定[よてい]だ。', 'The band are also due to sing last on "NHK Kohaku Uta Gassen" on the 31st, for the second year in a row.', 'The last act of the show is called 大トリ.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2026-12-31-riken-xray-element-sensor',
+      date: '2026-12-31',
+      emoji: '🩻',
+      titleEn: 'RIKEN and Sony develop an X-ray sensor that can show which elements are where inside a sample',
+      sources: [
+        { name: 'RIKEN', url: 'https://www.riken.jp/press/2026/20261228_1/index.html' },
+        { name: 'TIIsys', url: 'https://tiisys.com/blog/2026/12/28/post-218913/' },
+        { name: 'PC Watch', url: 'https://pc.watch.impress.co.jp/docs/column/semicon/2162627.html' },
+      ],
+      quiz: [
+        ['What did the researchers make?', 'A new sensor that uses X-rays', 'A new kind of battery', 'A telescope', 'A medicine'],
+        ['What can it show in a picture?', 'Where different elements are', 'How old something is', 'How heavy something is', 'What something smells like'],
+        ['Who worked together on it?', 'RIKEN and Sony', 'RIKEN and a hospital', 'Sony and a car company', 'Two high schools'],
+      ],
+      levels: {
+        N5: {
+          title: 'どこに　どの　元素[げんそ]が　あるか　わかる　新[あたら]しい　センサー',
+          lines: [
+            ['理研[りけん]と　ソニーの　人[ひと]たちが、新[あたら]しい　センサーを　作[つく]りました。', 'People from RIKEN and Sony have made a new sensor.', '理研 is short for 理化学研究所 (RIKEN), one of Japan\'s biggest research institutes.'],
+            ['この　センサーは　X線[せん]を　使[つか]います。', 'This sensor uses X-rays.', 'X線 (エックスせん) are X-rays. A picture taken with them at the doctor\'s is called レントゲン.'],
+            ['物[もの]は、鉄[てつ]や　銅[どう]など、いろいろな　元素[げんそ]で　できています。', 'Things are made of various elements, such as iron and copper.', '元素 is a chemical element.'],
+            ['でも、どこに　どの　元素[げんそ]が　あるか、目[め]で　見[み]ても　わかりません。', 'But you cannot tell by looking which element is where.'],
+            ['新[あたら]しい　センサーを　使[つか]うと、それを　写真[しゃしん]のように　見[み]ることが　できます。', 'With the new sensor, you can see that, like in a photograph.'],
+            ['センサーの　中[なか]には、とても　小[ちい]さい　部品[ぶひん]が　たくさん　あります。', 'Inside the sensor there are many very small parts.'],
+          ],
+        },
+        N4: {
+          title: '元素[げんそ]がどこにあるか見[み]えるX線[せん]センサー　理研[りけん]とソニーが開発[かいはつ]',
+          lines: [
+            ['理研[りけん]は二十八日[にじゅうはちにち]、X線[せん]を使[つか]う新[あたら]しいセンサーを開発[かいはつ]したと発表[はっぴょう]しました。', 'RIKEN announced on the 28th that it has developed a new sensor that uses X-rays.', '理研 is short for 理化学研究所 (RIKEN), one of Japan\'s biggest research institutes.'],
+            ['ソニーのグループの会社[かいしゃ]と一緒[いっしょ]に作[つく]りました。', 'It was made together with companies of the Sony group.'],
+            ['物[もの]にX線[せん]を当[あ]てると、中[なか]にある元素[げんそ]から、種類[しゅるい]によって違[ちが]うX線[せん]が出[で]てきます。', 'When you shine X-rays on something, the elements inside give off X-rays that differ depending on the kind of element.', 'These are called 蛍光X線, fluorescent X-rays. Each element has its own energies.'],
+            ['新[あたら]しいセンサーは、そのX線[せん]のエネルギーを細[こま]かく調[しら]べることができます。', 'The new sensor can examine the energy of those X-rays in detail.'],
+            ['そのため、どこにどの元素[げんそ]があるかを画像[がぞう]で見[み]ることができます。', 'So you can see in an image which element is where.'],
+            ['今[いま]までのセンサーは、電気[でんき]のノイズを少[すく]なくすることが難[むずか]しいという問題[もんだい]がありました。', 'Sensors until now had the problem that it was difficult to reduce electrical noise.', 'ノイズ is unwanted signal that hides what you want to measure.'],
+            ['新[あたら]しいセンサーは、二[ふた]つのチップを重[かさ]ねて、ノイズを少[すく]なくしました。', 'The new sensor reduced the noise by stacking two chips on top of each other.', 'チップ is a computer chip.'],
+          ],
+        },
+        N3: {
+          title: '元素[げんそ]の分布[ぶんぷ]を画像[がぞう]にするX線[せん]センサー、理研[りけん]とソニーが開発[かいはつ]',
+          lines: [
+            ['理研[りけん]の研究[けんきゅう]グループは二十八日[にじゅうはちにち]、試料[しりょう]に含[ふく]まれる元素[げんそ]の分布[ぶんぷ]を画像[がぞう]にできる新[あたら]しいX線[せん]センサーを開発[かいはつ]したと発表[はっぴょう]した。', 'A RIKEN research group announced on the 28th that it has developed a new X-ray sensor that can turn the distribution of the elements in a sample into an image.', '試料 is a sample to be tested; 分布 is how something is spread out.'],
+            ['ソニーグループの半導体[はんどうたい]会社[がいしゃ]と協力[きょうりょく]して開発[かいはつ]したもので、X線[せん]の光[ひかり]の粒[つぶ]「光子[こうし]」のエネルギーを一[ひと]つずつ精度[せいど]よく測定[そくてい]できる。', 'Developed in cooperation with the Sony group\'s semiconductor companies, it can measure precisely, one by one, the energy of the "photons", the particles of light that make up X-rays.', '光子 is a photon. The companies are Sony Semiconductor Solutions and Sony Semiconductor Manufacturing.'],
+            ['物質[ぶっしつ]にX線[せん]を当[あ]てると元素[げんそ]ごとに決[き]まったエネルギーのX線[せん]が出[で]るため、それを調[しら]べれば、どこにどの元素[げんそ]があるかがわかる。', 'When X-rays hit a material, each element gives off X-rays of set energies, so by examining them you can tell which element is where.'],
+            ['しかし、従来[じゅうらい]のセンサーは電極[でんきょく]や配線[はいせん]の構造[こうぞう]が原因[げんいん]で、測定[そくてい]の邪魔[じゃま]になるノイズを減[へ]らすことが難[むずか]しかった。', 'However, because of the structure of their electrodes and wiring, it was hard to reduce the noise in existing sensors that gets in the way of measuring.'],
+            ['そこでグループは、厚[あつ]さ0.65ミリのシリコンの中[なか]で生[う]まれた電気[でんき]信号[しんごう]を、非常[ひじょう]に小[ちい]さな電極[でんきょく]に集[あつ]める仕組[しく]みを作[つく]った。', 'So the group built a system that gathers the electrical signals produced inside silicon 0.65 millimetres thick onto extremely small electrodes.', 'The electrodes are 0.2 micrometres across: 5,000 of them side by side would make one millimetre.'],
+            ['さらに、X線[せん]を受[う]けるチップと電気[でんき]信号[しんごう]を読[よ]み取[と]るチップを重[かさ]ねて直接[ちょくせつ]つなぐことで、ノイズを低[ひく]く抑[おさ]えた。', 'In addition, by stacking the chip that receives the X-rays and the chip that reads the signals and connecting them directly, it kept the noise low.', 'The chips are joined copper to copper.'],
+            ['X線[せん]を使[つか]ってさまざまな物[もの]を分析[ぶんせき]する技術[ぎじゅつ]の向上[こうじょう]につながると期待[きたい]されている。', 'It is hoped that this will lead to better technology for analysing all kinds of things with X-rays.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-30-nikkei-year-end-60000',
       date: '2026-12-30',
       emoji: '📈',
