@@ -27,6 +27,168 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2027-01-01-new-adults-sheep-year',
+      date: '2027-01-01',
+      emoji: '🐑',
+      titleEn: 'Japan has 1.1 million new adults this New Year, slightly more than last year but still the fourth fewest on record',
+      sources: [
+        { name: 'Statistics Bureau of Japan', url: 'https://www.stat.go.jp/data/jinsui/topics/topi1500.html' },
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2026123100381&g=pol' },
+        { name: 'nippon.com', url: 'https://www.nippon.com/ja/articles/-/59351' },
+        { name: 'Asahi Shimbun via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/e264bdab879ba23d475853313c1ca1aa5a2c974f' },
+      ],
+      quiz: [
+        ['How old are the "new adults" in this story?', '18', '16', '20', '21'],
+        ['How many new adults are there this year?', 'About 1.1 million', 'About 110,000', 'About 5 million', 'About 11 million'],
+        ['Which animal\'s year is 2027?', 'The sheep', 'The horse', 'The monkey', 'The tiger'],
+      ],
+      levels: {
+        N5: {
+          title: '今年[ことし]　大人[おとな]に　なった　人[ひと]は　110万人[まんにん]です',
+          lines: [
+            ['日本[にほん]では、18歳[さい]から　大人[おとな]です。', 'In Japan, you are an adult from the age of 18.', 'Until March 2022 it was 20.'],
+            ['一月[いちがつ]一日[ついたち]に、18歳[さい]の　人[ひと]は　110万人[まんにん]　います。', 'On January 1, there are 1.1 million people aged 18.', '万 is ten thousand, so 110万 is 1,100,000. The number is an estimate by the government.'],
+            ['去年[きょねん]より　1万人[まんにん]　多[おお]いです。', 'That is 10,000 more than last year.'],
+            ['でも、昔[むかし]は　もっと　たくさん　いました。', 'But in the past there were many more.'],
+            ['今年[ことし]は　ひつじの　年[とし]です。', 'This year is the year of the sheep.', 'Each year has one of twelve animals, the zodiac (干支, えと).'],
+            ['ひつじの　年[とし]に　生[う]まれた　人[ひと]は、日本[にほん]に　987万人[まんにん]　います。', 'There are 9.87 million people in Japan who were born in a year of the sheep.'],
+          ],
+        },
+        N4: {
+          title: '新[あたら]しく大人[おとな]になった人[ひと]は110万人[まんにん]　2年[ねん]ぶりに増[ふ]える',
+          lines: [
+            ['総務省[そうむしょう]は、一月[いちがつ]一日[ついたち]の時点[じてん]で18歳[さい]の「新成人[しんせいじん]」が110万人[まんにん]いると発表[はっぴょう]しました。', 'The internal affairs ministry has announced that, as of January 1, there are 1.1 million "new adults" aged 18.', '総務省 is the Ministry of Internal Affairs and Communications, which keeps Japan\'s statistics. 新成人 are people who have just become adults.'],
+            ['去年[きょねん]より1万人[まんにん]多[おお]く、2年[ねん]ぶりに増[ふ]えました。', 'That is 10,000 more than last year, and the first increase in two years.'],
+            ['しかし、1968年[ねん]からの記録[きろく]の中[なか]では、4番目[ばんめ]に少[すく]ない数[かず]です。', 'However, it is the fourth lowest number in the records, which go back to 1968.', 'The lowest was 1.06 million, in 2024.'],
+            ['いちばん多[おお]かった1970年[ねん]には、246万人[まんにん]もいました。', 'In 1970, when there were the most, there were as many as 2.46 million.'],
+            ['そのころは、20歳[さい]になると大人[おとな]でしたが、2022年[ねん]の四月[しがつ]から18歳[さい]に変[か]わりました。', 'In those days you became an adult at 20, but that changed to 18 in April 2022.', '20歳 is also read はたち.'],
+            ['総務省[そうむしょう]は、今年[ことし]の干支[えと]の「ひつじ年[どし]」に生[う]まれた人[ひと]の数[かず]も発表[はっぴょう]しました。', 'The ministry also announced the number of people born in the year of the sheep, this year\'s zodiac animal.', '干支 is the cycle of twelve animals. 年 (とし) becomes どし in ひつじ年.'],
+            ['ひつじ年[どし]生[う]まれの人[ひと]は987万人[まんにん]で、十二[じゅうに]の干支[えと]の中[なか]で9番目[ばんめ]に多[おお]いです。', 'There are 9.87 million people born in the year of the sheep, the ninth most of the twelve animals.'],
+          ],
+        },
+        N3: {
+          title: '新成人[しんせいじん]は110万人[まんにん]、2年[ねん]ぶり増加[ぞうか]も過去[かこ]4番目[ばんめ]の少[すく]なさ　総務省[そうむしょう]推計[すいけい]',
+          lines: [
+            ['総務省[そうむしょう]は、元日[がんじつ]時点[じてん]の人口[じんこう]推計[すいけい]をもとに、2008年[ねん]生[う]まれの18歳[さい]の「新成人[しんせいじん]」が110万人[まんにん]になったと発表[はっぴょう]した。', 'Based on population estimates as of New Year\'s Day, the internal affairs ministry announced that the number of "new adults", 18-year-olds born in 2008, was 1.1 million.', '推計 is an estimate worked out from statistics.'],
+            ['前年[ぜんねん]より1万人[まんにん]多[おお]く、2年[ねん]ぶりの増加[ぞうか]となったが、統計[とうけい]がある1968年[ねん]以降[いこう]では4番目[ばんめ]に少[すく]ない。', 'This was 10,000 more than the year before and the first increase in two years, but it is the fourth lowest since 1968, when the statistics begin.', 'Only 2024 (1.06 million), 2025 and 2026 (1.09 million each) were lower.'],
+            ['最[もっと]も多[おお]かったのは1970年[ねん]の246万人[まんにん]で、今年[ことし]はその半分[はんぶん]より少[すく]ない。', 'The highest was 2.46 million in 1970, and this year\'s number is less than half of that.', 'In 1970 the people counted were those who had turned 20, the age of adulthood then.'],
+            ['成人[せいじん]年齢[ねんれい]は2022年[ねん]四月[しがつ]に、20歳[さい]から18歳[さい]に引[ひ]き下[さ]げられている。', 'The age of adulthood was lowered from 20 to 18 in April 2022.'],
+            ['一方[いっぽう]、今年[ことし]の干支[えと]である未年[ひつじどし]生[う]まれの人口[じんこう]は987万人[まんにん]で、総人口[そうじんこう]の8.1%を占[し]めた。', 'Meanwhile, the number of people born in the year of the sheep, this year\'s zodiac sign, was 9.87 million, or 8.1% of the total population.', 'The zodiac sheep is written with the special kanji 未, not 羊.'],
+            ['中[なか]でも、今年[ことし]60歳[さい]を迎[むか]える1967年[ねん]生[う]まれが185万人[まんにん]と最[もっと]も多[おお]かった。', 'Among them, those born in 1967, who turn 60 this year, were the largest group, at 1.85 million.', 'Turning 60 is called 還暦 (かんれき) and is a special birthday, as the full 60-year cycle of the calendar is complete.'],
+            ['未年[ひつじどし]生[う]まれは、十二支[じゅうにし]の中[なか]では9番目[ばんめ]に多[おお]いという。', 'People born in the year of the sheep are said to be the ninth largest group among the twelve signs.', '十二支 is the set of twelve zodiac signs.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2027-01-01-new-year-ekiden',
+      date: '2027-01-01',
+      emoji: '🎽',
+      titleEn: 'New Year Ekiden: GMO win for the second year in a row as newcomer Asahi Kuroda goes from third to first',
+      sources: [
+        { name: 'Chunichi Sports via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/300e15b9d713fa0d74c9b33ad9a705a6400d9f00' },
+        { name: 'Daily Sports', url: 'https://www.daily.co.jp/general/2027/01/01/0021191450.shtml' },
+        { name: 'Rikujo Kyogi via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/007d259879dd868aabe54ddd43860374ef5e2442' },
+        { name: 'THE ANSWER (results)', url: 'https://the-ans.jp/chart/771960/' },
+      ],
+      quiz: [
+        ['Who runs in this race?', 'Teams from companies', 'Teams of high school students', 'Teams of families', 'Teams from different countries'],
+        ['What did Asahi Kuroda do?', 'He went from third place to first', 'He fell and stopped running', 'He ran the whole race alone', 'He came last in his part'],
+        ['How many years in a row has GMO won?', 'Two', 'Three', 'Five', 'Eight'],
+      ],
+      levels: {
+        N5: {
+          title: 'お正月[しょうがつ]の　駅伝[えきでん]で　GMOが　また　勝[か]ちました',
+          lines: [
+            ['一月[いちがつ]一日[ついたち]、群馬県[ぐんまけん]で　大[おお]きい　駅伝[えきでん]が　ありました。', 'On January 1, there was a big ekiden in Gunma Prefecture.', 'An ekiden (駅伝) is a long-distance relay race. This one is called the New Year Ekiden.'],
+            ['会社[かいしゃ]の　チームが　走[はし]る　大会[たいかい]です。', 'It is a race in which company teams run.'],
+            ['7人[にん]で　100キロ　走[はし]ります。', 'Seven people run 100 kilometres in all.'],
+            ['今年[ことし]は　GMOの　チームが　いちばんでした。', 'This year the team from GMO came first.', 'GMOインターネットグループ is an internet company.'],
+            ['5番目[ばんめ]に　走[はし]った　黒田[くろだ]朝日[あさひ]さんは、とても　速[はや]かったです。', 'Asahi Kuroda, who ran fifth, was very fast.'],
+            ['黒田[くろだ]さんは　3位[い]から　1位[い]に　なりました。', 'Kuroda went from third place to first.', '〜位 is a place in a race or ranking.'],
+            ['GMOは　去年[きょねん]も　勝[か]ちましたから、2年[ねん]　続[つづ]けて　1位[い]です。', 'GMO won last year too, so they have come first two years in a row.'],
+          ],
+        },
+        N4: {
+          title: 'ニューイヤー駅伝[えきでん]　GMOが2年[ねん]続[つづ]けて優勝[ゆうしょう]',
+          lines: [
+            ['一月[いちがつ]一日[ついたち]、会社[かいしゃ]のチームの大会[たいかい]「ニューイヤー駅伝[えきでん]」が群馬県[ぐんまけん]で行[おこな]われました。', 'On January 1, the "New Year Ekiden", a race for company teams, was held in Gunma Prefecture.', 'An ekiden (駅伝) is a long-distance relay race.'],
+            ['37のチームが出[で]て、7人[にん]でたすきをつないで100キロを走[はし]りました。', '37 teams took part, each with seven runners passing on a sash over 100 kilometres.', 'たすきをつなぐ means to pass the relay sash to the next runner.'],
+            ['優勝[ゆうしょう]したのはGMOインターネットグループで、時間[じかん]は4時間[じかん]47分[ふん]24秒[びょう]でした。', 'The winners were GMO Internet Group, in 4 hours 47 minutes 24 seconds.'],
+            ['5区[く]の黒田[くろだ]朝日[あさひ]選手[せんしゅ]は、3位[い]でたすきをもらいました。', 'Asahi Kuroda, on the fifth leg, got the sash in third place.', '区 here means a leg of the relay.'],
+            ['強[つよ]い風[かぜ]と雨[あめ]の中[なか]で前[まえ]の選手[せんしゅ]を抜[ぬ]いて、1位[い]になりました。', 'In strong wind and rain, he passed the runners ahead of him and moved into first place.', '抜く here means to overtake.'],
+            ['黒田[くろだ]選手[せんしゅ]がこの大会[たいかい]で走[はし]るのは、今回[こんかい]が初[はじ]めてでした。', 'It was the first time that Kuroda had run in this race.'],
+            ['GMOは去年[きょねん]も優勝[ゆうしょう]したので、これで2年[ねん]連続[れんぞく]です。', 'GMO won last year as well, so that makes two years in a row.'],
+          ],
+        },
+        N3: {
+          title: 'ニューイヤー駅伝[えきでん]、GMOが2連覇[れんぱ]　黒田[くろだ]朝日[あさひ]が5区[く]で首位[しゅい]に立[た]つ',
+          lines: [
+            ['実業団[じつぎょうだん]日本一[にほんいち]を決[き]める「ニューイヤー駅伝[えきでん]」が元日[がんじつ]、群馬県[ぐんまけん]の7区間[くかん]100キロのコースで行[おこな]われ、GMOインターネットグループが4時間[じかん]47分[ふん]24秒[びょう]で優勝[ゆうしょう]した。', 'The New Year Ekiden, which decides Japan\'s best corporate team, was held on New Year\'s Day over a 100-kilometre, seven-leg course in Gunma Prefecture, and GMO Internet Group won in 4:47:24.', '実業団 are sports teams run by companies, whose members are employees.'],
+            ['GMOの優勝[ゆうしょう]は2年[ねん]連続[れんぞく]2度目[どめ]で、連覇[れんぱ]を達成[たっせい]したのは史上[しじょう]8チーム目[め]だ。', 'It is GMO\'s second title, both in consecutive years, and they are the eighth team ever to win back to back.', '連覇 means titles in a row. 史上 means in history.'],
+            ['1区[く]で出遅[でおく]れたものの、2区[く]と3区[く]で順位[じゅんい]を上[あ]げた。', 'Although they made a slow start on the first leg, they moved up the order on the second and third.', '出遅れる means to get off to a slow start.'],
+            ['勝負[しょうぶ]を決[き]めたのは、大学[だいがく]を卒業[そつぎょう]して1年[ねん]目[め]の黒田[くろだ]朝日[あさひ]選手[せんしゅ]だった。', 'The one who settled the race was Asahi Kuroda, in his first year out of university.', 'He ran for Aoyama Gakuin University and became known as シン・山の神, the "new god of the mountain", for his running on the uphill leg of the Hakone Ekiden.'],
+            ['強風[きょうふう]と雨[あめ]の中[なか]、5区[く]を3位[い]でスタートすると次々[つぎつぎ]に前[まえ]の選手[せんしゅ]を抜[ぬ]き、2位[い]に1分[ぷん]22秒[びょう]の差[さ]をつけて首位[しゅい]でたすきを渡[わた]した。', 'In strong wind and rain, he started the fifth leg in third, passed the runners ahead one after another, and handed over the sash in the lead, 1 minute 22 seconds ahead of second place.', '差をつける means to open up a gap. 首位 is first place.'],
+            ['区間[くかん]賞[しょう]に輝[かがや]いた黒田[くろだ]選手[せんしゅ]は、応援[おうえん]のおかげで、追[お]い風[かぜ]の中[なか]にいるように走[はし]れたと振[ふ]り返[かえ]った。', 'Kuroda, who won the prize for the fastest time on his leg, looked back and said that thanks to the cheering he had been able to run as if the wind were behind him.', '区間賞 goes to the fastest runner on each leg. 追い風 is a wind from behind.'],
+            ['2位[い]はサンベルクスで3分[ぷん]34秒[びょう]差[さ]、3位[い]はホンダだった。', 'Sunbelx came second, 3 minutes 34 seconds behind, and Honda were third.', 'サンベルクス (Sunbelx) runs supermarkets in and around Tokyo.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2027-01-01-kohaku-white-team-wins',
+      date: '2027-01-01',
+      emoji: '🎤',
+      titleEn: 'The white team wins NHK\'s New Year\'s Eve Kohaku for the third year in a row',
+      sources: [
+        { name: 'Oricon News', url: 'https://www.oricon.co.jp/news/2503443/full/' },
+        { name: 'Modelpress', url: 'https://mdpr.jp/music/detail/4903967' },
+        { name: 'Cinema Today', url: 'https://www.cinematoday.jp/page/A0009884' },
+      ],
+      quiz: [
+        ['Which team won?', 'The white team', 'The red team', 'The blue team', 'Neither: it was a draw'],
+        ['How many years in a row has that team won now?', 'Three', 'Two', 'Seven', 'Ten'],
+        ['Who could help choose the winner?', 'People watching on TV', 'Only the singers', 'Only people at NHK', 'Only children'],
+      ],
+      levels: {
+        N5: {
+          title: '「紅白[こうはく]」で　白[しろ]の　チームが　勝[か]ちました',
+          lines: [
+            ['十二月[じゅうにがつ]　三十一日[さんじゅういちにち]の　夜[よる]、テレビで　「紅白[こうはく]歌合戦[うたがっせん]」が　ありました。', 'On the night of December 31, "Kohaku Uta Gassen" was on television.', '紅白歌合戦 means "red and white song battle". It is NHK\'s big New Year\'s Eve music show.'],
+            ['赤[あか]の　チームと　白[しろ]の　チームが　歌[うた]を　歌[うた]いました。', 'A red team and a white team sang songs.', 'The red team is mostly women, the white team mostly men.'],
+            ['最後[さいご]に、「ミセス・グリーン・アップル」が　歌[うた]いました。', 'At the end, Mrs. GREEN APPLE sang.', 'Mrs. GREEN APPLE is a three-man band in the white team.'],
+            ['テレビを　見[み]て　いる　人[ひと]も、いい　チームを　選[えら]びました。', 'People watching on TV also chose the team they thought was good.', 'Viewers at home can vote for the red or the white team.'],
+            ['今回[こんかい]は　白[しろ]の　チームが　勝[か]ちました。', 'This time the white team won.'],
+            ['白[しろ]の　チームは　3年[ねん]　続[つづ]けて　勝[か]ちました。', 'The white team has won three years in a row.'],
+          ],
+        },
+        N4: {
+          title: '紅白[こうはく]歌合戦[うたがっせん]　白組[しろぐみ]が3年[ねん]続[つづ]けて優勝[ゆうしょう]',
+          lines: [
+            ['大[おお]みそかの夜[よる]、NHKの「紅白[こうはく]歌合戦[うたがっせん]」が放送[ほうそう]され、白組[しろぐみ]が優勝[ゆうしょう]しました。', 'On New Year\'s Eve, NHK\'s "Kohaku Uta Gassen" was broadcast, and the white team won.', '大みそか is December 31, the last day of the year.'],
+            ['紅白[こうはく]は、歌手[かしゅ]が紅組[あかぐみ]と白組[しろぐみ]に分[わ]かれて歌[うた]う番組[ばんぐみ]です。', 'Kohaku is a programme where singers are split into a red team and a white team.'],
+            ['紅組[あかぐみ]の最後[さいご]はミーシャさん、番組[ばんぐみ]のいちばん最後[さいご]は白組[しろぐみ]のミセス・グリーン・アップルでした。', 'The red team\'s last singer was MISIA, and the very last of the programme were the white team\'s Mrs. GREEN APPLE.'],
+            ['どちらの組[くみ]がよかったかは、ゲストと会場[かいじょう]の人[ひと]、そしてテレビを見[み]ている人[ひと]が決[き]めます。', 'Which team was better is decided by the guests, the people in the hall, and the people watching on TV.'],
+            ['テレビを見[み]ている人[ひと]の票[ひょう]は、白組[しろぐみ]が約[やく]634万[まん]、紅組[あかぐみ]が約[やく]361万[まん]でした。', 'Of the votes from TV viewers, the white team got about 6.34 million and the red team about 3.61 million.', '票 is a vote.'],
+            ['白組[しろぐみ]が勝[か]つのは、これで3年[ねん]連続[れんぞく]です。', 'It is the third year in a row that the white team has won.'],
+            ['ミセスの大森[おおもり]元貴[もとき]さんは、「もう最高[さいこう]です」と喜[よろこ]びました。', 'Motoki Ohmori of Mrs. GREEN APPLE was delighted, saying "It\'s just the best".'],
+          ],
+        },
+        N3: {
+          title: '第[だい]77回[かい]紅白[こうはく]歌合戦[うたがっせん]、白組[しろぐみ]が3年[ねん]連続[れんぞく]の優勝[ゆうしょう]',
+          lines: [
+            ['大[おお]みそかに放送[ほうそう]された「第[だい]77回[かい]NHK紅白[こうはく]歌合戦[うたがっせん]」は、白組[しろぐみ]が3年[ねん]連続[れんぞく]で優勝[ゆうしょう]した。', 'In the "77th NHK Kohaku Uta Gassen", broadcast on New Year\'s Eve, the white team won for the third year in a row.'],
+            ['これで通算[つうさん]成績[せいせき]は白組[しろぐみ]の43勝[しょう]、紅組[あかぐみ]の34勝[しょう]となり、差[さ]がさらに広[ひろ]がった。', 'This brings the overall record to 43 wins for the white team and 34 for the red, widening the gap further.', '通算成績 is the total record over all the years.'],
+            ['勝敗[しょうはい]はゲスト審査員[しんさいん]、会場[かいじょう]の観客[かんきゃく]、視聴者[しちょうしゃ]の投票[とうひょう]で決[き]まり、白組[しろぐみ]は三[みっ]つすべてで紅組[あかぐみ]を上回[うわまわ]った。', 'The result is decided by the votes of guest judges, the audience in the hall and TV viewers, and the white team beat the red team in all three.', '審査員 is a judge in a contest. 上回る means to be higher than.'],
+            ['視聴者[しちょうしゃ]の票[ひょう]は、白組[しろぐみ]の約[やく]634万[まん]票[びょう]に対[たい]し、紅組[あかぐみ]は約[やく]361万[まん]票[びょう]だった。', 'In the viewers\' vote, the white team had about 6.34 million votes, against about 3.61 million for the red team.'],
+            ['紅組[あかぐみ]のトリはミーシャさん、番組[ばんぐみ]の最後[さいご]を飾[かざ]る大[おお]トリは、2年[ねん]連続[れんぞく]で白組[しろぐみ]のミセス・グリーン・アップルが務[つと]めた。', 'The red team\'s closing singer was MISIA, and for the second year in a row the white team\'s Mrs. GREEN APPLE closed the whole programme.', 'トリ is the last performer of a show, and 大トリ the very last.'],
+            ['結果[けっか]が発表[はっぴょう]されると、ボーカルの大森[おおもり]元貴[もとき]さんは「もう最高[さいこう]です！超[ちょう]楽[たの]しかった」と喜[よろこ]びを語[かた]った。', 'When the result was announced, the vocalist Motoki Ohmori spoke of his joy: "It\'s just the best! It was super fun."', '超 before an adjective is casual speech for "super, really".'],
+            ['今回[こんかい]は「こえていこう、歌[うた]とともに。」をテーマに、芦田愛菜[あしだまな]さんと堺雅人[さかいまさと]さんが初[はじ]めて司会[しかい]に加[くわ]わった。', 'This time the theme was "Let\'s go beyond, together with song", and Mana Ashida and Masato Sakai joined the hosts for the first time.', 'The other two hosts were Kazunari Ninomiya and NHK announcer Naoko Suzuki.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2026-12-31-new-year-snow-alert',
       date: '2026-12-31',
       emoji: '🌨️',

@@ -26138,5 +26138,245 @@
     "アルバムしょう",
     "album award",
     "noun"
+  ],
+  "110万人": [
+    "ひゃくじゅうまんにん",
+    "1.1 million people",
+    "number + counter"
+  ],
+  "987万人": [
+    "きゅうひゃくはちじゅうななまんにん",
+    "9.87 million people",
+    "number + counter"
+  ],
+  "246万人": [
+    "にひゃくよんじゅうろくまんにん",
+    "2.46 million people",
+    "number + counter"
+  ],
+  "185万人": [
+    "ひゃくはちじゅうごまんにん",
+    "1.85 million people",
+    "number + counter"
+  ],
+  "1968年": [
+    "せんきゅうひゃくろくじゅうはちねん",
+    "the year 1968",
+    "number + counter"
+  ],
+  "1970年": [
+    "せんきゅうひゃくななじゅうねん",
+    "the year 1970",
+    "number + counter"
+  ],
+  "1967年": [
+    "せんきゅうひゃくろくじゅうななねん",
+    "the year 1967",
+    "number + counter"
+  ],
+  "9番目": [
+    "きゅうばんめ",
+    "ninth",
+    "number + counter"
+  ],
+  "60歳": [
+    "ろくじゅっさい",
+    "60 years old",
+    "number + counter"
+  ],
+  "ひつじ": [
+    "ひつじ",
+    "sheep",
+    "noun"
+  ],
+  "ひつじ年": [
+    "ひつじどし",
+    "year of the sheep",
+    "noun"
+  ],
+  "十二支": [
+    "じゅうにし",
+    "the twelve signs of the zodiac",
+    "noun"
+  ],
+  "十二": [
+    "じゅうに",
+    "twelve",
+    "number"
+  ],
+  "中でも": [
+    "なかでも",
+    "among them, especially",
+    "adverb"
+  ],
+  "新成人": [
+    "しんせいじん",
+    "new adult, someone who has just become an adult",
+    "noun"
+  ],
+  "100キロ": [
+    "ひゃっキロ",
+    "100 kilometres",
+    "number + counter"
+  ],
+  "黒田朝日": [
+    "くろだあさひ",
+    "Asahi Kuroda (a runner)",
+    "name"
+  ],
+  "黒田": [
+    "くろだ",
+    "Kuroda (family name)",
+    "name"
+  ],
+  "ニューイヤー駅伝": [
+    "ニューイヤーえきでん",
+    "the New Year Ekiden, a relay race for company teams",
+    "noun"
+  ],
+  "37": [
+    "さんじゅうなな",
+    "thirty-seven",
+    "number"
+  ],
+  "4時間": [
+    "よじかん",
+    "four hours",
+    "number + counter"
+  ],
+  "47分": [
+    "よんじゅうななふん",
+    "47 minutes",
+    "number + counter"
+  ],
+  "24秒": [
+    "にじゅうよんびょう",
+    "24 seconds",
+    "number + counter"
+  ],
+  "22秒": [
+    "にじゅうにびょう",
+    "22 seconds",
+    "number + counter"
+  ],
+  "34秒差": [
+    "さんじゅうよんびょうさ",
+    "a 34-second margin",
+    "number + counter"
+  ],
+  "1区": [
+    "いっく",
+    "the first leg (of a relay)",
+    "number + counter"
+  ],
+  "2区": [
+    "にく",
+    "the second leg (of a relay)",
+    "number + counter"
+  ],
+  "3区": [
+    "さんく",
+    "the third leg (of a relay)",
+    "number + counter"
+  ],
+  "5区": [
+    "ごく",
+    "the fifth leg (of a relay)",
+    "number + counter"
+  ],
+  "実業団": [
+    "じつぎょうだん",
+    "company sports team, corporate team",
+    "noun"
+  ],
+  "出遅れる": [
+    "でおくれる",
+    "to get off to a slow start",
+    "verb"
+  ],
+  "走れる": [
+    "はしれる",
+    "to be able to run",
+    "verb"
+  ],
+  "サンベルクス": [
+    "サンベルクス",
+    "Sunbelx (a supermarket company)",
+    "organization"
+  ],
+  "GMOインターネットグループ": [
+    "ジーエムオーインターネットグループ",
+    "GMO Internet Group",
+    "organization"
+  ],
+  "ゲスト": [
+    "ゲスト",
+    "guest",
+    "noun"
+  ],
+  "ゲスト審査員": [
+    "ゲストしんさいん",
+    "guest judge",
+    "noun"
+  ],
+  "勝敗": [
+    "しょうはい",
+    "victory or defeat, the result",
+    "noun"
+  ],
+  "視聴者": [
+    "しちょうしゃ",
+    "viewer",
+    "noun"
+  ],
+  "約634万": [
+    "やくろっぴゃくさんじゅうよんまん",
+    "about 6.34 million",
+    "number"
+  ],
+  "約361万": [
+    "やくさんびゃくろくじゅういちまん",
+    "about 3.61 million",
+    "number"
+  ],
+  "約634万票": [
+    "やくろっぴゃくさんじゅうよんまんびょう",
+    "about 6.34 million votes",
+    "number + counter"
+  ],
+  "約361万票": [
+    "やくさんびゃくろくじゅういちまんびょう",
+    "about 3.61 million votes",
+    "number + counter"
+  ],
+  "43勝": [
+    "よんじゅうさんしょう",
+    "43 wins",
+    "number + counter"
+  ],
+  "34勝": [
+    "さんじゅうよんしょう",
+    "34 wins",
+    "number + counter"
+  ],
+  "少なさ": [
+    "すくなさ",
+    "small number, how few there are",
+    "noun"
+  ],
+  "8.1%": [
+    "はちてんいちパーセント",
+    "8.1 percent",
+    "number"
+  ],
+  "区間賞": [
+    "くかんしょう",
+    "prize for the fastest runner on a leg",
+    "noun"
+  ],
+  "抜く": [
+    "ぬく",
+    "to pass, to overtake; to pull out",
+    "verb"
   ]
 }
