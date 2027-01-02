@@ -27,6 +27,169 @@
 
   global.NEWS_ITEMS = [
     {
+      id: '2027-01-02-hakone-ekiden-waseda',
+      date: '2027-01-02',
+      emoji: '⛰️',
+      titleEn: 'Hakone Ekiden: Waseda win the first day for the first time in 19 years as Shinsaku Kudo goes from fourth to first on the mountain',
+      sources: [
+        { name: 'Tokyo Shimbun', url: 'https://www.tokyo-np.co.jp/article/538586' },
+        { name: 'Chunichi Sports', url: 'https://www.chunichi.co.jp/article/1360838' },
+        { name: 'NHK News', url: 'https://news.web.nhk/newsweb/na/nd-20270102de00225' },
+        { name: 'The Sporting News Japan via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/f960eb90def892a77406f35a352938249f87de1e' },
+      ],
+      quiz: [
+        ['Who runs in the Hakone Ekiden?', 'University students', 'Company teams', 'High school students', 'Professional cyclists'],
+        ['Which university came first on January 2?', 'Waseda', 'Chuo', 'Aoyama Gakuin', 'Juntendo'],
+        ['What did Shinsaku Kudo do?', 'He went from fourth place to first on a mountain road', 'He ran the first part and came last', 'He stopped because he was hurt', 'He ran all the way back to Tokyo'],
+      ],
+      levels: {
+        N5: {
+          title: '箱根[はこね]駅伝[えきでん]の　一日目[いちにちめ]は　早稲田[わせだ]大学[だいがく]が　いちばんでした',
+          lines: [
+            ['一月[いちがつ]二日[ふつか]に、「箱根[はこね]駅伝[えきでん]」が　始[はじ]まりました。', 'On January 2, the "Hakone Ekiden" began.', 'An ekiden (駅伝) is a long-distance relay race. This one is on TV every New Year and is very popular.'],
+            ['大学生[だいがくせい]が　東京[とうきょう]から　箱根[はこね]まで　走[はし]ります。', 'University students run from Tokyo to Hakone.', 'Hakone is a mountain town in Kanagawa Prefecture, known for its hot springs.'],
+            ['一日目[いちにちめ]は、早稲田[わせだ]大学[だいがく]が　いちばんでした。', 'On the first day, Waseda University came first.'],
+            ['最後[さいご]に　走[はし]った　人[ひと]は、工藤[くどう]慎作[しんさく]さんです。', 'The last person to run was Shinsaku Kudo.'],
+            ['工藤[くどう]さんは　山[やま]の　道[みち]を　走[はし]って、4位[い]から　1位[い]に　なりました。', 'Kudo ran up the mountain road and went from fourth place to first.', '〜位 is a place in a race or ranking.'],
+            ['三日[みっか]は、箱根[はこね]から　東京[とうきょう]まで　走[はし]ります。', 'On the 3rd, they run from Hakone to Tokyo.'],
+          ],
+        },
+        N4: {
+          title: '箱根[はこね]駅伝[えきでん]　早稲田[わせだ]大学[だいがく]が19年[ねん]ぶりに往路[おうろ]で優勝[ゆうしょう]',
+          lines: [
+            ['一月[いちがつ]二日[ふつか]、大学生[だいがくせい]が走[はし]る「箱根[はこね]駅伝[えきでん]」の往路[おうろ]が行[おこな]われました。', 'On January 2, the outward half of the "Hakone Ekiden", run by university students, was held.', '往路 is the way there, from Tokyo to Hakone. The way back, 復路 (ふくろ), is run the next day.'],
+            ['優勝[ゆうしょう]したのは早稲田[わせだ]大学[だいがく]で、時間[じかん]は5時間[じかん]29分[ふん]30秒[びょう]でした。', 'The winners were Waseda University, in 5 hours 29 minutes 30 seconds.'],
+            ['早稲田[わせだ]大学[だいがく]が往路[おうろ]で勝[か]つのは、2008年[ねん]から19年[ねん]ぶりです。', 'It is the first time in 19 years, since 2008, that Waseda have won the outward half.'],
+            ['最後[さいご]の5区[く]は、高[たか]い山[やま]を上[のぼ]る大変[たいへん]な道[みち]です。', 'The fifth and last leg is a hard road that climbs a high mountain.', '区 here means a leg of the relay.'],
+            ['ここを走[はし]った4年生[ねんせい]の工藤[くどう]慎作[しんさく]選手[せんしゅ]は、4位[い]でたすきをもらいました。', 'Shinsaku Kudo, a fourth-year student who ran this leg, got the sash in fourth place.', 'たすき is the sash that runners hand on to the next runner.'],
+            ['工藤[くどう]選手[せんしゅ]は前[まえ]の選手[せんしゅ]を3人[にん]抜[ぬ]いて、1位[い]でゴールしました。', 'Kudo passed the three runners ahead of him and finished first.', '抜く here means to overtake.'],
+            ['三日[みっか]には、箱根[はこね]から東京[とうきょう]に戻[もど]る復路[ふくろ]があり、全体[ぜんたい]の1位[い]が決[き]まります。', 'On the 3rd comes the return half, from Hakone back to Tokyo, which decides the overall winner.'],
+          ],
+        },
+        N3: {
+          title: '箱根[はこね]駅伝[えきでん]、早稲田[わせだ]大学[だいがく]が19年[ねん]ぶり往路[おうろ]優勝[ゆうしょう]　5区[く]で工藤[くどう]選手[せんしゅ]が逆転[ぎゃくてん]',
+          lines: [
+            ['第[だい]103回[かい]箱根[はこね]駅伝[えきでん]の往路[おうろ]が二日[ふつか]に行[おこな]われ、早稲田[わせだ]大学[だいがく]が5時間[じかん]29分[ふん]30秒[びょう]で19年[ねん]ぶりの往路[おうろ]優勝[ゆうしょう]を果[は]たした。', 'The outward half of the 103rd Hakone Ekiden was held on the 2nd, and Waseda University won it for the first time in 19 years, in 5 hours 29 minutes 30 seconds.', '往路 is the outward half, from Tokyo to Hakone. The time is provisional.'],
+            ['早稲田[わせだ]大学[だいがく]は1区[く]で14位[い]と出遅[でおく]れたが、2区[く]の鈴木[すずき]琉胤[るい]選手[せんしゅ]が13人[にん]を抜[ぬ]いて首位[しゅい]に立[た]った。', 'Waseda made a slow start, 14th on the first leg, but Rui Suzuki on the second leg passed 13 runners to take the lead.', '出遅れる means to get off to a slow start.'],
+            ['その後[ご]は順位[じゅんい]を下[さ]げ、山[やま]を上[のぼ]る最終[さいしゅう]の5区[く]には、首位[しゅい]の中央[ちゅうおう]大学[だいがく]と1分[ぷん]以上[いじょう]の差[さ]がある4位[い]で入[はい]った。', 'After that they slipped back, and went into the fifth and final leg, which climbs the mountain, in fourth place, more than a minute behind the leaders, Chuo University.'],
+            ['しかし、「山[やま]の名探偵[めいたんてい]」と呼[よ]ばれる4年生[ねんせい]の工藤[くどう]慎作[しんさく]選手[せんしゅ]が前[まえ]の3人[にん]を抜[ぬ]き、逆転[ぎゃくてん]で1位[い]となった。', 'However, the fourth-year student Shinsaku Kudo, known as the "great detective of the mountain", passed the three runners ahead and came from behind to finish first.', 'He has the same family name as Shinichi Kudo, the hero of the manga Detective Conan (名探偵コナン).'],
+            ['工藤[くどう]選手[せんしゅ]は5区[く]を1時間[じかん]10分[ぷん]24秒[びょう]で走[はし]り、自身[じしん]初[はつ]の区間賞[くかんしょう]も獲得[かくとく]した。', 'Kudo ran the fifth leg in 1 hour 10 minutes 24 seconds, also winning his first prize for the fastest time on a leg.', '区間賞 is the prize for the fastest runner on each leg.'],
+            ['2位[い]は1分[ぷん]15秒[びょう]差[さ]で中央[ちゅうおう]大学[だいがく]、3位[い]は国学院[こくがくいん]大学[だいがく]で、4連覇[れんぱ]を目指[めざ]す青山[あおやま]学院[がくいん]大学[だいがく]は5位[い]だった。', 'Chuo University were second, 1 minute 15 seconds behind, and Kokugakuin University third; Aoyama Gakuin University, aiming for a fourth title in a row, were fifth.', '連覇 is winning a title several times in a row.'],
+            ['三日[みっか]の復路[ふくろ]では、箱根[はこね]から東京[とうきょう]まで5人[にん]が走[はし]り、総合[そうごう]優勝[ゆうしょう]が決[き]まる。', 'In the return half on the 3rd, five runners per team run from Hakone to Tokyo, and the overall winner is decided.', '復路 is the way back. 総合優勝 is the overall win, for both days together.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2027-01-02-new-year-palace-greeting',
+      date: '2027-01-02',
+      emoji: '🏯',
+      titleEn: 'The Emperor greets crowds at the Imperial Palace for the New Year and wishes everyone a peaceful year',
+      sources: [
+        { name: 'Jiji Press', url: 'https://www.jiji.com/jc/article?k=2027010200061&g=soc' },
+        { name: 'Nikkei', url: 'https://www.nikkei.com/article/DGXZQOUD234AB0T21C26A2000000/' },
+        { name: 'THE PAGE via Yahoo! News', url: 'https://news.yahoo.co.jp/articles/752153fbfd0d934ca9f51c673ab164d8be3cf755' },
+        { name: 'TVer (TV news)', url: 'https://tver.jp/episodes/ep78f2tqu8' },
+      ],
+      quiz: [
+        ['Where did people go on January 2?', 'To the Imperial Palace in Tokyo', 'To a shrine in Kyoto', 'To a stadium in Osaka', 'To an airport'],
+        ['What did the Emperor say he hopes for?', 'A good, peaceful year for everyone', 'A long holiday for everyone', 'A win for Japan\'s athletes', 'A year with a lot of snow'],
+        ['Who did not come this year?', 'The Emperor\'s parents', 'The Empress', 'Princess Aiko', 'The Emperor'],
+      ],
+      levels: {
+        N5: {
+          title: '天皇陛下[てんのうへいか]が　お正月[しょうがつ]の　あいさつを　しました',
+          lines: [
+            ['一月[いちがつ]二日[ふつか]、たくさんの　人[ひと]が　東京[とうきょう]の　皇居[こうきょ]に　行[い]きました。', 'On January 2, many people went to the Imperial Palace in Tokyo.', '皇居 is the Imperial Palace, where the Emperor lives.'],
+            ['毎年[まいとし]、この　日[ひ]に　天皇陛下[てんのうへいか]に　会[あ]う　ことが　できます。', 'Every year on this day, people can see the Emperor.', '天皇陛下 is the respectful way to say "the Emperor".'],
+            ['天皇陛下[てんのうへいか]と　家族[かぞく]は、みんなに　手[て]を　振[ふ]りました。', 'The Emperor and his family waved to everyone.'],
+            ['愛子[あいこ]さまも　いっしょでした。', 'Princess Aiko was with them too.', 'Princess Aiko is the daughter of the Emperor and Empress. さま is a more polite さん.'],
+            ['天皇陛下[てんのうへいか]は、今年[ことし]が　いい　年[とし]に　なって　ほしいと　話[はな]しました。', 'The Emperor said that he hopes this will be a good year.'],
+            ['天皇陛下[てんのうへいか]の　お父[とう]さんと　お母[かあ]さんは、今年[ことし]は　来[き]ませんでした。', 'The Emperor\'s father and mother did not come this year.', 'His father was Emperor until 2019.'],
+          ],
+        },
+        N4: {
+          title: '皇居[こうきょ]で新年[しんねん]の一般参賀[いっぱんさんが]　天皇陛下[てんのうへいか]「良[よ]い年[とし]に」',
+          lines: [
+            ['一月[いちがつ]二日[ふつか]、東京[とうきょう]の皇居[こうきょ]で新年[しんねん]の「一般参賀[いっぱんさんが]」が行[おこな]われました。', 'On January 2, the New Year "ippan sanga" was held at the Imperial Palace in Tokyo.', '一般参賀 is a day when anyone can enter the palace grounds to offer good wishes to the Emperor. It happens at New Year and on his birthday.'],
+            ['天皇[てんのう]皇后[こうごう]両陛下[りょうへいか]や愛子[あいこ]さまたちが、集[あつ]まった人[ひと]たちに手[て]を振[ふ]られました。', 'The Emperor and Empress, Princess Aiko and others waved to the people who had gathered.', '振られる is the respectful form of 振る, used here for the imperial family. 両陛下 means "both Their Majesties".'],
+            ['1回目[かいめ]だけで、約[やく]1万[まん]3000人[にん]が来[き]ました。', 'About 13,000 people came to the first appearance alone.', 'The family was due to come out five times during the day.'],
+            ['天皇陛下[てんのうへいか]は、去年[きょねん]の地震[じしん]や大雨[おおあめ]で苦労[くろう]している人[ひと]たちのことを心配[しんぱい]されました。', 'The Emperor expressed his concern for people who are having a hard time because of last year\'s earthquake and heavy rain.', 'He spoke of the Kumamoto earthquake. 心配される is a respectful form of 心配する.'],
+            ['そして、「安[やす]らかで良[よ]い年[とし]となるよう願[ねが]っております」と話[はな]されました。', 'And he said, "I hope it will be a peaceful and good year."', '安らか means calm and peaceful. 〜ております is a humble form of 〜ています.'],
+            ['天皇陛下[てんのうへいか]の両親[りょうしん]の上皇[じょうこう]ご夫妻[ふさい]は、今年[ことし]は出席[しゅっせき]されませんでした。', 'The Emperor\'s parents, the Emperor Emeritus and Empress Emerita, did not attend this year.'],
+            ['年齢[ねんれい]や体[からだ]の調子[ちょうし]を考[かんが]えて決[き]めたそうです。', 'It is said this was decided in view of their age and health.'],
+          ],
+        },
+        N3: {
+          title: '皇居[こうきょ]で新年[しんねん]一般参賀[いっぱんさんが]、天皇陛下[てんのうへいか]「安[やす]らかで良[よ]い年[とし]に」　上皇[じょうこう]ご夫妻[ふさい]は欠席[けっせき]',
+          lines: [
+            ['新年[しんねん]恒例[こうれい]の一般参賀[いっぱんさんが]が二日[ふつか]、皇居[こうきょ]で行[おこな]われ、天皇[てんのう]皇后[こうごう]両陛下[りょうへいか]や皇族[こうぞく]方[がた]が宮殿[きゅうでん]のベランダに立[た]たれた。', 'The customary New Year greeting by the public was held at the Imperial Palace on the 2nd, and the Emperor and Empress and members of the imperial family stood on the palace veranda.', '恒例 means done every year by custom. 立たれた is the respectful form of 立った.'],
+            ['朝[あさ]の1回目[かいめ]には約[やく]1万[まん]3000人[にん]が訪[おとず]れ、午前[ごぜん]だけで参賀者[さんがしゃ]は約[やく]4万[まん]2000人[にん]に上[のぼ]ったという。', 'About 13,000 people came for the first appearance in the morning, and the number of well-wishers reportedly reached about 42,000 in the morning alone.', '〜に上る means to reach (a large number).'],
+            ['天皇陛下[てんのうへいか]は、昨年[さくねん]の熊本[くまもと]の地震[じしん]や各地[かくち]の大雨[おおあめ]などで、今[いま]も苦労[くろう]の多[おお]い生活[せいかつ]を送[おく]る人々[ひとびと]の身[み]を案[あん]じられた。', 'The Emperor expressed concern for the people still living with many hardships because of last year\'s Kumamoto earthquake, heavy rain in many areas and other disasters.', '身を案じる means to worry about someone\'s safety and health.'],
+            ['そのうえで、「本年[ほんねん]が皆[みな]さんにとって安[やす]らかで良[よ]い年[とし]となるよう願[ねが]っております」と述[の]べられた。', 'He then said, "I hope that this year will be a peaceful and good year for all of you."', '本年 is a formal word for 今年.'],
+            ['陛下[へいか]はさらに、年[とし]の始[はじ]めに当[あ]たり、我[わ]が国[くに]と世界[せかい]の人々[ひとびと]の幸[しあわ]せを「祈[いの]ります」と語[かた]られた。', 'His Majesty also said that, at the start of the year, he prays for the happiness of the people of our country and the world.', '〜に当たり is a formal way to say "on the occasion of".'],
+            ['一方[いっぽう]、上皇[じょうこう]ご夫妻[ふさい]は、高齢[こうれい]であることや体調[たいちょう]を考慮[こうりょ]し、出席[しゅっせき]を見合[みあ]わせられた。', 'Meanwhile, the Emperor Emeritus and Empress Emerita did not attend, in consideration of their advanced age and health.', '見合わせる means to hold off on doing something.'],
+            ['お二人[ふたり]が新年[しんねん]の一般参賀[いっぱんさんが]に出席[しゅっせき]されないのは、平成[へいせい]以降[いこう]で初[はじ]めてだという。', 'It is reportedly the first time since the start of the Heisei era that the two have not attended the New Year greeting.', '平成 is the era from 1989 to 2019, when the Emperor Emeritus was on the throne.'],
+          ],
+        },
+      },
+    },
+    {
+      id: '2027-01-02-noto-three-years',
+      date: '2027-01-02',
+      emoji: '🕯️',
+      titleEn: 'Three years after the Noto earthquake, a memorial is held in Wajima; about 12,000 people still live in temporary housing',
+      sources: [
+        { name: 'Ishikawa Prefecture', url: 'https://www.pref.ishikawa.lg.jp/fukkyuufukkou/souzoutekifukkousuishin/r9-tuitousikikekka.html' },
+        { name: 'Jiji Press via nippon.com', url: 'https://www.nippon.com/ja/articles/-/59719' },
+        { name: 'Niigata Nippo', url: 'https://www.niigata-nippo.co.jp/articles/-/971200' },
+        { name: 'Yomiuri Shimbun via Infoseek', url: 'https://news.infoseek.co.jp/article/yomiuri_20270101_gyt1t00173/' },
+        { name: 'Okinawa Times', url: 'https://www.okinawatimes.co.jp/articles/-/2000613' },
+      ],
+      quiz: [
+        ['When was the big earthquake in Noto?', 'January 1, 2024', 'January 1, 2026', 'September 2020', 'March 2011'],
+        ['What did people do at 4:10 in the afternoon?', 'They were silent and thought of those who died', 'They ran to a high place', 'They sang a song together', 'They opened a new school'],
+        ['About how many people still live in temporary houses?', '12,000', '1,200', '120,000', '270'],
+      ],
+      levels: {
+        N5: {
+          title: '能登[のと]の　大[おお]きい　地震[じしん]から　3年[ねん]です',
+          lines: [
+            ['2024年[ねん]　一月[いちがつ]一日[ついたち]に、石川県[いしかわけん]の　能登[のと]で　大[おお]きい　地震[じしん]が　ありました。', 'On January 1, 2024, there was a big earthquake in Noto, in Ishikawa Prefecture.', 'Noto is a peninsula on the Sea of Japan coast.'],
+            ['今年[ことし]の　一月[いちがつ]一日[ついたち]で、3年[ねん]に　なりました。', 'On January 1 this year, it was three years ago.'],
+            ['輪島市[わじまし]に　270人[にん]ぐらいの　人[ひと]が　集[あつ]まりました。', 'About 270 people came together in the city of Wajima.'],
+            ['午後[ごご]　4時[じ]　10分[ぷん]に、みんなは　静[しず]かに　亡[な]くなった　人[ひと]の　ことを　思[おも]いました。', 'At 4:10 in the afternoon, everyone quietly thought of the people who died.', 'This is the time the earthquake happened. 亡くなる is a polite word for "to die".'],
+            ['能登[のと]では、家[いえ]が　たくさん　壊[こわ]れました。', 'In Noto, many houses were destroyed.'],
+            ['今[いま]も　1万[まん]2000人[にん]ぐらいの　人[ひと]が、仮設住宅[かせつじゅうたく]に　住[す]んで　います。', 'Even now, about 12,000 people live in temporary housing.', '仮設住宅 are simple houses built for people who lost their homes in a disaster.'],
+          ],
+        },
+        N4: {
+          title: '能登[のと]半島[はんとう]地震[じしん]から3年[ねん]　輪島市[わじまし]で追悼式[ついとうしき]',
+          lines: [
+            ['2024年[ねん]の能登[のと]半島[はんとう]地震[じしん]から、一月[いちがつ]一日[ついたち]で3年[ねん]になりました。', 'January 1 marked three years since the Noto Peninsula earthquake of 2024.'],
+            ['石川県[いしかわけん]の輪島市[わじまし]で追悼式[ついとうしき]が開[ひら]かれ、約[やく]270人[にん]が出席[しゅっせき]しました。', 'A memorial ceremony was held in Wajima, Ishikawa Prefecture, and about 270 people attended.', '追悼式 is a ceremony to remember people who have died.'],
+            ['地震[じしん]が起[お]きた午後[ごご]4時[じ]10分[ぷん]に、みんなで黙[もく]とうをしました。', 'At 4:10 p.m., the time the earthquake struck, everyone prayed in silence.', '黙とう is a silent prayer for those who have died.'],
+            ['同[おな]じ年[とし]の九月[くがつ]の大雨[おおあめ]で亡[な]くなった人[ひと]のためにも祈[いの]りました。', 'They also prayed for those who died in the heavy rain in September of the same year.'],
+            ['妻[つま]と息子[むすこ]を亡[な]くした80歳[さい]の男性[だんせい]は、壊[こわ]れた田[た]んぼを直[なお]していることを話[はな]しました。', 'A man of 80 who lost his wife and son said that he is repairing rice fields that were damaged.', 'The fields are Shiroyone Senmaida, famous rice terraces by the sea in Wajima.'],
+            ['地震[じしん]と大雨[おおあめ]で家[いえ]をなくした人[ひと]など、約[やく]1万[まん]2000人[にん]が今[いま]も仮設住宅[かせつじゅうたく]で暮[く]らしています。', 'About 12,000 people, including those who lost their homes in the earthquake and the rain, still live in temporary housing.', '仮設住宅 are simple houses built for people after a disaster.'],
+            ['新[あたら]しい公営[こうえい]住宅[じゅうたく]を建[た]てる計画[けいかく]がありますが、まだ少[すこ]ししかできていません。', 'There are plans to build new public housing, but only a little has been finished so far.', '公営住宅 is housing run by a city or prefecture, with low rent.'],
+          ],
+        },
+        N3: {
+          title: '能登[のと]半島[はんとう]地震[じしん]3年[ねん]、輪島市[わじまし]で追悼式[ついとうしき]　仮設住宅[かせつじゅうたく]になお1万[まん]2000人[にん]',
+          lines: [
+            ['2024年[ねん]の元日[がんじつ]に起[お]きた能登[のと]半島[はんとう]地震[じしん]から3年[ねん]となった一月[いちがつ]一日[ついたち]、石川県[いしかわけん]主催[しゅさい]の追悼式[ついとうしき]が輪島市[わじまし]で開[ひら]かれた。', 'On January 1, three years after the Noto Peninsula earthquake struck on New Year\'s Day 2024, a memorial ceremony organised by Ishikawa Prefecture was held in Wajima.'],
+            ['遺族[いぞく]ら約[やく]270人[にん]が出席[しゅっせき]し、地震[じしん]が発生[はっせい]した午後[ごご]4時[じ]10分[ぷん]に合[あ]わせて黙[もく]とうをささげた。', 'About 270 people, including bereaved families, attended, and offered a silent prayer at 4:10 p.m., the time the earthquake struck.', '黙とうをささげる means to offer a silent prayer.'],
+            ['この地震[じしん]では、災害[さいがい]関連死[かんれんし]を含[ふく]め、石川[いしかわ]、富山[とやま]、新潟[にいがた]の3県[けん]で770人[にん]が亡[な]くなっている。', 'In this earthquake, 770 people have died in the three prefectures of Ishikawa, Toyama and Niigata, including disaster-related deaths.', '災害関連死 are deaths not from the disaster itself but from its effects, such as illness while living in a shelter.'],
+            ['同[おな]じ年[とし]の九月[くがつ]には能登[のと]を豪雨[ごうう]も襲[おそ]い、追悼式[ついとうしき]ではその犠牲者[ぎせいしゃ]も追悼[ついとう]された。', 'In September of the same year torrential rain hit Noto as well, and its victims were also remembered at the ceremony.'],
+            ['妻[つま]と長男[ちょうなん]を亡[な]くした80歳[さい]の男性[だんせい]は、遺族[いぞく]を代表[だいひょう]し、「一歩[いっぽ]ずつ千枚田[せんまいだ]の復興[ふっこう]に取[と]り組[く]む」と述[の]べた。', 'Speaking for the bereaved families, a man of 80 who lost his wife and eldest son said he would "work on restoring the Senmaida, one step at a time".', '千枚田 ("a thousand rice fields") is short for 白米千枚田 (しろよねせんまいだ), the famous rice terraces by the sea in Wajima.'],
+            ['一方[いっぽう]、地震[じしん]と豪雨[ごうう]の被災者[ひさいしゃ]を合[あ]わせて約[やく]1万[まん]2000人[にん]が、今[いま]も仮設住宅[かせつじゅうたく]での暮[く]らしを続[つづ]けている。', 'Meanwhile, about 12,000 people, victims of the earthquake and the rain together, are still living in temporary housing.'],
+            ['災害[さいがい]公営[こうえい]住宅[じゅうたく]は約[やく]3300戸[こ]が計画[けいかく]されているが、昨年[さくねん]十一月[じゅういちがつ]末[まつ]までに入居[にゅうきょ]が済[す]んだのは144戸[こ]にとどまるという。', 'Around 3,300 public homes for disaster victims are planned, but only 144 had reportedly been moved into by the end of last November.', '戸 counts houses and flats. 〜にとどまる means to be no more than.'],
+          ],
+        },
+      },
+    },
+    {
       id: '2027-01-01-new-adults-sheep-year',
       date: '2027-01-01',
       emoji: '🐑',

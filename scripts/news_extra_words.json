@@ -26378,5 +26378,285 @@
     "ぬく",
     "to pass, to overtake; to pull out",
     "verb"
+  ],
+  "箱根駅伝": [
+    "はこねえきでん",
+    "Hakone Ekiden, the New Year university relay race",
+    "noun"
+  ],
+  "箱根": [
+    "はこね",
+    "Hakone (mountain town in Kanagawa)",
+    "place name"
+  ],
+  "往路": [
+    "おうろ",
+    "outward journey, first half of the race",
+    "noun"
+  ],
+  "復路": [
+    "ふくろ",
+    "return journey, second half of the race",
+    "noun"
+  ],
+  "早稲田大学": [
+    "わせだだいがく",
+    "Waseda University",
+    "organization"
+  ],
+  "中央大学": [
+    "ちゅうおうだいがく",
+    "Chuo University",
+    "organization"
+  ],
+  "国学院大学": [
+    "こくがくいんだいがく",
+    "Kokugakuin University",
+    "organization"
+  ],
+  "青山学院大学": [
+    "あおやまがくいんだいがく",
+    "Aoyama Gakuin University",
+    "organization"
+  ],
+  "工藤慎作": [
+    "くどうしんさく",
+    "Shinsaku Kudo (runner)",
+    "name"
+  ],
+  "鈴木琉胤": [
+    "すずきるい",
+    "Rui Suzuki (runner)",
+    "name"
+  ],
+  "一般参賀": [
+    "いっぱんさんが",
+    "public visit to the palace to greet the Emperor",
+    "noun"
+  ],
+  "参賀者": [
+    "さんがしゃ",
+    "well-wisher visiting the palace",
+    "noun"
+  ],
+  "仮設住宅": [
+    "かせつじゅうたく",
+    "temporary housing (after a disaster)",
+    "noun"
+  ],
+  "追悼式": [
+    "ついとうしき",
+    "memorial ceremony",
+    "noun"
+  ],
+  "黙とう": [
+    "もくとう",
+    "silent prayer",
+    "noun / suru-verb"
+  ],
+  "公営住宅": [
+    "こうえいじゅうたく",
+    "public housing",
+    "noun"
+  ],
+  "災害関連死": [
+    "さいがいかんれんし",
+    "disaster-related death",
+    "noun"
+  ],
+  "千枚田": [
+    "せんまいだ",
+    "Senmaida, rice terraces in Wajima",
+    "place name"
+  ],
+  "名探偵": [
+    "めいたんてい",
+    "great detective",
+    "noun"
+  ],
+  "一日目": [
+    "いちにちめ",
+    "first day",
+    "noun"
+  ],
+  "19年ぶり": [
+    "じゅうきゅうねんぶり",
+    "for the first time in 19 years",
+    "expression"
+  ],
+  "5時間": [
+    "ごじかん",
+    "five hours",
+    "number + counter"
+  ],
+  "29分": [
+    "にじゅうきゅうふん",
+    "29 minutes",
+    "number + counter"
+  ],
+  "30秒": [
+    "さんじゅうびょう",
+    "30 seconds",
+    "number + counter"
+  ],
+  "10分": [
+    "じゅっぷん",
+    "10 minutes",
+    "number + counter"
+  ],
+  "15秒差": [
+    "じゅうごびょうさ",
+    "a gap of 15 seconds",
+    "number + counter"
+  ],
+  "新年": [
+    "しんねん",
+    "New Year",
+    "noun"
+  ],
+  "約1万3000人": [
+    "やくいちまんさんぜんにん",
+    "about 13,000 people",
+    "number + counter"
+  ],
+  "約4万2000人": [
+    "やくよんまんにせんにん",
+    "about 42,000 people",
+    "number + counter"
+  ],
+  "安らか": [
+    "やすらか",
+    "peaceful, calm",
+    "na-adjective"
+  ],
+  "宮殿": [
+    "きゅうでん",
+    "palace",
+    "noun"
+  ],
+  "ベランダ": [
+    "ベランダ",
+    "veranda, balcony",
+    "noun"
+  ],
+  "案じる": [
+    "あんじる",
+    "to worry about, to be concerned for",
+    "verb"
+  ],
+  "本年": [
+    "ほんねん",
+    "this year (formal)",
+    "noun"
+  ],
+  "始め": [
+    "はじめ",
+    "beginning, start",
+    "noun"
+  ],
+  "高齢": [
+    "こうれい",
+    "advanced age",
+    "noun"
+  ],
+  "270人": [
+    "にひゃくななじゅうにん",
+    "270 people",
+    "number + counter"
+  ],
+  "約270人": [
+    "やくにひゃくななじゅうにん",
+    "about 270 people",
+    "number + counter"
+  ],
+  "1万2000人": [
+    "いちまんにせんにん",
+    "12,000 people",
+    "number + counter"
+  ],
+  "約1万2000人": [
+    "やくいちまんにせんにん",
+    "about 12,000 people",
+    "number + counter"
+  ],
+  "80歳": [
+    "はちじゅっさい",
+    "80 years old",
+    "number + counter"
+  ],
+  "ささげる": [
+    "ささげる",
+    "to offer (a prayer), to dedicate",
+    "verb"
+  ],
+  "富山": [
+    "とやま",
+    "Toyama (prefecture)",
+    "place name"
+  ],
+  "3県": [
+    "さんけん",
+    "three prefectures",
+    "number + counter"
+  ],
+  "770人": [
+    "ななひゃくななじゅうにん",
+    "770 people",
+    "number + counter"
+  ],
+  "襲う": [
+    "おそう",
+    "to hit, to strike, to attack",
+    "verb"
+  ],
+  "犠牲": [
+    "ぎせい",
+    "victim; sacrifice",
+    "noun"
+  ],
+  "犠牲者": [
+    "ぎせいしゃ",
+    "victim",
+    "noun"
+  ],
+  "追悼": [
+    "ついとう",
+    "mourning, remembering the dead",
+    "noun / suru-verb"
+  ],
+  "長男": [
+    "ちょうなん",
+    "eldest son",
+    "noun"
+  ],
+  "約3300戸": [
+    "やくさんぜんさんびゃっこ",
+    "about 3,300 homes",
+    "number + counter"
+  ],
+  "入居": [
+    "にゅうきょ",
+    "moving into (a home)",
+    "noun / suru-verb"
+  ],
+  "144戸": [
+    "ひゃくよんじゅうよんこ",
+    "144 homes",
+    "number + counter"
+  ],
+  "第103回": [
+    "だいひゃくさんかい",
+    "the 103rd (time)",
+    "number + counter"
+  ],
+  "に当たり": [
+    "にあたり",
+    "on the occasion of, at",
+    "expression"
+  ],
+  "見合わせる": [
+    "みあわせる",
+    "to hold off on, to decide not to do (for now)",
+    "verb"
   ]
 }
